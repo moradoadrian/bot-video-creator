@@ -1,0 +1,87 @@
+{
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "slug": "que-es-chatgpt-wallet",
+  "tema": "Qué es ChatGPT Wallet",
+  "gancho": {
+    "titulo": "¡ChatGPT ahora puede pagar por ti!",
+    "narracion": "¿Te imaginas pedirle a ChatGPT que busque algo, lo compre y hasta realice el pago? Pues esto ya es posible con una nueva función llamada ChatGPT Wallet. ¡Te explico cómo funciona!"
+  },
+  "escenas": [
+    {
+      "titulo": "¿Qué es ChatGPT Wallet?",
+      "narracion": "Es una cartera digital que permite que un agente de inteligencia artificial realice compras en tu nombre utilizando una tarjeta que registraste previamente.",
+      "visual": {
+        "tipo": "flujo",
+        "pasos": [
+          { "texto": "Cartera digital", "detalle": "ChatGPT Wallet", "icono": "candado", "clave": "cartera digital" },
+          { "texto": "Agente de IA", "detalle": "Compra por ti", "icono": "engrane", "clave": "agente" },
+          { "texto": "Tu tarjeta", "detalle": "Registrada antes", "icono": "carrito", "clave": "tarjeta" }
+        ]
+      }
+    },
+    {
+      "titulo": "¿Cómo funciona?",
+      "narracion": "Imagina que necesitas unos audífonos. Le pides a tu agente que busque opciones, compare precios y encuentre los que necesitas. Cuando llega el momento de pagar, utiliza ChatGPT Wallet.",
+      "visual": {
+        "tipo": "recorrido",
+        "pasos": [
+          { "texto": "Busca", "detalle": "Opciones de audífonos", "icono": "cursor", "clave": "busque opciones" },
+          { "texto": "Compara", "detalle": "Precios", "icono": "lista", "clave": "compare precios" },
+          { "texto": "Encuentra", "detalle": "Los que necesitas", "icono": "check", "clave": "encuentre" }
+        ],
+        "final": { "texto": "Paga", "detalle": "Con ChatGPT Wallet", "icono": "carrito", "clave": "momento de pagar" }
+      }
+    },
+    {
+      "titulo": "Tú tienes el control",
+      "narracion": "¡Pero atención! Antes de comprar, puedes revisar el producto, el precio y la tarjeta seleccionada. Después debes autorizar el pago mediante una verificación de seguridad, como Face ID o tu huella.",
+      "codigo": "const autorizado = true;\n\nif (autorizado) {\n  console.log(\"Pago aprobado\");\n} else {\n  console.log(\"Pago cancelado\");\n}",
+      "resaltar": [3],
+      "salida": "Pago aprobado",
+      "animacion": {
+        "tipo": "condicion",
+        "datos": { "rama": "si", "claves": ["autorizar el pago"] }
+      }
+    },
+    {
+      "titulo": "¿Es seguro?",
+      "narracion": "Una de sus características es que utiliza un token de pago, que sustituye los datos reales de tu tarjeta. Así, el agente y el comercio no reciben directamente los datos originales de tu tarjeta.",
+      "visual": {
+        "tipo": "versus",
+        "lados": [
+          { "texto": "Token de pago", "detalle": "Lo que se comparte", "icono": "escudo", "clave": "token de pago" },
+          { "texto": "Tu tarjeta real", "detalle": "Sus datos no salen", "icono": "candado", "clave": "datos reales" }
+        ]
+      }
+    },
+    {
+      "titulo": "¿Ya está disponible?",
+      "narracion": "Por ahora, su lanzamiento es limitado: está llegando a usuarios ChatGPT Pro mayores de 18 años en Estados Unidos, con tarjetas estadounidenses compatibles y a través de dots.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          { "texto": "ChatGPT Pro", "detalle": "Solo este plan", "icono": "usuario", "clave": "ChatGPT Pro" },
+          { "texto": "Mayores de 18", "detalle": "Adultos", "icono": "check", "clave": "18 años" },
+          { "texto": "Estados Unidos", "detalle": "Por ahora", "icono": "nube", "clave": "Estados Unidos" },
+          { "texto": "Tarjetas de EE. UU.", "detalle": "Compatibles", "icono": "carrito", "clave": "tarjetas estadounidenses" }
+        ]
+      }
+    }
+  ],
+  "cierre": {
+    "titulo": "El futuro de las compras",
+    "narracion": "Esto es parte del comercio con agentes de inteligencia artificial. Ahora dime: ¿dejarías que una IA hiciera compras por ti? Te leo en los comentarios. ¡Sígueme en DevMorado para más tecnología!"
+  },
+  "descripcion": "Qué es ChatGPT Wallet, cómo funciona y cómo la inteligencia artificial puede realizar compras por ti.",
+  "hashtags": [
+    "#ChatGPTWallet",
+    "#OpenAI",
+    "#InteligenciaArtificial",
+    "#AgentesIA",
+    "#IA",
+    "#Tecnologia",
+    "#ComprasOnline",
+    "#DevMorado"
+  ]
+}

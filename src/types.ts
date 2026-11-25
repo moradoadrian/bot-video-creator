@@ -182,7 +182,19 @@ export type Visual =
   /** Fichas de dominó: cada una cae, choca con la anterior y la sacude (efecto en cadena). */
   | { tipo: 'cascada'; fichas: ItemVisual[]; final?: ItemVisual }
   /** Hechos contra rumores: cada afirmación recibe un sello (confirmado, sin pruebas, falso). */
-  | { tipo: 'verificar'; items: ItemVerificar[] };
+  | { tipo: 'verificar'; items: ItemVerificar[] }
+  /**
+   * Fotos reales con movimiento de cámara (Ken Burns). La primera está desde el inicio;
+   * cada una de las siguientes entra cuando la voz dice su `clave` (o su `texto`).
+   * `logo` se posa encima cuando la voz dice su clave (o al inicio, si no trae).
+   */
+  | { tipo: 'imagen'; imagenes: ImagenVisual[]; logo?: { src: string; clave?: string } };
+
+/**
+ * Foto de un visual `imagen`. `src` es la ruta dentro de public/ (por ejemplo "gta-vi/playa.webp").
+ * Con `junto`, la toma se parte en diagonal: `src` a la izquierda y `junto` a la derecha.
+ */
+export type ImagenVisual = { src: string; junto?: string; texto?: string; detalle?: string; clave?: string };
 
 type Comun = {
   slug: string;

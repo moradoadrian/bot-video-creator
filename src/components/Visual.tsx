@@ -1,5 +1,5 @@
 import React from 'react';
-import { interpolate, random, spring, useCurrentFrame, useVideoConfig } from 'remotion';
+import { Img, interpolate, random, spring, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 import { clavesDe, momentosClave } from '../momentos';
 import { BORDE, EDITOR, FONDO, MONO, TENUE, TEXTO, TINTA, TITULO } from '../temaCodigo';
 import { ItemVisual, Palabra, Veredicto, Visual } from '../types';
@@ -1134,6 +1134,185 @@ const Verificar: React.FC<{ v: Extract<Visual, { tipo: 'verificar' }>; ms: numbe
   );
 };
 
+/**
+ * Fotos reales en plano de cine: cada una sobre un fondo hecho de ella misma (desenfocado),
+ * con un zoom lento que nunca se detiene. La siguiente entra con una cortinilla y un destello,
+ * y su rótulo sube desde abajo. El logo, si hay, cae encima con un brillo.
+ */
+const Imagenes: React.FC<{ v: Extract<Visual, { tipo: 'imagen' }>; ms: number[]; c: Ctx; acento: string; ancho: number; alto: number }> = ({
+  v,
+  ms,
+  c,
+  acento,
+  ancho,
+  alto,
+}) => {
+  const n = v.imagenes.length;
+  const inicios = v.imagenes.map((_, i) => (i === 0 ? 0 : ms[i - 1]));
+  const tLogo = v.logo?.clave ? ms[n - 1] : 0.3;
+  const actual = ultimo(inicios, c.t);
+  const radio = 34;
+  return (
+    <div
+      style={{
+        position: 'relative',
+        width: ancho,
+        height: alto,
+        borderRadius: radio,
+        overflow: 'hidden',
+        border: `3px solid ${acento}`,
+        boxShadow: `10px 10px 0 ${acento}`,
+        background: EDITOR,
+        opacity: Math.min(1, entrada(c, 0, 200) * 1.6),
+      }}
+    >
+      {v.imagenes.map((im, i) => {
+        const desde = inicios[i];
+        if (c.t < desde - 0.05) return null;
+        // La de abajo deja de pintarse cuando la de encima ya la tapó del todo
+        if (i < actual && c.t > inicios[i + 1] + 1.2) return null;
+        const p = i === 0 ? 1 : entrada(c, desde, 110);
+        const local = Math.max(0, c.t - desde);
+        const lado = i % 2 === 0 ? 1 : -1;
+        const zoom = 1.04 + Math.min(0.16, local * 0.018);
+        const deriva = lado * Math.min(40, local * 4.5);
+        // Cortinilla en diagonal: alterna de lado en cada foto
+        const corte = (1 - p) * 130;
+        const clip = i === 0 ? 'none' : lado > 0 ? `polygon(0 0, ${100 - corte + 30}% 0, ${100 - corte}% 100%, 0 100%)` : `polygon(${corte}% 0, 100% 0, 100% 100%, ${corte - 30}% 100%)`;
+        const src = staticFile(im.src);
+        if (im.junto) {
+          // Pantalla dividida: cada mitad llena su lado y se desliza en sentido contrario
+          const mitades = [
+            { src, poligono: 'polygon(0 0, 56% 0, 44% 100%, 0 100%)', left: 0, dx: -deriva },
+            { src: staticFile(im.junto), poligono: 'polygon(56% 0, 100% 0, 100% 100%, 44% 100%)', left: ancho * 0.44, dx: deriva },
+          ];
+          return (
+            <div key={i} style={{ position: 'absolute', inset: 0, clipPath: clip, background: EDITOR }}>
+              {mitades.map((m, k) => (
+                <div key={k} style={{ position: 'absolute', inset: 0, clipPath: m.poligono }}>
+                  <Img
+                    src={m.src}
+                    style={{
+                      position: 'absolute',
+                      top: 0,
+                      left: m.left,
+                      width: ancho * 0.56,
+                      height: alto,
+                      objectFit: 'cover',
+                      objectPosition: '50% 20%',
+                      transform: `translateX(${m.dx * 0.5}px) scale(${zoom * (1.12 - 0.12 * p)})`,
+                    }}
+                  />
+                </div>
+              ))}
+              <svg width={ancho} height={alto} style={{ position: 'absolute', inset: 0 }}>
+                <line x1={ancho * 0.56} y1={0} x2={ancho * 0.44} y2={alto} stroke={acento} strokeWidth={8} />
+              </svg>
+            </div>
+          );
+        }
+        return (
+          <div key={i} style={{ position: 'absolute', inset: 0, clipPath: clip }}>
+            <Img
+              src={src}
+              style={{ position: 'absolute', inset: -60, width: ancho + 120, height: alto + 120, objectFit: 'cover', filter: 'blur(26px) brightness(0.5) saturate(1.3)', transform: `scale(${zoom + 0.05})` }}
+            />
+            <Img
+              src={src}
+              style={{
+                position: 'absolute',
+                inset: 0,
+                width: '100%',
+                height: '100%',
+                objectFit: 'contain',
+                transform: `translateX(${deriva}px) scale(${zoom * (1.12 - 0.12 * p)})`,
+                filter: `drop-shadow(0 18px 40px rgba(0,0,0,0.55))`,
+              }}
+            />
+          </div>
+        );
+      })}
+      {/* Viñeta y degradado inferior para que el rótulo siempre se lea */}
+      <div style={{ position: 'absolute', inset: 0, background: 'radial-gradient(ellipse at 50% 45%, transparent 55%, rgba(0,0,0,0.55) 100%)' }} />
+      <div style={{ position: 'absolute', left: 0, right: 0, bottom: 0, height: alto * 0.38, background: 'linear-gradient(transparent, rgba(8,6,20,0.85))' }} />
+      {/* Destello que barre la foto cuando entra */}
+      {inicios.map((desde, i) => {
+        const d = c.t - desde;
+        if (i === 0 || d < 0 || d > 0.7) return null;
+        const x = interpolate(d, [0, 0.7], [-0.4, 1.3]) * ancho;
+        return (
+          <div
+            key={`brillo-${i}`}
+            style={{
+              position: 'absolute',
+              top: -alto * 0.2,
+              left: x - 120,
+              width: 240,
+              height: alto * 1.4,
+              transform: 'rotate(14deg)',
+              background: 'linear-gradient(90deg, transparent, rgba(255,255,255,0.45), transparent)',
+              opacity: interpolate(d, [0, 0.15, 0.7], [0, 1, 0], fijar),
+            }}
+          />
+        );
+      })}
+      {v.logo &&
+        (() => {
+          const s = entrada(c, tLogo, 140);
+          if (s <= 0) return null;
+          return (
+            <Img
+              src={staticFile(v.logo.src)}
+              style={{
+                position: 'absolute',
+                left: ancho * 0.2,
+                top: alto * 0.05,
+                width: ancho * 0.6,
+                height: alto * 0.36,
+                objectFit: 'contain',
+                opacity: Math.min(1, s * 1.5),
+                transform: `scale(${1.5 - 0.5 * s}) rotate(${(1 - s) * -6}deg)`,
+                filter: `drop-shadow(0 0 ${18 + 20 * (1 - s)}px ${acento}) drop-shadow(0 10px 18px rgba(0,0,0,0.6))`,
+              }}
+            />
+          );
+        })()}
+      {/* Rótulo de la foto actual */}
+      {(() => {
+        const im = v.imagenes[actual];
+        if (!im?.texto) return null;
+        const s = entrada(c, inicios[actual] + 0.25, 180);
+        return (
+          <div
+            key={`rotulo-${actual}`}
+            style={{
+              position: 'absolute',
+              left: 34,
+              right: 34,
+              bottom: 34,
+              display: 'flex',
+              alignItems: 'stretch',
+              gap: 20,
+              opacity: Math.min(1, s * 1.5),
+              transform: `translateY(${(1 - s) * 60}px)`,
+            }}
+          >
+            <div style={{ width: 12, borderRadius: 6, background: acento, transform: `scaleY(${s})` }} />
+            <Textos item={{ texto: im.texto, detalle: im.detalle }} tam={62} color="#FFFFFF" tenue="rgba(255,255,255,0.82)" />
+          </div>
+        );
+      })()}
+      {n > 1 && (
+        <div style={{ position: 'absolute', top: 26, right: 28, display: 'flex', gap: 10 }}>
+          {v.imagenes.map((_, i) => (
+            <div key={i} style={{ width: i === actual ? 34 : 14, height: 14, borderRadius: 7, background: i <= actual ? acento : 'rgba(255,255,255,0.35)' }} />
+          ))}
+        </div>
+      )}
+    </div>
+  );
+};
+
 /** Diagrama animado; cada elemento entra cuando la voz lo nombra. */
 export const VisualVista: React.FC<Props> = ({ visual, narracion, duracionSeg, palabras, paleta, acento, ancho, alto }) => {
   const frame = useCurrentFrame();
@@ -1152,6 +1331,7 @@ export const VisualVista: React.FC<Props> = ({ visual, narracion, duracionSeg, p
       {visual.tipo === 'red' && <Red v={visual} {...comun} />}
       {visual.tipo === 'cascada' && <Cascada v={visual} {...comun} />}
       {visual.tipo === 'verificar' && <Verificar v={visual} {...comun} />}
+      {visual.tipo === 'imagen' && <Imagenes v={visual} {...comun} />}
     </div>
   );
 };

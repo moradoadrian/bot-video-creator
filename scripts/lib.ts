@@ -42,6 +42,12 @@ const Item = z.object({
   clave: z.string().optional(),
 });
 
+/** Ruta de un archivo que existe dentro de public/ (las fotos no se inventan). */
+const RutaPublica = z
+  .string()
+  .regex(/^[^/\\].*\.(png|jpe?g|webp)$/i, 'Ruta relativa a public/ de una imagen png, jpg o webp')
+  .refine((r) => existsSync(path.join(RAIZ, 'public', r)), { error: (iss) => `No existe public/${String(iss.input)}` });
+
 const VisualSchema = z.discriminatedUnion('tipo', [
   z.object({
     tipo: z.literal('tarjetas'),
@@ -74,6 +80,23 @@ const VisualSchema = z.discriminatedUnion('tipo', [
   z.object({
     tipo: z.literal('verificar'),
     items: z.array(Item.extend({ veredicto: z.enum(VEREDICTOS), claveVeredicto: z.string().min(1) })).min(2).max(4),
+  }),
+  z.object({
+    tipo: z.literal('imagen'),
+    imagenes: z
+      .array(
+        z.object({
+          src: RutaPublica,
+          junto: RutaPublica.optional(),
+          texto: z.string().max(22).optional(),
+          detalle: z.string().max(28).optional(),
+          clave: z.string().min(1).optional(),
+        }),
+      )
+      .min(1)
+      .max(4)
+      .refine((xs) => xs.slice(1).every((x) => x.clave || x.texto), 'Desde la segunda foto, cada una necesita clave o texto para saber cuándo entra'),
+    logo: z.object({ src: RutaPublica, clave: z.string().min(1).optional() }).optional(),
   }),
 ]);
 

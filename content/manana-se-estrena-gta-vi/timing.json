@@ -1,0 +1,1053 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    10.11,
+    9.8,
+    11,
+    11.08,
+    10.27,
+    11.96,
+    10.53
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "Después",
+        "inicio": 0,
+        "fin": 0.4
+      },
+      {
+        "texto": "de",
+        "inicio": 0.48,
+        "fin": 0.56
+      },
+      {
+        "texto": "más",
+        "inicio": 0.64,
+        "fin": 0.8
+      },
+      {
+        "texto": "de",
+        "inicio": 0.88,
+        "fin": 1.04
+      },
+      {
+        "texto": "13",
+        "inicio": 1.12,
+        "fin": 1.44
+      },
+      {
+        "texto": "años",
+        "inicio": 1.6,
+        "fin": 1.84
+      },
+      {
+        "texto": "de",
+        "inicio": 1.88,
+        "fin": 1.92
+      },
+      {
+        "texto": "espera,",
+        "inicio": 2,
+        "fin": 2.64
+      },
+      {
+        "texto": "estamos",
+        "inicio": 2.72,
+        "fin": 3.04
+      },
+      {
+        "texto": "a",
+        "inicio": 3.12,
+        "fin": 3.2
+      },
+      {
+        "texto": "horas",
+        "inicio": 3.28,
+        "fin": 3.52
+      },
+      {
+        "texto": "de",
+        "inicio": 3.56,
+        "fin": 3.6
+      },
+      {
+        "texto": "uno",
+        "inicio": 3.68,
+        "fin": 3.84
+      },
+      {
+        "texto": "de",
+        "inicio": 3.88,
+        "fin": 3.92
+      },
+      {
+        "texto": "los",
+        "inicio": 4,
+        "fin": 4.08
+      },
+      {
+        "texto": "lanzamientos",
+        "inicio": 4.16,
+        "fin": 4.8
+      },
+      {
+        "texto": "más",
+        "inicio": 4.88,
+        "fin": 5.04
+      },
+      {
+        "texto": "esperados",
+        "inicio": 5.12,
+        "fin": 5.6
+      },
+      {
+        "texto": "de",
+        "inicio": 5.68,
+        "fin": 5.72
+      },
+      {
+        "texto": "la",
+        "inicio": 5.76,
+        "fin": 5.84
+      },
+      {
+        "texto": "historia",
+        "inicio": 6.04,
+        "fin": 6.32
+      },
+      {
+        "texto": "de",
+        "inicio": 6.36,
+        "fin": 6.4
+      },
+      {
+        "texto": "los",
+        "inicio": 6.48,
+        "fin": 6.56
+      },
+      {
+        "texto": "videojuegos.",
+        "inicio": 6.68,
+        "fin": 7.68
+      },
+      {
+        "texto": "¡Mañana",
+        "inicio": 7.76,
+        "fin": 8.24
+      },
+      {
+        "texto": "llega",
+        "inicio": 8.32,
+        "fin": 8.56
+      },
+      {
+        "texto": "GTA",
+        "inicio": 8.72,
+        "fin": 9.2
+      },
+      {
+        "texto": "VI!",
+        "inicio": 9.36,
+        "fin": 10.16
+      }
+    ],
+    [
+      {
+        "texto": "Esta",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "nueva",
+        "inicio": 0.28,
+        "fin": 0.4
+      },
+      {
+        "texto": "entrega",
+        "inicio": 0.48,
+        "fin": 0.88
+      },
+      {
+        "texto": "nos",
+        "inicio": 0.96,
+        "fin": 1.04
+      },
+      {
+        "texto": "lleva",
+        "inicio": 1.093,
+        "fin": 1.36
+      },
+      {
+        "texto": "a",
+        "inicio": 1.4,
+        "fin": 1.44
+      },
+      {
+        "texto": "Vice",
+        "inicio": 1.6,
+        "fin": 1.92
+      },
+      {
+        "texto": "City,",
+        "inicio": 2.08,
+        "fin": 2.56
+      },
+      {
+        "texto": "una",
+        "inicio": 2.64,
+        "fin": 2.72
+      },
+      {
+        "texto": "ciudad",
+        "inicio": 2.8,
+        "fin": 3.12
+      },
+      {
+        "texto": "inspirada",
+        "inicio": 3.24,
+        "fin": 3.68
+      },
+      {
+        "texto": "en",
+        "inicio": 3.72,
+        "fin": 3.76
+      },
+      {
+        "texto": "Miami,",
+        "inicio": 3.84,
+        "fin": 4.4
+      },
+      {
+        "texto": "dentro",
+        "inicio": 4.52,
+        "fin": 4.72
+      },
+      {
+        "texto": "del",
+        "inicio": 4.8,
+        "fin": 4.88
+      },
+      {
+        "texto": "enorme",
+        "inicio": 4.96,
+        "fin": 5.4
+      },
+      {
+        "texto": "estado",
+        "inicio": 5.44,
+        "fin": 5.76
+      },
+      {
+        "texto": "ficticio",
+        "inicio": 5.84,
+        "fin": 6.32
+      },
+      {
+        "texto": "de",
+        "inicio": 6.36,
+        "fin": 6.4
+      },
+      {
+        "texto": "Leonida.",
+        "inicio": 6.52,
+        "fin": 7.12
+      },
+      {
+        "texto": "Un",
+        "inicio": 7.36,
+        "fin": 7.44
+      },
+      {
+        "texto": "mundo",
+        "inicio": 7.52,
+        "fin": 7.76
+      },
+      {
+        "texto": "lleno",
+        "inicio": 8,
+        "fin": 8.32
+      },
+      {
+        "texto": "de",
+        "inicio": 8.36,
+        "fin": 8.4
+      },
+      {
+        "texto": "lugares",
+        "inicio": 8.48,
+        "fin": 8.88
+      },
+      {
+        "texto": "por",
+        "inicio": 8.96,
+        "fin": 9.04
+      },
+      {
+        "texto": "descubrir.",
+        "inicio": 9.16,
+        "fin": 9.84
+      }
+    ],
+    [
+      {
+        "texto": "Esta",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "vez",
+        "inicio": 0.32,
+        "fin": 0.48
+      },
+      {
+        "texto": "conoceremos",
+        "inicio": 0.56,
+        "fin": 1.12
+      },
+      {
+        "texto": "la",
+        "inicio": 1.16,
+        "fin": 1.2
+      },
+      {
+        "texto": "historia",
+        "inicio": 1.36,
+        "fin": 1.6
+      },
+      {
+        "texto": "de",
+        "inicio": 1.68,
+        "fin": 1.76
+      },
+      {
+        "texto": "Jason",
+        "inicio": 1.84,
+        "fin": 2.24
+      },
+      {
+        "texto": "y",
+        "inicio": 2.32,
+        "fin": 2.4
+      },
+      {
+        "texto": "Lucia,",
+        "inicio": 2.52,
+        "fin": 3.28
+      },
+      {
+        "texto": "una",
+        "inicio": 3.36,
+        "fin": 3.44
+      },
+      {
+        "texto": "pareja",
+        "inicio": 3.52,
+        "fin": 3.84
+      },
+      {
+        "texto": "que",
+        "inicio": 3.92,
+        "fin": 4
+      },
+      {
+        "texto": "termina",
+        "inicio": 4.12,
+        "fin": 4.32
+      },
+      {
+        "texto": "involucrada",
+        "inicio": 4.36,
+        "fin": 4.88
+      },
+      {
+        "texto": "en",
+        "inicio": 4.92,
+        "fin": 4.96
+      },
+      {
+        "texto": "una",
+        "inicio": 5.04,
+        "fin": 5.2
+      },
+      {
+        "texto": "peligrosa",
+        "inicio": 5.28,
+        "fin": 5.92
+      },
+      {
+        "texto": "conspiración",
+        "inicio": 6,
+        "fin": 6.56
+      },
+      {
+        "texto": "criminal.",
+        "inicio": 6.8,
+        "fin": 7.12
+      },
+      {
+        "texto": "Y",
+        "inicio": 7.6,
+        "fin": 7.76
+      },
+      {
+        "texto": "todo",
+        "inicio": 7.84,
+        "fin": 7.92
+      },
+      {
+        "texto": "apunta",
+        "inicio": 8,
+        "fin": 8.32
+      },
+      {
+        "texto": "a",
+        "inicio": 8.36,
+        "fin": 8.4
+      },
+      {
+        "texto": "que",
+        "inicio": 8.48,
+        "fin": 8.56
+      },
+      {
+        "texto": "su",
+        "inicio": 8.64,
+        "fin": 8.72
+      },
+      {
+        "texto": "relación",
+        "inicio": 8.8,
+        "fin": 9.2
+      },
+      {
+        "texto": "será",
+        "inicio": 9.32,
+        "fin": 9.56
+      },
+      {
+        "texto": "clave",
+        "inicio": 9.68,
+        "fin": 10
+      },
+      {
+        "texto": "para",
+        "inicio": 10.08,
+        "fin": 10.24
+      },
+      {
+        "texto": "la",
+        "inicio": 10.28,
+        "fin": 10.32
+      },
+      {
+        "texto": "aventura.",
+        "inicio": 10.36,
+        "fin": 11.04
+      }
+    ],
+    [
+      {
+        "texto": "Rockstar",
+        "inicio": 0,
+        "fin": 0.48
+      },
+      {
+        "texto": "nos",
+        "inicio": 0.56,
+        "fin": 0.64
+      },
+      {
+        "texto": "presenta",
+        "inicio": 0.84,
+        "fin": 1.08
+      },
+      {
+        "texto": "una",
+        "inicio": 1.12,
+        "fin": 1.28
+      },
+      {
+        "texto": "Leonida",
+        "inicio": 1.44,
+        "fin": 1.84
+      },
+      {
+        "texto": "llena",
+        "inicio": 2,
+        "fin": 2.24
+      },
+      {
+        "texto": "de",
+        "inicio": 2.32,
+        "fin": 2.373
+      },
+      {
+        "texto": "ambientes",
+        "inicio": 2.427,
+        "fin": 2.8
+      },
+      {
+        "texto": "diferentes,",
+        "inicio": 2.88,
+        "fin": 3.76
+      },
+      {
+        "texto": "desde",
+        "inicio": 3.84,
+        "fin": 4.08
+      },
+      {
+        "texto": "playas",
+        "inicio": 4.24,
+        "fin": 4.56
+      },
+      {
+        "texto": "y",
+        "inicio": 4.6,
+        "fin": 4.64
+      },
+      {
+        "texto": "carreteras",
+        "inicio": 4.72,
+        "fin": 5.36
+      },
+      {
+        "texto": "hasta",
+        "inicio": 5.44,
+        "fin": 5.76
+      },
+      {
+        "texto": "zonas",
+        "inicio": 5.84,
+        "fin": 6.08
+      },
+      {
+        "texto": "urbanas.",
+        "inicio": 6.16,
+        "fin": 7.12
+      },
+      {
+        "texto": "La",
+        "inicio": 7.16,
+        "fin": 7.2
+      },
+      {
+        "texto": "aventura",
+        "inicio": 7.24,
+        "fin": 7.52
+      },
+      {
+        "texto": "promete",
+        "inicio": 7.6,
+        "fin": 7.92
+      },
+      {
+        "texto": "llevarnos",
+        "inicio": 8,
+        "fin": 8.4
+      },
+      {
+        "texto": "a",
+        "inicio": 8.44,
+        "fin": 8.48
+      },
+      {
+        "texto": "explorar",
+        "inicio": 8.6,
+        "fin": 9.04
+      },
+      {
+        "texto": "una",
+        "inicio": 9.12,
+        "fin": 9.2
+      },
+      {
+        "texto": "versión",
+        "inicio": 9.32,
+        "fin": 9.6
+      },
+      {
+        "texto": "moderna",
+        "inicio": 9.68,
+        "fin": 10.16
+      },
+      {
+        "texto": "de",
+        "inicio": 10.2,
+        "fin": 10.24
+      },
+      {
+        "texto": "Vice",
+        "inicio": 10.28,
+        "fin": 10.56
+      },
+      {
+        "texto": "City.",
+        "inicio": 10.72,
+        "fin": 11.12
+      }
+    ],
+    [
+      {
+        "texto": "El",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "lanzamiento",
+        "inicio": 0.16,
+        "fin": 0.56
+      },
+      {
+        "texto": "inicial",
+        "inicio": 0.6,
+        "fin": 1.04
+      },
+      {
+        "texto": "será",
+        "inicio": 1.12,
+        "fin": 1.28
+      },
+      {
+        "texto": "para",
+        "inicio": 1.36,
+        "fin": 1.44
+      },
+      {
+        "texto": "PlayStation",
+        "inicio": 1.52,
+        "fin": 2.08
+      },
+      {
+        "texto": "5",
+        "inicio": 2.16,
+        "fin": 2.48
+      },
+      {
+        "texto": "y",
+        "inicio": 2.64,
+        "fin": 2.72
+      },
+      {
+        "texto": "Xbox",
+        "inicio": 2.88,
+        "fin": 3.2
+      },
+      {
+        "texto": "Series",
+        "inicio": 3.4,
+        "fin": 3.6
+      },
+      {
+        "texto": "X",
+        "inicio": 3.68,
+        "fin": 4.08
+      },
+      {
+        "texto": "y",
+        "inicio": 4.24,
+        "fin": 4.32
+      },
+      {
+        "texto": "Series",
+        "inicio": 4.48,
+        "fin": 4.88
+      },
+      {
+        "texto": "S.",
+        "inicio": 5.04,
+        "fin": 5.28
+      },
+      {
+        "texto": "Así",
+        "inicio": 5.68,
+        "fin": 5.84
+      },
+      {
+        "texto": "que",
+        "inicio": 5.92,
+        "fin": 6
+      },
+      {
+        "texto": "si",
+        "inicio": 6.08,
+        "fin": 6.24
+      },
+      {
+        "texto": "tienes",
+        "inicio": 6.28,
+        "fin": 6.56
+      },
+      {
+        "texto": "alguna",
+        "inicio": 6.64,
+        "fin": 6.88
+      },
+      {
+        "texto": "de",
+        "inicio": 6.92,
+        "fin": 6.96
+      },
+      {
+        "texto": "estas",
+        "inicio": 7.04,
+        "fin": 7.2
+      },
+      {
+        "texto": "consolas,",
+        "inicio": 7.28,
+        "fin": 7.92
+      },
+      {
+        "texto": "ya",
+        "inicio": 8,
+        "fin": 8.16
+      },
+      {
+        "texto": "puedes",
+        "inicio": 8.24,
+        "fin": 8.48
+      },
+      {
+        "texto": "prepararte",
+        "inicio": 8.56,
+        "fin": 9.04
+      },
+      {
+        "texto": "para",
+        "inicio": 9.12,
+        "fin": 9.2
+      },
+      {
+        "texto": "entrar",
+        "inicio": 9.32,
+        "fin": 9.52
+      },
+      {
+        "texto": "a",
+        "inicio": 9.56,
+        "fin": 9.6
+      },
+      {
+        "texto": "Leonida.",
+        "inicio": 9.72,
+        "fin": 10.32
+      }
+    ],
+    [
+      {
+        "texto": "Y",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "sí,",
+        "inicio": 0.2,
+        "fin": 0.72
+      },
+      {
+        "texto": "la",
+        "inicio": 0.8,
+        "fin": 0.88
+      },
+      {
+        "texto": "espera",
+        "inicio": 1.04,
+        "fin": 1.28
+      },
+      {
+        "texto": "está",
+        "inicio": 1.4,
+        "fin": 1.68
+      },
+      {
+        "texto": "por",
+        "inicio": 1.76,
+        "fin": 1.84
+      },
+      {
+        "texto": "terminar.",
+        "inicio": 2,
+        "fin": 2.56
+      },
+      {
+        "texto": "GTA",
+        "inicio": 2.8,
+        "fin": 3.2
+      },
+      {
+        "texto": "VI",
+        "inicio": 3.28,
+        "fin": 3.52
+      },
+      {
+        "texto": "llega",
+        "inicio": 3.6,
+        "fin": 3.84
+      },
+      {
+        "texto": "este",
+        "inicio": 3.96,
+        "fin": 4.08
+      },
+      {
+        "texto": "jueves",
+        "inicio": 4.16,
+        "fin": 4.48
+      },
+      {
+        "texto": "19",
+        "inicio": 4.56,
+        "fin": 5.2
+      },
+      {
+        "texto": "de",
+        "inicio": 5.28,
+        "fin": 5.36
+      },
+      {
+        "texto": "noviembre.",
+        "inicio": 5.44,
+        "fin": 6.24
+      },
+      {
+        "texto": "Después",
+        "inicio": 6.32,
+        "fin": 6.48
+      },
+      {
+        "texto": "de",
+        "inicio": 6.56,
+        "fin": 6.8
+      },
+      {
+        "texto": "tantos",
+        "inicio": 6.96,
+        "fin": 7.28
+      },
+      {
+        "texto": "años,",
+        "inicio": 7.36,
+        "fin": 7.92
+      },
+      {
+        "texto": "por",
+        "inicio": 8,
+        "fin": 8.08
+      },
+      {
+        "texto": "fin",
+        "inicio": 8.24,
+        "fin": 8.4
+      },
+      {
+        "texto": "estamos",
+        "inicio": 8.48,
+        "fin": 8.72
+      },
+      {
+        "texto": "a",
+        "inicio": 8.8,
+        "fin": 8.96
+      },
+      {
+        "texto": "punto",
+        "inicio": 9.067,
+        "fin": 9.28
+      },
+      {
+        "texto": "de",
+        "inicio": 9.32,
+        "fin": 9.36
+      },
+      {
+        "texto": "vivir",
+        "inicio": 9.44,
+        "fin": 9.68
+      },
+      {
+        "texto": "una",
+        "inicio": 9.76,
+        "fin": 9.84
+      },
+      {
+        "texto": "nueva",
+        "inicio": 10,
+        "fin": 10.24
+      },
+      {
+        "texto": "aventura",
+        "inicio": 10.32,
+        "fin": 10.72
+      },
+      {
+        "texto": "de",
+        "inicio": 10.8,
+        "fin": 10.88
+      },
+      {
+        "texto": "Grand",
+        "inicio": 10.96,
+        "fin": 11.12
+      },
+      {
+        "texto": "Theft",
+        "inicio": 11.2,
+        "fin": 11.36
+      },
+      {
+        "texto": "Auto.",
+        "inicio": 11.44,
+        "fin": 12
+      }
+    ],
+    [
+      {
+        "texto": "Ahora",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "dime:",
+        "inicio": 0.32,
+        "fin": 0.76
+      },
+      {
+        "texto": "¿vas",
+        "inicio": 0.96,
+        "fin": 1.12
+      },
+      {
+        "texto": "a",
+        "inicio": 1.16,
+        "fin": 1.2
+      },
+      {
+        "texto": "jugar",
+        "inicio": 1.28,
+        "fin": 1.52
+      },
+      {
+        "texto": "GTA",
+        "inicio": 1.6,
+        "fin": 2
+      },
+      {
+        "texto": "VI",
+        "inicio": 2.08,
+        "fin": 2.24
+      },
+      {
+        "texto": "desde",
+        "inicio": 2.32,
+        "fin": 2.48
+      },
+      {
+        "texto": "el",
+        "inicio": 2.52,
+        "fin": 2.56
+      },
+      {
+        "texto": "primer",
+        "inicio": 2.64,
+        "fin": 2.88
+      },
+      {
+        "texto": "día?",
+        "inicio": 3,
+        "fin": 3.2
+      },
+      {
+        "texto": "¿PlayStation",
+        "inicio": 3.6,
+        "fin": 4.32
+      },
+      {
+        "texto": "o",
+        "inicio": 4.4,
+        "fin": 4.48
+      },
+      {
+        "texto": "Xbox?",
+        "inicio": 4.72,
+        "fin": 5.52
+      },
+      {
+        "texto": "Te",
+        "inicio": 5.56,
+        "fin": 5.6
+      },
+      {
+        "texto": "leo",
+        "inicio": 5.68,
+        "fin": 5.76
+      },
+      {
+        "texto": "en",
+        "inicio": 5.8,
+        "fin": 5.84
+      },
+      {
+        "texto": "los",
+        "inicio": 5.92,
+        "fin": 6
+      },
+      {
+        "texto": "comentarios.",
+        "inicio": 6.04,
+        "fin": 6.76
+      },
+      {
+        "texto": "¡Sígueme",
+        "inicio": 6.96,
+        "fin": 7.2
+      },
+      {
+        "texto": "en",
+        "inicio": 7.24,
+        "fin": 7.28
+      },
+      {
+        "texto": "DevMorado",
+        "inicio": 7.36,
+        "fin": 7.84
+      },
+      {
+        "texto": "para",
+        "inicio": 7.96,
+        "fin": 8.08
+      },
+      {
+        "texto": "más",
+        "inicio": 8.16,
+        "fin": 8.32
+      },
+      {
+        "texto": "noticias",
+        "inicio": 8.4,
+        "fin": 8.72
+      },
+      {
+        "texto": "de",
+        "inicio": 8.76,
+        "fin": 8.8
+      },
+      {
+        "texto": "tecnología",
+        "inicio": 8.88,
+        "fin": 9.44
+      },
+      {
+        "texto": "y",
+        "inicio": 9.52,
+        "fin": 9.6
+      },
+      {
+        "texto": "videojuegos!",
+        "inicio": 9.76,
+        "fin": 10.56
+      }
+    ]
+  ]
+}

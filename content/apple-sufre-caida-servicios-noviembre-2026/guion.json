@@ -1,0 +1,68 @@
+{
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "slug": "apple-sufre-caida-servicios-noviembre-2026",
+  "tema": "Apple sufrió una caída de servicios",
+  "etiqueta": "Noticia tech",
+  "gancho": {
+    "titulo": "¡APPLE TAMBIÉN SE PUEDE CAER!",
+    "narracion": "¡Apple sufrió una caída! Miles de usuarios reportaron problemas con iCloud, Apple Pay y la App Store. Pero ¿qué fue lo que pasó? Te cuento."
+  },
+  "escenas": [
+    {
+      "titulo": "¿Qué servicios fallaron?",
+      "narracion": "Durante este martes 17 de noviembre, usuarios reportaron problemas para acceder a iCloud, descargar aplicaciones desde la App Store, utilizar Apple Music y otros servicios de Apple.",
+      "visual": {
+        "tipo": "red",
+        "centro": { "texto": "Apple", "detalle": "Sus servicios en línea", "icono": "servidor", "clave": "martes" },
+        "nodos": [
+          { "texto": "iCloud", "icono": "nube", "clave": "icloud" },
+          { "texto": "App Store", "detalle": "Descargar apps", "icono": "pantalla", "clave": "app store" },
+          { "texto": "Apple Music", "icono": "antena", "clave": "apple music" }
+        ],
+        "falla": { "texto": "Servicios caídos", "clave": "otros servicios" }
+      }
+    },
+    {
+      "titulo": "¿Qué estaba pasando?",
+      "narracion": "Algunos usuarios no podían iniciar sesión en sus cuentas, otros tenían problemas para activar sus dispositivos y también se reportaron dificultades con Apple Pay.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          { "texto": "Iniciar sesión", "detalle": "En sus cuentas", "icono": "usuario", "clave": "iniciar sesion" },
+          { "texto": "Activar dispositivos", "detalle": "iPhone, iPad y más", "icono": "alerta", "clave": "activar" },
+          { "texto": "Apple Pay", "detalle": "Pagos con problemas", "icono": "carrito", "clave": "apple pay" }
+        ]
+      }
+    },
+    {
+      "titulo": "Apple explica la causa",
+      "narracion": "La compañía confirmó que una actualización interna provocó las interrupciones. También aclaró que no se trató de un ciberataque.",
+      "visual": {
+        "tipo": "flujo",
+        "pasos": [
+          { "texto": "Actualización interna", "detalle": "Cambio en sus sistemas", "icono": "engrane", "clave": "actualizacion interna" },
+          { "texto": "Interrupciones", "detalle": "Servicios con problemas", "icono": "alerta", "clave": "interrupciones" },
+          { "texto": "No fue un ciberataque", "detalle": "Lo aclaró Apple", "icono": "escudo", "clave": "ciberataque" }
+        ]
+      }
+    },
+    {
+      "titulo": "¿Ya funciona todo?",
+      "narracion": "Apple informó que muchos de sus sistemas ya estaban funcionando nuevamente, aunque todavía trabajaba para recuperar los servicios restantes.",
+      "visual": {
+        "tipo": "versus",
+        "lados": [
+          { "texto": "Restablecidos", "detalle": "Muchos sistemas", "icono": "check", "clave": "funcionando" },
+          { "texto": "En recuperación", "detalle": "Servicios restantes", "icono": "reloj", "clave": "recuperar" }
+        ]
+      }
+    }
+  ],
+  "cierre": {
+    "titulo": "¿Te afectó la caída?",
+    "narracion": "Ahora dime: ¿tuviste problemas con tu iPhone o alguno de los servicios de Apple? ¿Crees que estas fallas deberían preocuparnos? Te leo en los comentarios. ¡Sígueme en DevMorado para más noticias de tecnología!"
+  },
+  "descripcion": "Apple sufrió interrupciones en varios servicios por una actualización interna. Te contamos qué pasó.",
+  "hashtags": ["#Apple", "#iPhone", "#iCloud", "#AppStore", "#ApplePay", "#NoticiasTech", "#Tecnologia", "#DevMorado"]
+}

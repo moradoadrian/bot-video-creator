@@ -37,6 +37,9 @@ export const clavesDe = (v: Visual): string[] => {
     case 'verificar':
       // Cada afirmación aporta dos momentos: cuando aparece y cuando recibe su sello
       return v.items.flatMap((i) => [i.clave ?? i.texto, i.claveVeredicto]);
+    case 'imagen':
+      // La primera foto ya está al empezar; el logo solo cuenta si trae clave
+      return [...v.imagenes.slice(1).map((i) => (i.clave ?? i.texto)!), ...(v.logo?.clave ? [v.logo.clave] : [])];
   }
 };
 

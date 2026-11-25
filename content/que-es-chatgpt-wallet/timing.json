@@ -1,0 +1,1063 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    11.73,
+    8.52,
+    11.31,
+    12.04,
+    11.55,
+    10.76,
+    11.47
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "¿Te",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "imaginas",
+        "inicio": 0.16,
+        "fin": 0.56
+      },
+      {
+        "texto": "pedirle",
+        "inicio": 0.64,
+        "fin": 0.96
+      },
+      {
+        "texto": "a",
+        "inicio": 1,
+        "fin": 1.04
+      },
+      {
+        "texto": "ChatGPT",
+        "inicio": 1.12,
+        "fin": 1.84
+      },
+      {
+        "texto": "que",
+        "inicio": 1.88,
+        "fin": 1.92
+      },
+      {
+        "texto": "busque",
+        "inicio": 2,
+        "fin": 2.32
+      },
+      {
+        "texto": "algo,",
+        "inicio": 2.52,
+        "fin": 2.96
+      },
+      {
+        "texto": "lo",
+        "inicio": 3,
+        "fin": 3.04
+      },
+      {
+        "texto": "compre",
+        "inicio": 3.2,
+        "fin": 3.68
+      },
+      {
+        "texto": "y",
+        "inicio": 3.76,
+        "fin": 3.84
+      },
+      {
+        "texto": "hasta",
+        "inicio": 3.88,
+        "fin": 4.16
+      },
+      {
+        "texto": "realice",
+        "inicio": 4.24,
+        "fin": 4.56
+      },
+      {
+        "texto": "el",
+        "inicio": 4.64,
+        "fin": 4.72
+      },
+      {
+        "texto": "pago?",
+        "inicio": 4.8,
+        "fin": 5.6
+      },
+      {
+        "texto": "Pues",
+        "inicio": 5.64,
+        "fin": 5.84
+      },
+      {
+        "texto": "esto",
+        "inicio": 6,
+        "fin": 6.16
+      },
+      {
+        "texto": "ya",
+        "inicio": 6.32,
+        "fin": 6.4
+      },
+      {
+        "texto": "es",
+        "inicio": 6.48,
+        "fin": 6.56
+      },
+      {
+        "texto": "posible",
+        "inicio": 6.64,
+        "fin": 6.96
+      },
+      {
+        "texto": "con",
+        "inicio": 7.04,
+        "fin": 7.12
+      },
+      {
+        "texto": "una",
+        "inicio": 7.2,
+        "fin": 7.36
+      },
+      {
+        "texto": "nueva",
+        "inicio": 7.44,
+        "fin": 7.68
+      },
+      {
+        "texto": "función",
+        "inicio": 7.8,
+        "fin": 8.08
+      },
+      {
+        "texto": "llamada",
+        "inicio": 8.12,
+        "fin": 8.48
+      },
+      {
+        "texto": "ChatGPT",
+        "inicio": 8.64,
+        "fin": 9.36
+      },
+      {
+        "texto": "Wallet.",
+        "inicio": 9.52,
+        "fin": 10.12
+      },
+      {
+        "texto": "¡Te",
+        "inicio": 10.32,
+        "fin": 10.373
+      },
+      {
+        "texto": "explico",
+        "inicio": 10.4,
+        "fin": 10.72
+      },
+      {
+        "texto": "cómo",
+        "inicio": 10.8,
+        "fin": 10.96
+      },
+      {
+        "texto": "funciona!",
+        "inicio": 11.04,
+        "fin": 11.76
+      }
+    ],
+    [
+      {
+        "texto": "Es",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "una",
+        "inicio": 0.24,
+        "fin": 0.32
+      },
+      {
+        "texto": "cartera",
+        "inicio": 0.36,
+        "fin": 0.68
+      },
+      {
+        "texto": "digital",
+        "inicio": 0.72,
+        "fin": 1.2
+      },
+      {
+        "texto": "que",
+        "inicio": 1.28,
+        "fin": 1.44
+      },
+      {
+        "texto": "permite",
+        "inicio": 1.52,
+        "fin": 1.84
+      },
+      {
+        "texto": "que",
+        "inicio": 1.92,
+        "fin": 2
+      },
+      {
+        "texto": "un",
+        "inicio": 2.08,
+        "fin": 2.16
+      },
+      {
+        "texto": "agente",
+        "inicio": 2.24,
+        "fin": 2.56
+      },
+      {
+        "texto": "de",
+        "inicio": 2.6,
+        "fin": 2.64
+      },
+      {
+        "texto": "inteligencia",
+        "inicio": 2.72,
+        "fin": 3.2
+      },
+      {
+        "texto": "artificial",
+        "inicio": 3.28,
+        "fin": 3.84
+      },
+      {
+        "texto": "realice",
+        "inicio": 4,
+        "fin": 4.4
+      },
+      {
+        "texto": "compras",
+        "inicio": 4.48,
+        "fin": 4.88
+      },
+      {
+        "texto": "en",
+        "inicio": 4.96,
+        "fin": 5.04
+      },
+      {
+        "texto": "tu",
+        "inicio": 5.12,
+        "fin": 5.2
+      },
+      {
+        "texto": "nombre",
+        "inicio": 5.4,
+        "fin": 5.6
+      },
+      {
+        "texto": "utilizando",
+        "inicio": 5.68,
+        "fin": 6.24
+      },
+      {
+        "texto": "una",
+        "inicio": 6.32,
+        "fin": 6.4
+      },
+      {
+        "texto": "tarjeta",
+        "inicio": 6.48,
+        "fin": 6.88
+      },
+      {
+        "texto": "que",
+        "inicio": 6.96,
+        "fin": 7.04
+      },
+      {
+        "texto": "registraste",
+        "inicio": 7.24,
+        "fin": 7.68
+      },
+      {
+        "texto": "previamente.",
+        "inicio": 7.8,
+        "fin": 8.56
+      }
+    ],
+    [
+      {
+        "texto": "Imagina",
+        "inicio": 0,
+        "fin": 0.4
+      },
+      {
+        "texto": "que",
+        "inicio": 0.48,
+        "fin": 0.56
+      },
+      {
+        "texto": "necesitas",
+        "inicio": 0.6,
+        "fin": 1.2
+      },
+      {
+        "texto": "unos",
+        "inicio": 1.32,
+        "fin": 1.44
+      },
+      {
+        "texto": "audífonos.",
+        "inicio": 1.52,
+        "fin": 2.16
+      },
+      {
+        "texto": "Le",
+        "inicio": 2.48,
+        "fin": 2.56
+      },
+      {
+        "texto": "pides",
+        "inicio": 2.64,
+        "fin": 2.88
+      },
+      {
+        "texto": "a",
+        "inicio": 2.907,
+        "fin": 2.933
+      },
+      {
+        "texto": "tu",
+        "inicio": 2.96,
+        "fin": 3.04
+      },
+      {
+        "texto": "agente",
+        "inicio": 3.12,
+        "fin": 3.44
+      },
+      {
+        "texto": "que",
+        "inicio": 3.48,
+        "fin": 3.52
+      },
+      {
+        "texto": "busque",
+        "inicio": 3.6,
+        "fin": 3.84
+      },
+      {
+        "texto": "opciones,",
+        "inicio": 3.92,
+        "fin": 4.56
+      },
+      {
+        "texto": "compare",
+        "inicio": 4.76,
+        "fin": 4.96
+      },
+      {
+        "texto": "precios",
+        "inicio": 5.12,
+        "fin": 5.52
+      },
+      {
+        "texto": "y",
+        "inicio": 5.6,
+        "fin": 5.68
+      },
+      {
+        "texto": "encuentre",
+        "inicio": 5.8,
+        "fin": 6.16
+      },
+      {
+        "texto": "los",
+        "inicio": 6.24,
+        "fin": 6.32
+      },
+      {
+        "texto": "que",
+        "inicio": 6.36,
+        "fin": 6.4
+      },
+      {
+        "texto": "necesitas.",
+        "inicio": 6.48,
+        "fin": 7.36
+      },
+      {
+        "texto": "Cuando",
+        "inicio": 7.6,
+        "fin": 7.84
+      },
+      {
+        "texto": "llega",
+        "inicio": 7.92,
+        "fin": 8.08
+      },
+      {
+        "texto": "el",
+        "inicio": 8.12,
+        "fin": 8.16
+      },
+      {
+        "texto": "momento",
+        "inicio": 8.32,
+        "fin": 8.52
+      },
+      {
+        "texto": "de",
+        "inicio": 8.56,
+        "fin": 8.64
+      },
+      {
+        "texto": "pagar,",
+        "inicio": 8.72,
+        "fin": 9.28
+      },
+      {
+        "texto": "utiliza",
+        "inicio": 9.4,
+        "fin": 9.76
+      },
+      {
+        "texto": "ChatGPT",
+        "inicio": 9.92,
+        "fin": 10.56
+      },
+      {
+        "texto": "Wallet.",
+        "inicio": 10.64,
+        "fin": 11.36
+      }
+    ],
+    [
+      {
+        "texto": "¡Pero",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "atención!",
+        "inicio": 0.24,
+        "fin": 0.8
+      },
+      {
+        "texto": "Antes",
+        "inicio": 1.2,
+        "fin": 1.44
+      },
+      {
+        "texto": "de",
+        "inicio": 1.52,
+        "fin": 1.6
+      },
+      {
+        "texto": "comprar,",
+        "inicio": 1.68,
+        "fin": 2.24
+      },
+      {
+        "texto": "puedes",
+        "inicio": 2.28,
+        "fin": 2.48
+      },
+      {
+        "texto": "revisar",
+        "inicio": 2.56,
+        "fin": 2.88
+      },
+      {
+        "texto": "el",
+        "inicio": 2.92,
+        "fin": 2.96
+      },
+      {
+        "texto": "producto,",
+        "inicio": 3.04,
+        "fin": 3.76
+      },
+      {
+        "texto": "el",
+        "inicio": 3.8,
+        "fin": 3.84
+      },
+      {
+        "texto": "precio",
+        "inicio": 4,
+        "fin": 4.4
+      },
+      {
+        "texto": "y",
+        "inicio": 4.48,
+        "fin": 4.56
+      },
+      {
+        "texto": "la",
+        "inicio": 4.64,
+        "fin": 4.68
+      },
+      {
+        "texto": "tarjeta",
+        "inicio": 4.72,
+        "fin": 5.12
+      },
+      {
+        "texto": "seleccionada.",
+        "inicio": 5.2,
+        "fin": 5.84
+      },
+      {
+        "texto": "Después",
+        "inicio": 6.32,
+        "fin": 6.72
+      },
+      {
+        "texto": "debes",
+        "inicio": 6.8,
+        "fin": 7.04
+      },
+      {
+        "texto": "autorizar",
+        "inicio": 7.16,
+        "fin": 7.44
+      },
+      {
+        "texto": "el",
+        "inicio": 7.52,
+        "fin": 7.6
+      },
+      {
+        "texto": "pago",
+        "inicio": 7.68,
+        "fin": 7.92
+      },
+      {
+        "texto": "mediante",
+        "inicio": 8,
+        "fin": 8.32
+      },
+      {
+        "texto": "una",
+        "inicio": 8.4,
+        "fin": 8.48
+      },
+      {
+        "texto": "verificación",
+        "inicio": 8.56,
+        "fin": 9.12
+      },
+      {
+        "texto": "de",
+        "inicio": 9.16,
+        "fin": 9.2
+      },
+      {
+        "texto": "seguridad,",
+        "inicio": 9.28,
+        "fin": 9.92
+      },
+      {
+        "texto": "como",
+        "inicio": 10.08,
+        "fin": 10.24
+      },
+      {
+        "texto": "Face",
+        "inicio": 10.4,
+        "fin": 10.64
+      },
+      {
+        "texto": "ID",
+        "inicio": 10.68,
+        "fin": 11.04
+      },
+      {
+        "texto": "o",
+        "inicio": 11.12,
+        "fin": 11.2
+      },
+      {
+        "texto": "tu",
+        "inicio": 11.36,
+        "fin": 11.44
+      },
+      {
+        "texto": "huella.",
+        "inicio": 11.48,
+        "fin": 12.08
+      }
+    ],
+    [
+      {
+        "texto": "Una",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "de",
+        "inicio": 0.28,
+        "fin": 0.32
+      },
+      {
+        "texto": "sus",
+        "inicio": 0.4,
+        "fin": 0.48
+      },
+      {
+        "texto": "características",
+        "inicio": 0.56,
+        "fin": 1.44
+      },
+      {
+        "texto": "es",
+        "inicio": 1.52,
+        "fin": 1.68
+      },
+      {
+        "texto": "que",
+        "inicio": 1.72,
+        "fin": 1.76
+      },
+      {
+        "texto": "utiliza",
+        "inicio": 1.88,
+        "fin": 2.16
+      },
+      {
+        "texto": "un",
+        "inicio": 2.24,
+        "fin": 2.32
+      },
+      {
+        "texto": "token",
+        "inicio": 2.4,
+        "fin": 2.64
+      },
+      {
+        "texto": "de",
+        "inicio": 2.72,
+        "fin": 2.8
+      },
+      {
+        "texto": "pago,",
+        "inicio": 2.88,
+        "fin": 3.52
+      },
+      {
+        "texto": "que",
+        "inicio": 3.56,
+        "fin": 3.6
+      },
+      {
+        "texto": "sustituye",
+        "inicio": 3.68,
+        "fin": 4.16
+      },
+      {
+        "texto": "los",
+        "inicio": 4.24,
+        "fin": 4.32
+      },
+      {
+        "texto": "datos",
+        "inicio": 4.48,
+        "fin": 4.64
+      },
+      {
+        "texto": "reales",
+        "inicio": 4.72,
+        "fin": 5.12
+      },
+      {
+        "texto": "de",
+        "inicio": 5.16,
+        "fin": 5.2
+      },
+      {
+        "texto": "tu",
+        "inicio": 5.28,
+        "fin": 5.36
+      },
+      {
+        "texto": "tarjeta.",
+        "inicio": 5.44,
+        "fin": 6.24
+      },
+      {
+        "texto": "Así,",
+        "inicio": 6.32,
+        "fin": 6.88
+      },
+      {
+        "texto": "el",
+        "inicio": 6.96,
+        "fin": 7.04
+      },
+      {
+        "texto": "agente",
+        "inicio": 7.12,
+        "fin": 7.44
+      },
+      {
+        "texto": "y",
+        "inicio": 7.48,
+        "fin": 7.52
+      },
+      {
+        "texto": "el",
+        "inicio": 7.56,
+        "fin": 7.6
+      },
+      {
+        "texto": "comercio",
+        "inicio": 7.68,
+        "fin": 8.24
+      },
+      {
+        "texto": "no",
+        "inicio": 8.32,
+        "fin": 8.4
+      },
+      {
+        "texto": "reciben",
+        "inicio": 8.48,
+        "fin": 8.88
+      },
+      {
+        "texto": "directamente",
+        "inicio": 9.04,
+        "fin": 9.52
+      },
+      {
+        "texto": "los",
+        "inicio": 9.6,
+        "fin": 9.68
+      },
+      {
+        "texto": "datos",
+        "inicio": 9.76,
+        "fin": 10
+      },
+      {
+        "texto": "originales",
+        "inicio": 10.08,
+        "fin": 10.56
+      },
+      {
+        "texto": "de",
+        "inicio": 10.6,
+        "fin": 10.64
+      },
+      {
+        "texto": "tu",
+        "inicio": 10.72,
+        "fin": 10.8
+      },
+      {
+        "texto": "tarjeta.",
+        "inicio": 10.88,
+        "fin": 11.6
+      }
+    ],
+    [
+      {
+        "texto": "Por",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "ahora,",
+        "inicio": 0.24,
+        "fin": 0.64
+      },
+      {
+        "texto": "su",
+        "inicio": 0.72,
+        "fin": 0.8
+      },
+      {
+        "texto": "lanzamiento",
+        "inicio": 0.88,
+        "fin": 1.36
+      },
+      {
+        "texto": "es",
+        "inicio": 1.4,
+        "fin": 1.44
+      },
+      {
+        "texto": "limitado:",
+        "inicio": 1.6,
+        "fin": 2.32
+      },
+      {
+        "texto": "está",
+        "inicio": 2.4,
+        "fin": 2.52
+      },
+      {
+        "texto": "llegando",
+        "inicio": 2.56,
+        "fin": 2.88
+      },
+      {
+        "texto": "a",
+        "inicio": 2.92,
+        "fin": 2.96
+      },
+      {
+        "texto": "usuarios",
+        "inicio": 3.2,
+        "fin": 3.44
+      },
+      {
+        "texto": "ChatGPT",
+        "inicio": 3.52,
+        "fin": 4.08
+      },
+      {
+        "texto": "Pro",
+        "inicio": 4.24,
+        "fin": 4.48
+      },
+      {
+        "texto": "mayores",
+        "inicio": 4.56,
+        "fin": 4.96
+      },
+      {
+        "texto": "de",
+        "inicio": 5,
+        "fin": 5.04
+      },
+      {
+        "texto": "18",
+        "inicio": 5.12,
+        "fin": 5.6
+      },
+      {
+        "texto": "años",
+        "inicio": 5.68,
+        "fin": 5.92
+      },
+      {
+        "texto": "en",
+        "inicio": 6,
+        "fin": 6.08
+      },
+      {
+        "texto": "Estados",
+        "inicio": 6.16,
+        "fin": 6.4
+      },
+      {
+        "texto": "Unidos,",
+        "inicio": 6.48,
+        "fin": 7.04
+      },
+      {
+        "texto": "con",
+        "inicio": 7.2,
+        "fin": 7.28
+      },
+      {
+        "texto": "tarjetas",
+        "inicio": 7.36,
+        "fin": 7.76
+      },
+      {
+        "texto": "estadounidenses",
+        "inicio": 7.84,
+        "fin": 8.56
+      },
+      {
+        "texto": "compatibles",
+        "inicio": 8.76,
+        "fin": 9.36
+      },
+      {
+        "texto": "y",
+        "inicio": 9.44,
+        "fin": 9.52
+      },
+      {
+        "texto": "a",
+        "inicio": 9.56,
+        "fin": 9.6
+      },
+      {
+        "texto": "través",
+        "inicio": 9.68,
+        "fin": 9.92
+      },
+      {
+        "texto": "de",
+        "inicio": 10,
+        "fin": 10.04
+      },
+      {
+        "texto": "dots.",
+        "inicio": 10.08,
+        "fin": 10.8
+      }
+    ],
+    [
+      {
+        "texto": "Esto",
+        "inicio": 0,
+        "fin": 0.293
+      },
+      {
+        "texto": "es",
+        "inicio": 0.347,
+        "fin": 0.4
+      },
+      {
+        "texto": "parte",
+        "inicio": 0.52,
+        "fin": 0.68
+      },
+      {
+        "texto": "del",
+        "inicio": 0.72,
+        "fin": 0.8
+      },
+      {
+        "texto": "comercio",
+        "inicio": 0.88,
+        "fin": 1.28
+      },
+      {
+        "texto": "con",
+        "inicio": 1.36,
+        "fin": 1.44
+      },
+      {
+        "texto": "agentes",
+        "inicio": 1.6,
+        "fin": 1.84
+      },
+      {
+        "texto": "de",
+        "inicio": 1.88,
+        "fin": 1.92
+      },
+      {
+        "texto": "inteligencia",
+        "inicio": 2,
+        "fin": 2.4
+      },
+      {
+        "texto": "artificial.",
+        "inicio": 2.48,
+        "fin": 3.28
+      },
+      {
+        "texto": "Ahora",
+        "inicio": 3.52,
+        "fin": 3.76
+      },
+      {
+        "texto": "dime:",
+        "inicio": 3.84,
+        "fin": 4.08
+      },
+      {
+        "texto": "¿dejarías",
+        "inicio": 4.48,
+        "fin": 4.96
+      },
+      {
+        "texto": "que",
+        "inicio": 5.04,
+        "fin": 5.12
+      },
+      {
+        "texto": "una",
+        "inicio": 5.2,
+        "fin": 5.36
+      },
+      {
+        "texto": "IA",
+        "inicio": 5.52,
+        "fin": 5.92
+      },
+      {
+        "texto": "hiciera",
+        "inicio": 6,
+        "fin": 6.32
+      },
+      {
+        "texto": "compras",
+        "inicio": 6.4,
+        "fin": 6.72
+      },
+      {
+        "texto": "por",
+        "inicio": 6.8,
+        "fin": 6.88
+      },
+      {
+        "texto": "ti?",
+        "inicio": 6.96,
+        "fin": 7.4
+      },
+      {
+        "texto": "Te",
+        "inicio": 7.68,
+        "fin": 7.76
+      },
+      {
+        "texto": "leo",
+        "inicio": 7.84,
+        "fin": 7.92
+      },
+      {
+        "texto": "en",
+        "inicio": 7.96,
+        "fin": 8
+      },
+      {
+        "texto": "los",
+        "inicio": 8.04,
+        "fin": 8.08
+      },
+      {
+        "texto": "comentarios.",
+        "inicio": 8.16,
+        "fin": 8.92
+      },
+      {
+        "texto": "¡Sígueme",
+        "inicio": 9.12,
+        "fin": 9.44
+      },
+      {
+        "texto": "en",
+        "inicio": 9.48,
+        "fin": 9.52
+      },
+      {
+        "texto": "DevMorado",
+        "inicio": 9.6,
+        "fin": 10.16
+      },
+      {
+        "texto": "para",
+        "inicio": 10.28,
+        "fin": 10.4
+      },
+      {
+        "texto": "más",
+        "inicio": 10.48,
+        "fin": 10.64
+      },
+      {
+        "texto": "tecnología!",
+        "inicio": 10.68,
+        "fin": 11.52
+      }
+    ]
+  ]
+}

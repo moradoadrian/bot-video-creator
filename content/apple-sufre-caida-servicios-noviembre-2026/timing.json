@@ -1,0 +1,760 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    8.91,
+    10.61,
+    9.48,
+    7.47,
+    7.71,
+    11.89
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "¡Apple",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "sufrió",
+        "inicio": 0.4,
+        "fin": 0.72
+      },
+      {
+        "texto": "una",
+        "inicio": 0.8,
+        "fin": 0.88
+      },
+      {
+        "texto": "caída!",
+        "inicio": 0.96,
+        "fin": 1.72
+      },
+      {
+        "texto": "Miles",
+        "inicio": 2,
+        "fin": 2.24
+      },
+      {
+        "texto": "de",
+        "inicio": 2.32,
+        "fin": 2.453
+      },
+      {
+        "texto": "usuarios",
+        "inicio": 2.587,
+        "fin": 2.72
+      },
+      {
+        "texto": "reportaron",
+        "inicio": 2.88,
+        "fin": 3.2
+      },
+      {
+        "texto": "problemas",
+        "inicio": 3.28,
+        "fin": 3.6
+      },
+      {
+        "texto": "con",
+        "inicio": 3.68,
+        "fin": 3.84
+      },
+      {
+        "texto": "iCloud,",
+        "inicio": 3.92,
+        "fin": 4.48
+      },
+      {
+        "texto": "Apple",
+        "inicio": 4.56,
+        "fin": 4.8
+      },
+      {
+        "texto": "Pay",
+        "inicio": 4.88,
+        "fin": 5.12
+      },
+      {
+        "texto": "y",
+        "inicio": 5.2,
+        "fin": 5.24
+      },
+      {
+        "texto": "la",
+        "inicio": 5.28,
+        "fin": 5.36
+      },
+      {
+        "texto": "App",
+        "inicio": 5.44,
+        "fin": 5.52
+      },
+      {
+        "texto": "Store.",
+        "inicio": 5.6,
+        "fin": 6.24
+      },
+      {
+        "texto": "Pero",
+        "inicio": 6.32,
+        "fin": 6.48
+      },
+      {
+        "texto": "¿qué",
+        "inicio": 6.8,
+        "fin": 6.96
+      },
+      {
+        "texto": "fue",
+        "inicio": 7.04,
+        "fin": 7.12
+      },
+      {
+        "texto": "lo",
+        "inicio": 7.16,
+        "fin": 7.2
+      },
+      {
+        "texto": "que",
+        "inicio": 7.28,
+        "fin": 7.36
+      },
+      {
+        "texto": "pasó?",
+        "inicio": 7.48,
+        "fin": 8.16
+      },
+      {
+        "texto": "Te",
+        "inicio": 8.24,
+        "fin": 8.32
+      },
+      {
+        "texto": "cuento.",
+        "inicio": 8.4,
+        "fin": 8.96
+      }
+    ],
+    [
+      {
+        "texto": "Durante",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "este",
+        "inicio": 0.4,
+        "fin": 0.56
+      },
+      {
+        "texto": "martes",
+        "inicio": 0.64,
+        "fin": 0.96
+      },
+      {
+        "texto": "17",
+        "inicio": 1.04,
+        "fin": 1.52
+      },
+      {
+        "texto": "de",
+        "inicio": 1.6,
+        "fin": 1.68
+      },
+      {
+        "texto": "noviembre,",
+        "inicio": 1.76,
+        "fin": 2.48
+      },
+      {
+        "texto": "usuarios",
+        "inicio": 2.72,
+        "fin": 2.96
+      },
+      {
+        "texto": "reportaron",
+        "inicio": 3.12,
+        "fin": 3.44
+      },
+      {
+        "texto": "problemas",
+        "inicio": 3.52,
+        "fin": 3.92
+      },
+      {
+        "texto": "para",
+        "inicio": 4,
+        "fin": 4.08
+      },
+      {
+        "texto": "acceder",
+        "inicio": 4.16,
+        "fin": 4.48
+      },
+      {
+        "texto": "a",
+        "inicio": 4.52,
+        "fin": 4.56
+      },
+      {
+        "texto": "iCloud,",
+        "inicio": 4.64,
+        "fin": 5.36
+      },
+      {
+        "texto": "descargar",
+        "inicio": 5.48,
+        "fin": 5.84
+      },
+      {
+        "texto": "aplicaciones",
+        "inicio": 5.88,
+        "fin": 6.48
+      },
+      {
+        "texto": "desde",
+        "inicio": 6.56,
+        "fin": 6.72
+      },
+      {
+        "texto": "la",
+        "inicio": 6.76,
+        "fin": 6.8
+      },
+      {
+        "texto": "App",
+        "inicio": 6.88,
+        "fin": 7.04
+      },
+      {
+        "texto": "Store,",
+        "inicio": 7.12,
+        "fin": 7.68
+      },
+      {
+        "texto": "utilizar",
+        "inicio": 7.76,
+        "fin": 8.16
+      },
+      {
+        "texto": "Apple",
+        "inicio": 8.24,
+        "fin": 8.48
+      },
+      {
+        "texto": "Music",
+        "inicio": 8.56,
+        "fin": 9.04
+      },
+      {
+        "texto": "y",
+        "inicio": 9.12,
+        "fin": 9.2
+      },
+      {
+        "texto": "otros",
+        "inicio": 9.28,
+        "fin": 9.52
+      },
+      {
+        "texto": "servicios",
+        "inicio": 9.64,
+        "fin": 9.92
+      },
+      {
+        "texto": "de",
+        "inicio": 10,
+        "fin": 10.08
+      },
+      {
+        "texto": "Apple.",
+        "inicio": 10.24,
+        "fin": 10.64
+      }
+    ],
+    [
+      {
+        "texto": "Algunos",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "usuarios",
+        "inicio": 0.4,
+        "fin": 0.88
+      },
+      {
+        "texto": "no",
+        "inicio": 0.96,
+        "fin": 1.12
+      },
+      {
+        "texto": "podían",
+        "inicio": 1.2,
+        "fin": 1.52
+      },
+      {
+        "texto": "iniciar",
+        "inicio": 1.56,
+        "fin": 1.92
+      },
+      {
+        "texto": "sesión",
+        "inicio": 2,
+        "fin": 2.24
+      },
+      {
+        "texto": "en",
+        "inicio": 2.28,
+        "fin": 2.32
+      },
+      {
+        "texto": "sus",
+        "inicio": 2.4,
+        "fin": 2.48
+      },
+      {
+        "texto": "cuentas,",
+        "inicio": 2.56,
+        "fin": 3.28
+      },
+      {
+        "texto": "otros",
+        "inicio": 3.36,
+        "fin": 3.76
+      },
+      {
+        "texto": "tenían",
+        "inicio": 3.84,
+        "fin": 4.08
+      },
+      {
+        "texto": "problemas",
+        "inicio": 4.16,
+        "fin": 4.56
+      },
+      {
+        "texto": "para",
+        "inicio": 4.64,
+        "fin": 4.72
+      },
+      {
+        "texto": "activar",
+        "inicio": 4.84,
+        "fin": 5.04
+      },
+      {
+        "texto": "sus",
+        "inicio": 5.12,
+        "fin": 5.2
+      },
+      {
+        "texto": "dispositivos",
+        "inicio": 5.32,
+        "fin": 6
+      },
+      {
+        "texto": "y",
+        "inicio": 6.4,
+        "fin": 6.48
+      },
+      {
+        "texto": "también",
+        "inicio": 6.64,
+        "fin": 7.04
+      },
+      {
+        "texto": "se",
+        "inicio": 7.12,
+        "fin": 7.2
+      },
+      {
+        "texto": "reportaron",
+        "inicio": 7.36,
+        "fin": 7.68
+      },
+      {
+        "texto": "dificultades",
+        "inicio": 7.72,
+        "fin": 8.4
+      },
+      {
+        "texto": "con",
+        "inicio": 8.48,
+        "fin": 8.56
+      },
+      {
+        "texto": "Apple",
+        "inicio": 8.64,
+        "fin": 8.88
+      },
+      {
+        "texto": "Pay.",
+        "inicio": 8.96,
+        "fin": 9.52
+      }
+    ],
+    [
+      {
+        "texto": "La",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "compañía",
+        "inicio": 0.16,
+        "fin": 0.56
+      },
+      {
+        "texto": "confirmó",
+        "inicio": 0.76,
+        "fin": 1.04
+      },
+      {
+        "texto": "que",
+        "inicio": 1.12,
+        "fin": 1.2
+      },
+      {
+        "texto": "una",
+        "inicio": 1.28,
+        "fin": 1.44
+      },
+      {
+        "texto": "actualización",
+        "inicio": 1.6,
+        "fin": 2.16
+      },
+      {
+        "texto": "interna",
+        "inicio": 2.28,
+        "fin": 2.72
+      },
+      {
+        "texto": "provocó",
+        "inicio": 2.8,
+        "fin": 3.2
+      },
+      {
+        "texto": "las",
+        "inicio": 3.28,
+        "fin": 3.36
+      },
+      {
+        "texto": "interrupciones.",
+        "inicio": 3.44,
+        "fin": 4.4
+      },
+      {
+        "texto": "También",
+        "inicio": 4.64,
+        "fin": 4.88
+      },
+      {
+        "texto": "aclaró",
+        "inicio": 4.92,
+        "fin": 5.36
+      },
+      {
+        "texto": "que",
+        "inicio": 5.44,
+        "fin": 5.52
+      },
+      {
+        "texto": "no",
+        "inicio": 5.68,
+        "fin": 5.76
+      },
+      {
+        "texto": "se",
+        "inicio": 5.84,
+        "fin": 6
+      },
+      {
+        "texto": "trató",
+        "inicio": 6.04,
+        "fin": 6.32
+      },
+      {
+        "texto": "de",
+        "inicio": 6.36,
+        "fin": 6.4
+      },
+      {
+        "texto": "un",
+        "inicio": 6.48,
+        "fin": 6.56
+      },
+      {
+        "texto": "ciberataque.",
+        "inicio": 6.6,
+        "fin": 7.52
+      }
+    ],
+    [
+      {
+        "texto": "Apple",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "informó",
+        "inicio": 0.48,
+        "fin": 0.72
+      },
+      {
+        "texto": "que",
+        "inicio": 0.84,
+        "fin": 0.96
+      },
+      {
+        "texto": "muchos",
+        "inicio": 1.08,
+        "fin": 1.28
+      },
+      {
+        "texto": "de",
+        "inicio": 1.32,
+        "fin": 1.36
+      },
+      {
+        "texto": "sus",
+        "inicio": 1.44,
+        "fin": 1.52
+      },
+      {
+        "texto": "sistemas",
+        "inicio": 1.68,
+        "fin": 2.16
+      },
+      {
+        "texto": "ya",
+        "inicio": 2.24,
+        "fin": 2.32
+      },
+      {
+        "texto": "estaban",
+        "inicio": 2.4,
+        "fin": 2.72
+      },
+      {
+        "texto": "funcionando",
+        "inicio": 2.8,
+        "fin": 3.28
+      },
+      {
+        "texto": "nuevamente,",
+        "inicio": 3.32,
+        "fin": 4.24
+      },
+      {
+        "texto": "aunque",
+        "inicio": 4.28,
+        "fin": 4.64
+      },
+      {
+        "texto": "todavía",
+        "inicio": 4.72,
+        "fin": 5.12
+      },
+      {
+        "texto": "trabajaba",
+        "inicio": 5.16,
+        "fin": 5.68
+      },
+      {
+        "texto": "para",
+        "inicio": 5.76,
+        "fin": 5.84
+      },
+      {
+        "texto": "recuperar",
+        "inicio": 5.92,
+        "fin": 6.32
+      },
+      {
+        "texto": "los",
+        "inicio": 6.4,
+        "fin": 6.48
+      },
+      {
+        "texto": "servicios",
+        "inicio": 6.56,
+        "fin": 6.88
+      },
+      {
+        "texto": "restantes.",
+        "inicio": 7,
+        "fin": 7.76
+      }
+    ],
+    [
+      {
+        "texto": "Ahora",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "dime:",
+        "inicio": 0.32,
+        "fin": 0.64
+      },
+      {
+        "texto": "¿tuviste",
+        "inicio": 0.96,
+        "fin": 1.36
+      },
+      {
+        "texto": "problemas",
+        "inicio": 1.44,
+        "fin": 1.76
+      },
+      {
+        "texto": "con",
+        "inicio": 1.84,
+        "fin": 1.92
+      },
+      {
+        "texto": "tu",
+        "inicio": 2,
+        "fin": 2.08
+      },
+      {
+        "texto": "iPhone",
+        "inicio": 2.16,
+        "fin": 2.56
+      },
+      {
+        "texto": "o",
+        "inicio": 2.64,
+        "fin": 2.72
+      },
+      {
+        "texto": "alguno",
+        "inicio": 2.8,
+        "fin": 3.16
+      },
+      {
+        "texto": "de",
+        "inicio": 3.2,
+        "fin": 3.24
+      },
+      {
+        "texto": "los",
+        "inicio": 3.28,
+        "fin": 3.36
+      },
+      {
+        "texto": "servicios",
+        "inicio": 3.48,
+        "fin": 3.76
+      },
+      {
+        "texto": "de",
+        "inicio": 3.84,
+        "fin": 3.88
+      },
+      {
+        "texto": "Apple?",
+        "inicio": 3.92,
+        "fin": 4.52
+      },
+      {
+        "texto": "¿Crees",
+        "inicio": 4.8,
+        "fin": 5.04
+      },
+      {
+        "texto": "que",
+        "inicio": 5.12,
+        "fin": 5.2
+      },
+      {
+        "texto": "estas",
+        "inicio": 5.28,
+        "fin": 5.52
+      },
+      {
+        "texto": "fallas",
+        "inicio": 5.64,
+        "fin": 5.92
+      },
+      {
+        "texto": "deberían",
+        "inicio": 6,
+        "fin": 6.4
+      },
+      {
+        "texto": "preocuparnos?",
+        "inicio": 6.44,
+        "fin": 7.36
+      },
+      {
+        "texto": "Te",
+        "inicio": 7.6,
+        "fin": 7.68
+      },
+      {
+        "texto": "leo",
+        "inicio": 7.76,
+        "fin": 7.84
+      },
+      {
+        "texto": "en",
+        "inicio": 7.88,
+        "fin": 7.92
+      },
+      {
+        "texto": "los",
+        "inicio": 7.96,
+        "fin": 8
+      },
+      {
+        "texto": "comentarios.",
+        "inicio": 8.08,
+        "fin": 8.84
+      },
+      {
+        "texto": "¡Sígueme",
+        "inicio": 9.04,
+        "fin": 9.36
+      },
+      {
+        "texto": "en",
+        "inicio": 9.4,
+        "fin": 9.44
+      },
+      {
+        "texto": "DevMorado",
+        "inicio": 9.52,
+        "fin": 10.08
+      },
+      {
+        "texto": "para",
+        "inicio": 10.2,
+        "fin": 10.32
+      },
+      {
+        "texto": "más",
+        "inicio": 10.4,
+        "fin": 10.56
+      },
+      {
+        "texto": "noticias",
+        "inicio": 10.64,
+        "fin": 10.96
+      },
+      {
+        "texto": "de",
+        "inicio": 11,
+        "fin": 11.04
+      },
+      {
+        "texto": "tecnología!",
+        "inicio": 11.12,
+        "fin": 11.92
+      }
+    ]
+  ]
+}

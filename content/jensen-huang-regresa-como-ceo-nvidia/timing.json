@@ -1,0 +1,1193 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    12.83,
+    10.53,
+    16.77,
+    13.79,
+    12.2,
+    13.01,
+    11.73
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "¡Increíble!",
+        "inicio": 0,
+        "fin": 0.96
+      },
+      {
+        "texto": "Jensen",
+        "inicio": 1.28,
+        "fin": 1.6
+      },
+      {
+        "texto": "Huang",
+        "inicio": 1.68,
+        "fin": 1.92
+      },
+      {
+        "texto": "acaba",
+        "inicio": 2.04,
+        "fin": 2.32
+      },
+      {
+        "texto": "de",
+        "inicio": 2.4,
+        "fin": 2.48
+      },
+      {
+        "texto": "regresar",
+        "inicio": 2.56,
+        "fin": 2.88
+      },
+      {
+        "texto": "como",
+        "inicio": 2.96,
+        "fin": 3.12
+      },
+      {
+        "texto": "CEO",
+        "inicio": 3.2,
+        "fin": 3.68
+      },
+      {
+        "texto": "de",
+        "inicio": 3.72,
+        "fin": 3.76
+      },
+      {
+        "texto": "NVIDIA",
+        "inicio": 3.84,
+        "fin": 4.32
+      },
+      {
+        "texto": "después",
+        "inicio": 4.44,
+        "fin": 4.64
+      },
+      {
+        "texto": "de",
+        "inicio": 4.68,
+        "fin": 4.72
+      },
+      {
+        "texto": "haber",
+        "inicio": 4.76,
+        "fin": 4.88
+      },
+      {
+        "texto": "renunciado",
+        "inicio": 4.96,
+        "fin": 5.36
+      },
+      {
+        "texto": "hace",
+        "inicio": 5.413,
+        "fin": 5.52
+      },
+      {
+        "texto": "apenas",
+        "inicio": 5.6,
+        "fin": 5.92
+      },
+      {
+        "texto": "11",
+        "inicio": 6,
+        "fin": 6.24
+      },
+      {
+        "texto": "días.",
+        "inicio": 6.32,
+        "fin": 6.96
+      },
+      {
+        "texto": "Pero",
+        "inicio": 7.2,
+        "fin": 7.36
+      },
+      {
+        "texto": "lo",
+        "inicio": 7.44,
+        "fin": 7.52
+      },
+      {
+        "texto": "más",
+        "inicio": 7.6,
+        "fin": 7.76
+      },
+      {
+        "texto": "sorprendente",
+        "inicio": 7.813,
+        "fin": 8.48
+      },
+      {
+        "texto": "es",
+        "inicio": 8.72,
+        "fin": 8.8
+      },
+      {
+        "texto": "que",
+        "inicio": 8.88,
+        "fin": 8.96
+      },
+      {
+        "texto": "Donald",
+        "inicio": 9.04,
+        "fin": 9.36
+      },
+      {
+        "texto": "Trump",
+        "inicio": 9.52,
+        "fin": 9.68
+      },
+      {
+        "texto": "intervino",
+        "inicio": 9.76,
+        "fin": 10.24
+      },
+      {
+        "texto": "personalmente.",
+        "inicio": 10.56,
+        "fin": 11.48
+      },
+      {
+        "texto": "¿Qué",
+        "inicio": 11.68,
+        "fin": 11.76
+      },
+      {
+        "texto": "está",
+        "inicio": 11.84,
+        "fin": 12
+      },
+      {
+        "texto": "pasando?",
+        "inicio": 12.08,
+        "fin": 12.88
+      }
+    ],
+    [
+      {
+        "texto": "El",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "pasado",
+        "inicio": 0.24,
+        "fin": 0.48
+      },
+      {
+        "texto": "12",
+        "inicio": 0.64,
+        "fin": 0.88
+      },
+      {
+        "texto": "de",
+        "inicio": 0.96,
+        "fin": 1
+      },
+      {
+        "texto": "noviembre,",
+        "inicio": 1.04,
+        "fin": 1.84
+      },
+      {
+        "texto": "Jensen",
+        "inicio": 1.92,
+        "fin": 2.24
+      },
+      {
+        "texto": "Huang",
+        "inicio": 2.32,
+        "fin": 2.64
+      },
+      {
+        "texto": "dejó",
+        "inicio": 2.72,
+        "fin": 2.88
+      },
+      {
+        "texto": "su",
+        "inicio": 2.96,
+        "fin": 3.04
+      },
+      {
+        "texto": "puesto",
+        "inicio": 3.12,
+        "fin": 3.44
+      },
+      {
+        "texto": "como",
+        "inicio": 3.52,
+        "fin": 3.6
+      },
+      {
+        "texto": "presidente",
+        "inicio": 3.68,
+        "fin": 4.32
+      },
+      {
+        "texto": "y",
+        "inicio": 4.36,
+        "fin": 4.4
+      },
+      {
+        "texto": "director",
+        "inicio": 4.48,
+        "fin": 4.88
+      },
+      {
+        "texto": "ejecutivo",
+        "inicio": 4.92,
+        "fin": 5.44
+      },
+      {
+        "texto": "de",
+        "inicio": 5.52,
+        "fin": 5.56
+      },
+      {
+        "texto": "NVIDIA.",
+        "inicio": 5.6,
+        "fin": 6.56
+      },
+      {
+        "texto": "La",
+        "inicio": 6.6,
+        "fin": 6.64
+      },
+      {
+        "texto": "empresa",
+        "inicio": 6.84,
+        "fin": 7.04
+      },
+      {
+        "texto": "nombró",
+        "inicio": 7.12,
+        "fin": 7.36
+      },
+      {
+        "texto": "temporalmente",
+        "inicio": 7.48,
+        "fin": 8.08
+      },
+      {
+        "texto": "a",
+        "inicio": 8.12,
+        "fin": 8.16
+      },
+      {
+        "texto": "su",
+        "inicio": 8.24,
+        "fin": 8.32
+      },
+      {
+        "texto": "directora",
+        "inicio": 8.44,
+        "fin": 8.72
+      },
+      {
+        "texto": "financiera,",
+        "inicio": 8.8,
+        "fin": 9.52
+      },
+      {
+        "texto": "Colette",
+        "inicio": 9.6,
+        "fin": 9.84
+      },
+      {
+        "texto": "Kress.",
+        "inicio": 9.92,
+        "fin": 10.56
+      }
+    ],
+    [
+      {
+        "texto": "Su",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "salida",
+        "inicio": 0.24,
+        "fin": 0.48
+      },
+      {
+        "texto": "ocurrió",
+        "inicio": 0.56,
+        "fin": 0.96
+      },
+      {
+        "texto": "después",
+        "inicio": 1.08,
+        "fin": 1.36
+      },
+      {
+        "texto": "de",
+        "inicio": 1.4,
+        "fin": 1.44
+      },
+      {
+        "texto": "una",
+        "inicio": 1.52,
+        "fin": 1.6
+      },
+      {
+        "texto": "serie",
+        "inicio": 1.68,
+        "fin": 1.92
+      },
+      {
+        "texto": "de",
+        "inicio": 2,
+        "fin": 2.08
+      },
+      {
+        "texto": "controversias",
+        "inicio": 2.2,
+        "fin": 2.96
+      },
+      {
+        "texto": "y",
+        "inicio": 3.04,
+        "fin": 3.08
+      },
+      {
+        "texto": "reportes",
+        "inicio": 3.12,
+        "fin": 3.6
+      },
+      {
+        "texto": "sobre",
+        "inicio": 3.64,
+        "fin": 3.92
+      },
+      {
+        "texto": "relaciones",
+        "inicio": 4,
+        "fin": 4.4
+      },
+      {
+        "texto": "personales",
+        "inicio": 4.48,
+        "fin": 5.2
+      },
+      {
+        "texto": "y",
+        "inicio": 5.36,
+        "fin": 5.44
+      },
+      {
+        "texto": "posibles",
+        "inicio": 5.6,
+        "fin": 6.08
+      },
+      {
+        "texto": "riesgos",
+        "inicio": 6.2,
+        "fin": 6.48
+      },
+      {
+        "texto": "de",
+        "inicio": 6.52,
+        "fin": 6.56
+      },
+      {
+        "texto": "seguridad",
+        "inicio": 6.64,
+        "fin": 7.04
+      },
+      {
+        "texto": "nacional",
+        "inicio": 7.12,
+        "fin": 7.6
+      },
+      {
+        "texto": "relacionados",
+        "inicio": 7.76,
+        "fin": 8.4
+      },
+      {
+        "texto": "con",
+        "inicio": 8.48,
+        "fin": 8.56
+      },
+      {
+        "texto": "una",
+        "inicio": 8.64,
+        "fin": 8.72
+      },
+      {
+        "texto": "mujer",
+        "inicio": 8.8,
+        "fin": 9.04
+      },
+      {
+        "texto": "sospechosa",
+        "inicio": 9.12,
+        "fin": 9.84
+      },
+      {
+        "texto": "de",
+        "inicio": 9.88,
+        "fin": 9.92
+      },
+      {
+        "texto": "espionaje",
+        "inicio": 10,
+        "fin": 10.48
+      },
+      {
+        "texto": "para",
+        "inicio": 10.56,
+        "fin": 10.64
+      },
+      {
+        "texto": "China.",
+        "inicio": 10.72,
+        "fin": 11.4
+      },
+      {
+        "texto": "Estas",
+        "inicio": 11.76,
+        "fin": 12
+      },
+      {
+        "texto": "acusaciones",
+        "inicio": 12.12,
+        "fin": 12.64
+      },
+      {
+        "texto": "siguen",
+        "inicio": 12.72,
+        "fin": 12.88
+      },
+      {
+        "texto": "bajo",
+        "inicio": 12.96,
+        "fin": 13.12
+      },
+      {
+        "texto": "escrutinio",
+        "inicio": 13.2,
+        "fin": 13.84
+      },
+      {
+        "texto": "y",
+        "inicio": 13.92,
+        "fin": 14.08
+      },
+      {
+        "texto": "no",
+        "inicio": 14.24,
+        "fin": 14.32
+      },
+      {
+        "texto": "deben",
+        "inicio": 14.4,
+        "fin": 14.64
+      },
+      {
+        "texto": "confundirse",
+        "inicio": 14.76,
+        "fin": 15.28
+      },
+      {
+        "texto": "con",
+        "inicio": 15.36,
+        "fin": 15.44
+      },
+      {
+        "texto": "delitos",
+        "inicio": 15.52,
+        "fin": 15.84
+      },
+      {
+        "texto": "demostrados.",
+        "inicio": 15.96,
+        "fin": 16.8
+      }
+    ],
+    [
+      {
+        "texto": "Pero",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "este",
+        "inicio": 0.4,
+        "fin": 0.64
+      },
+      {
+        "texto": "lunes",
+        "inicio": 0.72,
+        "fin": 0.96
+      },
+      {
+        "texto": "23",
+        "inicio": 1.04,
+        "fin": 1.48
+      },
+      {
+        "texto": "de",
+        "inicio": 1.52,
+        "fin": 1.6
+      },
+      {
+        "texto": "noviembre,",
+        "inicio": 1.68,
+        "fin": 2.32
+      },
+      {
+        "texto": "la",
+        "inicio": 2.36,
+        "fin": 2.4
+      },
+      {
+        "texto": "junta",
+        "inicio": 2.48,
+        "fin": 2.72
+      },
+      {
+        "texto": "directiva",
+        "inicio": 2.8,
+        "fin": 3.2
+      },
+      {
+        "texto": "de",
+        "inicio": 3.24,
+        "fin": 3.28
+      },
+      {
+        "texto": "NVIDIA",
+        "inicio": 3.36,
+        "fin": 3.84
+      },
+      {
+        "texto": "votó",
+        "inicio": 3.92,
+        "fin": 4.24
+      },
+      {
+        "texto": "por",
+        "inicio": 4.36,
+        "fin": 4.48
+      },
+      {
+        "texto": "unanimidad",
+        "inicio": 4.56,
+        "fin": 5.28
+      },
+      {
+        "texto": "para",
+        "inicio": 5.36,
+        "fin": 5.44
+      },
+      {
+        "texto": "reinstalarlo",
+        "inicio": 5.52,
+        "fin": 6.24
+      },
+      {
+        "texto": "como",
+        "inicio": 6.36,
+        "fin": 6.48
+      },
+      {
+        "texto": "CEO.",
+        "inicio": 6.56,
+        "fin": 7.76
+      },
+      {
+        "texto": "La",
+        "inicio": 7.8,
+        "fin": 7.84
+      },
+      {
+        "texto": "empresa",
+        "inicio": 8.04,
+        "fin": 8.24
+      },
+      {
+        "texto": "aseguró",
+        "inicio": 8.36,
+        "fin": 8.64
+      },
+      {
+        "texto": "que",
+        "inicio": 8.72,
+        "fin": 8.8
+      },
+      {
+        "texto": "recibió",
+        "inicio": 8.88,
+        "fin": 9.12
+      },
+      {
+        "texto": "información",
+        "inicio": 9.28,
+        "fin": 9.76
+      },
+      {
+        "texto": "de",
+        "inicio": 9.88,
+        "fin": 10
+      },
+      {
+        "texto": "altos",
+        "inicio": 10.16,
+        "fin": 10.4
+      },
+      {
+        "texto": "niveles",
+        "inicio": 10.48,
+        "fin": 10.8
+      },
+      {
+        "texto": "del",
+        "inicio": 10.88,
+        "fin": 10.96
+      },
+      {
+        "texto": "gobierno",
+        "inicio": 11.04,
+        "fin": 11.36
+      },
+      {
+        "texto": "estadounidense",
+        "inicio": 11.44,
+        "fin": 12.24
+      },
+      {
+        "texto": "antes",
+        "inicio": 12.32,
+        "fin": 12.64
+      },
+      {
+        "texto": "de",
+        "inicio": 12.68,
+        "fin": 12.72
+      },
+      {
+        "texto": "tomar",
+        "inicio": 12.8,
+        "fin": 13.04
+      },
+      {
+        "texto": "la",
+        "inicio": 13.08,
+        "fin": 13.12
+      },
+      {
+        "texto": "decisión.",
+        "inicio": 13.2,
+        "fin": 13.84
+      }
+    ],
+    [
+      {
+        "texto": "Y",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "aquí",
+        "inicio": 0.2,
+        "fin": 0.36
+      },
+      {
+        "texto": "viene",
+        "inicio": 0.4,
+        "fin": 0.64
+      },
+      {
+        "texto": "lo",
+        "inicio": 0.76,
+        "fin": 0.88
+      },
+      {
+        "texto": "más",
+        "inicio": 0.96,
+        "fin": 1.12
+      },
+      {
+        "texto": "sorprendente:",
+        "inicio": 1.16,
+        "fin": 2.32
+      },
+      {
+        "texto": "Donald",
+        "inicio": 2.4,
+        "fin": 2.64
+      },
+      {
+        "texto": "Trump",
+        "inicio": 2.8,
+        "fin": 2.96
+      },
+      {
+        "texto": "afirmó",
+        "inicio": 3.04,
+        "fin": 3.32
+      },
+      {
+        "texto": "que",
+        "inicio": 3.36,
+        "fin": 3.44
+      },
+      {
+        "texto": "habló",
+        "inicio": 3.52,
+        "fin": 3.76
+      },
+      {
+        "texto": "directamente",
+        "inicio": 3.96,
+        "fin": 4.56
+      },
+      {
+        "texto": "con",
+        "inicio": 4.64,
+        "fin": 4.72
+      },
+      {
+        "texto": "la",
+        "inicio": 4.76,
+        "fin": 4.8
+      },
+      {
+        "texto": "junta",
+        "inicio": 4.88,
+        "fin": 5.12
+      },
+      {
+        "texto": "directiva",
+        "inicio": 5.28,
+        "fin": 5.68
+      },
+      {
+        "texto": "y",
+        "inicio": 6,
+        "fin": 6.04
+      },
+      {
+        "texto": "que",
+        "inicio": 6.08,
+        "fin": 6.16
+      },
+      {
+        "texto": "ayudó",
+        "inicio": 6.24,
+        "fin": 6.48
+      },
+      {
+        "texto": "a",
+        "inicio": 6.52,
+        "fin": 6.56
+      },
+      {
+        "texto": "convencerla",
+        "inicio": 6.64,
+        "fin": 7.2
+      },
+      {
+        "texto": "para",
+        "inicio": 7.28,
+        "fin": 7.36
+      },
+      {
+        "texto": "que",
+        "inicio": 7.44,
+        "fin": 7.52
+      },
+      {
+        "texto": "Jensen",
+        "inicio": 7.6,
+        "fin": 7.92
+      },
+      {
+        "texto": "regresara.",
+        "inicio": 8,
+        "fin": 8.96
+      },
+      {
+        "texto": "Una",
+        "inicio": 9.04,
+        "fin": 9.12
+      },
+      {
+        "texto": "intervención",
+        "inicio": 9.2,
+        "fin": 9.76
+      },
+      {
+        "texto": "que",
+        "inicio": 9.88,
+        "fin": 10
+      },
+      {
+        "texto": "ya",
+        "inicio": 10.08,
+        "fin": 10.16
+      },
+      {
+        "texto": "está",
+        "inicio": 10.24,
+        "fin": 10.4
+      },
+      {
+        "texto": "generando",
+        "inicio": 10.48,
+        "fin": 10.88
+      },
+      {
+        "texto": "controversia",
+        "inicio": 10.96,
+        "fin": 11.4
+      },
+      {
+        "texto": "política.",
+        "inicio": 11.44,
+        "fin": 12.24
+      }
+    ],
+    [
+      {
+        "texto": "La",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "noticia",
+        "inicio": 0.24,
+        "fin": 0.48
+      },
+      {
+        "texto": "provocó",
+        "inicio": 0.56,
+        "fin": 0.88
+      },
+      {
+        "texto": "un",
+        "inicio": 1,
+        "fin": 1.12
+      },
+      {
+        "texto": "fuerte",
+        "inicio": 1.16,
+        "fin": 1.44
+      },
+      {
+        "texto": "movimiento",
+        "inicio": 1.52,
+        "fin": 2
+      },
+      {
+        "texto": "en",
+        "inicio": 2.04,
+        "fin": 2.08
+      },
+      {
+        "texto": "Wall",
+        "inicio": 2.16,
+        "fin": 2.32
+      },
+      {
+        "texto": "Street:",
+        "inicio": 2.4,
+        "fin": 3.12
+      },
+      {
+        "texto": "las",
+        "inicio": 3.2,
+        "fin": 3.28
+      },
+      {
+        "texto": "acciones",
+        "inicio": 3.48,
+        "fin": 3.68
+      },
+      {
+        "texto": "de",
+        "inicio": 3.72,
+        "fin": 3.76
+      },
+      {
+        "texto": "NVIDIA",
+        "inicio": 3.84,
+        "fin": 4.24
+      },
+      {
+        "texto": "subieron",
+        "inicio": 4.32,
+        "fin": 4.56
+      },
+      {
+        "texto": "aproximadamente",
+        "inicio": 4.64,
+        "fin": 5.52
+      },
+      {
+        "texto": "un",
+        "inicio": 5.56,
+        "fin": 5.6
+      },
+      {
+        "texto": "31",
+        "inicio": 5.68,
+        "fin": 6.24
+      },
+      {
+        "texto": "por",
+        "inicio": 6.4,
+        "fin": 6.48
+      },
+      {
+        "texto": "ciento",
+        "inicio": 6.56,
+        "fin": 6.88
+      },
+      {
+        "texto": "durante",
+        "inicio": 6.96,
+        "fin": 7.2
+      },
+      {
+        "texto": "la",
+        "inicio": 7.28,
+        "fin": 7.32
+      },
+      {
+        "texto": "jornada.",
+        "inicio": 7.36,
+        "fin": 8.32
+      },
+      {
+        "texto": "Sin",
+        "inicio": 8.4,
+        "fin": 8.48
+      },
+      {
+        "texto": "embargo,",
+        "inicio": 8.56,
+        "fin": 9.12
+      },
+      {
+        "texto": "las",
+        "inicio": 9.2,
+        "fin": 9.28
+      },
+      {
+        "texto": "investigaciones",
+        "inicio": 9.36,
+        "fin": 10.08
+      },
+      {
+        "texto": "y",
+        "inicio": 10.12,
+        "fin": 10.16
+      },
+      {
+        "texto": "las",
+        "inicio": 10.24,
+        "fin": 10.32
+      },
+      {
+        "texto": "preguntas",
+        "inicio": 10.4,
+        "fin": 10.8
+      },
+      {
+        "texto": "sobre",
+        "inicio": 10.84,
+        "fin": 11.04
+      },
+      {
+        "texto": "seguridad",
+        "inicio": 11.12,
+        "fin": 11.6
+      },
+      {
+        "texto": "nacional",
+        "inicio": 11.64,
+        "fin": 12.08
+      },
+      {
+        "texto": "continúan.",
+        "inicio": 12.16,
+        "fin": 12.96
+      }
+    ],
+    [
+      {
+        "texto": "Ahora",
+        "inicio": 0,
+        "fin": 0.213
+      },
+      {
+        "texto": "dime:",
+        "inicio": 0.24,
+        "fin": 0.56
+      },
+      {
+        "texto": "¿crees",
+        "inicio": 0.64,
+        "fin": 1.28
+      },
+      {
+        "texto": "que",
+        "inicio": 1.36,
+        "fin": 1.44
+      },
+      {
+        "texto": "NVIDIA",
+        "inicio": 1.52,
+        "fin": 1.92
+      },
+      {
+        "texto": "hizo",
+        "inicio": 2,
+        "fin": 2.16
+      },
+      {
+        "texto": "bien",
+        "inicio": 2.24,
+        "fin": 2.48
+      },
+      {
+        "texto": "en",
+        "inicio": 2.56,
+        "fin": 2.64
+      },
+      {
+        "texto": "recuperar",
+        "inicio": 2.72,
+        "fin": 3.12
+      },
+      {
+        "texto": "a",
+        "inicio": 3.16,
+        "fin": 3.2
+      },
+      {
+        "texto": "Jensen",
+        "inicio": 3.24,
+        "fin": 3.52
+      },
+      {
+        "texto": "Huang",
+        "inicio": 3.6,
+        "fin": 3.92
+      },
+      {
+        "texto": "o",
+        "inicio": 4.16,
+        "fin": 4.32
+      },
+      {
+        "texto": "debió",
+        "inicio": 4.4,
+        "fin": 4.72
+      },
+      {
+        "texto": "mantener",
+        "inicio": 4.84,
+        "fin": 5.12
+      },
+      {
+        "texto": "su",
+        "inicio": 5.2,
+        "fin": 5.28
+      },
+      {
+        "texto": "salida?",
+        "inicio": 5.36,
+        "fin": 5.92
+      },
+      {
+        "texto": "Te",
+        "inicio": 6.16,
+        "fin": 6.24
+      },
+      {
+        "texto": "leo",
+        "inicio": 6.32,
+        "fin": 6.4
+      },
+      {
+        "texto": "en",
+        "inicio": 6.44,
+        "fin": 6.48
+      },
+      {
+        "texto": "los",
+        "inicio": 6.52,
+        "fin": 6.56
+      },
+      {
+        "texto": "comentarios.",
+        "inicio": 6.64,
+        "fin": 7.4
+      },
+      {
+        "texto": "Sígueme",
+        "inicio": 7.6,
+        "fin": 7.92
+      },
+      {
+        "texto": "en",
+        "inicio": 7.96,
+        "fin": 8
+      },
+      {
+        "texto": "DevMorado",
+        "inicio": 8.08,
+        "fin": 8.64
+      },
+      {
+        "texto": "para",
+        "inicio": 8.72,
+        "fin": 8.8
+      },
+      {
+        "texto": "más",
+        "inicio": 8.88,
+        "fin": 9.04
+      },
+      {
+        "texto": "noticias",
+        "inicio": 9.12,
+        "fin": 9.44
+      },
+      {
+        "texto": "de",
+        "inicio": 9.48,
+        "fin": 9.52
+      },
+      {
+        "texto": "tecnología",
+        "inicio": 9.56,
+        "fin": 10.16
+      },
+      {
+        "texto": "e",
+        "inicio": 10.24,
+        "fin": 10.32
+      },
+      {
+        "texto": "inteligencia",
+        "inicio": 10.4,
+        "fin": 10.88
+      },
+      {
+        "texto": "artificial.",
+        "inicio": 10.96,
+        "fin": 11.76
+      }
+    ]
+  ]
+}

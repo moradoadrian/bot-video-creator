@@ -782,3 +782,17 @@ test('squash aplasta al impactar, rebota amortiguado y vuelve a 1', () => {
   const despues = Math.max(...Array.from({ length: 10 }, (_, i) => Math.abs(squash(2.4 + i * 0.02, 2).sx - 1)));
   assert.ok(despues < Math.abs(golpe.sx - 1), 'se amortigua');
 });
+
+test('visual imagen: solo acepta fotos que existen en public/ y sus claves empiezan en la segunda', () => {
+  const imagen = {
+    tipo: 'imagen',
+    imagenes: [{ src: 'gta-vi/vice-city.jpg' }, { src: 'gta-vi/Jason.webp', junto: 'gta-vi/lucia.jpg', texto: 'Jason', clave: 'pareja' }],
+    logo: { src: 'gta-vi/logo-gta-vi.png', clave: 'Fin' },
+  };
+  const g: any = parsearGuion(guionCodigo({ escenas: [1, 2, 3].map(() => ({ titulo: 'a', narracion: 'Una pareja. Fin', visual: imagen })) }));
+  assert.deepEqual(clavesDe(g.escenas[0].visual), ['pareja', 'Fin']);
+  const falsa = { tipo: 'imagen', imagenes: [{ src: 'gta-vi/no-existe.jpg' }] };
+  assert.throws(() => parsearGuion(guionCodigo({ escenas: [1, 2, 3].map(() => ({ titulo: 'a', narracion: 'b', visual: falsa })) })));
+  const sinClave = { tipo: 'imagen', imagenes: [{ src: 'gta-vi/vice-city.jpg' }, { src: 'gta-vi/playa.webp' }] };
+  assert.throws(() => parsearGuion(guionCodigo({ escenas: [1, 2, 3].map(() => ({ titulo: 'a', narracion: 'b', visual: sinClave })) })));
+});

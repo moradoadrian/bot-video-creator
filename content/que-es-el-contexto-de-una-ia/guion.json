@@ -1,0 +1,155 @@
+{
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "slug": "que-es-el-contexto-de-una-ia",
+  "tema": "Qué es el contexto de una inteligencia artificial",
+  "gancho": {
+    "titulo": "¿La IA recuerda todo lo que le dices?",
+    "narracion": "¿Alguna vez has tenido que repetirle algo a ChatGPT porque parece que ya lo olvidó? Esto tiene mucho que ver con el contexto de una inteligencia artificial. Te explico."
+  },
+  "escenas": [
+    {
+      "titulo": "¿Qué es el contexto?",
+      "narracion": "El contexto es toda la información que la inteligencia artificial tiene disponible para entender lo que le estás pidiendo y generar una respuesta. Por ejemplo, lo que has escrito anteriormente en una conversación.",
+      "visual": {
+        "tipo": "flujo",
+        "pasos": [
+          {
+            "texto": "El contexto",
+            "detalle": "Toda la información",
+            "icono": "capas",
+            "clave": "toda la información"
+          },
+          {
+            "texto": "Entiende",
+            "detalle": "Lo que le pides",
+            "icono": "engrane",
+            "clave": "entender"
+          },
+          {
+            "texto": "Responde",
+            "detalle": "Genera la respuesta",
+            "icono": "pantalla",
+            "clave": "generar"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Un ejemplo sencillo",
+      "narracion": "Imagina que le dices a ChatGPT: estoy aprendiendo JavaScript. Después preguntas: ¿qué ejercicio me recomiendas? Gracias al contexto, puede entender que buscas un ejercicio de JavaScript, aunque no lo repitas.",
+      "visual": {
+        "tipo": "flujo",
+        "pasos": [
+          {
+            "texto": "Mensaje 1",
+            "detalle": "Aprendo JavaScript",
+            "icono": "usuario",
+            "clave": "estoy aprendiendo"
+          },
+          {
+            "texto": "Mensaje 2",
+            "detalle": "¿Qué ejercicio?",
+            "icono": "formulario",
+            "clave": "qué ejercicio"
+          }
+        ],
+        "final": {
+          "texto": "La IA entiende",
+          "detalle": "Ejercicio de JavaScript",
+          "icono": "check",
+          "clave": "Gracias al contexto"
+        }
+      }
+    },
+    {
+      "titulo": "¿Tiene un límite?",
+      "narracion": "¡Sí! Los modelos tienen una ventana de contexto, que es la cantidad de información que pueden procesar en una solicitud. Esta capacidad se mide en tokens. Si la conversación crece demasiado, parte de la información anterior puede quedar fuera.",
+      "codigo": "const ventana = [\n  \"Hola\", \"Aprendo JS\",\n  \"¿Un ejercicio?\",\n];\nventana.push(\"Otra pregunta\");\nventana.shift(); // sale lo viejo\nconsole.log(ventana[0]);",
+      "resaltar": [
+        6
+      ],
+      "salida": "Aprendo JS",
+      "animacion": {
+        "tipo": "arreglo",
+        "datos": {
+          "nombre": "ventana",
+          "claves": [
+            "ventana de contexto",
+            "crece demasiado",
+            "quedar fuera"
+          ]
+        }
+      }
+    },
+    {
+      "titulo": "¿Cómo aprovecharlo?",
+      "narracion": "Dale a la IA información importante, explica tu objetivo y evita mezclar demasiados temas. Si estás trabajando en un proyecto, puedes darle instrucciones y archivos relevantes para que tenga el contexto necesario.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          {
+            "texto": "Lo importante",
+            "detalle": "Datos que necesita",
+            "icono": "lista",
+            "clave": "información importante"
+          },
+          {
+            "texto": "Tu objetivo",
+            "detalle": "Qué quieres lograr",
+            "icono": "check",
+            "clave": "objetivo"
+          },
+          {
+            "texto": "Un tema a la vez",
+            "detalle": "Sin mezclar",
+            "icono": "escudo",
+            "clave": "mezclar"
+          },
+          {
+            "texto": "Tus archivos",
+            "detalle": "Los relevantes",
+            "icono": "codigo",
+            "clave": "archivos"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Contexto no es memoria",
+      "narracion": "Y ojo, contexto y memoria no son exactamente lo mismo. El contexto es la información disponible para responder en ese momento. La memoria, cuando existe, permite conservar ciertos datos para utilizarlos en futuras conversaciones.",
+      "visual": {
+        "tipo": "versus",
+        "lados": [
+          {
+            "texto": "Contexto",
+            "detalle": "Lo de este momento",
+            "icono": "reloj",
+            "clave": "El contexto es"
+          },
+          {
+            "texto": "Memoria",
+            "detalle": "Para otras charlas",
+            "icono": "base-datos",
+            "clave": "La memoria"
+          }
+        ]
+      }
+    }
+  ],
+  "cierre": {
+    "titulo": "¿Ya lo entendiste?",
+    "narracion": "Ahora sabes por qué el contexto es tan importante para una inteligencia artificial. Guarda este video y comenta qué otro concepto de IA quieres aprender. ¡Sígueme en DevMorado!"
+  },
+  "descripcion": "Qué es el contexto de una IA, cómo funciona la ventana de contexto y por qué tiene límites, explicado fácilmente.",
+  "hashtags": [
+    "#InteligenciaArtificial",
+    "#ChatGPT",
+    "#ContextoIA",
+    "#IA",
+    "#Tecnologia",
+    "#AprendeIA",
+    "#DevMorado",
+    "#JavaScript"
+  ]
+}

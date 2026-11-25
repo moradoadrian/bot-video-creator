@@ -1,0 +1,78 @@
+{
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "slug": "manana-se-estrena-gta-vi",
+  "tema": "Mañana se estrena GTA VI",
+  "etiqueta": "Especial videojuegos",
+  "gancho": {
+    "titulo": "¡MAÑANA LLEGA GTA VI!",
+    "narracion": "Después de más de 13 años de espera, estamos a horas de uno de los lanzamientos más esperados de la historia de los videojuegos. ¡Mañana llega GTA VI!",
+    "visual": {
+      "tipo": "imagen",
+      "imagenes": [
+        { "src": "gta-vi/logo-gta-vi.png" },
+        { "src": "gta-vi/portada.jpeg", "clave": "lanzamientos" }
+      ]
+    }
+  },
+  "escenas": [
+    {
+      "titulo": "El regreso a Vice City",
+      "narracion": "Esta nueva entrega nos lleva a Vice City, una ciudad inspirada en Miami, dentro del enorme estado ficticio de Leonida. Un mundo lleno de lugares por descubrir.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [{ "src": "gta-vi/vice-city.jpg", "texto": "Vice City", "detalle": "Inspirada en Miami" }]
+      }
+    },
+    {
+      "titulo": "Los protagonistas",
+      "narracion": "Esta vez conoceremos la historia de Jason y Lucia, una pareja que termina involucrada en una peligrosa conspiración criminal. Y todo apunta a que su relación será clave para la aventura.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          { "src": "gta-vi/Jason.webp", "texto": "Jason" },
+          { "src": "gta-vi/lucia.jpg", "texto": "Lucia" },
+          { "src": "gta-vi/Jason.webp", "junto": "gta-vi/lucia.jpg", "texto": "Jason y Lucia", "detalle": "Una pareja en problemas", "clave": "relación" }
+        ]
+      }
+    },
+    {
+      "titulo": "Un mundo enorme",
+      "narracion": "Rockstar nos presenta una Leonida llena de ambientes diferentes, desde playas y carreteras hasta zonas urbanas. La aventura promete llevarnos a explorar una versión moderna de Vice City.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          { "src": "gta-vi/leonida.webp", "texto": "Leonida", "detalle": "El estado de GTA VI" },
+          { "src": "gta-vi/playa.webp", "texto": "Playas", "clave": "playas" },
+          { "src": "gta-vi/autos.jpg", "texto": "Carreteras", "detalle": "Y muchos autos", "clave": "carreteras" }
+        ]
+      }
+    },
+    {
+      "titulo": "¿Dónde se podrá jugar?",
+      "narracion": "El lanzamiento inicial será para PlayStation 5 y Xbox Series X y Series S. Así que si tienes alguna de estas consolas, ya puedes prepararte para entrar a Leonida.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [{ "src": "gta-vi/ps5-xbox.webp", "texto": "PS5 y Xbox Series", "detalle": "Series X y Series S" }]
+      }
+    },
+    {
+      "titulo": "La cuenta regresiva",
+      "narracion": "Y sí, la espera está por terminar. GTA VI llega este jueves 19 de noviembre. Después de tantos años, por fin estamos a punto de vivir una nueva aventura de Grand Theft Auto.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          { "src": "gta-vi/vice-city.jpg" },
+          { "src": "gta-vi/portada.jpeg", "texto": "Jueves 19 de noviembre", "detalle": "PS5 y Xbox Series", "clave": "jueves" }
+        ]
+      }
+    }
+  ],
+  "cierre": {
+    "titulo": "¿Estás preparado?",
+    "narracion": "Ahora dime: ¿vas a jugar GTA VI desde el primer día? ¿PlayStation o Xbox? Te leo en los comentarios. ¡Sígueme en DevMorado para más noticias de tecnología y videojuegos!"
+  },
+  "descripcion": "¡Mañana llega GTA VI! Todo lo que debes saber antes del lanzamiento más esperado de los videojuegos.",
+  "hashtags": ["#GTAVI", "#GTA6", "#RockstarGames", "#ViceCity", "#Videojuegos", "#Gaming", "#NoticiasGaming", "#DevMorado"],
+  "portada": { "titulo": "¡MAÑANA LLEGA GTA VI!", "frase": "Todo lo que debes saber" }
+}

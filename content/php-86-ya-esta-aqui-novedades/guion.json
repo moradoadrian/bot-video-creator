@@ -1,0 +1,74 @@
+{
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "slug": "php-86-ya-esta-aqui-novedades",
+  "tema": "PHP 8.6 ya está disponible: estas son sus novedades",
+  "etiqueta": "Noticia tech",
+  "gancho": {
+    "titulo": "¡PHP 8.6 YA ESTÁ AQUÍ!",
+    "narracion": "¡Atención desarrolladores! PHP acaba de lanzar su versión 8.6 y trae novedades que pueden cambiar la forma en que escribimos código. ¡Mira esto!"
+  },
+  "escenas": [
+    {
+      "titulo": "Funciones parciales",
+      "narracion": "Primero, llega la aplicación parcial de funciones. Ahora puedes dejar argumentos pendientes utilizando un signo de interrogación y reutilizar funciones de una manera más sencilla.",
+      "codigo": "// Antes\n$limpiar = fn($t) =>\n  str_replace(' ', '', $t);\n\n// Con PHP 8.6\n$limpiar = str_replace(' ', '', ?);",
+      "resaltar": [6],
+      "archivo": "parcial.php"
+    },
+    {
+      "titulo": "Nueva función clamp",
+      "narracion": "También llega clamp. ¿Para qué sirve? Para mantener un valor dentro de un rango. Por ejemplo, si tienes un número menor que el mínimo, lo ajusta al mínimo permitido.",
+      "codigo": "$edad = clamp(15, 18, 65);\n\necho $edad;",
+      "resaltar": [1],
+      "salida": "18",
+      "archivo": "clamp.php"
+    },
+    {
+      "titulo": "Duraciones más claras",
+      "narracion": "Otra novedad es Time Duration, una clase para representar intervalos de tiempo con precisión de nanosegundos. Ideal para tiempos de espera y mediciones.",
+      "codigo": "use Time\\Duration;\n\n$espera = Duration::fromSeconds(9);",
+      "resaltar": [3],
+      "archivo": "duracion.php"
+    },
+    {
+      "titulo": "Mejor manejo de conexiones",
+      "narracion": "PHP también incorpora una nueva API de polling para monitorear múltiples conexiones y flujos de datos de forma más escalable, aprovechando mecanismos nativos del sistema operativo.",
+      "visual": {
+        "tipo": "flujo",
+        "pasos": [
+          { "texto": "Conexiones", "detalle": "Múltiples flujos", "icono": "antena", "clave": "conexiones" },
+          { "texto": "Io Poll", "detalle": "Monitorea eventos", "icono": "rayo", "clave": "escalable" },
+          { "texto": "Respuesta", "detalle": "Gestiona los eventos", "icono": "servidor", "clave": "sistema operativo" }
+        ]
+      }
+    },
+    {
+      "titulo": "Más novedades",
+      "narracion": "Y hay más: propiedades readonly con valores predeterminados, un nuevo enum llamado SortDirection y mejoras en seguridad y manejo de errores.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          { "texto": "readonly", "detalle": "Con valores por defecto", "icono": "candado", "clave": "readonly" },
+          { "texto": "SortDirection", "detalle": "Nuevo enum", "icono": "lista", "clave": "sortdirection" },
+          { "texto": "Seguridad", "detalle": "Y mejores errores", "icono": "escudo", "clave": "seguridad" }
+        ]
+      }
+    }
+  ],
+  "cierre": {
+    "titulo": "¿Actualizarías a PHP 8.6?",
+    "narracion": "PHP sigue evolucionando. Ahora dime: ¿sigues utilizando PHP o ya migraste a otro lenguaje? ¿Qué novedad te gustó más? Te leo en los comentarios. ¡Sígueme en DevMorado!"
+  },
+  "descripcion": "PHP 8.6 ya fue lanzado oficialmente. Conoce sus nuevas funciones, mejoras y herramientas para desarrolladores.",
+  "hashtags": [
+    "#PHP86",
+    "#PHP",
+    "#PHPDeveloper",
+    "#Backend",
+    "#DesarrolloWeb",
+    "#Programacion",
+    "#NoticiasTech",
+    "#DevMorado"
+  ]
+}

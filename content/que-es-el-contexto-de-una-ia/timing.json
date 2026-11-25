@@ -1,0 +1,1153 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    9.95,
+    11.65,
+    13.24,
+    14.21,
+    12.2,
+    14.76,
+    10.27
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "¿Alguna",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "vez",
+        "inicio": 0.4,
+        "fin": 0.48
+      },
+      {
+        "texto": "has",
+        "inicio": 0.56,
+        "fin": 0.64
+      },
+      {
+        "texto": "tenido",
+        "inicio": 0.72,
+        "fin": 0.96
+      },
+      {
+        "texto": "que",
+        "inicio": 1.04,
+        "fin": 1.12
+      },
+      {
+        "texto": "repetirle",
+        "inicio": 1.2,
+        "fin": 1.68
+      },
+      {
+        "texto": "algo",
+        "inicio": 1.76,
+        "fin": 2
+      },
+      {
+        "texto": "a",
+        "inicio": 2.04,
+        "fin": 2.08
+      },
+      {
+        "texto": "ChatGPT",
+        "inicio": 2.16,
+        "fin": 2.88
+      },
+      {
+        "texto": "porque",
+        "inicio": 2.96,
+        "fin": 3.28
+      },
+      {
+        "texto": "parece",
+        "inicio": 3.44,
+        "fin": 3.76
+      },
+      {
+        "texto": "que",
+        "inicio": 3.84,
+        "fin": 3.92
+      },
+      {
+        "texto": "ya",
+        "inicio": 4,
+        "fin": 4.08
+      },
+      {
+        "texto": "lo",
+        "inicio": 4.12,
+        "fin": 4.16
+      },
+      {
+        "texto": "olvidó?",
+        "inicio": 4.24,
+        "fin": 4.64
+      },
+      {
+        "texto": "Esto",
+        "inicio": 5.28,
+        "fin": 5.52
+      },
+      {
+        "texto": "tiene",
+        "inicio": 5.56,
+        "fin": 5.84
+      },
+      {
+        "texto": "mucho",
+        "inicio": 5.88,
+        "fin": 6.08
+      },
+      {
+        "texto": "que",
+        "inicio": 6.16,
+        "fin": 6.32
+      },
+      {
+        "texto": "ver",
+        "inicio": 6.4,
+        "fin": 6.48
+      },
+      {
+        "texto": "con",
+        "inicio": 6.56,
+        "fin": 6.64
+      },
+      {
+        "texto": "el",
+        "inicio": 6.72,
+        "fin": 6.8
+      },
+      {
+        "texto": "contexto",
+        "inicio": 7.04,
+        "fin": 7.36
+      },
+      {
+        "texto": "de",
+        "inicio": 7.4,
+        "fin": 7.44
+      },
+      {
+        "texto": "una",
+        "inicio": 7.52,
+        "fin": 7.6
+      },
+      {
+        "texto": "inteligencia",
+        "inicio": 7.68,
+        "fin": 8.16
+      },
+      {
+        "texto": "artificial.",
+        "inicio": 8.24,
+        "fin": 9
+      },
+      {
+        "texto": "Te",
+        "inicio": 9.2,
+        "fin": 9.28
+      },
+      {
+        "texto": "explico.",
+        "inicio": 9.36,
+        "fin": 10
+      }
+    ],
+    [
+      {
+        "texto": "El",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "contexto",
+        "inicio": 0.4,
+        "fin": 0.8
+      },
+      {
+        "texto": "es",
+        "inicio": 0.92,
+        "fin": 1.04
+      },
+      {
+        "texto": "toda",
+        "inicio": 1.12,
+        "fin": 1.28
+      },
+      {
+        "texto": "la",
+        "inicio": 1.36,
+        "fin": 1.4
+      },
+      {
+        "texto": "información",
+        "inicio": 1.44,
+        "fin": 2
+      },
+      {
+        "texto": "que",
+        "inicio": 2.04,
+        "fin": 2.08
+      },
+      {
+        "texto": "la",
+        "inicio": 2.16,
+        "fin": 2.2
+      },
+      {
+        "texto": "inteligencia",
+        "inicio": 2.24,
+        "fin": 2.72
+      },
+      {
+        "texto": "artificial",
+        "inicio": 2.8,
+        "fin": 3.36
+      },
+      {
+        "texto": "tiene",
+        "inicio": 3.44,
+        "fin": 3.68
+      },
+      {
+        "texto": "disponible",
+        "inicio": 3.8,
+        "fin": 4.4
+      },
+      {
+        "texto": "para",
+        "inicio": 4.48,
+        "fin": 4.56
+      },
+      {
+        "texto": "entender",
+        "inicio": 4.64,
+        "fin": 5.04
+      },
+      {
+        "texto": "lo",
+        "inicio": 5.12,
+        "fin": 5.2
+      },
+      {
+        "texto": "que",
+        "inicio": 5.24,
+        "fin": 5.28
+      },
+      {
+        "texto": "le",
+        "inicio": 5.32,
+        "fin": 5.36
+      },
+      {
+        "texto": "estás",
+        "inicio": 5.44,
+        "fin": 5.68
+      },
+      {
+        "texto": "pidiendo",
+        "inicio": 5.76,
+        "fin": 6.32
+      },
+      {
+        "texto": "y",
+        "inicio": 6.4,
+        "fin": 6.48
+      },
+      {
+        "texto": "generar",
+        "inicio": 6.6,
+        "fin": 6.88
+      },
+      {
+        "texto": "una",
+        "inicio": 6.96,
+        "fin": 7.04
+      },
+      {
+        "texto": "respuesta.",
+        "inicio": 7.12,
+        "fin": 8.16
+      },
+      {
+        "texto": "Por",
+        "inicio": 8.2,
+        "fin": 8.24
+      },
+      {
+        "texto": "ejemplo,",
+        "inicio": 8.28,
+        "fin": 8.88
+      },
+      {
+        "texto": "lo",
+        "inicio": 8.96,
+        "fin": 9.04
+      },
+      {
+        "texto": "que",
+        "inicio": 9.12,
+        "fin": 9.2
+      },
+      {
+        "texto": "has",
+        "inicio": 9.28,
+        "fin": 9.36
+      },
+      {
+        "texto": "escrito",
+        "inicio": 9.44,
+        "fin": 9.68
+      },
+      {
+        "texto": "anteriormente",
+        "inicio": 9.76,
+        "fin": 10.4
+      },
+      {
+        "texto": "en",
+        "inicio": 10.48,
+        "fin": 10.56
+      },
+      {
+        "texto": "una",
+        "inicio": 10.64,
+        "fin": 10.72
+      },
+      {
+        "texto": "conversación.",
+        "inicio": 10.8,
+        "fin": 11.68
+      }
+    ],
+    [
+      {
+        "texto": "Imagina",
+        "inicio": 0,
+        "fin": 0.4
+      },
+      {
+        "texto": "que",
+        "inicio": 0.48,
+        "fin": 0.56
+      },
+      {
+        "texto": "le",
+        "inicio": 0.6,
+        "fin": 0.64
+      },
+      {
+        "texto": "dices",
+        "inicio": 0.72,
+        "fin": 0.96
+      },
+      {
+        "texto": "a",
+        "inicio": 1,
+        "fin": 1.04
+      },
+      {
+        "texto": "ChatGPT:",
+        "inicio": 1.12,
+        "fin": 2.12
+      },
+      {
+        "texto": "estoy",
+        "inicio": 2.4,
+        "fin": 2.64
+      },
+      {
+        "texto": "aprendiendo",
+        "inicio": 2.72,
+        "fin": 3.2
+      },
+      {
+        "texto": "JavaScript.",
+        "inicio": 3.28,
+        "fin": 4
+      },
+      {
+        "texto": "Después",
+        "inicio": 4.4,
+        "fin": 4.72
+      },
+      {
+        "texto": "preguntas:",
+        "inicio": 4.8,
+        "fin": 5.36
+      },
+      {
+        "texto": "¿qué",
+        "inicio": 5.76,
+        "fin": 5.84
+      },
+      {
+        "texto": "ejercicio",
+        "inicio": 5.92,
+        "fin": 6.4
+      },
+      {
+        "texto": "me",
+        "inicio": 6.44,
+        "fin": 6.48
+      },
+      {
+        "texto": "recomiendas?",
+        "inicio": 6.56,
+        "fin": 7.28
+      },
+      {
+        "texto": "Gracias",
+        "inicio": 7.76,
+        "fin": 8.08
+      },
+      {
+        "texto": "al",
+        "inicio": 8.16,
+        "fin": 8.24
+      },
+      {
+        "texto": "contexto,",
+        "inicio": 8.48,
+        "fin": 8.96
+      },
+      {
+        "texto": "puede",
+        "inicio": 9.013,
+        "fin": 9.12
+      },
+      {
+        "texto": "entender",
+        "inicio": 9.2,
+        "fin": 9.6
+      },
+      {
+        "texto": "que",
+        "inicio": 9.64,
+        "fin": 9.68
+      },
+      {
+        "texto": "buscas",
+        "inicio": 9.76,
+        "fin": 10.08
+      },
+      {
+        "texto": "un",
+        "inicio": 10.12,
+        "fin": 10.16
+      },
+      {
+        "texto": "ejercicio",
+        "inicio": 10.24,
+        "fin": 10.72
+      },
+      {
+        "texto": "de",
+        "inicio": 10.76,
+        "fin": 10.8
+      },
+      {
+        "texto": "JavaScript,",
+        "inicio": 10.88,
+        "fin": 11.68
+      },
+      {
+        "texto": "aunque",
+        "inicio": 11.72,
+        "fin": 12.08
+      },
+      {
+        "texto": "no",
+        "inicio": 12.16,
+        "fin": 12.24
+      },
+      {
+        "texto": "lo",
+        "inicio": 12.32,
+        "fin": 12.4
+      },
+      {
+        "texto": "repitas.",
+        "inicio": 12.52,
+        "fin": 13.28
+      }
+    ],
+    [
+      {
+        "texto": "¡Sí!",
+        "inicio": 0,
+        "fin": 0.64
+      },
+      {
+        "texto": "Los",
+        "inicio": 0.88,
+        "fin": 1.04
+      },
+      {
+        "texto": "modelos",
+        "inicio": 1.16,
+        "fin": 1.44
+      },
+      {
+        "texto": "tienen",
+        "inicio": 1.48,
+        "fin": 1.76
+      },
+      {
+        "texto": "una",
+        "inicio": 1.84,
+        "fin": 1.92
+      },
+      {
+        "texto": "ventana",
+        "inicio": 2.04,
+        "fin": 2.32
+      },
+      {
+        "texto": "de",
+        "inicio": 2.36,
+        "fin": 2.4
+      },
+      {
+        "texto": "contexto,",
+        "inicio": 2.48,
+        "fin": 3.28
+      },
+      {
+        "texto": "que",
+        "inicio": 3.36,
+        "fin": 3.44
+      },
+      {
+        "texto": "es",
+        "inicio": 3.52,
+        "fin": 3.6
+      },
+      {
+        "texto": "la",
+        "inicio": 3.64,
+        "fin": 3.68
+      },
+      {
+        "texto": "cantidad",
+        "inicio": 3.76,
+        "fin": 4.08
+      },
+      {
+        "texto": "de",
+        "inicio": 4.12,
+        "fin": 4.16
+      },
+      {
+        "texto": "información",
+        "inicio": 4.32,
+        "fin": 4.8
+      },
+      {
+        "texto": "que",
+        "inicio": 4.84,
+        "fin": 4.88
+      },
+      {
+        "texto": "pueden",
+        "inicio": 5.04,
+        "fin": 5.2
+      },
+      {
+        "texto": "procesar",
+        "inicio": 5.28,
+        "fin": 5.68
+      },
+      {
+        "texto": "en",
+        "inicio": 5.76,
+        "fin": 5.84
+      },
+      {
+        "texto": "una",
+        "inicio": 5.92,
+        "fin": 6
+      },
+      {
+        "texto": "solicitud.",
+        "inicio": 6.08,
+        "fin": 6.92
+      },
+      {
+        "texto": "Esta",
+        "inicio": 7.2,
+        "fin": 7.36
+      },
+      {
+        "texto": "capacidad",
+        "inicio": 7.44,
+        "fin": 8
+      },
+      {
+        "texto": "se",
+        "inicio": 8.08,
+        "fin": 8.16
+      },
+      {
+        "texto": "mide",
+        "inicio": 8.2,
+        "fin": 8.4
+      },
+      {
+        "texto": "en",
+        "inicio": 8.44,
+        "fin": 8.48
+      },
+      {
+        "texto": "tokens.",
+        "inicio": 8.64,
+        "fin": 9.36
+      },
+      {
+        "texto": "Si",
+        "inicio": 9.6,
+        "fin": 9.68
+      },
+      {
+        "texto": "la",
+        "inicio": 9.72,
+        "fin": 9.76
+      },
+      {
+        "texto": "conversación",
+        "inicio": 9.84,
+        "fin": 10.32
+      },
+      {
+        "texto": "crece",
+        "inicio": 10.4,
+        "fin": 10.64
+      },
+      {
+        "texto": "demasiado,",
+        "inicio": 10.72,
+        "fin": 11.52
+      },
+      {
+        "texto": "parte",
+        "inicio": 11.64,
+        "fin": 11.84
+      },
+      {
+        "texto": "de",
+        "inicio": 11.88,
+        "fin": 11.92
+      },
+      {
+        "texto": "la",
+        "inicio": 11.96,
+        "fin": 12
+      },
+      {
+        "texto": "información",
+        "inicio": 12.16,
+        "fin": 12.48
+      },
+      {
+        "texto": "anterior",
+        "inicio": 12.56,
+        "fin": 12.96
+      },
+      {
+        "texto": "puede",
+        "inicio": 13.12,
+        "fin": 13.36
+      },
+      {
+        "texto": "quedar",
+        "inicio": 13.4,
+        "fin": 13.6
+      },
+      {
+        "texto": "fuera.",
+        "inicio": 13.68,
+        "fin": 14.24
+      }
+    ],
+    [
+      {
+        "texto": "Dale",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "a",
+        "inicio": 0.32,
+        "fin": 0.36
+      },
+      {
+        "texto": "la",
+        "inicio": 0.4,
+        "fin": 0.48
+      },
+      {
+        "texto": "IA",
+        "inicio": 0.56,
+        "fin": 0.88
+      },
+      {
+        "texto": "información",
+        "inicio": 1.04,
+        "fin": 1.44
+      },
+      {
+        "texto": "importante,",
+        "inicio": 1.64,
+        "fin": 2.48
+      },
+      {
+        "texto": "explica",
+        "inicio": 2.6,
+        "fin": 2.88
+      },
+      {
+        "texto": "tu",
+        "inicio": 2.96,
+        "fin": 3.04
+      },
+      {
+        "texto": "objetivo",
+        "inicio": 3.2,
+        "fin": 3.6
+      },
+      {
+        "texto": "y",
+        "inicio": 3.76,
+        "fin": 3.84
+      },
+      {
+        "texto": "evita",
+        "inicio": 3.92,
+        "fin": 4.16
+      },
+      {
+        "texto": "mezclar",
+        "inicio": 4.24,
+        "fin": 4.64
+      },
+      {
+        "texto": "demasiados",
+        "inicio": 4.72,
+        "fin": 5.28
+      },
+      {
+        "texto": "temas.",
+        "inicio": 5.4,
+        "fin": 6.16
+      },
+      {
+        "texto": "Si",
+        "inicio": 6.2,
+        "fin": 6.24
+      },
+      {
+        "texto": "estás",
+        "inicio": 6.32,
+        "fin": 6.48
+      },
+      {
+        "texto": "trabajando",
+        "inicio": 6.56,
+        "fin": 6.96
+      },
+      {
+        "texto": "en",
+        "inicio": 7,
+        "fin": 7.04
+      },
+      {
+        "texto": "un",
+        "inicio": 7.08,
+        "fin": 7.12
+      },
+      {
+        "texto": "proyecto,",
+        "inicio": 7.2,
+        "fin": 7.84
+      },
+      {
+        "texto": "puedes",
+        "inicio": 7.893,
+        "fin": 8.08
+      },
+      {
+        "texto": "darle",
+        "inicio": 8.16,
+        "fin": 8.32
+      },
+      {
+        "texto": "instrucciones",
+        "inicio": 8.4,
+        "fin": 9.12
+      },
+      {
+        "texto": "y",
+        "inicio": 9.16,
+        "fin": 9.2
+      },
+      {
+        "texto": "archivos",
+        "inicio": 9.32,
+        "fin": 9.6
+      },
+      {
+        "texto": "relevantes",
+        "inicio": 9.84,
+        "fin": 10.24
+      },
+      {
+        "texto": "para",
+        "inicio": 10.32,
+        "fin": 10.4
+      },
+      {
+        "texto": "que",
+        "inicio": 10.48,
+        "fin": 10.56
+      },
+      {
+        "texto": "tenga",
+        "inicio": 10.64,
+        "fin": 10.8
+      },
+      {
+        "texto": "el",
+        "inicio": 10.88,
+        "fin": 10.96
+      },
+      {
+        "texto": "contexto",
+        "inicio": 11.16,
+        "fin": 11.44
+      },
+      {
+        "texto": "necesario.",
+        "inicio": 11.48,
+        "fin": 12.24
+      }
+    ],
+    [
+      {
+        "texto": "Y",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "ojo,",
+        "inicio": 0.16,
+        "fin": 0.72
+      },
+      {
+        "texto": "contexto",
+        "inicio": 0.8,
+        "fin": 1.36
+      },
+      {
+        "texto": "y",
+        "inicio": 1.4,
+        "fin": 1.44
+      },
+      {
+        "texto": "memoria",
+        "inicio": 1.56,
+        "fin": 2.08
+      },
+      {
+        "texto": "no",
+        "inicio": 2.24,
+        "fin": 2.4
+      },
+      {
+        "texto": "son",
+        "inicio": 2.48,
+        "fin": 2.64
+      },
+      {
+        "texto": "exactamente",
+        "inicio": 2.8,
+        "fin": 3.28
+      },
+      {
+        "texto": "lo",
+        "inicio": 3.36,
+        "fin": 3.44
+      },
+      {
+        "texto": "mismo.",
+        "inicio": 3.547,
+        "fin": 4.32
+      },
+      {
+        "texto": "El",
+        "inicio": 4.4,
+        "fin": 4.48
+      },
+      {
+        "texto": "contexto",
+        "inicio": 4.72,
+        "fin": 5.12
+      },
+      {
+        "texto": "es",
+        "inicio": 5.2,
+        "fin": 5.28
+      },
+      {
+        "texto": "la",
+        "inicio": 5.307,
+        "fin": 5.333
+      },
+      {
+        "texto": "información",
+        "inicio": 5.36,
+        "fin": 5.92
+      },
+      {
+        "texto": "disponible",
+        "inicio": 6.04,
+        "fin": 6.56
+      },
+      {
+        "texto": "para",
+        "inicio": 6.68,
+        "fin": 6.8
+      },
+      {
+        "texto": "responder",
+        "inicio": 6.92,
+        "fin": 7.44
+      },
+      {
+        "texto": "en",
+        "inicio": 7.48,
+        "fin": 7.52
+      },
+      {
+        "texto": "ese",
+        "inicio": 7.6,
+        "fin": 7.76
+      },
+      {
+        "texto": "momento.",
+        "inicio": 7.92,
+        "fin": 8.72
+      },
+      {
+        "texto": "La",
+        "inicio": 8.76,
+        "fin": 8.8
+      },
+      {
+        "texto": "memoria,",
+        "inicio": 8.88,
+        "fin": 9.467
+      },
+      {
+        "texto": "cuando",
+        "inicio": 9.493,
+        "fin": 9.68
+      },
+      {
+        "texto": "existe,",
+        "inicio": 9.76,
+        "fin": 10.56
+      },
+      {
+        "texto": "permite",
+        "inicio": 10.64,
+        "fin": 10.96
+      },
+      {
+        "texto": "conservar",
+        "inicio": 11.08,
+        "fin": 11.6
+      },
+      {
+        "texto": "ciertos",
+        "inicio": 11.64,
+        "fin": 12
+      },
+      {
+        "texto": "datos",
+        "inicio": 12.2,
+        "fin": 12.4
+      },
+      {
+        "texto": "para",
+        "inicio": 12.48,
+        "fin": 12.56
+      },
+      {
+        "texto": "utilizarlos",
+        "inicio": 12.68,
+        "fin": 13.2
+      },
+      {
+        "texto": "en",
+        "inicio": 13.28,
+        "fin": 13.36
+      },
+      {
+        "texto": "futuras",
+        "inicio": 13.413,
+        "fin": 13.76
+      },
+      {
+        "texto": "conversaciones.",
+        "inicio": 13.84,
+        "fin": 14.8
+      }
+    ],
+    [
+      {
+        "texto": "Ahora",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "sabes",
+        "inicio": 0.32,
+        "fin": 0.64
+      },
+      {
+        "texto": "por",
+        "inicio": 0.68,
+        "fin": 0.72
+      },
+      {
+        "texto": "qué",
+        "inicio": 0.8,
+        "fin": 0.96
+      },
+      {
+        "texto": "el",
+        "inicio": 1.04,
+        "fin": 1.12
+      },
+      {
+        "texto": "contexto",
+        "inicio": 1.36,
+        "fin": 1.68
+      },
+      {
+        "texto": "es",
+        "inicio": 1.76,
+        "fin": 1.84
+      },
+      {
+        "texto": "tan",
+        "inicio": 1.96,
+        "fin": 2.08
+      },
+      {
+        "texto": "importante",
+        "inicio": 2.28,
+        "fin": 2.72
+      },
+      {
+        "texto": "para",
+        "inicio": 2.8,
+        "fin": 2.96
+      },
+      {
+        "texto": "una",
+        "inicio": 3.04,
+        "fin": 3.12
+      },
+      {
+        "texto": "inteligencia",
+        "inicio": 3.2,
+        "fin": 3.6
+      },
+      {
+        "texto": "artificial.",
+        "inicio": 3.68,
+        "fin": 4.64
+      },
+      {
+        "texto": "Guarda",
+        "inicio": 4.76,
+        "fin": 4.96
+      },
+      {
+        "texto": "este",
+        "inicio": 5.04,
+        "fin": 5.12
+      },
+      {
+        "texto": "video",
+        "inicio": 5.28,
+        "fin": 5.44
+      },
+      {
+        "texto": "y",
+        "inicio": 5.52,
+        "fin": 5.68
+      },
+      {
+        "texto": "comenta",
+        "inicio": 5.72,
+        "fin": 6.08
+      },
+      {
+        "texto": "qué",
+        "inicio": 6.16,
+        "fin": 6.24
+      },
+      {
+        "texto": "otro",
+        "inicio": 6.32,
+        "fin": 6.48
+      },
+      {
+        "texto": "concepto",
+        "inicio": 6.56,
+        "fin": 7.013
+      },
+      {
+        "texto": "de",
+        "inicio": 7.067,
+        "fin": 7.12
+      },
+      {
+        "texto": "IA",
+        "inicio": 7.28,
+        "fin": 7.68
+      },
+      {
+        "texto": "quieres",
+        "inicio": 7.76,
+        "fin": 8
+      },
+      {
+        "texto": "aprender.",
+        "inicio": 8.08,
+        "fin": 8.8
+      },
+      {
+        "texto": "¡Sígueme",
+        "inicio": 8.84,
+        "fin": 9.2
+      },
+      {
+        "texto": "en",
+        "inicio": 9.28,
+        "fin": 9.44
+      },
+      {
+        "texto": "DevMorado!",
+        "inicio": 9.56,
+        "fin": 10.32
+      }
+    ]
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "slug": "jensen-huang-regresa-como-ceo-nvidia",
+  "tema": "Jensen Huang regresa como CEO de NVIDIA",
+  "etiqueta": "Noticia tecnológica urgente",
+  "gancho": {
+    "titulo": "¡EL CEO DE NVIDIA REGRESÓ!",
+    "narracion": "¡Increíble! Jensen Huang acaba de regresar como CEO de NVIDIA después de haber renunciado hace apenas 11 días. Pero lo más sorprendente es que Donald Trump intervino personalmente. ¿Qué está pasando?",
+    "visual": {
+      "tipo": "versus",
+      "lados": [
+        {
+          "texto": "Renunció",
+          "detalle": "Hace 11 días",
+          "icono": "usuario",
+          "clave": "renunciado"
+        },
+        {
+          "texto": "Regresó",
+          "detalle": "Trump intervino",
+          "icono": "check",
+          "clave": "Trump"
+        }
+      ]
+    }
+  },
+  "escenas": [
+    {
+      "titulo": "Una renuncia inesperada",
+      "narracion": "El pasado 12 de noviembre, Jensen Huang dejó su puesto como presidente y director ejecutivo de NVIDIA. La empresa nombró temporalmente a su directora financiera, Colette Kress.",
+      "visual": {
+        "tipo": "flujo",
+        "pasos": [
+          {
+            "texto": "Jensen Huang",
+            "detalle": "Deja el cargo el 12 nov",
+            "icono": "usuario",
+            "clave": "dejó"
+          },
+          {
+            "texto": "Colette Kress",
+            "detalle": "CEO temporal",
+            "icono": "usuario",
+            "clave": "Colette"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "La polémica detrás",
+      "narracion": "Su salida ocurrió después de una serie de controversias y reportes sobre relaciones personales y posibles riesgos de seguridad nacional relacionados con una mujer sospechosa de espionaje para China. Estas acusaciones siguen bajo escrutinio y no deben confundirse con delitos demostrados.",
+      "visual": {
+        "tipo": "verificar",
+        "items": [
+          {
+            "texto": "Relaciones personales",
+            "detalle": "Según reportes",
+            "icono": "usuario",
+            "clave": "relaciones",
+            "veredicto": "sin-pruebas",
+            "claveVeredicto": "posibles"
+          },
+          {
+            "texto": "Riesgo de seguridad",
+            "detalle": "Posible espionaje",
+            "icono": "escudo",
+            "clave": "espionaje",
+            "veredicto": "sin-pruebas",
+            "claveVeredicto": "escrutinio"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "El regreso inesperado",
+      "narracion": "Pero este lunes 23 de noviembre, la junta directiva de NVIDIA votó por unanimidad para reinstalarlo como CEO. La empresa aseguró que recibió información de altos niveles del gobierno estadounidense antes de tomar la decisión.",
+      "visual": {
+        "tipo": "flujo",
+        "pasos": [
+          {
+            "texto": "Junta directiva",
+            "detalle": "Se reúne el lunes 23",
+            "icono": "lista",
+            "clave": "junta"
+          },
+          {
+            "texto": "Voto unánime",
+            "detalle": "Todos a favor",
+            "icono": "check",
+            "clave": "unanimidad"
+          },
+          {
+            "texto": "Jensen Huang",
+            "detalle": "CEO otra vez",
+            "icono": "usuario",
+            "clave": "reinstalarlo"
+          }
+        ],
+        "final": {
+          "texto": "Con info del gobierno",
+          "icono": "torre",
+          "clave": "gobierno"
+        }
+      }
+    },
+    {
+      "titulo": "Trump intervino",
+      "narracion": "Y aquí viene lo más sorprendente: Donald Trump afirmó que habló directamente con la junta directiva y que ayudó a convencerla para que Jensen regresara. Una intervención que ya está generando controversia política.",
+      "visual": {
+        "tipo": "flujo",
+        "pasos": [
+          {
+            "texto": "Donald Trump",
+            "detalle": "Dice que habló",
+            "icono": "usuario",
+            "clave": "Trump"
+          },
+          {
+            "texto": "Junta directiva",
+            "detalle": "La ayudó a convencer",
+            "icono": "lista",
+            "clave": "convencerla"
+          },
+          {
+            "texto": "Regresa Jensen",
+            "icono": "check",
+            "clave": "regresara"
+          }
+        ],
+        "final": {
+          "texto": "Controversia política",
+          "icono": "alerta",
+          "clave": "controversia"
+        }
+      }
+    },
+    {
+      "titulo": "La reacción del mercado",
+      "narracion": "La noticia provocó un fuerte movimiento en Wall Street: las acciones de NVIDIA subieron aproximadamente un 31 por ciento durante la jornada. Sin embargo, las investigaciones y las preguntas sobre seguridad nacional continúan.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          {
+            "texto": "Cerca de +31%",
+            "detalle": "Subida de la acción",
+            "icono": "rayo",
+            "clave": "subieron"
+          },
+          {
+            "texto": "Investigaciones",
+            "detalle": "Siguen abiertas",
+            "icono": "escudo",
+            "clave": "investigaciones"
+          }
+        ]
+      }
+    }
+  ],
+  "cierre": {
+    "titulo": "¿Fue la decisión correcta?",
+    "narracion": "Ahora dime: ¿crees que NVIDIA hizo bien en recuperar a Jensen Huang o debió mantener su salida? Te leo en los comentarios. Sígueme en DevMorado para más noticias de tecnología e inteligencia artificial."
+  },
+  "descripcion": "Jensen Huang regresa como CEO de NVIDIA después de 11 días. Donald Trump intervino y las acciones de NVIDIA reaccionaron con fuerza.",
+  "hashtags": [
+    "#NVIDIA",
+    "#JensenHuang",
+    "#InteligenciaArtificial",
+    "#DonaldTrump",
+    "#NoticiasTech",
+    "#Tecnologia",
+    "#WallStreet",
+    "#DevMorado"
+  ],
+  "portada": {
+    "titulo": "¡JENSEN REGRESÓ!",
+    "frase": "11 días después y con ayuda de Trump"
+  }
+}

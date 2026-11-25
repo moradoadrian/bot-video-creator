@@ -1,0 +1,898 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    9.33,
+    10.19,
+    10.61,
+    9.64,
+    11.31,
+    9.33,
+    10.92
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "¡Atención",
+        "inicio": 0,
+        "fin": 0.48
+      },
+      {
+        "texto": "desarrolladores!",
+        "inicio": 0.56,
+        "fin": 1.36
+      },
+      {
+        "texto": "PHP",
+        "inicio": 1.68,
+        "fin": 2.24
+      },
+      {
+        "texto": "acaba",
+        "inicio": 2.32,
+        "fin": 2.56
+      },
+      {
+        "texto": "de",
+        "inicio": 2.6,
+        "fin": 2.64
+      },
+      {
+        "texto": "lanzar",
+        "inicio": 2.72,
+        "fin": 3.04
+      },
+      {
+        "texto": "su",
+        "inicio": 3.08,
+        "fin": 3.12
+      },
+      {
+        "texto": "versión",
+        "inicio": 3.2,
+        "fin": 3.6
+      },
+      {
+        "texto": "8.6",
+        "inicio": 3.68,
+        "fin": 4.4
+      },
+      {
+        "texto": "y",
+        "inicio": 4.72,
+        "fin": 4.76
+      },
+      {
+        "texto": "trae",
+        "inicio": 4.8,
+        "fin": 5
+      },
+      {
+        "texto": "novedades",
+        "inicio": 5.04,
+        "fin": 5.52
+      },
+      {
+        "texto": "que",
+        "inicio": 5.6,
+        "fin": 5.68
+      },
+      {
+        "texto": "pueden",
+        "inicio": 5.76,
+        "fin": 6
+      },
+      {
+        "texto": "cambiar",
+        "inicio": 6.08,
+        "fin": 6.56
+      },
+      {
+        "texto": "la",
+        "inicio": 6.64,
+        "fin": 6.72
+      },
+      {
+        "texto": "forma",
+        "inicio": 6.84,
+        "fin": 6.96
+      },
+      {
+        "texto": "en",
+        "inicio": 7,
+        "fin": 7.04
+      },
+      {
+        "texto": "que",
+        "inicio": 7.08,
+        "fin": 7.12
+      },
+      {
+        "texto": "escribimos",
+        "inicio": 7.16,
+        "fin": 7.6
+      },
+      {
+        "texto": "código.",
+        "inicio": 7.68,
+        "fin": 8.4
+      },
+      {
+        "texto": "¡Mira",
+        "inicio": 8.427,
+        "fin": 8.64
+      },
+      {
+        "texto": "esto!",
+        "inicio": 8.84,
+        "fin": 9.36
+      }
+    ],
+    [
+      {
+        "texto": "Primero,",
+        "inicio": 0,
+        "fin": 0.64
+      },
+      {
+        "texto": "llega",
+        "inicio": 0.72,
+        "fin": 0.92
+      },
+      {
+        "texto": "la",
+        "inicio": 0.96,
+        "fin": 1
+      },
+      {
+        "texto": "aplicación",
+        "inicio": 1.04,
+        "fin": 1.52
+      },
+      {
+        "texto": "parcial",
+        "inicio": 1.68,
+        "fin": 2.16
+      },
+      {
+        "texto": "de",
+        "inicio": 2.2,
+        "fin": 2.24
+      },
+      {
+        "texto": "funciones.",
+        "inicio": 2.36,
+        "fin": 3.28
+      },
+      {
+        "texto": "Ahora",
+        "inicio": 3.36,
+        "fin": 3.6
+      },
+      {
+        "texto": "puedes",
+        "inicio": 3.653,
+        "fin": 3.84
+      },
+      {
+        "texto": "dejar",
+        "inicio": 3.92,
+        "fin": 4.08
+      },
+      {
+        "texto": "argumentos",
+        "inicio": 4.16,
+        "fin": 4.64
+      },
+      {
+        "texto": "pendientes",
+        "inicio": 4.72,
+        "fin": 5.28
+      },
+      {
+        "texto": "utilizando",
+        "inicio": 5.36,
+        "fin": 5.84
+      },
+      {
+        "texto": "un",
+        "inicio": 5.92,
+        "fin": 6
+      },
+      {
+        "texto": "signo",
+        "inicio": 6.12,
+        "fin": 6.28
+      },
+      {
+        "texto": "de",
+        "inicio": 6.32,
+        "fin": 6.36
+      },
+      {
+        "texto": "interrogación",
+        "inicio": 6.4,
+        "fin": 7.04
+      },
+      {
+        "texto": "y",
+        "inicio": 7.36,
+        "fin": 7.44
+      },
+      {
+        "texto": "reutilizar",
+        "inicio": 7.52,
+        "fin": 8.08
+      },
+      {
+        "texto": "funciones",
+        "inicio": 8.2,
+        "fin": 8.56
+      },
+      {
+        "texto": "de",
+        "inicio": 8.6,
+        "fin": 8.64
+      },
+      {
+        "texto": "una",
+        "inicio": 8.72,
+        "fin": 8.88
+      },
+      {
+        "texto": "manera",
+        "inicio": 8.92,
+        "fin": 9.28
+      },
+      {
+        "texto": "más",
+        "inicio": 9.32,
+        "fin": 9.44
+      },
+      {
+        "texto": "sencilla.",
+        "inicio": 9.48,
+        "fin": 10.24
+      }
+    ],
+    [
+      {
+        "texto": "También",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "llega",
+        "inicio": 0.4,
+        "fin": 0.64
+      },
+      {
+        "texto": "clamp.",
+        "inicio": 0.88,
+        "fin": 1.44
+      },
+      {
+        "texto": "¿Para",
+        "inicio": 1.84,
+        "fin": 2
+      },
+      {
+        "texto": "qué",
+        "inicio": 2.04,
+        "fin": 2.08
+      },
+      {
+        "texto": "sirve?",
+        "inicio": 2.16,
+        "fin": 2.56
+      },
+      {
+        "texto": "Para",
+        "inicio": 2.88,
+        "fin": 3.04
+      },
+      {
+        "texto": "mantener",
+        "inicio": 3.12,
+        "fin": 3.52
+      },
+      {
+        "texto": "un",
+        "inicio": 3.56,
+        "fin": 3.6
+      },
+      {
+        "texto": "valor",
+        "inicio": 3.8,
+        "fin": 4
+      },
+      {
+        "texto": "dentro",
+        "inicio": 4.12,
+        "fin": 4.32
+      },
+      {
+        "texto": "de",
+        "inicio": 4.4,
+        "fin": 4.48
+      },
+      {
+        "texto": "un",
+        "inicio": 4.52,
+        "fin": 4.56
+      },
+      {
+        "texto": "rango.",
+        "inicio": 4.64,
+        "fin": 5.24
+      },
+      {
+        "texto": "Por",
+        "inicio": 5.44,
+        "fin": 5.52
+      },
+      {
+        "texto": "ejemplo,",
+        "inicio": 5.6,
+        "fin": 6.32
+      },
+      {
+        "texto": "si",
+        "inicio": 6.36,
+        "fin": 6.4
+      },
+      {
+        "texto": "tienes",
+        "inicio": 6.48,
+        "fin": 6.72
+      },
+      {
+        "texto": "un",
+        "inicio": 6.8,
+        "fin": 6.88
+      },
+      {
+        "texto": "número",
+        "inicio": 6.92,
+        "fin": 7.2
+      },
+      {
+        "texto": "menor",
+        "inicio": 7.28,
+        "fin": 7.52
+      },
+      {
+        "texto": "que",
+        "inicio": 7.6,
+        "fin": 7.68
+      },
+      {
+        "texto": "el",
+        "inicio": 7.72,
+        "fin": 7.76
+      },
+      {
+        "texto": "mínimo,",
+        "inicio": 7.84,
+        "fin": 8.4
+      },
+      {
+        "texto": "lo",
+        "inicio": 8.48,
+        "fin": 8.56
+      },
+      {
+        "texto": "ajusta",
+        "inicio": 8.64,
+        "fin": 9.04
+      },
+      {
+        "texto": "al",
+        "inicio": 9.2,
+        "fin": 9.36
+      },
+      {
+        "texto": "mínimo",
+        "inicio": 9.44,
+        "fin": 9.76
+      },
+      {
+        "texto": "permitido.",
+        "inicio": 9.84,
+        "fin": 10.64
+      }
+    ],
+    [
+      {
+        "texto": "Otra",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "novedad",
+        "inicio": 0.4,
+        "fin": 0.8
+      },
+      {
+        "texto": "es",
+        "inicio": 0.88,
+        "fin": 1.04
+      },
+      {
+        "texto": "Time",
+        "inicio": 1.2,
+        "fin": 1.44
+      },
+      {
+        "texto": "Duration,",
+        "inicio": 1.72,
+        "fin": 2.4
+      },
+      {
+        "texto": "una",
+        "inicio": 2.48,
+        "fin": 2.56
+      },
+      {
+        "texto": "clase",
+        "inicio": 2.64,
+        "fin": 2.88
+      },
+      {
+        "texto": "para",
+        "inicio": 2.96,
+        "fin": 3.12
+      },
+      {
+        "texto": "representar",
+        "inicio": 3.36,
+        "fin": 3.68
+      },
+      {
+        "texto": "intervalos",
+        "inicio": 3.92,
+        "fin": 4.24
+      },
+      {
+        "texto": "de",
+        "inicio": 4.28,
+        "fin": 4.32
+      },
+      {
+        "texto": "tiempo",
+        "inicio": 4.4,
+        "fin": 4.72
+      },
+      {
+        "texto": "con",
+        "inicio": 4.8,
+        "fin": 4.88
+      },
+      {
+        "texto": "precisión",
+        "inicio": 5.04,
+        "fin": 5.6
+      },
+      {
+        "texto": "de",
+        "inicio": 5.68,
+        "fin": 5.76
+      },
+      {
+        "texto": "nanosegundos.",
+        "inicio": 5.84,
+        "fin": 6.8
+      },
+      {
+        "texto": "Ideal",
+        "inicio": 7.2,
+        "fin": 7.52
+      },
+      {
+        "texto": "para",
+        "inicio": 7.6,
+        "fin": 7.68
+      },
+      {
+        "texto": "tiempos",
+        "inicio": 7.76,
+        "fin": 8.08
+      },
+      {
+        "texto": "de",
+        "inicio": 8.12,
+        "fin": 8.16
+      },
+      {
+        "texto": "espera",
+        "inicio": 8.32,
+        "fin": 8.56
+      },
+      {
+        "texto": "y",
+        "inicio": 8.64,
+        "fin": 8.68
+      },
+      {
+        "texto": "mediciones.",
+        "inicio": 8.72,
+        "fin": 9.68
+      }
+    ],
+    [
+      {
+        "texto": "PHP",
+        "inicio": 0,
+        "fin": 0.64
+      },
+      {
+        "texto": "también",
+        "inicio": 0.8,
+        "fin": 1.04
+      },
+      {
+        "texto": "incorpora",
+        "inicio": 1.12,
+        "fin": 1.6
+      },
+      {
+        "texto": "una",
+        "inicio": 1.68,
+        "fin": 1.76
+      },
+      {
+        "texto": "nueva",
+        "inicio": 1.84,
+        "fin": 2.08
+      },
+      {
+        "texto": "API",
+        "inicio": 2.24,
+        "fin": 2.72
+      },
+      {
+        "texto": "de",
+        "inicio": 2.8,
+        "fin": 2.96
+      },
+      {
+        "texto": "polling",
+        "inicio": 3.12,
+        "fin": 3.6
+      },
+      {
+        "texto": "para",
+        "inicio": 3.84,
+        "fin": 4
+      },
+      {
+        "texto": "monitorear",
+        "inicio": 4.08,
+        "fin": 4.48
+      },
+      {
+        "texto": "múltiples",
+        "inicio": 4.64,
+        "fin": 5.04
+      },
+      {
+        "texto": "conexiones",
+        "inicio": 5.12,
+        "fin": 5.68
+      },
+      {
+        "texto": "y",
+        "inicio": 5.76,
+        "fin": 5.8
+      },
+      {
+        "texto": "flujos",
+        "inicio": 5.84,
+        "fin": 6.24
+      },
+      {
+        "texto": "de",
+        "inicio": 6.28,
+        "fin": 6.32
+      },
+      {
+        "texto": "datos",
+        "inicio": 6.48,
+        "fin": 6.64
+      },
+      {
+        "texto": "de",
+        "inicio": 6.72,
+        "fin": 6.8
+      },
+      {
+        "texto": "forma",
+        "inicio": 6.96,
+        "fin": 7.12
+      },
+      {
+        "texto": "más",
+        "inicio": 7.28,
+        "fin": 7.44
+      },
+      {
+        "texto": "escalable,",
+        "inicio": 7.6,
+        "fin": 8.4
+      },
+      {
+        "texto": "aprovechando",
+        "inicio": 8.48,
+        "fin": 8.96
+      },
+      {
+        "texto": "mecanismos",
+        "inicio": 9,
+        "fin": 9.52
+      },
+      {
+        "texto": "nativos",
+        "inicio": 9.6,
+        "fin": 10
+      },
+      {
+        "texto": "del",
+        "inicio": 10.08,
+        "fin": 10.16
+      },
+      {
+        "texto": "sistema",
+        "inicio": 10.267,
+        "fin": 10.48
+      },
+      {
+        "texto": "operativo.",
+        "inicio": 10.6,
+        "fin": 11.36
+      }
+    ],
+    [
+      {
+        "texto": "Y",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "hay",
+        "inicio": 0.16,
+        "fin": 0.24
+      },
+      {
+        "texto": "más:",
+        "inicio": 0.28,
+        "fin": 0.64
+      },
+      {
+        "texto": "propiedades",
+        "inicio": 1.04,
+        "fin": 1.6
+      },
+      {
+        "texto": "readonly",
+        "inicio": 1.76,
+        "fin": 2.4
+      },
+      {
+        "texto": "con",
+        "inicio": 2.44,
+        "fin": 2.48
+      },
+      {
+        "texto": "valores",
+        "inicio": 2.56,
+        "fin": 2.88
+      },
+      {
+        "texto": "predeterminados,",
+        "inicio": 2.96,
+        "fin": 4.08
+      },
+      {
+        "texto": "un",
+        "inicio": 4.16,
+        "fin": 4.24
+      },
+      {
+        "texto": "nuevo",
+        "inicio": 4.32,
+        "fin": 4.56
+      },
+      {
+        "texto": "enum",
+        "inicio": 4.64,
+        "fin": 5.04
+      },
+      {
+        "texto": "llamado",
+        "inicio": 5.08,
+        "fin": 5.44
+      },
+      {
+        "texto": "SortDirection",
+        "inicio": 5.6,
+        "fin": 6.4
+      },
+      {
+        "texto": "y",
+        "inicio": 6.8,
+        "fin": 6.88
+      },
+      {
+        "texto": "mejoras",
+        "inicio": 6.96,
+        "fin": 7.36
+      },
+      {
+        "texto": "en",
+        "inicio": 7.4,
+        "fin": 7.44
+      },
+      {
+        "texto": "seguridad",
+        "inicio": 7.52,
+        "fin": 8.08
+      },
+      {
+        "texto": "y",
+        "inicio": 8.12,
+        "fin": 8.16
+      },
+      {
+        "texto": "manejo",
+        "inicio": 8.24,
+        "fin": 8.56
+      },
+      {
+        "texto": "de",
+        "inicio": 8.6,
+        "fin": 8.64
+      },
+      {
+        "texto": "errores.",
+        "inicio": 8.76,
+        "fin": 9.36
+      }
+    ],
+    [
+      {
+        "texto": "PHP",
+        "inicio": 0,
+        "fin": 0.4
+      },
+      {
+        "texto": "sigue",
+        "inicio": 0.56,
+        "fin": 0.92
+      },
+      {
+        "texto": "evolucionando.",
+        "inicio": 0.96,
+        "fin": 1.96
+      },
+      {
+        "texto": "Ahora",
+        "inicio": 2.16,
+        "fin": 2.4
+      },
+      {
+        "texto": "dime:",
+        "inicio": 2.48,
+        "fin": 2.72
+      },
+      {
+        "texto": "¿sigues",
+        "inicio": 3.12,
+        "fin": 3.36
+      },
+      {
+        "texto": "utilizando",
+        "inicio": 3.44,
+        "fin": 3.92
+      },
+      {
+        "texto": "PHP",
+        "inicio": 4,
+        "fin": 4.56
+      },
+      {
+        "texto": "o",
+        "inicio": 4.72,
+        "fin": 4.88
+      },
+      {
+        "texto": "ya",
+        "inicio": 5.04,
+        "fin": 5.12
+      },
+      {
+        "texto": "migraste",
+        "inicio": 5.2,
+        "fin": 5.6
+      },
+      {
+        "texto": "a",
+        "inicio": 5.64,
+        "fin": 5.68
+      },
+      {
+        "texto": "otro",
+        "inicio": 5.72,
+        "fin": 5.84
+      },
+      {
+        "texto": "lenguaje?",
+        "inicio": 5.92,
+        "fin": 6.6
+      },
+      {
+        "texto": "¿Qué",
+        "inicio": 6.8,
+        "fin": 6.88
+      },
+      {
+        "texto": "novedad",
+        "inicio": 6.96,
+        "fin": 7.28
+      },
+      {
+        "texto": "te",
+        "inicio": 7.32,
+        "fin": 7.36
+      },
+      {
+        "texto": "gustó",
+        "inicio": 7.4,
+        "fin": 7.64
+      },
+      {
+        "texto": "más?",
+        "inicio": 7.68,
+        "fin": 8.12
+      },
+      {
+        "texto": "Te",
+        "inicio": 8.32,
+        "fin": 8.4
+      },
+      {
+        "texto": "leo",
+        "inicio": 8.48,
+        "fin": 8.56
+      },
+      {
+        "texto": "en",
+        "inicio": 8.6,
+        "fin": 8.64
+      },
+      {
+        "texto": "los",
+        "inicio": 8.68,
+        "fin": 8.72
+      },
+      {
+        "texto": "comentarios.",
+        "inicio": 8.8,
+        "fin": 9.52
+      },
+      {
+        "texto": "¡Sígueme",
+        "inicio": 9.68,
+        "fin": 10
+      },
+      {
+        "texto": "en",
+        "inicio": 10.04,
+        "fin": 10.08
+      },
+      {
+        "texto": "DevMorado!",
+        "inicio": 10.2,
+        "fin": 10.96
+      }
+    ]
+  ]
+}
