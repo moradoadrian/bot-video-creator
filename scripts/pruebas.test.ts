@@ -1,6 +1,7 @@
 /** Pruebas sin red ni créditos. Uso: npm test */
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
+import { parsearFeed } from './noticias';
 import { inicioDePasos, pasoActual, recortar, tiemposDePasos } from '../src/depurador';
 import { anguloMarcador, momentosPartes, valorVisible, vueltasDeConsola } from '../src/animaciones/ciclo';
 import { planAnimacion, planCiclo, ritmoConAnimacion } from '../src/animaciones/plan';
@@ -795,4 +796,21 @@ test('visual imagen: solo acepta fotos que existen en public/ y sus claves empie
   assert.throws(() => parsearGuion(guionCodigo({ escenas: [1, 2, 3].map(() => ({ titulo: 'a', narracion: 'b', visual: falsa })) })));
   const sinClave = { tipo: 'imagen', imagenes: [{ src: 'gta-vi/vice-city.jpg' }, { src: 'gta-vi/playa.webp' }] };
   assert.throws(() => parsearGuion(guionCodigo({ escenas: [1, 2, 3].map(() => ({ titulo: 'a', narracion: 'b', visual: sinClave })) })));
+});
+
+test('parsearFeed lee RSS y Atom', () => {
+  const rss = `<rss><channel><item><title><![CDATA[Apple lanza &quot;algo&quot;]]></title><link>https://a.com/x?utm=1</link>
+    <pubDate>Mon, 30 Nov 2026 10:00:00 GMT</pubDate><description>&lt;p&gt;Hola &amp;amp; adiós&lt;/p&gt;</description></item></channel></rss>`;
+  const [r] = parsearFeed(rss, 'Medio');
+  assert.equal(r.titulo, 'Apple lanza "algo"');
+  assert.equal(r.link, 'https://a.com/x?utm=1');
+  assert.equal(r.resumen, 'Hola & adiós');
+  assert.equal(r.fecha?.toISOString(), '2026-11-30T10:00:00.000Z');
+
+  const atom = `<feed><entry><title type="html">Nueva IA</title><link rel="alternate" type="text/html" href="https://b.com/y"/>
+    <published>2026-11-30T09:00:00Z</published><summary>Resumen</summary></entry></feed>`;
+  const [a] = parsearFeed(atom, 'Otro');
+  assert.equal(a.link, 'https://b.com/y');
+  assert.equal(a.titulo, 'Nueva IA');
+  assert.equal(a.medio, 'Otro');
 });

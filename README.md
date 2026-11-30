@@ -53,6 +53,24 @@ npm run render -- diferencia-entre-while-y-do-while
 - `npm run sonidos` crea los sonidos del canal código en `public/sfx` (tecleo, resultado, éxito, pop, whoosh y, para las animaciones: `vuelta` por cada vuelta de un ciclo, `rama` por cada decisión de un `if`, `caida` cuando un valor aterriza, `morph` en las transiciones y `brillo` con las partículas). Se activan con `"sonidos": true` en `config/marca-codigo.json`.
 - Temas listos: `temas.md` (fiestas) y `temas-codigo.md` (ruta de aprendizaje de programación).
 
+## Noticias automáticas
+
+`npm run noticias` busca noticias de tecnología nuevas y hace sus videos sin que intervengas:
+
+1. Lee los feeds RSS de `config/noticias.json` (Xataka, Genbeta, Hipertextual, Wired, The Verge, TechCrunch, Ars Technica, Hacker News) y se queda con las de las últimas `horasAtras` horas que no haya usado.
+2. Claude elige la que mejor funciona como video, o ninguna si no hay algo que valga la pena (descarta ofertas, reseñas y opinión, y temas que ya cubriste).
+3. Lee el artículo completo y lo guarda en `content/<slug>/fuente.json`. El guion **solo usa los hechos de esa fuente** y la menciona: así no inventa datos de una noticia que Claude no conoce.
+4. Corre guion (modo noticia, con diagramas `visual`), voz y render: `out/<slug>.mp4`.
+
+- `maxPorDia` (2) y `porCorrida` (1) controlan cuántos videos salen. Las noticias usadas quedan en `content/.noticias.json`, también las que fallaron, para no reintentarlas.
+- `npm run noticias:feeds` muestra los titulares sin gastar nada. `npm run noticias:prueba` además le pregunta a Claude cuál elegiría, sin voz ni render. `npm run noticias:forzar` ignora el límite diario. (En PowerShell, `npm run x -- --opcion` no funciona porque PowerShell se come el `--`; por eso existen estos atajos.)
+- Para un guion de noticia a mano: `npm run guion -- --noticia=content/<slug>/fuente.json "tema"`.
+- Aviso opcional: con `AVISO_WEBHOOK_URL` en `.env` (Discord o Slack) te llega un mensaje con cada video listo o cada error.
+
+**Programarlo (Windows):** `npm run programar` crea la tarea `BotVideoCreator-Noticias` en el Programador de tareas, todos los días a las 09:00 y 18:00. Para otras horas: `powershell -ExecutionPolicy Bypass -File scripts/programar.ps1 -Horas 08:30,14:00`. Para quitarla: `npm run programar:quitar`. Si la PC estaba apagada o dormida a esa hora, la tarea corre en cuanto se enciende. El registro queda en `out/noticias.log`.
+
+> Revisa cada video antes de subirlo: el bot lo deja listo, pero en noticias un dato mal entendido cuesta credibilidad.
+
 ## Guion del canal código
 
 ```json

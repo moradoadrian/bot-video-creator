@@ -2,12 +2,26 @@
  * Genera el guion de un video a partir de un tema.
  * Fiestas: npm run guion -- "ideas de fiesta de dinosaurios"
  * Código:  npm run guion:codigo -- "diferencia entre while y do while"
+ * Noticia: npm run guion -- --noticia=content/<slug>/fuente.json "tema"   (lo usa npm run noticias)
  */
+import { existsSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import { MAX_COLUMNAS_CONSOLA } from '../src/depurador';
 import { MAX_COLUMNAS_CONSOLA_ANIMACION } from '../src/medidas';
-import { Canal, ICONOS } from '../src/types';
-import { MAX_COLUMNAS, MAX_LINEAS, dirContenido, escribirJson, parsearGuion, requiereEnv, slugify, verificarCodigo } from './lib';
+import { Canal, ICONOS, ICONOS_CODIGO } from '../src/types';
+import {
+  MAX_COLUMNAS,
+  MAX_LINEAS,
+  RAIZ,
+  dirContenido,
+  escribirJson,
+  fetchConReintentos,
+  parsearGuion,
+  requiereEnv,
+  slugify,
+  verificarCodigo,
+  verificarVisuales,
+} from './lib';
 
 const FORMATO = `- Video vertical narrado por voz, de 65 a 85 segundos en total (unas 180 a 220 palabras de narración en total).
 - "gancho": la primera frase debe atrapar en 2 segundos (pregunta o promesa concreta). Título de máximo 6 palabras.
@@ -76,38 +90,128 @@ ${ANIMACIONES}
 Responde SOLO con un objeto JSON válido, sin texto adicional:
 {"canal":"codigo","lenguaje":"javascript","etiqueta":"JavaScript avanzado","slug":"...","tema":"...","gancho":{"titulo":"...","narracion":"..."},"escenas":[{"titulo":"...","narracion":"...","codigo":"...","salida":"...","depurar":{"marcas":[{"frase":"...","linea":1,"vez":1}]}}],"cierre":{"titulo":"...","narracion":"..."},"descripcion":"...","hashtags":["#..."]}`;
 
+const VISUALES = `- Cada escena (y el gancho) lleva "visual": un diagrama animado. Cada elemento entra cuando la voz dice su "clave": palabras copiadas TAL CUAL de la narración de ese mismo bloque, en el orden en que se dicen. Si no das clave, se usa el "texto".
+- Elemento: {"texto":"máx 22 caracteres","detalle":"máx 28, opcional","icono":"...","clave":"..."}. Íconos: ${ICONOS_CODIGO.join(', ')}.
+- Tipos:
+  - "tarjetas": {"tipo":"tarjetas","items":[2 a 6 elementos],"etiquetas":{"titulo":"máx 24","lista":["máx 14 c/u", hasta 8],"clave":"..."}} (etiquetas opcional: empresas, productos).
+  - "flujo": {"tipo":"flujo","pasos":[2 a 5],"final":elemento opcional} causa y efecto.
+  - "recorrido": mismos campos que flujo; la cámara viaja por los pasos (un proceso con ruta).
+  - "versus": {"tipo":"versus","lados":[elemento, elemento]} antes y después, rumor y realidad, A contra B.
+  - "suma": {"tipo":"suma","partes":[2 a 3],"resultado":elemento}.
+  - "red": {"tipo":"red","centro":elemento,"nodos":[2 a 6],"falla":{"texto":"máx 24","clave":"..."}} un servicio y lo que depende de él; "falla" opcional para caídas. No en el gancho.
+  - "cascada": {"tipo":"cascada","fichas":[2 a 5],"final":elemento opcional} efecto dominó.
+  - "verificar": {"tipo":"verificar","items":[2 a 4 elementos con "veredicto":"confirmado"|"sin-pruebas"|"falso" y "claveVeredicto":"palabras de la narración que dan el veredicto"]} separa hechos de rumores.
+- Varía los tipos: no repitas el mismo en escenas seguidas.`;
+
+const SISTEMA_NOTICIA = `Eres guionista de un canal de TikTok en español de México sobre noticias de tecnología, explicadas para cualquier persona.
+Te doy una noticia real con su fuente. Tu trabajo es contarla clara, emocionante y sin inventar nada.
+
+Reglas de veracidad (las más importantes):
+- Usa SOLO hechos que estén en la fuente. No inventes cifras, fechas, citas, nombres ni causas.
+- Si la fuente no dice algo, no lo afirmes. Si algo es rumor o "según fuentes", dilo así ("según X", "todavía no es oficial").
+- Menciona el medio de la fuente al menos una vez ("según Xataka...").
+- Puedes agregar contexto general y bien establecido (qué es una empresa o una tecnología) y explicar por qué importa, sin presentarlo como parte de la noticia.
+
+Reglas del formato:
+- Video vertical narrado por voz, de 60 a 90 segundos (unas 170 a 240 palabras de narración en total).
+- "gancho": la primera frase atrapa en 2 segundos. Título de máximo 6 palabras (máximo 40 caracteres).
+- 3 a 6 "escenas": qué pasó, por qué importa, a quién afecta (si aplica, a México o Latinoamérica), qué sigue. Narración de 25 a 50 palabras y título de máximo 4 palabras (máximo 36 caracteres).
+- "cierre": una pregunta para comentar e invita a seguir el canal. Título de máximo 5 palabras (máximo 36 caracteres).
+- Tono cálido, con modismos mexicanos ligeros. Tutea al espectador.
+- La narración se lee en voz alta: escribe los números y siglas como se dicen cuando ayude ("dos mil veintiséis"), sin símbolos.
+- Sin código en pantalla: usa "visual" en todas las escenas.
+${VISUALES}
+- "etiqueta": "Noticia · <día> <mes abreviado> <año>" con la fecha de la noticia (máximo 30 caracteres).
+- "portada": {"titulo":"máx 40","frase":"máx 40"}.
+- "descripcion": 1 a 3 frases para el post, con el nombre del medio de la fuente. "hashtags": 5 a 7, en español, incluye #tecnologia y #noticias.
+
+Responde SOLO con un objeto JSON válido, sin texto adicional:
+{"canal":"codigo","lenguaje":"javascript","slug":"...","tema":"...","etiqueta":"Noticia · ...","gancho":{"titulo":"...","narracion":"...","visual":{...}},"escenas":[{"titulo":"...","narracion":"...","visual":{...}}],"cierre":{"titulo":"...","narracion":"..."},"descripcion":"...","hashtags":["#..."],"portada":{"titulo":"...","frase":"..."}}`;
+
+/** Un guion de noticia ya hecho, como ejemplo del formato (si existe). */
+const ejemploNoticia = () => {
+  const f = path.join(RAIZ, 'content', 'estados-unidos-detuvo-sus-vuelos', 'guion.json');
+  return existsSync(f) ? `\n\nEjemplo de un guion bien hecho (otra noticia, solo para el formato y el tono):\n${readFileSync(f, 'utf8')}` : '';
+};
+
+/** Lo que escribe npm run noticias en content/<slug>/fuente.json. */
+type Fuente = { titulo: string; medio: string; link: string; fecha?: string; resumen?: string; texto?: string };
+
 async function main() {
   const args = process.argv.slice(2);
-  const canal: Canal = args.includes('--canal=codigo') ? 'codigo' : 'fiestas';
+  const argNoticia = args.find((a) => a.startsWith('--noticia='))?.slice('--noticia='.length);
+  const canal: Canal = args.includes('--canal=codigo') || argNoticia ? 'codigo' : 'fiestas';
   const avanzado = args.includes('--nivel=avanzado');
-  const tema = args.filter((a) => !a.startsWith('--canal=') && !a.startsWith('--nivel=')).join(' ').trim();
+  const tema = args.filter((a) => !a.startsWith('--')).join(' ').trim();
   if (!tema) throw new Error('Uso: npm run guion -- "tema"   o   npm run guion:codigo -- "tema"   o   npm run guion:avanzado -- "tema"');
   const apiKey = requiereEnv('ANTHROPIC_API_KEY');
   const modelo = process.env.CLAUDE_MODEL || 'claude-sonnet-5-5';
   const slug = slugify(tema);
 
-  const res = await fetch('https://api.anthropic.com/v1/messages', {
-    method: 'POST',
-    headers: {
-      Authorization: `Bearer ${apiKey}`,
-      'anthropic-version': '2023-06-01',
-      'content-type': 'application/json',
-      // Solo hace falta si tu llave no está ligada a un workspace
-      ...(process.env.ANTHROPIC_WORKSPACE_ID ? { 'anthropic-workspace-id': process.env.ANTHROPIC_WORKSPACE_ID } : {}),
-    },
-    body: JSON.stringify({
-      model: modelo,
-      max_tokens: 3000,
-      system: canal !== 'codigo' ? SISTEMA_FIESTAS : avanzado ? SISTEMA_AVANZADO : SISTEMA_CODIGO,
-      messages: [{ role: 'user', content: `Tema: ${tema}\nUsa "${slug}" como slug.` }],
-    }),
-  });
-  if (!res.ok) throw new Error(`Error de la API (${res.status}): ${await res.text()}`);
-  const data: any = await res.json();
-  const texto: string = data.content?.map((c: any) => c.text ?? '').join('') ?? '';
-  const json = texto.slice(texto.indexOf('{'), texto.lastIndexOf('}') + 1);
+  let sistema = canal !== 'codigo' ? SISTEMA_FIESTAS : avanzado ? SISTEMA_AVANZADO : SISTEMA_CODIGO;
+  let pedido = `Tema: ${tema}\nUsa "${slug}" como slug.`;
+  if (argNoticia) {
+    const f: Fuente = JSON.parse(readFileSync(path.resolve(RAIZ, argNoticia), 'utf8'));
+    sistema = SISTEMA_NOTICIA + ejemploNoticia();
+    pedido =
+      `Hoy es ${new Date().toLocaleDateString('es-MX', { dateStyle: 'full' })}.\n` +
+      `Tema: ${tema}\nUsa "${slug}" como slug.\n\n` +
+      `FUENTE (${f.medio}${f.fecha ? `, publicada ${f.fecha}` : ''}): ${f.titulo}\n${f.link}\n\n` +
+      (f.resumen ? `Resumen: ${f.resumen}\n\n` : '') +
+      (f.texto ? `Texto del artículo:\n${f.texto}` : '(No se pudo leer el artículo completo: usa solo el título y el resumen.)');
+  }
 
-  const guion = parsearGuion({ ...JSON.parse(json), slug, canal });
+  // Si el JSON no pasa la validación, se le regresa el error a Claude para que lo corrija (necesario en modo automático).
+  const mensajes: { role: 'user' | 'assistant'; content: string }[] = [{ role: 'user', content: pedido }];
+  let guion: ReturnType<typeof parsearGuion> | undefined;
+  for (let intento = 1; ; intento++) {
+    const res = await fetchConReintentos('https://api.anthropic.com/v1/messages', {
+      method: 'POST',
+      headers: {
+        Authorization: `Bearer ${apiKey}`,
+        'anthropic-version': '2023-06-01',
+        'content-type': 'application/json',
+        // Solo hace falta si tu llave no está ligada a un workspace
+        ...(process.env.ANTHROPIC_WORKSPACE_ID ? { 'anthropic-workspace-id': process.env.ANTHROPIC_WORKSPACE_ID } : {}),
+      },
+      body: JSON.stringify({
+        model: modelo,
+        max_tokens: 16000,
+        // Sonnet 5.5 piensa antes de responder y eso cuenta como salida: medium basta para un guion y cuesta menos.
+        ...(argNoticia ? { output_config: { effort: "medium" } } : {}),
+        system: sistema,
+        messages: mensajes,
+      }),
+    });
+    if (!res.ok) throw new Error(`Error de la API (${res.status}): ${await res.text()}`);
+    const data: any = await res.json();
+    if (data.stop_reason === "max_tokens") console.warn("  ⚠ La respuesta se cortó por max_tokens.");
+    const texto: string = data.content?.map((c: any) => c.text ?? '').join('') ?? '';
+    const json = texto.slice(texto.indexOf('{'), texto.lastIndexOf('}') + 1);
+
+    let problema: string | undefined;
+    try {
+      guion = parsearGuion({ ...JSON.parse(json), slug, canal });
+      if (argNoticia && guion.canal === 'codigo') {
+        const avisos = verificarVisuales(guion);
+        if (avisos.length) problema = `Estas claves no aparecen en la narración de su bloque:\n${avisos.join('\n')}`;
+      }
+    } catch (e: any) {
+      problema = e.message;
+    }
+    if (!problema) break;
+    if (intento >= 3) {
+      if (guion) {
+        console.warn('⚠ Se guarda con avisos:', problema);
+        break;
+      }
+      throw new Error(`El guion no pasó la validación tras ${intento} intentos: ${problema}`);
+    }
+    console.warn(`⚠ Intento ${intento}: el guion no pasó la validación; se le pide a Claude que lo corrija.`);
+    mensajes.push({ role: 'assistant', content: texto }, { role: 'user', content: `Corrige esto y responde de nuevo SOLO con el JSON completo:\n${problema}` });
+  }
+
+  if (!guion) throw new Error('No se generó el guion');
   if (guion.canal === 'codigo') {
     const avisos = verificarCodigo(guion.escenas, true);
     for (const a of avisos) console.warn('⚠', a);
@@ -116,12 +220,12 @@ async function main() {
   const palabras = [guion.gancho, ...guion.escenas, guion.cierre].map((b) => b.narracion).join(' ').split(/\s+/).length;
 
   escribirJson(path.join(dirContenido(slug), 'guion.json'), guion);
-  console.log(`✔ Guion (${canal}) guardado en content/${slug}/guion.json (${palabras} palabras, ${guion.escenas.length} escenas)`);
+  console.log(`✔ Guion (${argNoticia ? 'noticia' : canal}) guardado en content/${slug}/guion.json (${palabras} palabras, ${guion.escenas.length} escenas)`);
   console.log('  Revísalo y edítalo antes de generar la voz: ahí está tu toque original.');
   console.log(`  Siguiente: npm run voz -- ${slug}`);
 }
 
 main().catch((e) => {
-  console.error('✖', e.message);
+  console.error('✖', e.message, e.cause ? `(${e.cause.code ?? ''} ${e.cause.message ?? e.cause})` : '');
   process.exit(1);
 });

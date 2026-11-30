@@ -13,6 +13,12 @@
     "portada": "tsx --env-file-if-exists=.env scripts/portada.ts",
     "sonidos": "tsx scripts/sonidos.ts",
     "todo": "tsx --env-file-if-exists=.env scripts/todo.ts",
+    "noticias": "tsx --env-file-if-exists=.env scripts/noticias.ts",
+    "noticias:prueba": "tsx --env-file-if-exists=.env scripts/noticias.ts --prueba",
+    "noticias:feeds": "tsx --env-file-if-exists=.env scripts/noticias.ts --feeds",
+    "noticias:forzar": "tsx --env-file-if-exists=.env scripts/noticias.ts --forzar",
+    "programar": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/programar.ps1",
+    "programar:quitar": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/programar.ps1 -Quitar",
     "test": "tsx --test scripts/pruebas.test.ts",
     "typecheck": "tsc -p .",
     "fotos": "tsx --env-file-if-exists=.env scripts/fotos.ts"

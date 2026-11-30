@@ -1,0 +1,15 @@
+{
+  "maxPorDia": 2,
+  "porCorrida": 1,
+  "horasAtras": 24,
+  "feeds": [
+    { "nombre": "Xataka", "url": "https://www.xataka.com/feedburner.xml" },
+    { "nombre": "Genbeta", "url": "https://www.genbeta.com/feedburner.xml" },
+    { "nombre": "Hipertextual", "url": "https://hipertextual.com/feed" },
+    { "nombre": "Wired en español", "url": "https://es.wired.com/feed/rss" },
+    { "nombre": "The Verge", "url": "https://www.theverge.com/rss/index.xml" },
+    { "nombre": "TechCrunch", "url": "https://techcrunch.com/feed/" },
+    { "nombre": "Ars Technica", "url": "https://feeds.arstechnica.com/arstechnica/index" },
+    { "nombre": "Hacker News", "url": "https://hnrss.org/frontpage?points=300" }
+  ]
+}

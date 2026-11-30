@@ -1,5 +1,6 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
+import tls from 'node:tls';
 import vm from 'node:vm';
 import { z } from 'zod';
 import { MAX_COLUMNAS_CONSOLA, inicioDePasos, medidasDepurador, tiemposDePasos } from '../src/depurador';
@@ -8,6 +9,30 @@ import { clavesDe, momentosClave } from '../src/momentos';
 import { Canal, EscenaCodigo, Guion, GuionCodigo, ICONOS, ICONOS_CODIGO, Marca, VEREDICTOS, Timing, Visual } from '../src/types';
 import { calcularAnimacion, verificarAnimacion } from './animaciones';
 import { trazar } from './traza';
+
+// En redes que inspeccionan HTTPS (proxy o antivirus de empresa) el certificado lo firma una CA que Windows
+// conoce pero Node no: fetch falla con SELF_SIGNED_CERT_IN_CHAIN. Se suman los certificados del sistema.
+try {
+  tls.setDefaultCACertificates([...tls.getCACertificates('default'), ...tls.getCACertificates('system')]);
+} catch {
+  // Node sin estas funciones (antes de 22.19): se queda con sus certificados.
+}
+
+/** fetch que reintenta cortes de red, 429 y errores 5xx de la API (hasta 4 intentos, esperando 3, 6 y 9 s). */
+export const fetchConReintentos = async (url: string, init: RequestInit): Promise<Response> => {
+  for (let i = 1; ; i++) {
+    try {
+      const res = await fetch(url, init);
+      if ((res.status === 429 || res.status >= 500) && i < 4) {
+        console.warn(`  ⚠ La API respondió ${res.status}; reintento ${i}…`);
+      } else return res;
+    } catch (e: any) {
+      if (i >= 4) throw new Error(`${e.message}${e.cause ? ` (${e.cause.code ?? e.cause.message ?? e.cause})` : ''}`);
+      console.warn(`  ⚠ Falla de red (${e.cause?.code ?? e.message}); reintento ${i}…`);
+    }
+    await new Promise((r) => setTimeout(r, 3000 * i));
+  }
+};
 
 export const RAIZ = path.resolve(__dirname, '..');
 export const dirContenido = (slug: string) => path.join(RAIZ, 'content', slug);

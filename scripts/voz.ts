@@ -36,9 +36,17 @@ class ErrorApi extends Error {
 // Sin estado es un fallo de red; 429 y 5xx son temporales. Nada de esto generó audio cobrable.
 const esTemporal = (e: any) => !(e instanceof ErrorApi) || e.estado === 429 || e.estado >= 500;
 
-/** Voz por canal: ELEVENLABS_VOICE_ID_CODIGO si existe para el canal código; si no, la voz general. */
+/**
+ * Voz por canal: ELEVENLABS_VOICE_ID_CODIGO si existe para el canal código; si no, la voz general.
+ * Acepta el ID o la URL de la voz (https://elevenlabs.io/voices/<id>): se queda con el último tramo.
+ */
 const vozElevenLabs = (canal: Canal) =>
-  (canal === 'codigo' && process.env.ELEVENLABS_VOICE_ID_CODIGO) || requiereEnv('ELEVENLABS_VOICE_ID');
+  ((canal === 'codigo' && process.env.ELEVENLABS_VOICE_ID_CODIGO) || requiereEnv('ELEVENLABS_VOICE_ID'))
+    .trim()
+    .replace(/[?#].*$/, '')
+    .replace(/\/+$/, '')
+    .split('/')
+    .pop()!;
 
 const modeloOpenAI = () => process.env.OPENAI_TTS_MODEL || 'gpt-4o-mini-tts';
 const vozOpenAI = () => process.env.OPENAI_TTS_VOICE || 'coral';

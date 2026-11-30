@@ -1,0 +1,1213 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    7.71,
+    12.07,
+    13.37,
+    11.96,
+    12.25,
+    13.79,
+    11.78
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "Apple",
+        "inicio": 0,
+        "fin": 0.302
+      },
+      {
+        "texto": "demandó",
+        "inicio": 0.325,
+        "fin": 0.708
+      },
+      {
+        "texto": "a",
+        "inicio": 0.743,
+        "fin": 0.766
+      },
+      {
+        "texto": "OpenAI",
+        "inicio": 0.824,
+        "fin": 1.335
+      },
+      {
+        "texto": "por",
+        "inicio": 1.428,
+        "fin": 1.579
+      },
+      {
+        "texto": "robar",
+        "inicio": 1.614,
+        "fin": 1.869
+      },
+      {
+        "texto": "secretos.",
+        "inicio": 1.927,
+        "fin": 2.577
+      },
+      {
+        "texto": "Y",
+        "inicio": 2.624,
+        "fin": 2.682
+      },
+      {
+        "texto": "OpenAI",
+        "inicio": 2.74,
+        "fin": 3.216
+      },
+      {
+        "texto": "acaba",
+        "inicio": 3.332,
+        "fin": 3.669
+      },
+      {
+        "texto": "de",
+        "inicio": 3.715,
+        "fin": 3.773
+      },
+      {
+        "texto": "contraatacar",
+        "inicio": 3.808,
+        "fin": 4.447
+      },
+      {
+        "texto": "acusando",
+        "inicio": 4.528,
+        "fin": 5.062
+      },
+      {
+        "texto": "a",
+        "inicio": 5.12,
+        "fin": 5.143
+      },
+      {
+        "texto": "Apple",
+        "inicio": 5.166,
+        "fin": 5.41
+      },
+      {
+        "texto": "de",
+        "inicio": 5.445,
+        "fin": 5.492
+      },
+      {
+        "texto": "lo",
+        "inicio": 5.55,
+        "fin": 5.619
+      },
+      {
+        "texto": "mismo.",
+        "inicio": 5.666,
+        "fin": 6.072
+      },
+      {
+        "texto": "Esto",
+        "inicio": 6.118,
+        "fin": 6.374
+      },
+      {
+        "texto": "ya",
+        "inicio": 6.432,
+        "fin": 6.49
+      },
+      {
+        "texto": "es",
+        "inicio": 6.513,
+        "fin": 6.571
+      },
+      {
+        "texto": "una",
+        "inicio": 6.641,
+        "fin": 6.757
+      },
+      {
+        "texto": "guerra",
+        "inicio": 6.803,
+        "fin": 7.036
+      },
+      {
+        "texto": "legal.",
+        "inicio": 7.082,
+        "fin": 7.663
+      }
+    ],
+    [
+      {
+        "texto": "En",
+        "inicio": 0,
+        "fin": 0.139
+      },
+      {
+        "texto": "julio,",
+        "inicio": 0.186,
+        "fin": 0.673
+      },
+      {
+        "texto": "Apple",
+        "inicio": 0.755,
+        "fin": 1.103
+      },
+      {
+        "texto": "demandó",
+        "inicio": 1.138,
+        "fin": 1.509
+      },
+      {
+        "texto": "a",
+        "inicio": 1.556,
+        "fin": 1.579
+      },
+      {
+        "texto": "OpenAI.",
+        "inicio": 1.649,
+        "fin": 2.38
+      },
+      {
+        "texto": "Según",
+        "inicio": 2.461,
+        "fin": 2.775
+      },
+      {
+        "texto": "The",
+        "inicio": 2.798,
+        "fin": 2.868
+      },
+      {
+        "texto": "Verge,",
+        "inicio": 2.937,
+        "fin": 3.402
+      },
+      {
+        "texto": "el",
+        "inicio": 3.471,
+        "fin": 3.587
+      },
+      {
+        "texto": "viernes",
+        "inicio": 3.634,
+        "fin": 3.913
+      },
+      {
+        "texto": "OpenAI",
+        "inicio": 3.971,
+        "fin": 4.435
+      },
+      {
+        "texto": "respondió",
+        "inicio": 4.516,
+        "fin": 4.969
+      },
+      {
+        "texto": "con",
+        "inicio": 5.027,
+        "fin": 5.12
+      },
+      {
+        "texto": "una",
+        "inicio": 5.178,
+        "fin": 5.294
+      },
+      {
+        "texto": "contrademanda",
+        "inicio": 5.352,
+        "fin": 6.026
+      },
+      {
+        "texto": "en",
+        "inicio": 6.049,
+        "fin": 6.095
+      },
+      {
+        "texto": "California:",
+        "inicio": 6.153,
+        "fin": 6.861
+      },
+      {
+        "texto": "dice",
+        "inicio": 7.012,
+        "fin": 7.221
+      },
+      {
+        "texto": "que",
+        "inicio": 7.279,
+        "fin": 7.361
+      },
+      {
+        "texto": "Apple",
+        "inicio": 7.407,
+        "fin": 7.697
+      },
+      {
+        "texto": "obtuvo",
+        "inicio": 7.721,
+        "fin": 8.011
+      },
+      {
+        "texto": "información",
+        "inicio": 8.046,
+        "fin": 8.591
+      },
+      {
+        "texto": "confidencial",
+        "inicio": 8.638,
+        "fin": 9.381
+      },
+      {
+        "texto": "a",
+        "inicio": 9.497,
+        "fin": 9.578
+      },
+      {
+        "texto": "través",
+        "inicio": 9.648,
+        "fin": 9.996
+      },
+      {
+        "texto": "de",
+        "inicio": 10.043,
+        "fin": 10.089
+      },
+      {
+        "texto": "un",
+        "inicio": 10.159,
+        "fin": 10.228
+      },
+      {
+        "texto": "ex",
+        "inicio": 10.263,
+        "fin": 10.379
+      },
+      {
+        "texto": "empleado",
+        "inicio": 10.426,
+        "fin": 10.89
+      },
+      {
+        "texto": "de",
+        "inicio": 10.948,
+        "fin": 11.018
+      },
+      {
+        "texto": "OpenAI.",
+        "inicio": 11.088,
+        "fin": 12.028
+      }
+    ],
+    [
+      {
+        "texto": "Apple",
+        "inicio": 0,
+        "fin": 0.325
+      },
+      {
+        "texto": "alegó",
+        "inicio": 0.348,
+        "fin": 0.65
+      },
+      {
+        "texto": "que",
+        "inicio": 0.708,
+        "fin": 0.871
+      },
+      {
+        "texto": "ex",
+        "inicio": 0.952,
+        "fin": 1.173
+      },
+      {
+        "texto": "ingenieros",
+        "inicio": 1.242,
+        "fin": 1.695
+      },
+      {
+        "texto": "suyos,",
+        "inicio": 1.73,
+        "fin": 2.287
+      },
+      {
+        "texto": "ya",
+        "inicio": 2.357,
+        "fin": 2.496
+      },
+      {
+        "texto": "en",
+        "inicio": 2.554,
+        "fin": 2.612
+      },
+      {
+        "texto": "OpenAI,",
+        "inicio": 2.67,
+        "fin": 3.402
+      },
+      {
+        "texto": "robaron",
+        "inicio": 3.518,
+        "fin": 3.843
+      },
+      {
+        "texto": "secretos",
+        "inicio": 3.889,
+        "fin": 4.319
+      },
+      {
+        "texto": "para",
+        "inicio": 4.377,
+        "fin": 4.516
+      },
+      {
+        "texto": "el",
+        "inicio": 4.54,
+        "fin": 4.586
+      },
+      {
+        "texto": "primer",
+        "inicio": 4.644,
+        "fin": 4.923
+      },
+      {
+        "texto": "dispositivo",
+        "inicio": 4.981,
+        "fin": 5.608
+      },
+      {
+        "texto": "de",
+        "inicio": 5.654,
+        "fin": 5.7
+      },
+      {
+        "texto": "inteligencia",
+        "inicio": 5.735,
+        "fin": 6.281
+      },
+      {
+        "texto": "artificial",
+        "inicio": 6.304,
+        "fin": 6.85
+      },
+      {
+        "texto": "de",
+        "inicio": 6.92,
+        "fin": 6.978
+      },
+      {
+        "texto": "OpenAI.",
+        "inicio": 7.047,
+        "fin": 7.86
+      },
+      {
+        "texto": "OpenAI",
+        "inicio": 7.883,
+        "fin": 8.475
+      },
+      {
+        "texto": "contesta",
+        "inicio": 8.557,
+        "fin": 9.009
+      },
+      {
+        "texto": "que",
+        "inicio": 9.056,
+        "fin": 9.16
+      },
+      {
+        "texto": "esa",
+        "inicio": 9.207,
+        "fin": 9.381
+      },
+      {
+        "texto": "queja",
+        "inicio": 9.439,
+        "fin": 9.776
+      },
+      {
+        "texto": "no",
+        "inicio": 9.822,
+        "fin": 9.927
+      },
+      {
+        "texto": "sería",
+        "inicio": 9.973,
+        "fin": 10.217
+      },
+      {
+        "texto": "tan",
+        "inicio": 10.263,
+        "fin": 10.391
+      },
+      {
+        "texto": "grave",
+        "inicio": 10.437,
+        "fin": 10.728
+      },
+      {
+        "texto": "si",
+        "inicio": 10.774,
+        "fin": 10.902
+      },
+      {
+        "texto": "Apple",
+        "inicio": 10.971,
+        "fin": 11.262
+      },
+      {
+        "texto": "no",
+        "inicio": 11.296,
+        "fin": 11.378
+      },
+      {
+        "texto": "estuviera",
+        "inicio": 11.424,
+        "fin": 11.842
+      },
+      {
+        "texto": "robando",
+        "inicio": 11.9,
+        "fin": 12.249
+      },
+      {
+        "texto": "sus",
+        "inicio": 12.295,
+        "fin": 12.423
+      },
+      {
+        "texto": "secretos.",
+        "inicio": 12.446,
+        "fin": 13.328
+      }
+    ],
+    [
+      {
+        "texto": "OpenAI",
+        "inicio": 0,
+        "fin": 0.697
+      },
+      {
+        "texto": "también",
+        "inicio": 0.789,
+        "fin": 1.091
+      },
+      {
+        "texto": "acusa",
+        "inicio": 1.126,
+        "fin": 1.521
+      },
+      {
+        "texto": "a",
+        "inicio": 1.556,
+        "fin": 1.579
+      },
+      {
+        "texto": "Apple",
+        "inicio": 1.602,
+        "fin": 1.904
+      },
+      {
+        "texto": "de",
+        "inicio": 1.927,
+        "fin": 1.985
+      },
+      {
+        "texto": "frenar",
+        "inicio": 2.032,
+        "fin": 2.334
+      },
+      {
+        "texto": "la",
+        "inicio": 2.368,
+        "fin": 2.426
+      },
+      {
+        "texto": "competencia,",
+        "inicio": 2.473,
+        "fin": 3.181
+      },
+      {
+        "texto": "de",
+        "inicio": 3.239,
+        "fin": 3.32
+      },
+      {
+        "texto": "presionar",
+        "inicio": 3.367,
+        "fin": 3.75
+      },
+      {
+        "texto": "a",
+        "inicio": 3.796,
+        "fin": 3.82
+      },
+      {
+        "texto": "proveedores",
+        "inicio": 3.866,
+        "fin": 4.365
+      },
+      {
+        "texto": "compartidos",
+        "inicio": 4.423,
+        "fin": 5.016
+      },
+      {
+        "texto": "con",
+        "inicio": 5.074,
+        "fin": 5.19
+      },
+      {
+        "texto": "amenazas",
+        "inicio": 5.236,
+        "fin": 5.666
+      },
+      {
+        "texto": "y",
+        "inicio": 5.712,
+        "fin": 5.747
+      },
+      {
+        "texto": "coerción,",
+        "inicio": 5.793,
+        "fin": 6.374
+      },
+      {
+        "texto": "y",
+        "inicio": 6.455,
+        "fin": 6.513
+      },
+      {
+        "texto": "de",
+        "inicio": 6.583,
+        "fin": 6.629
+      },
+      {
+        "texto": "usar",
+        "inicio": 6.664,
+        "fin": 6.885
+      },
+      {
+        "texto": "políticas",
+        "inicio": 6.943,
+        "fin": 7.384
+      },
+      {
+        "texto": "laborales",
+        "inicio": 7.442,
+        "fin": 7.918
+      },
+      {
+        "texto": "injustas",
+        "inicio": 7.988,
+        "fin": 8.487
+      },
+      {
+        "texto": "para",
+        "inicio": 8.568,
+        "fin": 8.707
+      },
+      {
+        "texto": "que",
+        "inicio": 8.742,
+        "fin": 8.812
+      },
+      {
+        "texto": "nadie",
+        "inicio": 8.847,
+        "fin": 9.079
+      },
+      {
+        "texto": "se",
+        "inicio": 9.114,
+        "fin": 9.183
+      },
+      {
+        "texto": "vaya.",
+        "inicio": 9.23,
+        "fin": 9.601
+      },
+      {
+        "texto": "Ojo:",
+        "inicio": 9.659,
+        "fin": 10.031
+      },
+      {
+        "texto": "son",
+        "inicio": 10.089,
+        "fin": 10.263
+      },
+      {
+        "texto": "acusaciones",
+        "inicio": 10.298,
+        "fin": 10.867
+      },
+      {
+        "texto": "de",
+        "inicio": 10.913,
+        "fin": 10.983
+      },
+      {
+        "texto": "OpenAI.",
+        "inicio": 11.053,
+        "fin": 11.935
+      }
+    ],
+    [
+      {
+        "texto": "OpenAI",
+        "inicio": 0,
+        "fin": 0.569
+      },
+      {
+        "texto": "compara",
+        "inicio": 0.639,
+        "fin": 1.01
+      },
+      {
+        "texto": "a",
+        "inicio": 1.045,
+        "fin": 1.068
+      },
+      {
+        "texto": "Apple",
+        "inicio": 1.091,
+        "fin": 1.382
+      },
+      {
+        "texto": "con",
+        "inicio": 1.416,
+        "fin": 1.521
+      },
+      {
+        "texto": "el",
+        "inicio": 1.567,
+        "fin": 1.625
+      },
+      {
+        "texto": "Hotel",
+        "inicio": 1.66,
+        "fin": 1.892
+      },
+      {
+        "texto": "California:",
+        "inicio": 1.939,
+        "fin": 2.589
+      },
+      {
+        "texto": "puedes",
+        "inicio": 2.612,
+        "fin": 2.844
+      },
+      {
+        "texto": "salir",
+        "inicio": 2.868,
+        "fin": 3.158
+      },
+      {
+        "texto": "cuando",
+        "inicio": 3.204,
+        "fin": 3.425
+      },
+      {
+        "texto": "quieras,",
+        "inicio": 3.483,
+        "fin": 3.866
+      },
+      {
+        "texto": "pero",
+        "inicio": 3.901,
+        "fin": 4.063
+      },
+      {
+        "texto": "nunca",
+        "inicio": 4.098,
+        "fin": 4.307
+      },
+      {
+        "texto": "te",
+        "inicio": 4.342,
+        "fin": 4.412
+      },
+      {
+        "texto": "vas.",
+        "inicio": 4.447,
+        "fin": 4.83
+      },
+      {
+        "texto": "Dice",
+        "inicio": 4.865,
+        "fin": 5.074
+      },
+      {
+        "texto": "que",
+        "inicio": 5.132,
+        "fin": 5.213
+      },
+      {
+        "texto": "Apple",
+        "inicio": 5.271,
+        "fin": 5.538
+      },
+      {
+        "texto": "anima",
+        "inicio": 5.596,
+        "fin": 6.002
+      },
+      {
+        "texto": "a",
+        "inicio": 6.026,
+        "fin": 6.049
+      },
+      {
+        "texto": "usar",
+        "inicio": 6.095,
+        "fin": 6.444
+      },
+      {
+        "texto": "iCloud",
+        "inicio": 6.56,
+        "fin": 7.082
+      },
+      {
+        "texto": "e",
+        "inicio": 7.198,
+        "fin": 7.314
+      },
+      {
+        "texto": "iMessage",
+        "inicio": 7.361,
+        "fin": 7.814
+      },
+      {
+        "texto": "personales",
+        "inicio": 7.848,
+        "fin": 8.394
+      },
+      {
+        "texto": "para",
+        "inicio": 8.44,
+        "fin": 8.58
+      },
+      {
+        "texto": "trabajar,",
+        "inicio": 8.615,
+        "fin": 9.125
+      },
+      {
+        "texto": "y",
+        "inicio": 9.172,
+        "fin": 9.23
+      },
+      {
+        "texto": "así",
+        "inicio": 9.276,
+        "fin": 9.416
+      },
+      {
+        "texto": "podría",
+        "inicio": 9.462,
+        "fin": 9.764
+      },
+      {
+        "texto": "acusar",
+        "inicio": 9.787,
+        "fin": 10.101
+      },
+      {
+        "texto": "de",
+        "inicio": 10.159,
+        "fin": 10.228
+      },
+      {
+        "texto": "robo",
+        "inicio": 10.286,
+        "fin": 10.577
+      },
+      {
+        "texto": "a",
+        "inicio": 10.646,
+        "fin": 10.704
+      },
+      {
+        "texto": "casi",
+        "inicio": 10.751,
+        "fin": 10.983
+      },
+      {
+        "texto": "cualquier",
+        "inicio": 11.018,
+        "fin": 11.366
+      },
+      {
+        "texto": "ex",
+        "inicio": 11.413,
+        "fin": 11.517
+      },
+      {
+        "texto": "empleado.",
+        "inicio": 11.564,
+        "fin": 12.214
+      }
+    ],
+    [
+      {
+        "texto": "Por",
+        "inicio": 0,
+        "fin": 0.197
+      },
+      {
+        "texto": "ahora",
+        "inicio": 0.232,
+        "fin": 0.441
+      },
+      {
+        "texto": "son",
+        "inicio": 0.488,
+        "fin": 0.604
+      },
+      {
+        "texto": "acusaciones",
+        "inicio": 0.65,
+        "fin": 1.254
+      },
+      {
+        "texto": "de",
+        "inicio": 1.312,
+        "fin": 1.37
+      },
+      {
+        "texto": "ambos",
+        "inicio": 1.428,
+        "fin": 1.683
+      },
+      {
+        "texto": "lados.",
+        "inicio": 1.8,
+        "fin": 2.322
+      },
+      {
+        "texto": "OpenAI",
+        "inicio": 2.438,
+        "fin": 2.972
+      },
+      {
+        "texto": "pide",
+        "inicio": 3.042,
+        "fin": 3.274
+      },
+      {
+        "texto": "reparación",
+        "inicio": 3.332,
+        "fin": 3.843
+      },
+      {
+        "texto": "por",
+        "inicio": 3.889,
+        "fin": 4.017
+      },
+      {
+        "texto": "robo",
+        "inicio": 4.087,
+        "fin": 4.272
+      },
+      {
+        "texto": "de",
+        "inicio": 4.307,
+        "fin": 4.377
+      },
+      {
+        "texto": "secretos,",
+        "inicio": 4.412,
+        "fin": 5.062
+      },
+      {
+        "texto": "interferencia",
+        "inicio": 5.143,
+        "fin": 5.782
+      },
+      {
+        "texto": "con",
+        "inicio": 5.828,
+        "fin": 5.909
+      },
+      {
+        "texto": "proveedores",
+        "inicio": 5.956,
+        "fin": 6.594
+      },
+      {
+        "texto": "y",
+        "inicio": 6.711,
+        "fin": 6.769
+      },
+      {
+        "texto": "restricciones",
+        "inicio": 6.85,
+        "fin": 7.488
+      },
+      {
+        "texto": "laborales",
+        "inicio": 7.546,
+        "fin": 8.022
+      },
+      {
+        "texto": "ilegales.",
+        "inicio": 8.069,
+        "fin": 8.754
+      },
+      {
+        "texto": "El",
+        "inicio": 8.905,
+        "fin": 9.033
+      },
+      {
+        "texto": "juicio",
+        "inicio": 9.079,
+        "fin": 9.334
+      },
+      {
+        "texto": "de",
+        "inicio": 9.369,
+        "fin": 9.416
+      },
+      {
+        "texto": "la",
+        "inicio": 9.451,
+        "fin": 9.509
+      },
+      {
+        "texto": "demanda",
+        "inicio": 9.543,
+        "fin": 9.903
+      },
+      {
+        "texto": "de",
+        "inicio": 9.95,
+        "fin": 10.019
+      },
+      {
+        "texto": "Apple",
+        "inicio": 10.089,
+        "fin": 10.403
+      },
+      {
+        "texto": "sigue",
+        "inicio": 10.472,
+        "fin": 10.739
+      },
+      {
+        "texto": "previsto",
+        "inicio": 10.774,
+        "fin": 11.18
+      },
+      {
+        "texto": "para",
+        "inicio": 11.238,
+        "fin": 11.366
+      },
+      {
+        "texto": "el",
+        "inicio": 11.389,
+        "fin": 11.436
+      },
+      {
+        "texto": "diecinueve",
+        "inicio": 11.505,
+        "fin": 11.993
+      },
+      {
+        "texto": "de",
+        "inicio": 12.04,
+        "fin": 12.098
+      },
+      {
+        "texto": "julio",
+        "inicio": 12.144,
+        "fin": 12.434
+      },
+      {
+        "texto": "de",
+        "inicio": 12.481,
+        "fin": 12.539
+      },
+      {
+        "texto": "dos",
+        "inicio": 12.585,
+        "fin": 12.713
+      },
+      {
+        "texto": "mil",
+        "inicio": 12.783,
+        "fin": 12.91
+      },
+      {
+        "texto": "veintisiete.",
+        "inicio": 12.945,
+        "fin": 13.746
+      }
+    ],
+    [
+      {
+        "texto": "Dos",
+        "inicio": 0,
+        "fin": 0.209
+      },
+      {
+        "texto": "gigantes",
+        "inicio": 0.244,
+        "fin": 0.731
+      },
+      {
+        "texto": "peleando",
+        "inicio": 0.801,
+        "fin": 1.149
+      },
+      {
+        "texto": "por",
+        "inicio": 1.196,
+        "fin": 1.312
+      },
+      {
+        "texto": "secretos,",
+        "inicio": 1.358,
+        "fin": 2.113
+      },
+      {
+        "texto": "empleados",
+        "inicio": 2.229,
+        "fin": 2.902
+      },
+      {
+        "texto": "y",
+        "inicio": 3.019,
+        "fin": 3.088
+      },
+      {
+        "texto": "proveedores.",
+        "inicio": 3.17,
+        "fin": 3.936
+      },
+      {
+        "texto": "Dime",
+        "inicio": 3.994,
+        "fin": 4.214
+      },
+      {
+        "texto": "en",
+        "inicio": 4.238,
+        "fin": 4.284
+      },
+      {
+        "texto": "los",
+        "inicio": 4.331,
+        "fin": 4.435
+      },
+      {
+        "texto": "comentarios:",
+        "inicio": 4.481,
+        "fin": 5.155
+      },
+      {
+        "texto": "¿quién",
+        "inicio": 5.178,
+        "fin": 5.352
+      },
+      {
+        "texto": "crees",
+        "inicio": 5.399,
+        "fin": 5.584
+      },
+      {
+        "texto": "que",
+        "inicio": 5.631,
+        "fin": 5.7
+      },
+      {
+        "texto": "tiene",
+        "inicio": 5.747,
+        "fin": 5.968
+      },
+      {
+        "texto": "la",
+        "inicio": 6.014,
+        "fin": 6.072
+      },
+      {
+        "texto": "razón?",
+        "inicio": 6.13,
+        "fin": 6.571
+      },
+      {
+        "texto": "Soy",
+        "inicio": 6.606,
+        "fin": 6.815
+      },
+      {
+        "texto": "DevMorado,",
+        "inicio": 6.873,
+        "fin": 7.477
+      },
+      {
+        "texto": "y",
+        "inicio": 7.523,
+        "fin": 7.57
+      },
+      {
+        "texto": "aquí",
+        "inicio": 7.616,
+        "fin": 7.767
+      },
+      {
+        "texto": "te",
+        "inicio": 7.814,
+        "fin": 7.872
+      },
+      {
+        "texto": "explico",
+        "inicio": 7.895,
+        "fin": 8.324
+      },
+      {
+        "texto": "la",
+        "inicio": 8.359,
+        "fin": 8.429
+      },
+      {
+        "texto": "tecnología",
+        "inicio": 8.475,
+        "fin": 9.091
+      },
+      {
+        "texto": "sin",
+        "inicio": 9.137,
+        "fin": 9.276
+      },
+      {
+        "texto": "rollos.",
+        "inicio": 9.346,
+        "fin": 9.834
+      },
+      {
+        "texto": "Síguenos",
+        "inicio": 9.892,
+        "fin": 10.321
+      },
+      {
+        "texto": "para",
+        "inicio": 10.379,
+        "fin": 10.519
+      },
+      {
+        "texto": "el",
+        "inicio": 10.542,
+        "fin": 10.588
+      },
+      {
+        "texto": "siguiente",
+        "inicio": 10.635,
+        "fin": 11.018
+      },
+      {
+        "texto": "capítulo.",
+        "inicio": 11.053,
+        "fin": 11.749
+      }
+    ]
+  ]
+}
