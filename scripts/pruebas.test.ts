@@ -941,3 +941,26 @@ test('largo de noticias: pide recortar si se pasa y el ejemplo del prompt está 
   assert.equal(problemaDeLargo(ejemplo), undefined);
   assert.deepEqual(verificarVisuales(ejemplo as any), []);
 });
+
+test('sonidos de noticias: cada archivo existe, alterna variantes y cae en el momento de su acción', async () => {
+  const { existsSync } = await import('node:fs');
+  const { BANCO, efectos, sonidosDeImpacto, sonidosDeVisual } = await import('../src/sonidosNoticia');
+  const { DUR_CUENTA } = await import('../src/components/Escenas');
+  for (const [nombre, s] of Object.entries(BANCO)) {
+    for (const a of s.archivos) assert.ok(existsSync(new URL(`../public/sfx/${a}`, import.meta.url)), `${nombre}: falta public/sfx/${a}`);
+    assert.ok(s.volumen > 0 && s.volumen <= 1, `${nombre}: volumen fuera de rango`);
+  }
+  // Tres barras seguidas no repiten la misma grabación
+  const barras = efectos(BANCO.barra, [1, 2, 3]);
+  assert.equal(new Set(barras.map((e) => e.archivo)).size, 3);
+  // La cifra suena al empezar a contar y al llegar a su valor
+  const cifra = sonidosDeVisual({ tipo: 'cifra', valor: 5, texto: 'x' }, [2]);
+  assert.deepEqual(cifra.flatMap((e) => e.en), [2, 2 + DUR_CUENTA]);
+  // Terminal: tecla en los comandos, campanita solo en la línea "ok"
+  const term = sonidosDeVisual({ tipo: 'terminal', clave: 'x', lineas: [{ texto: 'npm i' }, { texto: 'listo', tipo: 'ok' }] }, [1]);
+  assert.equal(term.find((e) => e.archivo.includes('confirmation'))!.en.length, 1);
+  // Golpe de texto: la palabra resaltada lleva el golpe fuerte y no se duplica con el normal
+  const imp = sonidosDeImpacto('son acusaciones de OpenAI', [1, 1.3, 1.8, 2], 'acusaciones');
+  assert.deepEqual(imp.find((e) => e.archivo.includes('heavy'))!.en, [1.3]);
+  assert.equal(imp.filter((e) => !e.archivo.includes('heavy')).flatMap((e) => e.en).length, 3);
+});

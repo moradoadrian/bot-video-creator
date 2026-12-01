@@ -42,6 +42,7 @@ import { agruparPalabras, esClave, indiceActual, palabrasClave } from './subtitu
 import { VisualVista } from './components/Visual';
 import { conRelleno, golpesDeCamara, reencuadre, zoomCamara } from './camara';
 import { Acabado, BarridoLuz, DestelloCorte } from './components/Produccion';
+import { BANCO, sonidosDeImpacto, sonidosDeVisual } from './sonidosNoticia';
 import { duracionTecleo, iniciosDeLinea, lineaDelCursor, momentosDeTecla, visiblesPorLinea } from './tecleo';
 import { clavesDe, momentosClave, tiemposFrase, ventanaImpacto } from './momentos';
 import { TextoCinetico, pesoImpacto } from './components/TextoCinetico';
@@ -682,7 +683,13 @@ const BloqueVista: React.FC<{
     return (
     <div style={{ position: 'absolute', top, left: v.tipo === 'recorrido' ? 0 : 50, width: ancho, height: alto }}>
       <VisualVista visual={v} narracion={b.narracion} duracionSeg={duracionSeg} palabras={palabras} paleta={paleta} acento={acento} ancho={ancho} alto={alto} />
-      {sonidos && <Efectos en={tiemposVisual(v, b.narracion, duracionSeg, palabras)} archivo="pop.wav" volumen={0.3} frames={4} />}
+      {sonidos &&
+        (dinamico ? (
+          // Noticias: cada escena suena a lo que hace (notificación, alerta, barra que crece…)
+          sonidosDeVisual(v, tiemposVisual(v, b.narracion, duracionSeg, palabras), fps).map((x) => <Efectos key={x.archivo} {...x} />)
+        ) : (
+          <Efectos en={tiemposVisual(v, b.narracion, duracionSeg, palabras)} archivo="pop.wav" volumen={0.3} frames={4} />
+        ))}
     </div>
     );
   };
@@ -721,25 +728,8 @@ const BloqueVista: React.FC<{
         {impacto && (
           <>
             <TextoCinetico frase={impacto.frase} tiempos={impacto.ts} desde={impacto.desde} hasta={impacto.hasta} resaltar={impacto.resaltar} acento={acento} />
-            {sonidos && (
-              <>
-                {/* Un golpe sordo por palabra; la resaltada suena más grave */}
-                <Efectos
-                  en={impacto.ts.filter((_, i) => !impacto.resaltar || impacto.frase.split(/\s+/).filter(Boolean)[i] !== impacto.resaltar)}
-                  archivo="caida.wav"
-                  volumen={0.35}
-                  frames={6}
-                />
-                {impacto.resaltar && (
-                  <Efectos
-                    en={impacto.ts.filter((_, i) => impacto.frase.split(/\s+/).filter(Boolean)[i] === impacto.resaltar)}
-                    archivo="impacto.wav"
-                    volumen={0.35}
-                    frames={17}
-                  />
-                )}
-              </>
-            )}
+            {/* Un golpe real por palabra; la resaltada, el más fuerte */}
+            {sonidos && sonidosDeImpacto(impacto.frase, impacto.ts, impacto.resaltar, fps).map((x) => <Efectos key={x.archivo} {...x} />)}
           </>
         )}
         <Subtitulo
@@ -1134,20 +1124,24 @@ export const CodigoVideo: React.FC<CodigoProps> = ({ guion, timing, marca }) => 
               despues={despues}
             />
             {dinamico && <DestelloCorte color={color(i)} antes={ANTES} />}
-            {marca.sonidos && <Audio src={staticFile('sfx/morph.wav')} volume={0.35} />}
-            {/* Barrido que arranca con la salida y llega a su punto más fuerte justo en el corte */}
-            {/* (dura 0.4 s = 12 cuadros; su pico está a la mitad) */}
+            {marca.sonidos && !dinamico && <Audio src={staticFile('sfx/morph.wav')} volume={0.35} />}
             {marca.sonidos && dinamico && (
-              <Sequence from={ANTES - 6} durationInFrames={13} layout="none">
-                <Audio src={staticFile('sfx/whoosh.wav')} volume={0.55} />
-              </Sequence>
+              <>
+                {/* Cuerpo de aire que arranca con la salida (0.4 s, pico a la mitad: cae en el corte)… */}
+                <Sequence from={ANTES - 6} durationInFrames={13} layout="none">
+                  <Audio src={staticFile('sfx/whoosh.wav')} volume={0.3} />
+                </Sequence>
+                {/* …el chasquido real de un barrido, que alterna de grabación en cada corte… */}
+                <Sequence from={ANTES - 3} durationInFrames={7} layout="none">
+                  <Audio src={staticFile(`sfx/${BANCO.corte.archivos[(i - 1) % BANCO.corte.archivos.length]}`)} volume={BANCO.corte.volumen} />
+                </Sequence>
+                {/* …y el golpe sordo justo en el corte */}
+                <Sequence from={ANTES - 1} durationInFrames={19} layout="none">
+                  <Audio src={staticFile(`sfx/${BANCO.golpeCorte.archivos[(i - 1) % BANCO.golpeCorte.archivos.length]}`)} volume={BANCO.golpeCorte.volumen} />
+                </Sequence>
+              </>
             )}
-            {marca.sonidos && dinamico && (
-              <Sequence from={ANTES - 1} durationInFrames={17} layout="none">
-                <Audio src={staticFile('sfx/impacto.wav')} volume={0.45} />
-              </Sequence>
-            )}
-            {marca.sonidos && (
+            {marca.sonidos && !dinamico && (
               <Sequence from={ANTES + despues - 2} durationInFrames={6} layout="none">
                 <Audio src={staticFile('sfx/pop.wav')} volume={0.3} />
               </Sequence>

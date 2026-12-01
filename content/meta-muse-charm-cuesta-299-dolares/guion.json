@@ -1,0 +1,156 @@
+{
+  "slug": "meta-muse-charm-cuesta-299-dolares",
+  "tema": "Meta Muse Charm cuesta 299 dólares: el gadget de IA que va a la venta",
+  "gancho": {
+    "titulo": "¡El Tamagotchi de IA de Meta!",
+    "narracion": "Meta acaba de poner precio a su gadget de inteligencia artificial: parece un Tamagotchi, trae pantalla y cuesta doscientos noventa y nueve dólares. Y ya puedes pedirlo.",
+    "visual": {
+      "tipo": "imagen",
+      "imagenes": [
+        {
+          "src": "meta-muse-charm/charm-mano.jpg",
+          "texto": "Muse Charm",
+          "detalle": "El gadget de IA de Meta"
+        }
+      ]
+    }
+  },
+  "cierre": {
+    "titulo": "¿Te lo comprarías?",
+    "narracion": "Un Tamagotchi con inteligencia artificial por doscientos noventa y nueve dólares. Dime en los comentarios: ¿te lo comprarías o prefieres seguir con tu celular? Síguenos para más noticias de tecnología sin rollos."
+  },
+  "descripcion": "Según The Verge, Meta reveló que el Muse Charm cuesta 299 dólares y ya se puede pedir. Te cuento qué trae y cuándo llega a las tiendas.",
+  "hashtags": [
+    "#meta",
+    "#musecharm",
+    "#inteligenciaartificial",
+    "#gadgets",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué pasó?",
+      "narracion": "Según The Verge, Meta reveló el precio del Muse Charm y ya puedes ordenarlo desde hoy pidiéndoselo a tu agente de inteligencia artificial, Muse. Llega a las tiendas de Meta el jueves, según Bloomberg.",
+      "visual": {
+        "tipo": "titular",
+        "medio": "The Verge",
+        "titular": "Muse Charm llega esta semana y sale a la venta hoy",
+        "resumen": "Cuesta 299 dólares y se pide hablándole a Muse.",
+        "clave": "The Verge",
+        "subrayar": "sale a la venta hoy",
+        "claveSubrayar": "ordenarlo desde hoy"
+      }
+    },
+    {
+      "titulo": "Cuánto cuesta",
+      "narracion": "El precio: doscientos noventa y nueve dólares. Es un aparato chiquito, con pantalla, que cargas contigo para platicar con tu agente Muse cuando quieras.",
+      "visual": {
+        "tipo": "cifra",
+        "valor": 299,
+        "decimales": 0,
+        "prefijo": "$",
+        "sufijo": " USD",
+        "texto": "Precio del Muse Charm",
+        "detalle": "Se puede pedir desde hoy",
+        "clave": "doscientos noventa y nueve dólares"
+      },
+      "impacto": {
+        "frase": "platicar con tu agente",
+        "resaltar": "agente"
+      }
+    },
+    {
+      "titulo": "Para qué sirve",
+      "narracion": "La idea es que hables con tu agente Muse sin sacar el celular, sin escribir en una app o navegador, y sin usar lentes inteligentes. Funciona con iPhone y con Android.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          {
+            "src": "meta-muse-charm/muse-mascota.jpg",
+            "texto": "Tu agente Muse",
+            "detalle": "El personaje de su pantalla"
+          },
+          {
+            "src": "meta-muse-charm/presentacion.jpg",
+            "texto": "Muse Charm",
+            "detalle": "Con iPhone y con Android",
+            "clave": "lentes inteligentes"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Lo que trae",
+      "narracion": "Incluye doce meses de servicio cinco G de Verizon sin costo extra, para usarlo lejos del celular o sin Wi-Fi. Además ofrece hasta veinticuatro horas de batería, cámara frontal y trasera, y resistencia IP cincuenta y cuatro a salpicaduras y polvo.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          {
+            "texto": "5G de Verizon",
+            "detalle": "12 meses incluidos",
+            "icono": "antena",
+            "clave": "doce meses"
+          },
+          {
+            "texto": "Batería",
+            "detalle": "Hasta 24 horas",
+            "icono": "rayo",
+            "clave": "veinticuatro horas"
+          },
+          {
+            "texto": "Dos cámaras",
+            "detalle": "Frontal y trasera",
+            "icono": "imagen",
+            "clave": "cámara frontal y trasera"
+          },
+          {
+            "texto": "Resistencia IP54",
+            "detalle": "Salpicaduras y polvo",
+            "icono": "escudo",
+            "clave": "IP cincuenta y cuatro"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "sin costo extra",
+        "resaltar": "extra"
+      }
+    },
+    {
+      "titulo": "¿Qué sigue?",
+      "narracion": "Los pedidos ya están abiertos y el jueves llega a las tiendas de Meta. La fuente no habla de México ni de Latinoamérica, así que por ahora no sabemos si llegará para acá.",
+      "visual": {
+        "tipo": "recorrido",
+        "pasos": [
+          {
+            "texto": "Pedidos hoy",
+            "detalle": "Pidiéndoselo a Muse",
+            "icono": "carrito",
+            "clave": "pedidos ya están abiertos"
+          },
+          {
+            "texto": "Tiendas de Meta",
+            "detalle": "El jueves",
+            "icono": "torre",
+            "clave": "jueves"
+          },
+          {
+            "texto": "¿México?",
+            "detalle": "No se menciona",
+            "icono": "alerta",
+            "clave": "no sabemos"
+          }
+        ]
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 1 dic 2026",
+  "portada": {
+    "titulo": "Muse Charm cuesta 299 dólares",
+    "frase": "El gadget de IA de Meta ya se vende"
+  }
+}

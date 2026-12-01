@@ -1,0 +1,1138 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    10.11,
+    12.28,
+    9.48,
+    10.61,
+    16.04,
+    10.19,
+    12.83
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "Meta",
+        "inicio": 0,
+        "fin": 0.4
+      },
+      {
+        "texto": "acaba",
+        "inicio": 0.48,
+        "fin": 0.72
+      },
+      {
+        "texto": "de",
+        "inicio": 0.76,
+        "fin": 0.8
+      },
+      {
+        "texto": "poner",
+        "inicio": 0.88,
+        "fin": 1.12
+      },
+      {
+        "texto": "precio",
+        "inicio": 1.2,
+        "fin": 1.52
+      },
+      {
+        "texto": "a",
+        "inicio": 1.56,
+        "fin": 1.6
+      },
+      {
+        "texto": "su",
+        "inicio": 1.68,
+        "fin": 1.76
+      },
+      {
+        "texto": "gadget",
+        "inicio": 1.8,
+        "fin": 2.16
+      },
+      {
+        "texto": "de",
+        "inicio": 2.2,
+        "fin": 2.24
+      },
+      {
+        "texto": "inteligencia",
+        "inicio": 2.32,
+        "fin": 2.8
+      },
+      {
+        "texto": "artificial:",
+        "inicio": 2.88,
+        "fin": 3.84
+      },
+      {
+        "texto": "parece",
+        "inicio": 3.92,
+        "fin": 4.08
+      },
+      {
+        "texto": "un",
+        "inicio": 4.12,
+        "fin": 4.16
+      },
+      {
+        "texto": "Tamagotchi,",
+        "inicio": 4.24,
+        "fin": 5.04
+      },
+      {
+        "texto": "trae",
+        "inicio": 5.12,
+        "fin": 5.28
+      },
+      {
+        "texto": "pantalla",
+        "inicio": 5.32,
+        "fin": 5.76
+      },
+      {
+        "texto": "y",
+        "inicio": 5.92,
+        "fin": 6
+      },
+      {
+        "texto": "cuesta",
+        "inicio": 6.08,
+        "fin": 6.4
+      },
+      {
+        "texto": "doscientos",
+        "inicio": 6.56,
+        "fin": 7.12
+      },
+      {
+        "texto": "noventa",
+        "inicio": 7.2,
+        "fin": 7.44
+      },
+      {
+        "texto": "y",
+        "inicio": 7.52,
+        "fin": 7.6
+      },
+      {
+        "texto": "nueve",
+        "inicio": 7.627,
+        "fin": 7.76
+      },
+      {
+        "texto": "dólares.",
+        "inicio": 7.84,
+        "fin": 8.56
+      },
+      {
+        "texto": "Y",
+        "inicio": 8.8,
+        "fin": 8.88
+      },
+      {
+        "texto": "ya",
+        "inicio": 8.96,
+        "fin": 9.12
+      },
+      {
+        "texto": "puedes",
+        "inicio": 9.2,
+        "fin": 9.44
+      },
+      {
+        "texto": "pedirlo.",
+        "inicio": 9.52,
+        "fin": 10.08
+      }
+    ],
+    [
+      {
+        "texto": "Según",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "The",
+        "inicio": 0.4,
+        "fin": 0.48
+      },
+      {
+        "texto": "Verge,",
+        "inicio": 0.52,
+        "fin": 1.12
+      },
+      {
+        "texto": "Meta",
+        "inicio": 1.2,
+        "fin": 1.44
+      },
+      {
+        "texto": "reveló",
+        "inicio": 1.52,
+        "fin": 1.813
+      },
+      {
+        "texto": "el",
+        "inicio": 1.867,
+        "fin": 1.92
+      },
+      {
+        "texto": "precio",
+        "inicio": 2.08,
+        "fin": 2.24
+      },
+      {
+        "texto": "del",
+        "inicio": 2.36,
+        "fin": 2.48
+      },
+      {
+        "texto": "Muse",
+        "inicio": 2.52,
+        "fin": 2.8
+      },
+      {
+        "texto": "Charm",
+        "inicio": 2.88,
+        "fin": 3.36
+      },
+      {
+        "texto": "y",
+        "inicio": 3.44,
+        "fin": 3.6
+      },
+      {
+        "texto": "ya",
+        "inicio": 3.68,
+        "fin": 3.76
+      },
+      {
+        "texto": "puedes",
+        "inicio": 3.84,
+        "fin": 4.08
+      },
+      {
+        "texto": "ordenarlo",
+        "inicio": 4.24,
+        "fin": 4.64
+      },
+      {
+        "texto": "desde",
+        "inicio": 4.72,
+        "fin": 4.88
+      },
+      {
+        "texto": "hoy",
+        "inicio": 4.96,
+        "fin": 5.2
+      },
+      {
+        "texto": "pidiéndoselo",
+        "inicio": 5.28,
+        "fin": 5.76
+      },
+      {
+        "texto": "a",
+        "inicio": 5.84,
+        "fin": 5.88
+      },
+      {
+        "texto": "tu",
+        "inicio": 5.92,
+        "fin": 6
+      },
+      {
+        "texto": "agente",
+        "inicio": 6.08,
+        "fin": 6.32
+      },
+      {
+        "texto": "de",
+        "inicio": 6.4,
+        "fin": 6.453
+      },
+      {
+        "texto": "inteligencia",
+        "inicio": 6.507,
+        "fin": 6.96
+      },
+      {
+        "texto": "artificial,",
+        "inicio": 7.04,
+        "fin": 7.8
+      },
+      {
+        "texto": "Muse.",
+        "inicio": 7.84,
+        "fin": 8.92
+      },
+      {
+        "texto": "Llega",
+        "inicio": 8.96,
+        "fin": 9.16
+      },
+      {
+        "texto": "a",
+        "inicio": 9.2,
+        "fin": 9.24
+      },
+      {
+        "texto": "las",
+        "inicio": 9.28,
+        "fin": 9.44
+      },
+      {
+        "texto": "tiendas",
+        "inicio": 9.48,
+        "fin": 9.76
+      },
+      {
+        "texto": "de",
+        "inicio": 9.8,
+        "fin": 9.84
+      },
+      {
+        "texto": "Meta",
+        "inicio": 10,
+        "fin": 10.16
+      },
+      {
+        "texto": "el",
+        "inicio": 10.24,
+        "fin": 10.4
+      },
+      {
+        "texto": "jueves,",
+        "inicio": 10.44,
+        "fin": 11
+      },
+      {
+        "texto": "según",
+        "inicio": 11.04,
+        "fin": 11.28
+      },
+      {
+        "texto": "Bloomberg.",
+        "inicio": 11.36,
+        "fin": 12.32
+      }
+    ],
+    [
+      {
+        "texto": "El",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "precio:",
+        "inicio": 0.16,
+        "fin": 0.96
+      },
+      {
+        "texto": "doscientos",
+        "inicio": 1.08,
+        "fin": 1.56
+      },
+      {
+        "texto": "noventa",
+        "inicio": 1.6,
+        "fin": 1.92
+      },
+      {
+        "texto": "y",
+        "inicio": 1.96,
+        "fin": 2
+      },
+      {
+        "texto": "nueve",
+        "inicio": 2.04,
+        "fin": 2.24
+      },
+      {
+        "texto": "dólares.",
+        "inicio": 2.32,
+        "fin": 3.44
+      },
+      {
+        "texto": "Es",
+        "inicio": 3.52,
+        "fin": 3.6
+      },
+      {
+        "texto": "un",
+        "inicio": 3.64,
+        "fin": 3.68
+      },
+      {
+        "texto": "aparato",
+        "inicio": 3.76,
+        "fin": 4.08
+      },
+      {
+        "texto": "chiquito,",
+        "inicio": 4.24,
+        "fin": 4.84
+      },
+      {
+        "texto": "con",
+        "inicio": 4.88,
+        "fin": 4.96
+      },
+      {
+        "texto": "pantalla,",
+        "inicio": 5.04,
+        "fin": 5.733
+      },
+      {
+        "texto": "que",
+        "inicio": 5.787,
+        "fin": 5.84
+      },
+      {
+        "texto": "cargas",
+        "inicio": 5.88,
+        "fin": 6.08
+      },
+      {
+        "texto": "contigo",
+        "inicio": 6.16,
+        "fin": 6.64
+      },
+      {
+        "texto": "para",
+        "inicio": 6.72,
+        "fin": 6.8
+      },
+      {
+        "texto": "platicar",
+        "inicio": 6.84,
+        "fin": 7.2
+      },
+      {
+        "texto": "con",
+        "inicio": 7.28,
+        "fin": 7.36
+      },
+      {
+        "texto": "tu",
+        "inicio": 7.4,
+        "fin": 7.44
+      },
+      {
+        "texto": "agente",
+        "inicio": 7.52,
+        "fin": 7.84
+      },
+      {
+        "texto": "Muse",
+        "inicio": 7.88,
+        "fin": 8.24
+      },
+      {
+        "texto": "cuando",
+        "inicio": 8.28,
+        "fin": 8.48
+      },
+      {
+        "texto": "quieras.",
+        "inicio": 8.6,
+        "fin": 9.52
+      }
+    ],
+    [
+      {
+        "texto": "La",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "idea",
+        "inicio": 0.16,
+        "fin": 0.48
+      },
+      {
+        "texto": "es",
+        "inicio": 0.56,
+        "fin": 0.64
+      },
+      {
+        "texto": "que",
+        "inicio": 0.72,
+        "fin": 0.8
+      },
+      {
+        "texto": "hables",
+        "inicio": 0.84,
+        "fin": 1.12
+      },
+      {
+        "texto": "con",
+        "inicio": 1.2,
+        "fin": 1.28
+      },
+      {
+        "texto": "tu",
+        "inicio": 1.32,
+        "fin": 1.36
+      },
+      {
+        "texto": "agente",
+        "inicio": 1.4,
+        "fin": 1.68
+      },
+      {
+        "texto": "Muse",
+        "inicio": 1.76,
+        "fin": 2.16
+      },
+      {
+        "texto": "sin",
+        "inicio": 2.24,
+        "fin": 2.4
+      },
+      {
+        "texto": "sacar",
+        "inicio": 2.48,
+        "fin": 2.72
+      },
+      {
+        "texto": "el",
+        "inicio": 2.76,
+        "fin": 2.8
+      },
+      {
+        "texto": "celular,",
+        "inicio": 2.88,
+        "fin": 3.733
+      },
+      {
+        "texto": "sin",
+        "inicio": 3.787,
+        "fin": 3.84
+      },
+      {
+        "texto": "escribir",
+        "inicio": 3.92,
+        "fin": 4.24
+      },
+      {
+        "texto": "en",
+        "inicio": 4.32,
+        "fin": 4.4
+      },
+      {
+        "texto": "una",
+        "inicio": 4.52,
+        "fin": 4.64
+      },
+      {
+        "texto": "app",
+        "inicio": 4.72,
+        "fin": 4.96
+      },
+      {
+        "texto": "o",
+        "inicio": 5.04,
+        "fin": 5.12
+      },
+      {
+        "texto": "navegador,",
+        "inicio": 5.16,
+        "fin": 5.96
+      },
+      {
+        "texto": "y",
+        "inicio": 6,
+        "fin": 6.16
+      },
+      {
+        "texto": "sin",
+        "inicio": 6.24,
+        "fin": 6.32
+      },
+      {
+        "texto": "usar",
+        "inicio": 6.4,
+        "fin": 6.64
+      },
+      {
+        "texto": "lentes",
+        "inicio": 6.72,
+        "fin": 6.96
+      },
+      {
+        "texto": "inteligentes.",
+        "inicio": 7.04,
+        "fin": 8.4
+      },
+      {
+        "texto": "Funciona",
+        "inicio": 8.48,
+        "fin": 8.72
+      },
+      {
+        "texto": "con",
+        "inicio": 8.8,
+        "fin": 8.88
+      },
+      {
+        "texto": "iPhone",
+        "inicio": 9.04,
+        "fin": 9.36
+      },
+      {
+        "texto": "y",
+        "inicio": 9.4,
+        "fin": 9.44
+      },
+      {
+        "texto": "con",
+        "inicio": 9.52,
+        "fin": 9.6
+      },
+      {
+        "texto": "Android.",
+        "inicio": 9.68,
+        "fin": 10.64
+      }
+    ],
+    [
+      {
+        "texto": "Incluye",
+        "inicio": 0,
+        "fin": 0.56
+      },
+      {
+        "texto": "doce",
+        "inicio": 0.68,
+        "fin": 0.88
+      },
+      {
+        "texto": "meses",
+        "inicio": 0.96,
+        "fin": 1.2
+      },
+      {
+        "texto": "de",
+        "inicio": 1.24,
+        "fin": 1.28
+      },
+      {
+        "texto": "servicio",
+        "inicio": 1.36,
+        "fin": 1.76
+      },
+      {
+        "texto": "cinco",
+        "inicio": 1.84,
+        "fin": 2.16
+      },
+      {
+        "texto": "G",
+        "inicio": 2.24,
+        "fin": 2.32
+      },
+      {
+        "texto": "de",
+        "inicio": 2.36,
+        "fin": 2.4
+      },
+      {
+        "texto": "Verizon",
+        "inicio": 2.48,
+        "fin": 3.04
+      },
+      {
+        "texto": "sin",
+        "inicio": 3.12,
+        "fin": 3.28
+      },
+      {
+        "texto": "costo",
+        "inicio": 3.36,
+        "fin": 3.68
+      },
+      {
+        "texto": "extra,",
+        "inicio": 3.76,
+        "fin": 4.427
+      },
+      {
+        "texto": "para",
+        "inicio": 4.453,
+        "fin": 4.48
+      },
+      {
+        "texto": "usarlo",
+        "inicio": 4.56,
+        "fin": 4.96
+      },
+      {
+        "texto": "lejos",
+        "inicio": 5.04,
+        "fin": 5.28
+      },
+      {
+        "texto": "del",
+        "inicio": 5.36,
+        "fin": 5.44
+      },
+      {
+        "texto": "celular",
+        "inicio": 5.52,
+        "fin": 5.92
+      },
+      {
+        "texto": "o",
+        "inicio": 6,
+        "fin": 6.08
+      },
+      {
+        "texto": "sin",
+        "inicio": 6.16,
+        "fin": 6.32
+      },
+      {
+        "texto": "Wi-Fi.",
+        "inicio": 6.4,
+        "fin": 7.32
+      },
+      {
+        "texto": "Además",
+        "inicio": 7.36,
+        "fin": 7.84
+      },
+      {
+        "texto": "ofrece",
+        "inicio": 7.92,
+        "fin": 8.16
+      },
+      {
+        "texto": "hasta",
+        "inicio": 8.24,
+        "fin": 8.48
+      },
+      {
+        "texto": "veinticuatro",
+        "inicio": 8.52,
+        "fin": 9.2
+      },
+      {
+        "texto": "horas",
+        "inicio": 9.28,
+        "fin": 9.44
+      },
+      {
+        "texto": "de",
+        "inicio": 9.48,
+        "fin": 9.52
+      },
+      {
+        "texto": "batería,",
+        "inicio": 9.56,
+        "fin": 10.36
+      },
+      {
+        "texto": "cámara",
+        "inicio": 10.4,
+        "fin": 10.64
+      },
+      {
+        "texto": "frontal",
+        "inicio": 10.72,
+        "fin": 11.04
+      },
+      {
+        "texto": "y",
+        "inicio": 11.12,
+        "fin": 11.16
+      },
+      {
+        "texto": "trasera,",
+        "inicio": 11.2,
+        "fin": 11.88
+      },
+      {
+        "texto": "y",
+        "inicio": 11.92,
+        "fin": 11.96
+      },
+      {
+        "texto": "resistencia",
+        "inicio": 12,
+        "fin": 12.64
+      },
+      {
+        "texto": "IP",
+        "inicio": 12.72,
+        "fin": 12.96
+      },
+      {
+        "texto": "cincuenta",
+        "inicio": 13.04,
+        "fin": 13.44
+      },
+      {
+        "texto": "y",
+        "inicio": 13.52,
+        "fin": 13.573
+      },
+      {
+        "texto": "cuatro",
+        "inicio": 13.627,
+        "fin": 13.84
+      },
+      {
+        "texto": "a",
+        "inicio": 13.92,
+        "fin": 14
+      },
+      {
+        "texto": "salpicaduras",
+        "inicio": 14.08,
+        "fin": 14.72
+      },
+      {
+        "texto": "y",
+        "inicio": 14.8,
+        "fin": 14.88
+      },
+      {
+        "texto": "polvo.",
+        "inicio": 15,
+        "fin": 16.08
+      }
+    ],
+    [
+      {
+        "texto": "Los",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "pedidos",
+        "inicio": 0.24,
+        "fin": 0.56
+      },
+      {
+        "texto": "ya",
+        "inicio": 0.64,
+        "fin": 0.8
+      },
+      {
+        "texto": "están",
+        "inicio": 0.88,
+        "fin": 1.04
+      },
+      {
+        "texto": "abiertos",
+        "inicio": 1.12,
+        "fin": 1.68
+      },
+      {
+        "texto": "y",
+        "inicio": 1.72,
+        "fin": 1.76
+      },
+      {
+        "texto": "el",
+        "inicio": 1.84,
+        "fin": 1.92
+      },
+      {
+        "texto": "jueves",
+        "inicio": 1.96,
+        "fin": 2.4
+      },
+      {
+        "texto": "llega",
+        "inicio": 2.44,
+        "fin": 2.72
+      },
+      {
+        "texto": "a",
+        "inicio": 2.76,
+        "fin": 2.8
+      },
+      {
+        "texto": "las",
+        "inicio": 2.88,
+        "fin": 2.96
+      },
+      {
+        "texto": "tiendas",
+        "inicio": 3.04,
+        "fin": 3.28
+      },
+      {
+        "texto": "de",
+        "inicio": 3.36,
+        "fin": 3.44
+      },
+      {
+        "texto": "Meta.",
+        "inicio": 3.84,
+        "fin": 4.267
+      },
+      {
+        "texto": "La",
+        "inicio": 4.293,
+        "fin": 4.32
+      },
+      {
+        "texto": "fuente",
+        "inicio": 4.4,
+        "fin": 4.8
+      },
+      {
+        "texto": "no",
+        "inicio": 4.88,
+        "fin": 5.04
+      },
+      {
+        "texto": "habla",
+        "inicio": 5.12,
+        "fin": 5.28
+      },
+      {
+        "texto": "de",
+        "inicio": 5.36,
+        "fin": 5.44
+      },
+      {
+        "texto": "México",
+        "inicio": 5.48,
+        "fin": 5.92
+      },
+      {
+        "texto": "ni",
+        "inicio": 6,
+        "fin": 6.08
+      },
+      {
+        "texto": "de",
+        "inicio": 6.12,
+        "fin": 6.16
+      },
+      {
+        "texto": "Latinoamérica,",
+        "inicio": 6.24,
+        "fin": 7.08
+      },
+      {
+        "texto": "así",
+        "inicio": 7.12,
+        "fin": 7.28
+      },
+      {
+        "texto": "que",
+        "inicio": 7.4,
+        "fin": 7.52
+      },
+      {
+        "texto": "por",
+        "inicio": 7.6,
+        "fin": 7.68
+      },
+      {
+        "texto": "ahora",
+        "inicio": 7.76,
+        "fin": 8.16
+      },
+      {
+        "texto": "no",
+        "inicio": 8.24,
+        "fin": 8.4
+      },
+      {
+        "texto": "sabemos",
+        "inicio": 8.44,
+        "fin": 8.8
+      },
+      {
+        "texto": "si",
+        "inicio": 8.84,
+        "fin": 8.88
+      },
+      {
+        "texto": "llegará",
+        "inicio": 8.92,
+        "fin": 9.28
+      },
+      {
+        "texto": "para",
+        "inicio": 9.36,
+        "fin": 9.44
+      },
+      {
+        "texto": "acá.",
+        "inicio": 9.52,
+        "fin": 10.24
+      }
+    ],
+    [
+      {
+        "texto": "Un",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "Tamagotchi",
+        "inicio": 0.16,
+        "fin": 0.72
+      },
+      {
+        "texto": "con",
+        "inicio": 0.76,
+        "fin": 0.8
+      },
+      {
+        "texto": "inteligencia",
+        "inicio": 0.88,
+        "fin": 1.44
+      },
+      {
+        "texto": "artificial",
+        "inicio": 1.52,
+        "fin": 2.16
+      },
+      {
+        "texto": "por",
+        "inicio": 2.24,
+        "fin": 2.32
+      },
+      {
+        "texto": "doscientos",
+        "inicio": 2.48,
+        "fin": 2.96
+      },
+      {
+        "texto": "noventa",
+        "inicio": 3,
+        "fin": 3.28
+      },
+      {
+        "texto": "y",
+        "inicio": 3.32,
+        "fin": 3.36
+      },
+      {
+        "texto": "nueve",
+        "inicio": 3.44,
+        "fin": 3.6
+      },
+      {
+        "texto": "dólares.",
+        "inicio": 3.68,
+        "fin": 4.84
+      },
+      {
+        "texto": "Dime",
+        "inicio": 4.88,
+        "fin": 4.96
+      },
+      {
+        "texto": "en",
+        "inicio": 5,
+        "fin": 5.04
+      },
+      {
+        "texto": "los",
+        "inicio": 5.12,
+        "fin": 5.2
+      },
+      {
+        "texto": "comentarios:",
+        "inicio": 5.28,
+        "fin": 6.18
+      },
+      {
+        "texto": "¿te",
+        "inicio": 6.2,
+        "fin": 6.24
+      },
+      {
+        "texto": "lo",
+        "inicio": 6.28,
+        "fin": 6.32
+      },
+      {
+        "texto": "comprarías",
+        "inicio": 6.4,
+        "fin": 7.2
+      },
+      {
+        "texto": "o",
+        "inicio": 7.28,
+        "fin": 7.52
+      },
+      {
+        "texto": "prefieres",
+        "inicio": 7.64,
+        "fin": 7.92
+      },
+      {
+        "texto": "seguir",
+        "inicio": 8,
+        "fin": 8.24
+      },
+      {
+        "texto": "con",
+        "inicio": 8.28,
+        "fin": 8.32
+      },
+      {
+        "texto": "tu",
+        "inicio": 8.4,
+        "fin": 8.48
+      },
+      {
+        "texto": "celular?",
+        "inicio": 8.56,
+        "fin": 9.64
+      },
+      {
+        "texto": "Síguenos",
+        "inicio": 9.68,
+        "fin": 10.08
+      },
+      {
+        "texto": "para",
+        "inicio": 10.2,
+        "fin": 10.32
+      },
+      {
+        "texto": "más",
+        "inicio": 10.36,
+        "fin": 10.48
+      },
+      {
+        "texto": "noticias",
+        "inicio": 10.6,
+        "fin": 10.88
+      },
+      {
+        "texto": "de",
+        "inicio": 10.96,
+        "fin": 11.04
+      },
+      {
+        "texto": "tecnología",
+        "inicio": 11.08,
+        "fin": 11.84
+      },
+      {
+        "texto": "sin",
+        "inicio": 11.92,
+        "fin": 12.16
+      },
+      {
+        "texto": "rollos.",
+        "inicio": 12.24,
+        "fin": 12.88
+      }
+    ]
+  ]
+}

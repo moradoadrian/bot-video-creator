@@ -220,7 +220,7 @@ export const Celular: React.FC<Base & { v: Extract<Visual, { tipo: 'celular' }> 
 
 // ─────────────────────────────── Cifra ───────────────────────────────
 
-const DUR_CUENTA = 1.6;
+export const DUR_CUENTA = 1.6;
 
 /**
  * Un medidor circular con marcas alrededor. Cuando la voz dice la clave, la cifra cuenta desde cero,
@@ -311,18 +311,23 @@ export const Cifra: React.FC<Base & { v: Extract<Visual, { tipo: 'cifra' }> }> =
 
 // ─────────────────────────────── Titular ───────────────────────────────
 
-const LETRAS_POR_SEG = 38;
+export const LETRAS_POR_SEG = 38;
+
+/** Cuándo empieza a escribirse el titular, cuánto tarda y cuándo pasa el marcador (Infinity si no hay subrayado). */
+export const tiemposTitular = (v: Extract<Visual, { tipo: 'titular' }>, ms: number[]) => {
+  const tEscribe = ms[0] + 0.2;
+  const durEscribe = v.titular.length / LETRAS_POR_SEG;
+  return { tEscribe, durEscribe, tMarca: v.subrayar ? Math.max(ms[1] ?? 0, tEscribe + durEscribe) : Infinity };
+};
 
 /**
  * El titular de la fuente en una ventana de navegador: se escribe solo cuando la voz nombra el medio,
  * y cuando dice lo subrayado pasa un marcador del color de acento por encima.
  */
 export const Titular: React.FC<Base & { v: Extract<Visual, { tipo: 'titular' }> }> = ({ v, ms, c, acento }) => {
-  const tEscribe = ms[0] + 0.2;
-  const durEscribe = v.titular.length / LETRAS_POR_SEG;
+  const { tEscribe, durEscribe, tMarca } = tiemposTitular(v, ms);
   const visibles = Math.floor(Math.max(0, c.t - tEscribe) * LETRAS_POR_SEG);
   const escribiendo = c.t >= tEscribe && visibles < v.titular.length;
-  const tMarca = v.subrayar ? Math.max(ms[1] ?? 0, tEscribe + durEscribe) : Infinity;
   const marca = easeOut((c.t - tMarca) / 0.45);
   const iMarca = v.subrayar ? v.titular.indexOf(v.subrayar) : -1;
   const partes =

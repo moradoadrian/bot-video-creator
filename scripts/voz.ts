@@ -18,7 +18,16 @@ const INSTRUCCIONES: Record<Canal, string> = {
     'Habla en español de México, como un profesor joven y paciente que explica programación a alguien que empieza. Claro, con energía, sin prisa en los conceptos clave.',
 };
 
-const AJUSTES_ELEVENLABS = { stability: 0.45, similarity_boost: 0.8, style: 0.35 };
+/**
+ * Sin voice_settings: ElevenLabs usa los ajustes guardados de la voz elegida, como en su web.
+ * Antes se forzaban stability/similarity/style y la voz sonaba distinta y más "leída" que en la web.
+ */
+const AJUSTES_ELEVENLABS = 'ajustes-de-la-voz';
+
+/** previous_text/next_text dan continuidad entre bloques, pero eleven_v3 todavía los rechaza (400 unsupported_model). */
+const aceptaContexto = (modelo: string) => !modelo.startsWith('eleven_v3');
+
+type Contexto = { antes?: string; despues?: string };
 
 type Resultado = { audio: Buffer; palabras?: Palabra[] };
 type EntradaManifiesto = { huella: string; palabras?: Palabra[] };
@@ -50,7 +59,8 @@ const vozElevenLabs = (canal: Canal) =>
 
 const modeloOpenAI = () => process.env.OPENAI_TTS_MODEL || 'gpt-4o-mini-tts';
 const vozOpenAI = () => process.env.OPENAI_TTS_VOICE || 'coral';
-const modeloElevenLabs = () => process.env.ELEVENLABS_MODEL || 'eleven_multilingual_v2';
+/** eleven_v4: el que el usuario usaba en sus primeros videos; expresivo y acepta contexto entre bloques. */
+const modeloElevenLabs = () => process.env.ELEVENLABS_MODEL || 'eleven_v4';
 
 async function ttsOpenAI(texto: string, canal: Canal): Promise<Resultado> {
   const res = await fetch('https://api.openai.com/v1/audio/speech', {
@@ -68,15 +78,18 @@ async function ttsOpenAI(texto: string, canal: Canal): Promise<Resultado> {
   return { audio: Buffer.from(await res.arrayBuffer()) };
 }
 
-const pedirElevenLabs = (ruta: string, texto: string, canal: Canal) =>
-  fetch(`https://api.elevenlabs.io/v1/text-to-speech/${vozElevenLabs(canal)}${ruta}?output_format=mp3_44100_128`, {
+const pedirElevenLabs = (ruta: string, texto: string, canal: Canal, contexto: Contexto = {}) => {
+  const modelo = modeloElevenLabs();
+  const conContexto = aceptaContexto(modelo) ? { previous_text: contexto.antes || undefined, next_text: contexto.despues || undefined } : {};
+  return fetch(`https://api.elevenlabs.io/v1/text-to-speech/${vozElevenLabs(canal)}${ruta}?output_format=mp3_44100_128`, {
     method: 'POST',
     headers: { 'xi-api-key': requiereEnv('ELEVENLABS_API_KEY'), 'Content-Type': 'application/json' },
-    body: JSON.stringify({ text: texto, model_id: modeloElevenLabs(), voice_settings: AJUSTES_ELEVENLABS }),
+    body: JSON.stringify({ text: texto, model_id: modelo, ...conContexto }),
   });
+};
 
-async function ttsElevenLabs(texto: string, canal: Canal): Promise<Resultado> {
-  const res = await pedirElevenLabs('/with-timestamps', texto, canal);
+async function ttsElevenLabs(texto: string, canal: Canal, contexto: Contexto = {}): Promise<Resultado> {
+  const res = await pedirElevenLabs('/with-timestamps', texto, canal, contexto);
   if (res.ok) {
     const datos: { audio_base64: string; alignment?: Alineacion } = await res.json();
     return {
@@ -88,7 +101,7 @@ async function ttsElevenLabs(texto: string, canal: Canal): Promise<Resultado> {
     throw new ErrorApi(res.status, `ElevenLabs (${res.status}): ${await res.text()}`);
   }
   // Si el modelo no da tiempos por palabra, se genera normal y el subtítulo se reparte por longitud.
-  const simple = await pedirElevenLabs('', texto, canal);
+  const simple = await pedirElevenLabs('', texto, canal, contexto);
   if (!simple.ok) throw new ErrorApi(simple.status, `ElevenLabs (${simple.status}): ${await simple.text()}`);
   return { audio: Buffer.from(await simple.arrayBuffer()) };
 }
@@ -138,7 +151,8 @@ async function main() {
       palabras = previo.palabras;
       ahorrados += textos[i].length;
     } else {
-      const r = await conReintentos(() => tts(textos[i], canal), esTemporal);
+      // El bloque de antes y el de después, para que suene a una sola narración (si el modelo lo acepta)
+      const r = await conReintentos(() => tts(textos[i], canal, { antes: textos[i - 1], despues: textos[i + 1] }), esTemporal);
       writeFileSync(archivo, r.audio);
       palabras = r.palabras;
     }
