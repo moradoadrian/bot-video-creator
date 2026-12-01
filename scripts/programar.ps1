@@ -21,7 +21,8 @@ if ($Quitar) {
 $Horas = $Horas | ForEach-Object { $_ -split ',' } | Where-Object { $_ }
 
 $npm = (Get-Command npm.cmd -ErrorAction Stop).Source
-$comando = "if not exist out mkdir out & `"$npm`" run noticias >> out\noticias.log 2>&1"
+# Parentesis obligatorios: sin ellos cmd toma todo lo que sigue al "&" como parte del if y no corre npm.
+$comando = "(if not exist out mkdir out) & `"$npm`" run noticias >> out\noticias.log 2>&1"
 $accion = New-ScheduledTaskAction -Execute 'cmd.exe' -Argument "/c $comando" -WorkingDirectory $raiz
 $disparadores = $Horas | ForEach-Object { New-ScheduledTaskTrigger -Daily -At $_ }
 # StartWhenAvailable: si la PC estaba apagada o dormida a esa hora, corre en cuanto se pueda.

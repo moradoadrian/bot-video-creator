@@ -113,7 +113,10 @@ const guardarEstado = (e: Estado) => escribirJson(F_ESTADO, e);
 
 // ───────────── Claude elige ─────────────
 
-const llamarClaude = async (system: string, contenido: string, maxTokens = 1500): Promise<string> => {
+// Elegir titulares es una clasificación sencilla: Haiku cuesta una fracción de centavo. El guion sigue con CLAUDE_MODEL.
+const MODELO_ELEGIR = process.env.CLAUDE_MODEL_ELEGIR || 'claude-haiku-5-5';
+
+const llamarClaude = async (system: string, contenido: string, maxTokens = 8000): Promise<string> => {
   const res = await fetchConReintentos('https://api.anthropic.com/v1/messages', {
     method: 'POST',
     headers: {
@@ -123,14 +126,17 @@ const llamarClaude = async (system: string, contenido: string, maxTokens = 1500)
       ...(process.env.ANTHROPIC_WORKSPACE_ID ? { 'anthropic-workspace-id': process.env.ANTHROPIC_WORKSPACE_ID } : {}),
     },
     body: JSON.stringify({
-      model: process.env.CLAUDE_MODEL || 'claude-sonnet-5-5',
+      model: MODELO_ELEGIR,
+      // Haiku 5.5 piensa antes de responder y eso cuenta en max_tokens: margen amplio, solo se cobra lo usado.
       max_tokens: maxTokens,
+      output_config: { effort: 'low' },
       system,
       messages: [{ role: 'user', content: contenido }],
     }),
   });
   if (!res.ok) throw new Error(`Error de la API (${res.status}): ${await res.text()}`);
   const data: any = await res.json();
+  if (data.stop_reason === 'max_tokens') log('⚠ La respuesta de Claude se cortó por max_tokens.');
   return data.content?.map((c: any) => c.text ?? '').join('') ?? '';
 };
 

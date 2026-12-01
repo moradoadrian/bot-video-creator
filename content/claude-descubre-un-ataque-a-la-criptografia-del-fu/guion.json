@@ -1,0 +1,228 @@
+{
+  "slug": "claude-descubre-un-ataque-a-la-criptografia-del-fu",
+  "tema": "Claude descubre un ataque teórico a la criptografía del futuro, según Xataka",
+  "gancho": {
+    "titulo": "¡Una IA atacó la criptografía!",
+    "narracion": "¿Y si una inteligencia artificial encontrara una grieta en los candados digitales del futuro? Según Xataka, Claude descubrió un ataque teórico contra dos estándares de seguridad poscuánticos. Pero ojo, no es tan grave como suena.",
+    "visual": {
+      "tipo": "versus",
+      "lados": [
+        {
+          "texto": "Candado del futuro",
+          "detalle": "Criptografía poscuántica",
+          "icono": "candado",
+          "clave": "candados digitales"
+        },
+        {
+          "texto": "Claude",
+          "detalle": "Encontró una grieta teórica",
+          "icono": "cursor",
+          "clave": "Claude"
+        }
+      ]
+    }
+  },
+  "cierre": {
+    "titulo": "¿Tú qué opinas?",
+    "narracion": "La IA ya no solo escribe textos: ahora aporta a las matemáticas de la seguridad. Cuéntame en los comentarios: ¿confiarías en una IA para encontrar fallas en la criptografía? Soy DevMorado, sígueme para más noticias de tecnología."
+  },
+  "descripcion": "Según Xataka, Anthropic publicó cuatro trabajos y atribuye a un modelo de Claude un ataque teórico contra ML-KEM y ML-DSA, estándares poscuánticos del NIST. Por ahora no es un ataque viable, pero deja lecciones importantes.",
+  "hashtags": [
+    "#claude",
+    "#anthropic",
+    "#criptografia",
+    "#ia",
+    "#ciberseguridad",
+    "#tecnologia",
+    "#noticias"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué pasó?",
+      "narracion": "Anthropic publicó cuatro trabajos científicos cuyos descubrimientos atribuye a un modelo interno de investigación de Claude. El más importante describe un nuevo algoritmo, pensado para ordenadores cuánticos, que resuelve ciertos problemas en los que se apoyan dos estándares del NIST: ML-KEM y ML-DSA.",
+      "visual": {
+        "tipo": "flujo",
+        "pasos": [
+          {
+            "texto": "Anthropic",
+            "detalle": "Publica cuatro trabajos",
+            "icono": "formulario",
+            "clave": "cuatro trabajos científicos"
+          },
+          {
+            "texto": "Modelo de Claude",
+            "detalle": "Investigación interna",
+            "icono": "engrane",
+            "clave": "modelo interno de investigación"
+          },
+          {
+            "texto": "Nuevo algoritmo",
+            "detalle": "Para ordenadores cuánticos",
+            "icono": "codigo",
+            "clave": "nuevo algoritmo"
+          }
+        ],
+        "final": {
+          "texto": "ML-KEM y ML-DSA",
+          "detalle": "Dos estándares del NIST",
+          "icono": "escudo",
+          "clave": "ML-KEM y ML-DSA"
+        }
+      }
+    },
+    {
+      "titulo": "¿Qué es poscuántica?",
+      "narracion": "Internet lleva años preparándose para los ordenadores cuánticos, que podrían comprometer su seguridad. Por eso, en agosto de dos mil veinticuatro, el NIST de Estados Unidos publicó los tres primeros estándares poscuánticos. Se basan en problemas matemáticos que, hasta donde se sabe, ni con computadoras cuánticas se resuelven de forma eficiente.",
+      "visual": {
+        "tipo": "recorrido",
+        "pasos": [
+          {
+            "texto": "Ordenadores cuánticos",
+            "detalle": "Amenaza futura",
+            "icono": "alerta",
+            "clave": "ordenadores cuánticos"
+          },
+          {
+            "texto": "NIST",
+            "detalle": "Agosto de 2024",
+            "icono": "reloj",
+            "clave": "agosto de dos mil veinticuatro"
+          },
+          {
+            "texto": "Tres estándares",
+            "detalle": "Criptografía poscuántica",
+            "icono": "escudo",
+            "clave": "tres primeros estándares"
+          },
+          {
+            "texto": "Problemas matemáticos",
+            "detalle": "Sin solución eficiente",
+            "icono": "lista",
+            "clave": "problemas matemáticos"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Las retículas",
+      "narracion": "La base son las retículas matemáticas: puntos distribuidos de forma regular en un espacio con muchas dimensiones. Según el NIST, su dificultad sirve para ML-KEM, que establece claves secretas compartidas, y para ML-DSA, que genera y verifica firmas digitales.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          {
+            "texto": "Retículas",
+            "detalle": "Puntos en muchas dimensiones",
+            "icono": "capas",
+            "clave": "retículas matemáticas"
+          },
+          {
+            "texto": "ML-KEM",
+            "detalle": "Claves secretas compartidas",
+            "icono": "candado",
+            "clave": "claves secretas compartidas"
+          },
+          {
+            "texto": "ML-DSA",
+            "detalle": "Firmas digitales",
+            "icono": "formulario",
+            "clave": "firmas digitales"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "¿Hay que alarmarse?",
+      "narracion": "Los criptógrafos hablan de una ventaja teórica: el costo crece más lento. Pero por ahora no es un ataque viable. El CIRG, un grupo independiente, explica que necesita muchos más recursos que los mejores ataques conocidos. Ni dos a la mil operaciones cuánticas alcanzarían contra las versiones menos seguras.",
+      "visual": {
+        "tipo": "verificar",
+        "items": [
+          {
+            "texto": "Ventaja teórica",
+            "detalle": "Crece más lento el costo",
+            "icono": "codigo",
+            "clave": "ventaja teórica",
+            "veredicto": "confirmado",
+            "claveVeredicto": "crece más lento"
+          },
+          {
+            "texto": "Ataque viable hoy",
+            "detalle": "Contra los estándares",
+            "icono": "alerta",
+            "clave": "por ahora",
+            "veredicto": "falso",
+            "claveVeredicto": "no es un ataque viable"
+          },
+          {
+            "texto": "Más recursos",
+            "detalle": "Que los mejores ataques",
+            "icono": "servidor",
+            "clave": "grupo independiente",
+            "veredicto": "confirmado",
+            "claveVeredicto": "muchos más recursos"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "¿Qué sigue?",
+      "narracion": "Anthropic reconoce que esto reduce su confianza a largo plazo en las retículas estructuradas, mientras sus otros tres trabajos refuerzan la que tiene en las no estructuradas. El CIRG espera mejoras del algoritmo, aunque no se sabe si abaratarán el ataque.",
+      "visual": {
+        "tipo": "versus",
+        "lados": [
+          {
+            "texto": "Estructuradas",
+            "detalle": "Menos confianza",
+            "icono": "alerta",
+            "clave": "estructuradas"
+          },
+          {
+            "texto": "No estructuradas",
+            "detalle": "Más confianza",
+            "icono": "escudo",
+            "clave": "no estructuradas"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Recomendaciones",
+      "narracion": "Los especialistas recomiendan seguir con la transición poscuántica, combinar algoritmos con fundamentos matemáticos distintos y diseñar sistemas que se puedan sustituir rápido. También piden que los laboratorios de inteligencia artificial colaboren con la comunidad criptográfica para mejorar nuestras defensas.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          {
+            "texto": "Seguir la transición",
+            "detalle": "Hacia lo poscuántico",
+            "icono": "avion",
+            "clave": "transición poscuántica"
+          },
+          {
+            "texto": "Combinar algoritmos",
+            "detalle": "Distintas matemáticas",
+            "icono": "capas",
+            "clave": "combinar algoritmos"
+          },
+          {
+            "texto": "Cambio rápido",
+            "detalle": "Sistemas sustituibles",
+            "icono": "engrane",
+            "clave": "sustituir rápido"
+          },
+          {
+            "texto": "Colaborar",
+            "detalle": "IA y criptógrafos",
+            "icono": "usuario",
+            "clave": "colaboren"
+          }
+        ]
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 30 nov 2026",
+  "portada": {
+    "titulo": "¡Claude atacó la criptografía!",
+    "frase": "Teórico, pero importante"
+  }
+}
