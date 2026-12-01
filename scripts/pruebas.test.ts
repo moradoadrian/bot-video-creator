@@ -28,7 +28,7 @@ import { duracionTecleo, iniciosDeLinea, lineaDelCursor, momentosDeTecla, visibl
 import { esClave, palabrasClave } from '../src/subtitulos';
 import { golpesDeCamara, SEPARACION_MIN, ZOOM_ENTRADA, ZOOM_GOLPE, ZOOM_LENTO, zoomCamara } from '../src/camara';
 import { CicloCalculado, EscenaCodigo, FuncionCalculada, GuionCodigo, PasoTraza, Traza } from '../src/types';
-import { agregarTrazas, conReintentos, ejecutar, leerGuion, parsearGuion, slugify, verificarCodigo, verificarVisuales } from './lib';
+import { agregarTrazas, choquesDeImpacto, conReintentos, ejecutar, leerGuion, parsearGuion, slugify, verificarCodigo, verificarVisuales } from './lib';
 import { formatoValor, trazar } from './traza';
 import { camaraEn, geometria, llavesCamara, paqueteEn, planoCerrado, planoGeneral, tiemposRecorrido } from '../src/recorrido';
 
@@ -813,4 +813,131 @@ test('parsearFeed lee RSS y Atom', () => {
   assert.equal(a.link, 'https://b.com/y');
   assert.equal(a.titulo, 'Nueva IA');
   assert.equal(a.medio, 'Otro');
+});
+
+test('conRelleno: nunca deja más de 3 s sin cambio de toma y respeta los golpes reales', async () => {
+  const { conRelleno, HUECO_MAX } = await import('../src/camara');
+  const { golpes, relleno } = conRelleno([2, 10.5], 15);
+  assert.ok(golpes.includes(2) && golpes.includes(10.5));
+  const puntos = [0, ...golpes, 15 - 0.8];
+  for (let i = 1; i < puntos.length; i++) assert.ok(puntos[i] - puntos[i - 1] <= HUECO_MAX, `hueco de ${puntos[i] - puntos[i - 1]} s`);
+  assert.ok(relleno.every((t) => t > 0.6 && t < 14.2));
+  // Bloque corto: no inventa golpes
+  assert.deepEqual(conRelleno([], 2.5).relleno, []);
+});
+
+test('reencuadre: arranca en la toma base, llega a la siguiente y solo desenfoca al saltar', async () => {
+  const { reencuadre, TOMAS, CAMBIO_TOMA } = await import('../src/camara');
+  assert.deepEqual(reencuadre(0.5, [1]), { ...TOMAS[0], desenfoque: 0 });
+  const justo = reencuadre(1.01, [1]);
+  assert.ok(justo.desenfoque > 1);
+  const llegada = reencuadre(1 + CAMBIO_TOMA * 2, [1]);
+  assert.ok(Math.abs(llegada.x - TOMAS[1].x) < 0.1 && Math.abs(llegada.zoom - TOMAS[1].zoom) < 0.001);
+  assert.equal(llegada.desenfoque, 0);
+  // Desplazamientos chicos: las tarjetas no se salen del cuadro
+  for (const t of TOMAS) assert.ok(Math.abs(t.x) <= 16 && t.zoom <= 0.035);
+});
+
+const conVisual = (visual: any) => ({
+  canal: 'codigo',
+  lenguaje: 'javascript',
+  slug: 'prueba',
+  tema: 'Prueba',
+  gancho: { titulo: 'a', narracion: 'b' },
+  cierre: { titulo: 'a', narracion: 'b' },
+  descripcion: '',
+  hashtags: [],
+  escenas: [{ titulo: 'a', narracion: 'b', visual }, { titulo: 'a', narracion: 'b' }, { titulo: 'a', narracion: 'b' }],
+});
+
+test('escenas animadas: acepta las seis y rechaza lo que no cabe o no cuadra', () => {
+  const buenas = [
+    { tipo: 'celular', app: 'Banco', notificaciones: [{ titulo: 'Aviso', texto: 'Cambió la app' }] },
+    { tipo: 'cifra', valor: 2500, prefijo: '$', sufijo: ' M', texto: 'Inversión' },
+    { tipo: 'titular', medio: 'Xataka', titular: 'Apple lanza algo nuevo', subrayar: 'algo nuevo' },
+    { tipo: 'grafica', barras: [{ etiqueta: 'A', valor: 1 }, { etiqueta: 'B', valor: 2 }], destacar: 1 },
+    { tipo: 'alerta', nivel: 'peligro', titulo: 'Falla', texto: 'Actualiza ya' },
+    { tipo: 'terminal', clave: 'escribe', lineas: [{ texto: 'npm i', tipo: 'comando' }, { texto: 'listo', tipo: 'ok' }] },
+  ];
+  for (const v of buenas) assert.doesNotThrow(() => parsearGuion(conVisual(v)), v.tipo);
+  const malas: [string, any][] = [
+    ['cifra demasiado larga', { tipo: 'cifra', valor: 2_500_000_000 / 10, prefijo: '$', sufijo: ' dólares', texto: 'x' }],
+    ['subrayado que no está en el titular', { tipo: 'titular', medio: 'X', titular: 'Algo pasó', subrayar: 'otra cosa' }],
+    ['destacar fuera de rango', { tipo: 'grafica', barras: [{ etiqueta: 'A', valor: 1 }, { etiqueta: 'B', valor: 2 }], destacar: 2 }],
+    ['gráfica en ceros', { tipo: 'grafica', barras: [{ etiqueta: 'A', valor: 0 }, { etiqueta: 'B', valor: 0 }] }],
+    ['terminal sin clave', { tipo: 'terminal', lineas: [{ texto: 'a' }, { texto: 'b' }] }],
+    ['nivel inventado', { tipo: 'alerta', nivel: 'grave', titulo: 'a', texto: 'b' }],
+  ];
+  for (const [nombre, v] of malas) assert.throws(() => parsearGuion(conVisual(v)), Error, nombre);
+});
+
+test('escenas animadas: claves en orden y tiempos de la terminal', async () => {
+  const { clavesDe } = await import('../src/momentos');
+  assert.deepEqual(clavesDe({ tipo: 'titular', medio: 'Xataka', titular: 't', subrayar: 'x', claveSubrayar: 'lo clave' }), ['Xataka', 'lo clave']);
+  assert.deepEqual(clavesDe({ tipo: 'grafica', barras: [{ etiqueta: 'A', valor: 1, clave: 'la a' }, { etiqueta: 'B', valor: 2 }] }), ['la a', 'B']);
+  const { tiemposTerminal } = await import('../src/components/Escenas');
+  const ts = tiemposTerminal([{ texto: 'npm install', tipo: 'comando' }, { texto: 'listo', tipo: 'ok' }], 1);
+  assert.equal(ts[0].desde, 1);
+  assert.ok(ts[0].hasta > ts[0].desde, 'un comando se teclea');
+  assert.equal(ts[1].desde, ts[1].hasta, 'la salida aparece de golpe');
+  assert.ok(ts[1].desde > ts[0].hasta);
+});
+
+test('textoCifra usa comas de México y respeta los decimales', async () => {
+  const { textoCifra } = await import('../src/cifras');
+  assert.equal(textoCifra({ valor: 2500, prefijo: '$', sufijo: ' M' }), '$2,500 M');
+  assert.equal(textoCifra({ valor: 12.5, decimales: 1, sufijo: '%' }), '12.5%');
+});
+
+test('tiemposFrase: con voz usa los tiempos reales de la frase completa, no la primera coincidencia suelta', async () => {
+  const { tiemposFrase, ventanaImpacto } = await import('../src/momentos');
+  const palabras = 'Esto es una guerra y esto ya es una guerra legal.'.split(' ').map((texto, i) => ({ texto, inicio: i * 0.5, fin: i * 0.5 + 0.4 }));
+  // "una guerra legal" está al final; "una guerra" sola aparece antes y no debe confundirlo
+  assert.deepEqual(tiemposFrase('una guerra legal', '', 10, palabras), [4, 4.5, 5]);
+  assert.equal(tiemposFrase('una guerra fría', '', 10, palabras), null);
+  const v = ventanaImpacto([4, 4.5, 5], palabras);
+  assert.ok(Math.abs(v.desde - 3.85) < 1e-9 && Math.abs(v.hasta - 5.95) < 1e-9);
+  // Sin voz: estima por posición en el texto, en orden
+  const est = tiemposFrase('guerra legal', 'Esto ya es una guerra legal', 6)!;
+  assert.ok(est[0] > 2 && est[1] > est[0]);
+});
+
+test('impacto: valida resaltar, la frase en la narración y que no tape una clave del visual', () => {
+  const escena = (impacto: any, visual?: any) => ({
+    ...conVisual(visual),
+    escenas: [
+      { titulo: 'a', narracion: 'Apple demandó primero. Y OpenAI contraataca ahora. Esto ya es una guerra legal.', visual, impacto },
+      { titulo: 'a', narracion: 'b' },
+      { titulo: 'a', narracion: 'b' },
+    ],
+  });
+  assert.throws(() => parsearGuion(escena({ frase: 'una guerra legal', resaltar: 'paz' })), Error);
+  assert.throws(() => parsearGuion(escena({ frase: 'esto es una frase de seis palabras' })), Error);
+  const versus = { tipo: 'versus', lados: [{ texto: 'Apple', clave: 'Apple demandó' }, { texto: 'OpenAI', clave: 'OpenAI contraataca' }] };
+  assert.deepEqual(verificarVisuales(parsearGuion(escena({ frase: 'una guerra legal', resaltar: 'guerra' }, versus)) as any), []);
+  assert.match(verificarVisuales(parsearGuion(escena({ frase: 'una guerra ilegal' }, versus)) as any)[0], /no está tal cual/);
+  // Encima de una clave del visual no es error: solo se avisa (y el video no lo muestra)
+  const choca = parsearGuion(escena({ frase: 'Y OpenAI contraataca' }, versus)) as any;
+  assert.deepEqual(verificarVisuales(choca), []);
+  assert.match(choquesDeImpacto(choca)[0], /no se mostrará/);
+});
+
+test('largo de noticias: pide recortar si se pasa y el ejemplo del prompt está dentro del rango', async () => {
+  const { LARGO_NOTICIA, palabrasNarracion, problemaDeLargo } = await import('./lib');
+  const { readFileSync } = await import('node:fs');
+  const conPalabras = (n: number) => {
+    const g: any = conVisual(undefined);
+    g.escenas[0].narracion = Array.from({ length: n - 4 }, () => 'palabra').join(' ');
+    return parsearGuion(g);
+  };
+  // conVisual trae 4 bloques más con una palabra cada uno (gancho, cierre y dos escenas)
+  assert.equal(palabrasNarracion(conPalabras(200)), 200);
+  assert.equal(problemaDeLargo(conPalabras(200)), undefined);
+  assert.equal(problemaDeLargo(conPalabras(LARGO_NOTICIA.max)), undefined);
+  assert.match(problemaDeLargo(conPalabras(320))!, /suma 320 palabras.*Recorta unas 95/);
+  assert.match(problemaDeLargo(conPalabras(120))!, /Agrega/);
+  // Claude imita el largo del ejemplo: si el ejemplo crece, los videos también
+  const ejemplo = parsearGuion(JSON.parse(readFileSync(new URL('../config/ejemplo-noticia.json', import.meta.url), 'utf8')));
+  assert.equal(problemaDeLargo(ejemplo), undefined);
+  assert.deepEqual(verificarVisuales(ejemplo as any), []);
 });

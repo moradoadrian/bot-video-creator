@@ -1,0 +1,176 @@
+{
+  "slug": "openai-demanda-a-apple-por-robo-de-secretos",
+  "tema": "OpenAI demanda a Apple por robo de secretos: la contrademanda del 27 de noviembre",
+  "gancho": {
+    "titulo": "¡OpenAI contraataca a Apple!",
+    "narracion": "Apple demandó a OpenAI por robar secretos. Y OpenAI acaba de contraatacar acusando a Apple de lo mismo. Esto ya es una guerra legal.",
+    "visual": {
+      "tipo": "versus",
+      "lados": [
+        {
+          "texto": "Apple",
+          "detalle": "Demandó primero",
+          "icono": "escudo",
+          "clave": "demandó"
+        },
+        {
+          "texto": "OpenAI",
+          "detalle": "Contraataca",
+          "icono": "rayo",
+          "clave": "contraatacar"
+        }
+      ]
+    }
+  },
+  "cierre": {
+    "titulo": "¿Quién tiene la razón?",
+    "narracion": "Dos gigantes peleando por secretos, empleados y proveedores. Dime en los comentarios: ¿quién crees que tiene la razón? Soy DevMorado, y aquí te explico la tecnología sin rollos. Síguenos para el siguiente capítulo."
+  },
+  "descripcion": "Según The Verge, OpenAI respondió con una contrademanda en California a la demanda de Apple por supuesto robo de secretos industriales. Te explico qué acusa cada lado y cuándo se espera el juicio.",
+  "hashtags": [
+    "#openai",
+    "#apple",
+    "#demanda",
+    "#inteligenciaartificial",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué pasó?",
+      "narracion": "En julio, Apple demandó a OpenAI. Según The Verge, el viernes OpenAI respondió con una contrademanda en California: dice que Apple obtuvo información confidencial a través de un ex empleado de OpenAI.",
+      "visual": {
+        "tipo": "titular",
+        "medio": "The Verge",
+        "titular": "OpenAI contrademanda a Apple por supuesto robo de secretos industriales",
+        "clave": "The Verge",
+        "subrayar": "robo de secretos",
+        "claveSubrayar": "información confidencial"
+      }
+    },
+    {
+      "titulo": "La demanda original",
+      "narracion": "Apple alegó que ex ingenieros suyos, ya en OpenAI, robaron secretos para el primer dispositivo de inteligencia artificial de OpenAI. OpenAI contesta que esa queja no sería tan grave si Apple no estuviera robando sus secretos.",
+      "visual": {
+        "tipo": "versus",
+        "lados": [
+          {
+            "texto": "Dice Apple",
+            "detalle": "Ex ingenieros robaron",
+            "icono": "usuario",
+            "clave": "ex ingenieros"
+          },
+          {
+            "texto": "Dice OpenAI",
+            "detalle": "Apple roba secretos",
+            "icono": "candado",
+            "clave": "robando sus secretos"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "no sería tan grave",
+        "resaltar": "grave"
+      }
+    },
+    {
+      "titulo": "Las acusaciones",
+      "narracion": "OpenAI también acusa a Apple de frenar la competencia, de presionar a proveedores compartidos con amenazas y coerción, y de usar políticas laborales injustas para que nadie se vaya. Ojo: son acusaciones de OpenAI.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          {
+            "texto": "Frenar competencia",
+            "detalle": "Según OpenAI",
+            "icono": "alerta",
+            "clave": "frenar la competencia"
+          },
+          {
+            "texto": "Presión a proveedores",
+            "detalle": "Amenazas y coerción",
+            "icono": "engrane",
+            "clave": "proveedores"
+          },
+          {
+            "texto": "Políticas laborales",
+            "detalle": "Para que nadie se vaya",
+            "icono": "lista",
+            "clave": "políticas laborales"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "son acusaciones de OpenAI",
+        "resaltar": "acusaciones"
+      }
+    },
+    {
+      "titulo": "El Hotel California",
+      "narracion": "OpenAI compara a Apple con el Hotel California: puedes salir cuando quieras, pero nunca te vas. Dice que Apple anima a usar iCloud e iMessage personales para trabajar, y así podría acusar de robo a casi cualquier ex empleado.",
+      "visual": {
+        "tipo": "cascada",
+        "fichas": [
+          {
+            "texto": "Hotel California",
+            "detalle": "La comparación de OpenAI",
+            "icono": "pantalla",
+            "clave": "Hotel California"
+          },
+          {
+            "texto": "Nunca te vas",
+            "detalle": "Empleados atrapados",
+            "icono": "candado",
+            "clave": "nunca te vas"
+          },
+          {
+            "texto": "iCloud e iMessage",
+            "detalle": "Cuentas personales",
+            "icono": "nube",
+            "clave": "iCloud"
+          },
+          {
+            "texto": "Acusar a cualquiera",
+            "detalle": "Ex empleados",
+            "icono": "alerta",
+            "clave": "acusar"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "¿Qué sigue?",
+      "narracion": "Por ahora son acusaciones de ambos lados. OpenAI pide reparación por robo de secretos, interferencia con proveedores y restricciones laborales ilegales. El juicio de la demanda de Apple sigue previsto para el diecinueve de julio de dos mil veintisiete.",
+      "visual": {
+        "tipo": "recorrido",
+        "pasos": [
+          {
+            "texto": "Acusaciones",
+            "detalle": "De ambos lados",
+            "icono": "alerta",
+            "clave": "acusaciones"
+          },
+          {
+            "texto": "OpenAI pide reparación",
+            "detalle": "Secretos y proveedores",
+            "icono": "lista",
+            "clave": "reparación"
+          },
+          {
+            "texto": "Juicio",
+            "detalle": "19 jul 2027",
+            "icono": "reloj",
+            "clave": "diecinueve de julio"
+          }
+        ]
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 30 nov 2026",
+  "portada": {
+    "titulo": "OpenAI contraataca a Apple",
+    "frase": "Ahora la acusa de robar secretos"
+  }
+}

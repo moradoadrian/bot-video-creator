@@ -105,6 +105,16 @@ const brillo = generar(0.6, (t) =>
   toques.reduce((a, { t0, f }) => (t < t0 ? a : a + Math.sin(2 * Math.PI * f * (t - t0)) * Math.exp(-(t - t0) * 14) * 0.13), 0),
 );
 
+// ── Producción de noticias. Al final para no cambiar la secuencia de ruido de los anteriores ──
+
+// Impacto: un bombo grave que cae de tono con un chasquido encima, para cada corte entre escenas
+const impacto = generar(0.55, (t) => {
+  const fase = 2 * Math.PI * (95 * t - 70 * t * t);
+  const cuerpo = Math.sin(fase) * Math.exp(-t * 7) * 0.9;
+  const chasquido = ruido() * Math.exp(-t * 60) * 0.35;
+  return Math.tanh((cuerpo + chasquido) * 1.6) * 0.8;
+});
+
 const dir = path.join(RAIZ, 'public', 'sfx');
 mkdirSync(dir, { recursive: true });
 writeFileSync(path.join(dir, 'tecla.wav'), wav(tecla));
@@ -117,4 +127,5 @@ writeFileSync(path.join(dir, 'rama.wav'), wav(rama));
 writeFileSync(path.join(dir, 'caida.wav'), wav(caida));
 writeFileSync(path.join(dir, 'morph.wav'), wav(morph));
 writeFileSync(path.join(dir, 'brillo.wav'), wav(brillo));
+writeFileSync(path.join(dir, 'impacto.wav'), wav(impacto));
 console.log('✔ Sonidos en public/sfx. Actívalos con "sonidos": true en config/marca-codigo.json');

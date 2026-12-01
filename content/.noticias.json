@@ -7,6 +7,22 @@
       "slug": "openai-demanda-a-apple-por-robo-de-secretos",
       "fecha": "2026-11-30 14:25:30",
       "estado": "ok"
+    },
+    {
+      "link": "https://www.xataka.com/robotica-e-ia/anthropic-ha-desvelado-su-hallazgo-claude-ha-descubierto-ataque-teorico-fundamentos-dos-estandares-poscuanticos",
+      "titulo": "Anthropic ha desvelado su hallazgo: Claude ha descubierto un ataque teórico contra los fundamentos de dos estándares poscuánticos",
+      "tema": "Claude descubre un ataque a la criptografía del futuro",
+      "slug": "claude-descubre-un-ataque-a-la-criptografia-del-fu",
+      "fecha": "2026-11-30 18:43:42",
+      "estado": "ok"
+    },
+    {
+      "link": "https://www.xataka.com/seguridad/apple-ha-eliminado-app-que-llevaba-meses-su-tienda-han-descubierto-que-era-herramienta-espionaje-gubernamental",
+      "titulo": "Apple ha eliminado una app que llevaba meses en su tienda: han descubierto que era una herramienta de espionaje gubernamental",
+      "tema": "Apple elimina app de espionaje gubernamental",
+      "slug": "apple-elimina-app-de-espionaje-gubernamental",
+      "fecha": "2026-12-01 09:00:20",
+      "estado": "ok"
     }
   ]
 }

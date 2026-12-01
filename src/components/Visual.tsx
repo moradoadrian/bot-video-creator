@@ -4,6 +4,8 @@ import { clavesDe, momentosClave } from '../momentos';
 import { BORDE, EDITOR, FONDO, MONO, TENUE, TEXTO, TINTA, TITULO } from '../temaCodigo';
 import { ItemVisual, Palabra, Veredicto, Visual } from '../types';
 import { IconoCirculo } from './IconosCodigo';
+import { EscenaVista, TIPOS_ESCENA } from './Escenas';
+import { Ctx, Textos, entrada, fijar, pop, sacudida, tarjeta, ultimo } from './visualComun';
 import {
   Curva,
   DUR_REGRESO,
@@ -31,46 +33,6 @@ type Props = {
   ancho: number;
   alto: number;
 };
-
-type Ctx = { frame: number; fps: number; t: number };
-
-/** 0 antes del segundo `desde`; luego un resorte hacia 1. */
-const entrada = ({ frame, fps }: Ctx, desde: number, rigido = 170) => {
-  const f0 = Math.round(desde * fps);
-  return frame < f0 ? 0 : spring({ frame: frame - f0, fps, config: { damping: 14, stiffness: rigido } });
-};
-
-const pop = (s: number, dy = 30): React.CSSProperties => ({
-  opacity: Math.min(1, s * 1.4),
-  transform: `translateY(${(1 - s) * dy}px) scale(${0.82 + 0.18 * s})`,
-});
-
-const fijar = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
-
-const Textos: React.FC<{ item: ItemVisual; tam: number; centro?: boolean; color?: string; tenue?: string }> = ({
-  item,
-  tam,
-  centro,
-  color = TINTA,
-  tenue = TENUE,
-}) => (
-  <div style={{ display: 'flex', flexDirection: 'column', gap: 6, textAlign: centro ? 'center' : 'left', minWidth: 0 }}>
-    <div style={{ fontFamily: TITULO, fontWeight: 800, fontSize: tam, lineHeight: 1.0, color, textWrap: 'balance' }}>{item.texto}</div>
-    {item.detalle && (
-      <div style={{ fontFamily: TEXTO, fontWeight: 800, fontSize: tam * 0.62, lineHeight: 1.15, color: tenue }}>{item.detalle}</div>
-    )}
-  </div>
-);
-
-const tarjeta = (color: string, activa: boolean): React.CSSProperties => ({
-  background: EDITOR,
-  borderRadius: 30,
-  border: `3px solid ${activa ? color : BORDE}`,
-  boxShadow: activa ? `10px 10px 0 ${color}` : `6px 6px 0 ${color}55`,
-});
-
-/** Índice del último elemento que ya apareció; -1 si ninguno. */
-const ultimo = (ms: number[], t: number) => ms.reduce((acc, m, i) => (m <= t ? i : acc), -1);
 
 const Tarjetas: React.FC<{ v: Extract<Visual, { tipo: 'tarjetas' }>; ms: number[]; c: Ctx; paleta: string[]; acento: string; alto: number }> = ({
   v,
@@ -767,10 +729,6 @@ const ALARMA = '#FF5A6E';
 const fijar01 = (x: number) => Math.min(1, Math.max(0, x));
 
 /** Sacudida que se apaga sola: 0 fuera de [desde, desde + dur]. */
-const sacudida = (t: number, desde: number, dur: number, amplitud: number, rapidez = 70) => {
-  const k = (t - desde) / dur;
-  return k < 0 || k > 1 ? 0 : Math.sin((t - desde) * rapidez) * amplitud * (1 - k);
-};
 
 /**
  * Red: un centro que manda señales a sus nodos. Cada nodo se conecta cuando la voz lo nombra
@@ -1332,6 +1290,7 @@ export const VisualVista: React.FC<Props> = ({ visual, narracion, duracionSeg, p
       {visual.tipo === 'cascada' && <Cascada v={visual} {...comun} />}
       {visual.tipo === 'verificar' && <Verificar v={visual} {...comun} />}
       {visual.tipo === 'imagen' && <Imagenes v={visual} {...comun} />}
+      {(TIPOS_ESCENA as readonly string[]).includes(visual.tipo) && <EscenaVista v={visual} {...comun} />}
     </div>
   );
 };

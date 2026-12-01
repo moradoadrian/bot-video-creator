@@ -25,7 +25,14 @@ export type EscenaCodigo = Bloque & {
   traza?: Traza;
   /** Animación que explica el concepto junto al editor. Se mueve con la ejecución real del código. */
   animacion?: Animacion;
+  /**
+   * Golpe de texto (noticias): cuando la voz dice `frase` (copiada tal cual de la narración), el visual se
+   * desenfoca y la frase cae en grande al centro, palabra por palabra. `resaltar` va en el color de acento.
+   */
+  impacto?: Impacto;
 };
+
+export type Impacto = { frase: string; resaltar?: string };
 
 /** Palabras de la narración que hacen entrar cada parte del ciclo. */
 export type ClavesCiclo = { inicio?: string; condicion?: string; cambio?: string; vueltas?: string };
@@ -188,7 +195,25 @@ export type Visual =
    * cada una de las siguientes entra cuando la voz dice su `clave` (o su `texto`).
    * `logo` se posa encima cuando la voz dice su clave (o al inicio, si no trae).
    */
-  | { tipo: 'imagen'; imagenes: ImagenVisual[]; logo?: { src: string; clave?: string } };
+  | { tipo: 'imagen'; imagenes: ImagenVisual[]; logo?: { src: string; clave?: string } }
+  // ── Escenas animadas (noticias): objetos que actúan, no solo tarjetas que aparecen ──
+  /** Un celular que se enciende y recibe notificaciones (vibra con cada una). */
+  | { tipo: 'celular'; app: string; notificaciones: { titulo: string; texto: string; clave?: string }[] }
+  /** Una cifra que cuenta desde cero mientras se llena un medidor circular. Con `maximo`, el medidor muestra la proporción. */
+  | { tipo: 'cifra'; valor: number; decimales?: number; prefijo?: string; sufijo?: string; texto: string; detalle?: string; maximo?: number; clave?: string }
+  /** El titular de la fuente en una ventana de navegador: se escribe solo y un marcador subraya la parte clave. */
+  | { tipo: 'titular'; medio: string; titular: string; resumen?: string; clave?: string; subrayar?: string; claveSubrayar?: string }
+  /** Barras que crecen una por una con su valor contando; `destacar` (índice) brilla. */
+  | { tipo: 'grafica'; titulo?: string; unidad?: string; barras: { etiqueta: string; valor: number; clave?: string }[]; destacar?: number }
+  /** Un aviso del sistema que salta con alarma: fallas, vulnerabilidades, cambios obligatorios. */
+  | { tipo: 'alerta'; nivel: NivelAlerta; titulo: string; texto: string; boton?: string; clave?: string }
+  /** Una terminal que escribe comandos y muestra su salida, para noticias de herramientas de programación. */
+  | { tipo: 'terminal'; clave: string; lineas: LineaTerminal[] };
+
+export const NIVELES_ALERTA = ['peligro', 'aviso', 'info'] as const;
+export type NivelAlerta = (typeof NIVELES_ALERTA)[number];
+export const TIPOS_LINEA = ['comando', 'salida', 'error', 'ok'] as const;
+export type LineaTerminal = { texto: string; tipo?: (typeof TIPOS_LINEA)[number] };
 
 /**
  * Foto de un visual `imagen`. `src` es la ruta dentro de public/ (por ejemplo "gta-vi/playa.webp").

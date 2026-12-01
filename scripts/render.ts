@@ -8,7 +8,7 @@ import { renderMedia, selectComposition } from '@remotion/renderer';
 import { mkdirSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { chromiumOptions } from './navegador';
-import { RAIZ, agregarTrazas, canalDe, leerGuion, leerMarca, leerTiming, timingEstimado, verificarCodigo, verificarVisuales } from './lib';
+import { RAIZ, agregarTrazas, canalDe, leerGuion, leerMarca, leerTiming, timingEstimado, verificarCodigo, verificarVisuales, choquesDeImpacto } from './lib';
 
 async function main() {
   const slug = process.argv.slice(2).find((a) => !a.startsWith('--'));
@@ -21,7 +21,7 @@ async function main() {
   const canal = canalDe(guion);
   if (guion.canal === 'codigo') {
     // duraciones trae primero el gancho; las escenas empiezan en el índice 1
-    for (const a of [...verificarCodigo(guion.escenas, false, timing.duraciones.slice(1)), ...verificarVisuales(guion)]) console.warn('⚠', a);
+    for (const a of [...verificarCodigo(guion.escenas, false, timing.duraciones.slice(1)), ...verificarVisuales(guion), ...choquesDeImpacto(guion)]) console.warn('⚠', a);
   }
   const inputProps = {
     guion: guion.canal === 'codigo' ? agregarTrazas(guion) : guion,

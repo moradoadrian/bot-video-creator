@@ -21,6 +21,10 @@ import {
   slugify,
   verificarCodigo,
   verificarVisuales,
+  choquesDeImpacto,
+  LARGO_NOTICIA,
+  palabrasNarracion,
+  problemaDeLargo,
 } from './lib';
 
 const FORMATO = `- Video vertical narrado por voz, de 65 a 85 segundos en total (unas 180 a 220 palabras de narración en total).
@@ -103,6 +107,17 @@ const VISUALES = `- Cada escena (y el gancho) lleva "visual": un diagrama animad
   - "verificar": {"tipo":"verificar","items":[2 a 4 elementos con "veredicto":"confirmado"|"sin-pruebas"|"falso" y "claveVeredicto":"palabras de la narración que dan el veredicto"]} separa hechos de rumores.
 - Varía los tipos: no repitas el mismo en escenas seguidas.`;
 
+/** Escenas animadas: solo en noticias. Son las que hacen que el video se sienta producido. */
+const ESCENAS_NOTICIA = `- Escenas animadas (objetos que actúan; úsalas en al menos 2 bloques cuando la fuente dé con qué, y nunca la misma dos veces seguidas):
+  - "titular": {"tipo":"titular","medio":"nombre del medio, máx 24","titular":"máx 90","resumen":"máx 120, opcional","clave":"...","subrayar":"pedazo exacto del titular","claveSubrayar":"..."} el titular de la fuente en un navegador; se escribe solo y un marcador subraya lo clave. "titular" es el de la fuente (traducido fielmente si está en inglés). Su clave por defecto es el nombre del medio: nómbralo en la narración. Ideal para el gancho o la primera escena.
+  - "cifra": {"tipo":"cifra","valor":2500,"decimales":0,"prefijo":"$","sufijo":" M","texto":"máx 28","detalle":"máx 40","maximo":opcional,"clave":"..."} un número que cuenta desde cero con un medidor. La cifra completa (prefijo + número con comas + sufijo) mide máximo 14 caracteres. Con "maximo" el medidor muestra la proporción (por ejemplo 40 de 100). La clave es cómo se dice el número en la narración ("dos mil quinientos").
+  - "grafica": {"tipo":"grafica","titulo":"máx 30","unidad":"máx 10","barras":[2 a 5 {"etiqueta":"máx 12","valor":número,"clave":"..."}],"destacar":índice desde 0, opcional} barras que crecen al nombrarlas; compara cantidades de la fuente.
+  - "celular": {"tipo":"celular","app":"máx 18","notificaciones":[1 a 3 {"titulo":"máx 26","texto":"máx 70","clave":"..."}]} un teléfono que vibra con notificaciones: para cambios que llegan a la gente (una función nueva, un aviso, una app que se va). Las notificaciones describen hechos de la fuente; no inventes mensajes ni citas de empresas. No en el gancho.
+  - "alerta": {"tipo":"alerta","nivel":"peligro"|"aviso"|"info","titulo":"máx 30","texto":"máx 90","boton":"máx 16, opcional","clave":"..."} un aviso del sistema que salta: fallas, vulnerabilidades, caídas, cambios obligatorios.
+  - "terminal": {"tipo":"terminal","clave":"...","lineas":[2 a 6 {"texto":"máx 34","tipo":"comando"|"salida"|"error"|"ok"}]} solo para noticias de herramientas de programación; comandos reales y conocidos, nada inventado. No en el gancho.
+- En "cifra" y "grafica" todos los números salen de la fuente. Si la fuente no da números, no uses esas escenas.
+- "impacto" (en 2 o 3 escenas, no en todas): {"frase":"2 a 5 palabras, máx 30 caracteres","resaltar":"una palabra de la frase"}. Es la frase más fuerte de la escena: cae en grande al centro, palabra por palabra, mientras el visual se desenfoca. Cópiala TAL CUAL de la narración de esa escena. Debe decirse DESPUÉS de la última clave del visual de esa escena (si cae encima de una, tapa lo que está apareciendo y no se muestra): ponla en la última oración, como remate. No copies frases del ejemplo.`;
+
 const SISTEMA_NOTICIA = `Eres guionista de un canal de TikTok en español de México sobre noticias de tecnología, explicadas para cualquier persona.
 Te doy una noticia real con su fuente. Tu trabajo es contarla clara, emocionante y sin inventar nada.
 
@@ -113,25 +128,29 @@ Reglas de veracidad (las más importantes):
 - Puedes agregar contexto general y bien establecido (qué es una empresa o una tecnología) y explicar por qué importa, sin presentarlo como parte de la noticia.
 
 Reglas del formato:
-- Video vertical narrado por voz, de 60 a 90 segundos (unas 170 a 240 palabras de narración en total).
-- "gancho": la primera frase atrapa en 2 segundos. Título de máximo 6 palabras (máximo 40 caracteres).
-- 3 a 6 "escenas": qué pasó, por qué importa, a quién afecta (si aplica, a México o Latinoamérica), qué sigue. Narración de 25 a 50 palabras y título de máximo 4 palabras (máximo 36 caracteres).
-- "cierre": una pregunta para comentar e invita a seguir el canal. Título de máximo 5 palabras (máximo 36 caracteres).
+- Video vertical narrado por voz, de 60 a 90 segundos: la narración completa (gancho + escenas + cierre) suma entre ${LARGO_NOTICIA.objetivo[0]} y ${LARGO_NOTICIA.objetivo[1]} palabras. Es un límite duro: se cuenta, y si te pasas se te pide recortar.
+- "gancho": la primera frase atrapa en 2 segundos. Narración de máximo 25 palabras. Título de máximo 6 palabras (máximo 40 caracteres).
+- 3 a 5 "escenas": qué pasó, por qué importa, a quién afecta (si aplica, a México o Latinoamérica), qué sigue. Narración de 25 a 40 palabras y título de máximo 4 palabras (máximo 36 caracteres). Si la noticia da para más, elige lo más importante: no la cuentes toda.
+- "cierre": una pregunta para comentar e invita a seguir el canal. Narración de máximo 35 palabras. Título de máximo 5 palabras (máximo 36 caracteres).
 - Tono cálido, con modismos mexicanos ligeros. Tutea al espectador.
 - La narración se lee en voz alta: escribe los números y siglas como se dicen cuando ayude ("dos mil veintiséis"), sin símbolos.
 - Sin código en pantalla: usa "visual" en todas las escenas.
 ${VISUALES}
+${ESCENAS_NOTICIA}
 - "etiqueta": "Noticia · <día> <mes abreviado> <año>" con la fecha de la noticia (máximo 30 caracteres).
 - "portada": {"titulo":"máx 40","frase":"máx 40"}.
 - "descripcion": 1 a 3 frases para el post, con el nombre del medio de la fuente. "hashtags": 5 a 7, en español, incluye #tecnologia y #noticias.
 
 Responde SOLO con un objeto JSON válido, sin texto adicional:
-{"canal":"codigo","lenguaje":"javascript","slug":"...","tema":"...","etiqueta":"Noticia · ...","gancho":{"titulo":"...","narracion":"...","visual":{...}},"escenas":[{"titulo":"...","narracion":"...","visual":{...}}],"cierre":{"titulo":"...","narracion":"..."},"descripcion":"...","hashtags":["#..."],"portada":{"titulo":"...","frase":"..."}}`;
+{"canal":"codigo","lenguaje":"javascript","slug":"...","tema":"...","etiqueta":"Noticia · ...","gancho":{"titulo":"...","narracion":"...","visual":{...}},"escenas":[{"titulo":"...","narracion":"...","visual":{...},"impacto":{"frase":"...","resaltar":"..."}}],"cierre":{"titulo":"...","narracion":"..."},"descripcion":"...","hashtags":["#..."],"portada":{"titulo":"...","frase":"..."}}`;
 
-/** Un guion de noticia ya hecho, como ejemplo del formato (si existe). */
+/**
+ * Un guion de noticia bien hecho, como ejemplo del formato. Claude imita también su largo,
+ * así que debe estar dentro del rango de palabras (el anterior tenía 477 y los guiones salían de 2 minutos).
+ */
 const ejemploNoticia = () => {
-  const f = path.join(RAIZ, 'content', 'estados-unidos-detuvo-sus-vuelos', 'guion.json');
-  return existsSync(f) ? `\n\nEjemplo de un guion bien hecho (otra noticia, solo para el formato y el tono):\n${readFileSync(f, 'utf8')}` : '';
+  const f = path.join(RAIZ, 'config', 'ejemplo-noticia.json');
+  return existsSync(f) ? `\n\nEjemplo de un guion bien hecho (otra noticia, solo para el formato, el tono y el largo):\n${readFileSync(f, 'utf8')}` : '';
 };
 
 /** Lo que escribe npm run noticias en content/<slug>/fuente.json. */
@@ -194,10 +213,17 @@ async function main() {
       guion = parsearGuion({ ...JSON.parse(json), slug, canal });
       if (argNoticia && guion.canal === 'codigo') {
         const avisos = verificarVisuales(guion);
-        if (avisos.length) problema = `Estas claves no aparecen en la narración de su bloque:\n${avisos.join('\n')}`;
+        const largo = problemaDeLargo(guion);
+        problema = [
+          ...(avisos.length ? [`Corrige estas claves (se copian tal cual de la narración de su bloque):\n${avisos.join('\n')}`] : []),
+          ...(largo ? [largo] : []),
+        ].join('\n\n') || undefined;
       }
     } catch (e: any) {
-      problema = e.message;
+      // Errores de zod: una línea por problema con su ruta ("escenas.2.visual.valor: ..."), más fácil de corregir que el JSON crudo
+      problema = Array.isArray(e?.issues)
+        ? e.issues.map((i: { path: PropertyKey[]; message: string }) => `${i.path.map(String).join('.')}: ${i.message}`).join('\n')
+        : e.message;
     }
     if (!problema) break;
     if (intento >= 3) {
@@ -207,7 +233,9 @@ async function main() {
       }
       throw new Error(`El guion no pasó la validación tras ${intento} intentos: ${problema}`);
     }
-    console.warn(`⚠ Intento ${intento}: el guion no pasó la validación; se le pide a Claude que lo corrija.`);
+    // El motivo en una línea: cada intento cuesta, así que conviene saber qué está fallando
+    const motivo = problema.split('\n').filter(Boolean).slice(0, 2).join(' / ').slice(0, 220);
+    console.warn(`⚠ Intento ${intento}: el guion no pasó la validación (${motivo}); se le pide a Claude que lo corrija.`);
     mensajes.push({ role: 'assistant', content: texto }, { role: 'user', content: `Corrige esto y responde de nuevo SOLO con el JSON completo:\n${problema}` });
   }
 
@@ -216,8 +244,9 @@ async function main() {
     const avisos = verificarCodigo(guion.escenas, true);
     for (const a of avisos) console.warn('⚠', a);
     if (!avisos.length) console.log('✔ Código verificado: cada salida coincide con lo que imprime.');
+    for (const a of choquesDeImpacto(guion)) console.warn('⚠', a);
   }
-  const palabras = [guion.gancho, ...guion.escenas, guion.cierre].map((b) => b.narracion).join(' ').split(/\s+/).length;
+  const palabras = palabrasNarracion(guion);
 
   escribirJson(path.join(dirContenido(slug), 'guion.json'), guion);
   console.log(`✔ Guion (${argNoticia ? 'noticia' : canal}) guardado en content/${slug}/guion.json (${palabras} palabras, ${guion.escenas.length} escenas)`);

@@ -40,9 +40,11 @@ import { FPS as FPS_VIDEO } from './bloques';
 const fijar01 = (x: number) => Math.min(1, Math.max(0, x));
 import { agruparPalabras, esClave, indiceActual, palabrasClave } from './subtitulos';
 import { VisualVista } from './components/Visual';
-import { golpesDeCamara, zoomCamara } from './camara';
+import { conRelleno, golpesDeCamara, reencuadre, zoomCamara } from './camara';
+import { Acabado, BarridoLuz, DestelloCorte } from './components/Produccion';
 import { duracionTecleo, iniciosDeLinea, lineaDelCursor, momentosDeTecla, visiblesPorLinea } from './tecleo';
-import { clavesDe, momentosClave } from './momentos';
+import { clavesDe, momentosClave, tiemposFrase, ventanaImpacto } from './momentos';
+import { TextoCinetico, pesoImpacto } from './components/TextoCinetico';
 import { EDITOR, FONDO, MONO, SIN_LIGADURAS, TENUE, TEXTO, TINTA, TITULO, segAFrames } from './temaCodigo';
 import { CodigoProps, ConfigPersonaje, EscenaCodigo, Palabra, Visual } from './types';
 
@@ -160,7 +162,9 @@ const Subtitulo: React.FC<{
   /** Poses del personaje animado en este bloque. */
   gestos: Gesto[];
   semilla: string;
-}> = ({ texto, duracionSeg, acento, claves, audio, palabras, personaje, tamPersonaje, gestos, semilla }) => {
+  /** 0–1: mientras el golpe de texto está en pantalla, el globo se oculta para no repetir la frase. */
+  ocultar?: number;
+}> = ({ texto, duracionSeg, acento, claves, audio, palabras, personaje, tamPersonaje, gestos, semilla, ocultar = 0 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const t = frame / fps;
@@ -190,6 +194,7 @@ const Subtitulo: React.FC<{
           textAlign: 'center',
           boxShadow: `8px 8px 0 ${acento}`,
           transform: `translateY(${(1 - pop) * 24}px) scale(${0.82 + pop * 0.18}) rotate(${(1 - pop) * 4 * lado}deg)`,
+          opacity: 1 - ocultar,
         }}
       >
         {frase.palabras.map((p, i) => {
@@ -229,19 +234,44 @@ const Subtitulo: React.FC<{
 const tiemposVisual = (v: Visual, narracion: string, duracionSeg: number, palabras?: Palabra[]) =>
   momentosClave(clavesDe(v), narracion, duracionSeg, palabras).map((m) => Math.max(0.05, m.t - 0.15));
 
-/** Zoom lento, golpes en los momentos clave y una deriva suave para que la toma nunca esté quieta. */
-const movimientoCamara = (frame: number, fps: number, duracionSeg: number, golpes: number[]) => ({
-  escala: zoomCamara(frame / fps, duracionSeg, golpes),
-  x: Math.sin(frame / 40) * 5,
-  y: Math.cos(frame / 55) * 4,
-});
+/**
+ * Zoom lento, golpes en los momentos clave y una deriva suave para que la toma nunca esté quieta.
+ * En noticias (`dinamico`), además cada golpe salta a otro encuadre, como un corte de edición.
+ */
+const movimientoCamara = (frame: number, fps: number, duracionSeg: number, golpes: number[], dinamico = false) => {
+  const r = dinamico ? reencuadre(frame / fps, golpes) : { x: 0, y: 0, giro: 0, zoom: 0, desenfoque: 0 };
+  return {
+    escala: zoomCamara(frame / fps, duracionSeg, golpes) + r.zoom,
+    x: Math.sin(frame / 40) * 5 + r.x,
+    y: Math.cos(frame / 55) * 4 + r.y,
+    giro: r.giro,
+    desenfoque: r.desenfoque,
+  };
+};
 
-const Camara: React.FC<{ duracionSeg: number; golpes: number[]; children: React.ReactNode }> = ({ duracionSeg, golpes, children }) => {
+const Camara: React.FC<{ duracionSeg: number; golpes: number[]; dinamico?: boolean; velo?: number; children: React.ReactNode }> = ({
+  duracionSeg,
+  golpes,
+  dinamico,
+  velo = 0,
+  children,
+}) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const { escala, x, y } = movimientoCamara(frame, fps, duracionSeg, golpes);
+  const { escala, x, y, giro, desenfoque } = movimientoCamara(frame, fps, duracionSeg, golpes, dinamico);
+  // Con el golpe de texto encima, lo de atrás se desenfoca y se aleja un poco
+  const blur = desenfoque + 9 * velo;
   return (
-    <AbsoluteFill style={{ transform: `translate(${x}px, ${y}px) scale(${escala})`, transformOrigin: '50% 42%' }}>{children}</AbsoluteFill>
+    <AbsoluteFill
+      style={{
+        transform: `translate(${x}px, ${y}px) scale(${escala - 0.04 * velo}) rotate(${giro}deg)`,
+        // En noticias el contenido va de x=50 a x=935: centrar el zoom ahí evita que se coma el borde izquierdo
+        transformOrigin: dinamico ? '46% 42%' : '50% 42%',
+        filter: blur > 0.1 ? `blur(${blur}px)` : undefined,
+      }}
+    >
+      {children}
+    </AbsoluteFill>
   );
 };
 
@@ -261,7 +291,7 @@ const palabraFuerte = (palabras: string[]) => {
  * estirada por la velocidad y con una estela de su color; aterriza con rebote. La palabra fuerte
  * llega al final con un golpe de escala y en el color de acento. Luego todo ondea suave y se dibuja la raya.
  */
-const TituloPorPalabras: React.FC<{ texto: string; acento: string; style: React.CSSProperties; sinRaya?: boolean }> = ({ texto, acento, style, sinRaya }) => {
+const TituloPorPalabras: React.FC<{ texto: string; acento: string; style: React.CSSProperties; sinRaya?: boolean; conRaya?: boolean }> = ({ texto, acento, style, sinRaya, conRaya = true }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const t = frame / fps;
@@ -311,7 +341,7 @@ const TituloPorPalabras: React.FC<{ texto: string; acento: string; style: React.
         );
       })}
       {/* Al final del gancho la raya despega y se convierte en el número de la primera escena */}
-      <div style={{ height: 14, width: 320 * raya, borderRadius: 7, background: acento, marginTop: 22, opacity: sinRaya ? 0 : 1 }} />
+      {conRaya && <div style={{ height: 14, width: 320 * raya, borderRadius: 7, background: acento, marginTop: 22, opacity: sinRaya ? 0 : 1 }} />}
     </div>
   );
 };
@@ -621,12 +651,28 @@ const BloqueVista: React.FC<{
   palabras?: Palabra[];
   personaje?: ConfigPersonaje;
   sonidos?: boolean;
-}> = ({ b, acento, paleta, total, duracionSeg, handle, ctaSecundario, archivo, audio, palabras, personaje, sonidos }) => {
+  /** Video de noticias: cambios de toma, salida y entrada con zoom, barridos de luz. */
+  dinamico?: boolean;
+}> = ({ b, acento, paleta, total, duracionSeg, handle, ctaSecundario, archivo, audio, palabras, personaje, sonidos, dinamico }) => {
   const frame = useCurrentFrame();
   const { fps, durationInFrames } = useVideoConfig();
   // Alrededor del corte el contenido se retira (sale) o llega (entra) mientras la pieza de la transición viaja
   const sale = b.tipo === 'cierre' ? 0 : fijar01((frame - (durationInFrames - ANTES)) / ANTES);
   const llega = b.tipo === 'gancho' ? 1 : fijar01(frame / 7);
+  // En noticias el contenido sale atravesando la cámara (crece y se desenfoca) y el nuevo llega desde atrás
+  const llegaSuave = 1 - (1 - llega) ** 3;
+  const transicionContenido: React.CSSProperties = dinamico
+    ? {
+        opacity: llega * (1 - sale ** 2),
+        transform: `scale(${1 + 0.35 * sale ** 2 - 0.12 * (1 - llegaSuave)}) rotate(${(1 - llegaSuave) * -2}deg)`,
+        filter: sale + (1 - llega) > 0.02 ? `blur(${16 * sale ** 2 + 12 * (1 - llegaSuave)}px)` : undefined,
+        transformOrigin: '50% 42%',
+      }
+    : {
+        opacity: llega * (1 - sale),
+        transform: `translateY(${-40 * sale ** 2}px) scale(${1 - 0.05 * sale}) rotateX(${10 * sale}deg)`,
+        transformOrigin: '50% 40%',
+      };
   // Adelantado para que el primer cuadro nunca salga vacío
   const entra = spring({ frame: frame + 8, fps, config: { damping: 13, stiffness: 160 } });
   const voz = { audio, palabras, personaje };
@@ -644,26 +690,60 @@ const BloqueVista: React.FC<{
    * Lo que se mueve con la cámara; el subtítulo y el personaje quedan fijos para que se lean bien.
    * Detrás va un fondo cercano y delante un primer plano, cada uno a otra velocidad (parallax).
    */
+  // Golpe de texto (noticias): cuándo dice la voz cada palabra de la frase y cuánto se queda en pantalla
+  const impacto = (() => {
+    if (!dinamico || b.tipo !== 'escena' || !b.impacto) return null;
+    const ts = tiemposFrase(b.impacto.frase, b.narracion, duracionSeg, palabras);
+    if (!ts) return null;
+    const { desde, hasta } = ventanaImpacto(ts, palabras);
+    // Si cae encima de algo del visual que está apareciendo, no se muestra: taparía lo que la voz está señalando
+    if (b.visual && tiemposVisual(b.visual, b.narracion, duracionSeg, palabras).some((m) => m > desde && m < hasta)) return null;
+    // Nunca encima de la salida hacia la escena siguiente
+    return { ...b.impacto, ts, desde, hasta: Math.min(hasta, duracionSeg - 0.35) };
+  })();
+  const velo = impacto ? pesoImpacto(frame / fps, impacto.desde, impacto.hasta) : 0;
+
   const conCamara = (momentos: number[], escenario: React.ReactNode, tamPersonaje: number, dy = 0, gestos: Gesto[] = []) => {
-    const golpes = golpesDeCamara(momentos, duracionSeg);
-    const mov = { ...movimientoCamara(frame, fps, duracionSeg, golpes), dy };
+    // Al salir del golpe de texto la cámara ya está en otra toma, como si hubiera un corte
+    const base = golpesDeCamara([...momentos, ...(impacto ? [impacto.hasta - 0.15] : [])], duracionSeg);
+    // En noticias nunca pasan más de ~3 s sin un cambio de toma
+    const golpes = dinamico ? conRelleno(base, duracionSeg).golpes : base;
+    const mov = { ...movimientoCamara(frame, fps, duracionSeg, golpes, dinamico), dy };
     const semilla = `${b.tipo}-${b.titulo}`;
     return (
       <AbsoluteFill>
         <FondoCercano camara={mov} semilla={semilla} colores={paleta} />
-        <Camara duracionSeg={duracionSeg} golpes={golpes}>
-          <AbsoluteFill
-            style={{
-              opacity: llega * (1 - sale),
-              transform: `translateY(${-40 * sale ** 2}px) scale(${1 - 0.05 * sale}) rotateX(${10 * sale}deg)`,
-              transformOrigin: '50% 40%',
-            }}
-          >
-            {escenario}
-          </AbsoluteFill>
+        <Camara duracionSeg={duracionSeg} golpes={golpes} dinamico={dinamico} velo={velo}>
+          <AbsoluteFill style={transicionContenido}>{escenario}</AbsoluteFill>
+          {dinamico && <BarridoLuz en={golpes} />}
         </Camara>
         <PrimerPlano camara={mov} semilla={semilla} colores={paleta} />
+        {impacto && (
+          <>
+            <TextoCinetico frase={impacto.frase} tiempos={impacto.ts} desde={impacto.desde} hasta={impacto.hasta} resaltar={impacto.resaltar} acento={acento} />
+            {sonidos && (
+              <>
+                {/* Un golpe sordo por palabra; la resaltada suena más grave */}
+                <Efectos
+                  en={impacto.ts.filter((_, i) => !impacto.resaltar || impacto.frase.split(/\s+/).filter(Boolean)[i] !== impacto.resaltar)}
+                  archivo="caida.wav"
+                  volumen={0.35}
+                  frames={6}
+                />
+                {impacto.resaltar && (
+                  <Efectos
+                    en={impacto.ts.filter((_, i) => impacto.frase.split(/\s+/).filter(Boolean)[i] === impacto.resaltar)}
+                    archivo="impacto.wav"
+                    volumen={0.35}
+                    frames={17}
+                  />
+                )}
+              </>
+            )}
+          </>
+        )}
         <Subtitulo
+          ocultar={velo}
           texto={b.narracion}
           duracionSeg={duracionSeg}
           acento={acento}
@@ -813,19 +893,24 @@ const BloqueVista: React.FC<{
           >
             {b.numero}/{total}
           </div>
-          <div
-            style={{
-              fontFamily: TITULO,
-              fontWeight: 800,
-              fontSize: 70,
-              lineHeight: 1.0,
-              color: TINTA,
-              opacity: entra,
-              transform: `translateY(${(1 - entra) * 30}px)`,
-            }}
-          >
-            {b.titulo}
-          </div>
+          {dinamico ? (
+            // En noticias el título llega palabra por palabra, como el del gancho
+            <TituloPorPalabras conRaya={false} texto={b.titulo} acento={acento} style={{ fontFamily: TITULO, fontWeight: 800, fontSize: 70, lineHeight: 1.0, color: TINTA }} />
+          ) : (
+            <div
+              style={{
+                fontFamily: TITULO,
+                fontWeight: 800,
+                fontSize: 70,
+                lineHeight: 1.0,
+                color: TINTA,
+                opacity: entra,
+                transform: `translateY(${(1 - entra) * 30}px)`,
+              }}
+            >
+              {b.titulo}
+            </div>
+          )}
         </div>
         {b.codigo && b.traza ? (
           <Ventana activa={!!plano?.viaja}>
@@ -990,11 +1075,14 @@ export const CodigoVideo: React.FC<CodigoProps> = ({ guion, timing, marca }) => 
   ];
   const frames = framesPorBloque(timing.duraciones);
   const archivo = `${guion.slug.split('-').slice(0, 3).join('-')}.js`;
+  // Noticias: ninguna escena trae código. Solo ellas llevan el acabado nuevo; los videos de código quedan igual
+  const dinamico = !guion.escenas.some((e) => e.codigo);
   let inicio = 0;
 
   return (
     <AbsoluteFill>
       <Fondo colores={marca.colores} />
+      {dinamico && <Acabado colores={marca.colores} />}
       {bloques.map((b, i) => {
         const desde = inicio;
         inicio += frames[i];
@@ -1014,6 +1102,7 @@ export const CodigoVideo: React.FC<CodigoProps> = ({ guion, timing, marca }) => 
               palabras={timing.palabras?.[i]}
               personaje={marca.personaje}
               sonidos={marca.sonidos}
+              dinamico={dinamico}
             />
             {audio && <Audio src={audio} />}
           </Sequence>
@@ -1044,7 +1133,20 @@ export const CodigoVideo: React.FC<CodigoProps> = ({ guion, timing, marca }) => 
               antes={ANTES}
               despues={despues}
             />
+            {dinamico && <DestelloCorte color={color(i)} antes={ANTES} />}
             {marca.sonidos && <Audio src={staticFile('sfx/morph.wav')} volume={0.35} />}
+            {/* Barrido que arranca con la salida y llega a su punto más fuerte justo en el corte */}
+            {/* (dura 0.4 s = 12 cuadros; su pico está a la mitad) */}
+            {marca.sonidos && dinamico && (
+              <Sequence from={ANTES - 6} durationInFrames={13} layout="none">
+                <Audio src={staticFile('sfx/whoosh.wav')} volume={0.55} />
+              </Sequence>
+            )}
+            {marca.sonidos && dinamico && (
+              <Sequence from={ANTES - 1} durationInFrames={17} layout="none">
+                <Audio src={staticFile('sfx/impacto.wav')} volume={0.45} />
+              </Sequence>
+            )}
             {marca.sonidos && (
               <Sequence from={ANTES + despues - 2} durationInFrames={6} layout="none">
                 <Audio src={staticFile('sfx/pop.wav')} volume={0.3} />

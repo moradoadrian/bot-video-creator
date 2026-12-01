@@ -40,7 +40,69 @@ export const clavesDe = (v: Visual): string[] => {
     case 'imagen':
       // La primera foto ya está al empezar; el logo solo cuenta si trae clave
       return [...v.imagenes.slice(1).map((i) => (i.clave ?? i.texto)!), ...(v.logo?.clave ? [v.logo.clave] : [])];
+    case 'celular':
+      return v.notificaciones.map((n) => n.clave ?? n.titulo);
+    case 'cifra':
+      return [v.clave ?? v.texto];
+    case 'titular':
+      // La ventana entra cuando se nombra el medio; el marcador, cuando se dice lo subrayado
+      return [v.clave ?? v.medio, ...(v.subrayar ? [v.claveSubrayar ?? v.subrayar] : [])];
+    case 'grafica':
+      return v.barras.map((b) => b.clave ?? b.etiqueta);
+    case 'alerta':
+      return [v.clave ?? v.titulo];
+    case 'terminal':
+      return [v.clave];
   }
+};
+
+/**
+ * Segundo en que empieza cada palabra de `frase`, que debe venir tal cual de la narración.
+ * Con tiempos reales busca la frase completa en lo que dijo la voz; sin ellos, estima por su
+ * posición en el texto. null si la frase no está. Las palabras sin letras ("—") toman el tiempo de la anterior.
+ */
+export const tiemposFrase = (frase: string, narracion: string, duracion: number, palabras?: Palabra[]): number[] | null => {
+  const vista = frase.split(/\s+/).filter(Boolean);
+  const porVista = vista.map((w) => tokens(w).length);
+  const cs = vista.flatMap(tokens);
+  if (!cs.length) return null;
+  let ts: number[] | null = null;
+  if (palabras?.length) {
+    const dichas = palabras.flatMap((p) => tokens(p.texto).map((tok) => ({ tok, inicio: p.inicio })));
+    for (let k = 0; k + cs.length <= dichas.length && !ts; k++) {
+      if (cs.every((x, j) => coincide(dichas[k + j].tok, x))) ts = cs.map((_, j) => dichas[k + j].inicio);
+    }
+  } else {
+    const texto = normalizar(narracion);
+    const buscado = cs.join(' ');
+    let k = texto.indexOf(buscado);
+    while (k > 0 && texto[k - 1] !== ' ') k = texto.indexOf(buscado, k + 1);
+    if (k >= 0) {
+      let pos = k;
+      ts = cs.map((c) => {
+        const t = (pos / Math.max(1, texto.length)) * duracion;
+        pos += c.length + 1;
+        return t;
+      });
+    }
+  }
+  if (!ts) return null;
+  let i = 0;
+  let previo = ts[0];
+  return porVista.map((n) => {
+    const t = n ? ts![i] : previo;
+    i += n;
+    previo = t;
+    return t;
+  });
+};
+
+/** Cuánto dura en pantalla el golpe de texto: entra un poco antes de la primera palabra y se queda medio segundo después de la última. */
+export const ventanaImpacto = (ts: number[], palabras?: Palabra[]) => {
+  const ultima = ts[ts.length - 1];
+  // Fin real de la última palabra si hay voz; si no, un tercio de segundo
+  const finUltima = palabras?.find((p) => Math.abs(p.inicio - ultima) < 0.001)?.fin ?? ultima + 0.35;
+  return { desde: ts[0] - 0.15, hasta: finUltima + 0.55 };
 };
 
 /**

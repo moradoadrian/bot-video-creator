@@ -1,0 +1,239 @@
+{
+  "slug": "apple-elimina-app-de-espionaje-gubernamental",
+  "tema": "Apple elimina una app que en realidad era una herramienta de espionaje gubernamental",
+  "gancho": {
+    "titulo": "Esta app te espiaba en secreto",
+    "narracion": "¿Y si esa app inocente que instalaste para revisar tu señal en realidad estuviera escuchando todo a tu alrededor? Apple acaba de eliminar una app así de su tienda.",
+    "visual": {
+      "tipo": "versus",
+      "lados": [
+        {
+          "texto": "Lo que parecía",
+          "detalle": "App de cobertura",
+          "icono": "antena",
+          "clave": "revisar tu señal"
+        },
+        {
+          "texto": "Lo que era",
+          "detalle": "Programa espía",
+          "icono": "alerta",
+          "clave": "escuchando"
+        }
+      ]
+    }
+  },
+  "cierre": {
+    "titulo": "¿Tú qué opinas?",
+    "narracion": "Como dice Xataka, el eslabón más débil no está bajo la pantalla, sino mirándola. Dime en los comentarios: ¿revisas los permisos de tus apps? Soy DevMorado, y aquí hablamos de tecnología y de las noticias que cambian el mundo. Síguenos."
+  },
+  "descripcion": "Según Xataka, Apple eliminó MySupport, una app que prometía revisar la cobertura del celular pero que, según una investigación recogida por 404 Media, era un programa espía para clientes gubernamentales. Te cuento cómo funcionaba y qué puedes hacer.",
+  "hashtags": [
+    "#apple",
+    "#ciberseguridad",
+    "#espionaje",
+    "#appstore",
+    "#privacidad",
+    "#tecnologia",
+    "#noticias"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué pasó?",
+      "narracion": "Según Xataka, Apple eliminó una app llamada MySupport. Prometía ayudar a usuarios italianos a revisar la cobertura de su celular y la calidad de las llamadas. Pero una investigación recogida por 404 Media sostiene que escondía un programa espía creado para clientes gubernamentales.",
+      "visual": {
+        "tipo": "versus",
+        "lados": [
+          {
+            "texto": "MySupport",
+            "detalle": "Cobertura y llamadas",
+            "icono": "antena",
+            "clave": "revisar la cobertura"
+          },
+          {
+            "texto": "Programa espía",
+            "detalle": "Para clientes del gobierno",
+            "icono": "alerta",
+            "clave": "programa espía"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Seis meses sin ser vista",
+      "narracion": "El hallazgo es de Osservatorio Nessuno, un grupo italiano de derechos digitales, que bautizó el programa como UltraMob. La app llegó a la tienda de Apple en abril y se quedó seis meses bajo el radar. Los investigadores le avisaron a Apple y la empresa la retiró.",
+      "visual": {
+        "tipo": "recorrido",
+        "pasos": [
+          {
+            "texto": "Abril",
+            "detalle": "Llega a la App Store",
+            "icono": "pantalla",
+            "clave": "abril"
+          },
+          {
+            "texto": "Seis meses",
+            "detalle": "Bajo el radar",
+            "icono": "reloj",
+            "clave": "seis meses"
+          },
+          {
+            "texto": "Aviso a Apple",
+            "detalle": "De los investigadores",
+            "icono": "usuario",
+            "clave": "avisaron"
+          }
+        ],
+        "final": {
+          "texto": "App eliminada",
+          "icono": "check",
+          "clave": "retiró"
+        }
+      }
+    },
+    {
+      "titulo": "El código secreto",
+      "narracion": "Aquí viene lo curioso. Descargar la app no bastaba para ser espiado. Las funciones estaban apagadas hasta que alguien metía un código para pasar a una supuesta versión Pro. Los investigadores sospechan que ese código solo se daba a víctimas elegidas, y ahí se activaba la vigilancia.",
+      "visual": {
+        "tipo": "flujo",
+        "pasos": [
+          {
+            "texto": "Descargas la app",
+            "detalle": "Todo se ve normal",
+            "icono": "pantalla",
+            "clave": "Descargar la app"
+          },
+          {
+            "texto": "Código versión Pro",
+            "detalle": "Solo para elegidos",
+            "icono": "candado",
+            "clave": "código"
+          },
+          {
+            "texto": "Espionaje activo",
+            "detalle": "Se enciende el interruptor",
+            "icono": "alerta",
+            "clave": "vigilancia"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "¿Qué podía hacer?",
+      "narracion": "Ya activada, podía grabar el sonido ambiente con el micrófono, seguir tu ubicación y copiar contactos, fotos y videos. Para pedir permisos, ofrecía cosas inocentes como una prueba de audio o limpiar contactos duplicados. Y dejaba de grabar cuando desbloqueabas el teléfono, para no delatarse.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          {
+            "texto": "Micrófono",
+            "detalle": "Sonido ambiente",
+            "icono": "antena",
+            "clave": "micrófono"
+          },
+          {
+            "texto": "Ubicación",
+            "detalle": "Te seguía",
+            "icono": "avion",
+            "clave": "ubicación"
+          },
+          {
+            "texto": "Contactos",
+            "icono": "usuario",
+            "clave": "contactos"
+          },
+          {
+            "texto": "Fotos y videos",
+            "icono": "imagen",
+            "clave": "fotos y videos"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Engaño, no hackeo",
+      "narracion": "A diferencia de Pegasus, UltraMob dependía más de ingeniería social: te engañaba con funciones falsas. Aun así, su versión más reciente explotaba un fallo ya conocido para leer datos de WhatsApp. Y la versión de Android, fuera de Google Play, era mucho más agresiva.",
+      "visual": {
+        "tipo": "versus",
+        "lados": [
+          {
+            "texto": "iPhone",
+            "detalle": "Engaño y fallo conocido",
+            "icono": "pantalla",
+            "clave": "ingeniería social"
+          },
+          {
+            "texto": "Android",
+            "detalle": "Webs falsas, más agresiva",
+            "icono": "alerta",
+            "clave": "Android"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Lo confirmado y lo no",
+      "narracion": "Ojo con esto. Apple encontró código oculto que recogía datos sin avisar, y eso lo confirmó a 404 Media. Que fuera el primer software espía italiano de bajo costo en la App Store, lo sostiene la investigación. Y los investigadores no han encontrado víctimas infectadas.",
+      "visual": {
+        "tipo": "verificar",
+        "items": [
+          {
+            "texto": "Código oculto",
+            "detalle": "Recogía datos",
+            "icono": "codigo",
+            "clave": "código oculto",
+            "veredicto": "confirmado",
+            "claveVeredicto": "lo confirmó"
+          },
+          {
+            "texto": "Primer espía italiano",
+            "detalle": "De bajo costo",
+            "icono": "escudo",
+            "clave": "primer software espía",
+            "veredicto": "sin-pruebas",
+            "claveVeredicto": "sostiene la investigación"
+          },
+          {
+            "texto": "Víctimas infectadas",
+            "detalle": "Hasta ahora",
+            "icono": "usuario",
+            "clave": "los investigadores",
+            "veredicto": "sin-pruebas",
+            "claveVeredicto": "no han encontrado"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "¿Y tú qué haces?",
+      "narracion": "La fuente habla de usuarios italianos, no de México. Pero la lección sirve para todos: desconfía de apps que piden permisos que no necesitan, como micrófono o contactos. Instala solo lo necesario y revisa los permisos de vez en cuando.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          {
+            "texto": "Desconfía",
+            "detalle": "De permisos raros",
+            "icono": "candado",
+            "clave": "desconfía"
+          },
+          {
+            "texto": "Instala lo necesario",
+            "icono": "pantalla",
+            "clave": "solo lo necesario"
+          },
+          {
+            "texto": "Revisa permisos",
+            "detalle": "De vez en cuando",
+            "icono": "lista",
+            "clave": "revisa los permisos"
+          }
+        ]
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 1 dic 2026",
+  "portada": {
+    "titulo": "Apple borró una app espía",
+    "frase": "Parecía inocente, pero te espiaba"
+  }
+}

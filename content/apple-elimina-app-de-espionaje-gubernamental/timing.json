@@ -1,0 +1,1934 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    9.2,
+    17.27,
+    13.69,
+    15.78,
+    16.85,
+    15.05,
+    15.88,
+    13.45,
+    12.98
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "¿Y",
+        "inicio": 0,
+        "fin": 0.104
+      },
+      {
+        "texto": "si",
+        "inicio": 0.197,
+        "fin": 0.279
+      },
+      {
+        "texto": "esa",
+        "inicio": 0.337,
+        "fin": 0.569
+      },
+      {
+        "texto": "app",
+        "inicio": 0.592,
+        "fin": 0.708
+      },
+      {
+        "texto": "inocente",
+        "inicio": 0.778,
+        "fin": 1.242
+      },
+      {
+        "texto": "que",
+        "inicio": 1.289,
+        "fin": 1.358
+      },
+      {
+        "texto": "instalaste",
+        "inicio": 1.393,
+        "fin": 1.985
+      },
+      {
+        "texto": "para",
+        "inicio": 2.032,
+        "fin": 2.183
+      },
+      {
+        "texto": "revisar",
+        "inicio": 2.252,
+        "fin": 2.612
+      },
+      {
+        "texto": "tu",
+        "inicio": 2.67,
+        "fin": 2.752
+      },
+      {
+        "texto": "señal",
+        "inicio": 2.798,
+        "fin": 3.193
+      },
+      {
+        "texto": "en",
+        "inicio": 3.367,
+        "fin": 3.506
+      },
+      {
+        "texto": "realidad",
+        "inicio": 3.599,
+        "fin": 4.017
+      },
+      {
+        "texto": "estuviera",
+        "inicio": 4.063,
+        "fin": 4.47
+      },
+      {
+        "texto": "escuchando",
+        "inicio": 4.493,
+        "fin": 5.016
+      },
+      {
+        "texto": "todo",
+        "inicio": 5.085,
+        "fin": 5.341
+      },
+      {
+        "texto": "a",
+        "inicio": 5.399,
+        "fin": 5.422
+      },
+      {
+        "texto": "tu",
+        "inicio": 5.468,
+        "fin": 5.538
+      },
+      {
+        "texto": "alrededor?",
+        "inicio": 5.561,
+        "fin": 6.223
+      },
+      {
+        "texto": "Apple",
+        "inicio": 6.281,
+        "fin": 6.606
+      },
+      {
+        "texto": "acaba",
+        "inicio": 6.629,
+        "fin": 6.931
+      },
+      {
+        "texto": "de",
+        "inicio": 6.989,
+        "fin": 7.059
+      },
+      {
+        "texto": "eliminar",
+        "inicio": 7.094,
+        "fin": 7.546
+      },
+      {
+        "texto": "una",
+        "inicio": 7.639,
+        "fin": 7.837
+      },
+      {
+        "texto": "app",
+        "inicio": 7.86,
+        "fin": 8.011
+      },
+      {
+        "texto": "así",
+        "inicio": 8.081,
+        "fin": 8.324
+      },
+      {
+        "texto": "de",
+        "inicio": 8.382,
+        "fin": 8.44
+      },
+      {
+        "texto": "su",
+        "inicio": 8.475,
+        "fin": 8.568
+      },
+      {
+        "texto": "tienda.",
+        "inicio": 8.615,
+        "fin": 9.149
+      }
+    ],
+    [
+      {
+        "texto": "Según",
+        "inicio": 0,
+        "fin": 0.325
+      },
+      {
+        "texto": "Xataka,",
+        "inicio": 0.383,
+        "fin": 0.987
+      },
+      {
+        "texto": "Apple",
+        "inicio": 1.045,
+        "fin": 1.463
+      },
+      {
+        "texto": "eliminó",
+        "inicio": 1.498,
+        "fin": 1.916
+      },
+      {
+        "texto": "una",
+        "inicio": 1.962,
+        "fin": 2.159
+      },
+      {
+        "texto": "app",
+        "inicio": 2.183,
+        "fin": 2.334
+      },
+      {
+        "texto": "llamada",
+        "inicio": 2.38,
+        "fin": 2.786
+      },
+      {
+        "texto": "MySupport.",
+        "inicio": 2.868,
+        "fin": 3.553
+      },
+      {
+        "texto": "Prometía",
+        "inicio": 3.576,
+        "fin": 3.994
+      },
+      {
+        "texto": "ayudar",
+        "inicio": 4.017,
+        "fin": 4.342
+      },
+      {
+        "texto": "a",
+        "inicio": 4.389,
+        "fin": 4.412
+      },
+      {
+        "texto": "usuarios",
+        "inicio": 4.458,
+        "fin": 4.865
+      },
+      {
+        "texto": "italianos",
+        "inicio": 4.911,
+        "fin": 5.41
+      },
+      {
+        "texto": "a",
+        "inicio": 5.48,
+        "fin": 5.503
+      },
+      {
+        "texto": "revisar",
+        "inicio": 5.573,
+        "fin": 5.933
+      },
+      {
+        "texto": "la",
+        "inicio": 5.979,
+        "fin": 6.026
+      },
+      {
+        "texto": "cobertura",
+        "inicio": 6.072,
+        "fin": 6.536
+      },
+      {
+        "texto": "de",
+        "inicio": 6.583,
+        "fin": 6.629
+      },
+      {
+        "texto": "su",
+        "inicio": 6.664,
+        "fin": 6.769
+      },
+      {
+        "texto": "celular",
+        "inicio": 6.803,
+        "fin": 7.279
+      },
+      {
+        "texto": "y",
+        "inicio": 7.349,
+        "fin": 7.419
+      },
+      {
+        "texto": "la",
+        "inicio": 7.5,
+        "fin": 7.558
+      },
+      {
+        "texto": "calidad",
+        "inicio": 7.616,
+        "fin": 8.011
+      },
+      {
+        "texto": "de",
+        "inicio": 8.046,
+        "fin": 8.104
+      },
+      {
+        "texto": "las",
+        "inicio": 8.15,
+        "fin": 8.255
+      },
+      {
+        "texto": "llamadas.",
+        "inicio": 8.278,
+        "fin": 8.916
+      },
+      {
+        "texto": "Pero",
+        "inicio": 9.033,
+        "fin": 9.207
+      },
+      {
+        "texto": "una",
+        "inicio": 9.242,
+        "fin": 9.346
+      },
+      {
+        "texto": "investigación",
+        "inicio": 9.369,
+        "fin": 10.089
+      },
+      {
+        "texto": "recogida",
+        "inicio": 10.147,
+        "fin": 10.635
+      },
+      {
+        "texto": "por",
+        "inicio": 10.693,
+        "fin": 10.832
+      },
+      {
+        "texto": "404",
+        "inicio": 10.925,
+        "fin": 11.981
+      },
+      {
+        "texto": "Media",
+        "inicio": 12.109,
+        "fin": 12.492
+      },
+      {
+        "texto": "sostiene",
+        "inicio": 12.771,
+        "fin": 13.224
+      },
+      {
+        "texto": "que",
+        "inicio": 13.259,
+        "fin": 13.328
+      },
+      {
+        "texto": "escondía",
+        "inicio": 13.351,
+        "fin": 13.909
+      },
+      {
+        "texto": "un",
+        "inicio": 14.025,
+        "fin": 14.118
+      },
+      {
+        "texto": "programa",
+        "inicio": 14.164,
+        "fin": 14.536
+      },
+      {
+        "texto": "espía",
+        "inicio": 14.559,
+        "fin": 14.988
+      },
+      {
+        "texto": "creado",
+        "inicio": 15.047,
+        "fin": 15.406
+      },
+      {
+        "texto": "para",
+        "inicio": 15.464,
+        "fin": 15.615
+      },
+      {
+        "texto": "clientes",
+        "inicio": 15.65,
+        "fin": 16.057
+      },
+      {
+        "texto": "gubernamentales.",
+        "inicio": 16.091,
+        "fin": 17.229
+      }
+    ],
+    [
+      {
+        "texto": "El",
+        "inicio": 0,
+        "fin": 0.139
+      },
+      {
+        "texto": "hallazgo",
+        "inicio": 0.174,
+        "fin": 0.569
+      },
+      {
+        "texto": "es",
+        "inicio": 0.627,
+        "fin": 0.72
+      },
+      {
+        "texto": "de",
+        "inicio": 0.766,
+        "fin": 0.813
+      },
+      {
+        "texto": "Osservatorio",
+        "inicio": 0.859,
+        "fin": 1.428
+      },
+      {
+        "texto": "Nessuno,",
+        "inicio": 1.463,
+        "fin": 1.985
+      },
+      {
+        "texto": "un",
+        "inicio": 2.101,
+        "fin": 2.171
+      },
+      {
+        "texto": "grupo",
+        "inicio": 2.218,
+        "fin": 2.438
+      },
+      {
+        "texto": "italiano",
+        "inicio": 2.461,
+        "fin": 2.891
+      },
+      {
+        "texto": "de",
+        "inicio": 2.937,
+        "fin": 2.995
+      },
+      {
+        "texto": "derechos",
+        "inicio": 3.053,
+        "fin": 3.437
+      },
+      {
+        "texto": "digitales,",
+        "inicio": 3.46,
+        "fin": 4.156
+      },
+      {
+        "texto": "que",
+        "inicio": 4.203,
+        "fin": 4.284
+      },
+      {
+        "texto": "bautizó",
+        "inicio": 4.331,
+        "fin": 4.69
+      },
+      {
+        "texto": "el",
+        "inicio": 4.725,
+        "fin": 4.772
+      },
+      {
+        "texto": "programa",
+        "inicio": 4.83,
+        "fin": 5.201
+      },
+      {
+        "texto": "como",
+        "inicio": 5.259,
+        "fin": 5.503
+      },
+      {
+        "texto": "UltraMob.",
+        "inicio": 5.619,
+        "fin": 6.351
+      },
+      {
+        "texto": "La",
+        "inicio": 6.397,
+        "fin": 6.618
+      },
+      {
+        "texto": "app",
+        "inicio": 6.641,
+        "fin": 6.757
+      },
+      {
+        "texto": "llegó",
+        "inicio": 6.803,
+        "fin": 7.094
+      },
+      {
+        "texto": "a",
+        "inicio": 7.129,
+        "fin": 7.152
+      },
+      {
+        "texto": "la",
+        "inicio": 7.187,
+        "fin": 7.256
+      },
+      {
+        "texto": "tienda",
+        "inicio": 7.314,
+        "fin": 7.593
+      },
+      {
+        "texto": "de",
+        "inicio": 7.639,
+        "fin": 7.709
+      },
+      {
+        "texto": "Apple",
+        "inicio": 7.767,
+        "fin": 8.022
+      },
+      {
+        "texto": "en",
+        "inicio": 8.081,
+        "fin": 8.173
+      },
+      {
+        "texto": "abril",
+        "inicio": 8.231,
+        "fin": 8.591
+      },
+      {
+        "texto": "y",
+        "inicio": 8.707,
+        "fin": 8.8
+      },
+      {
+        "texto": "se",
+        "inicio": 8.87,
+        "fin": 8.951
+      },
+      {
+        "texto": "quedó",
+        "inicio": 8.998,
+        "fin": 9.207
+      },
+      {
+        "texto": "seis",
+        "inicio": 9.276,
+        "fin": 9.474
+      },
+      {
+        "texto": "meses",
+        "inicio": 9.543,
+        "fin": 9.822
+      },
+      {
+        "texto": "bajo",
+        "inicio": 9.868,
+        "fin": 10.077
+      },
+      {
+        "texto": "el",
+        "inicio": 10.101,
+        "fin": 10.147
+      },
+      {
+        "texto": "radar.",
+        "inicio": 10.217,
+        "fin": 10.577
+      },
+      {
+        "texto": "Los",
+        "inicio": 10.612,
+        "fin": 10.751
+      },
+      {
+        "texto": "investigadores",
+        "inicio": 10.809,
+        "fin": 11.459
+      },
+      {
+        "texto": "le",
+        "inicio": 11.517,
+        "fin": 11.564
+      },
+      {
+        "texto": "avisaron",
+        "inicio": 11.587,
+        "fin": 11.97
+      },
+      {
+        "texto": "a",
+        "inicio": 12.04,
+        "fin": 12.063
+      },
+      {
+        "texto": "Apple",
+        "inicio": 12.086,
+        "fin": 12.341
+      },
+      {
+        "texto": "y",
+        "inicio": 12.399,
+        "fin": 12.457
+      },
+      {
+        "texto": "la",
+        "inicio": 12.539,
+        "fin": 12.585
+      },
+      {
+        "texto": "empresa",
+        "inicio": 12.608,
+        "fin": 12.968
+      },
+      {
+        "texto": "la",
+        "inicio": 13.015,
+        "fin": 13.073
+      },
+      {
+        "texto": "retiró.",
+        "inicio": 13.131,
+        "fin": 13.653
+      }
+    ],
+    [
+      {
+        "texto": "Aquí",
+        "inicio": 0,
+        "fin": 0.267
+      },
+      {
+        "texto": "viene",
+        "inicio": 0.325,
+        "fin": 0.569
+      },
+      {
+        "texto": "lo",
+        "inicio": 0.604,
+        "fin": 0.673
+      },
+      {
+        "texto": "curioso.",
+        "inicio": 0.708,
+        "fin": 1.277
+      },
+      {
+        "texto": "Descargar",
+        "inicio": 1.324,
+        "fin": 1.8
+      },
+      {
+        "texto": "la",
+        "inicio": 1.858,
+        "fin": 1.962
+      },
+      {
+        "texto": "app",
+        "inicio": 2.009,
+        "fin": 2.194
+      },
+      {
+        "texto": "no",
+        "inicio": 2.31,
+        "fin": 2.438
+      },
+      {
+        "texto": "bastaba",
+        "inicio": 2.473,
+        "fin": 2.879
+      },
+      {
+        "texto": "para",
+        "inicio": 2.926,
+        "fin": 3.065
+      },
+      {
+        "texto": "ser",
+        "inicio": 3.111,
+        "fin": 3.239
+      },
+      {
+        "texto": "espiado.",
+        "inicio": 3.286,
+        "fin": 3.796
+      },
+      {
+        "texto": "Las",
+        "inicio": 3.843,
+        "fin": 3.982
+      },
+      {
+        "texto": "funciones",
+        "inicio": 4.029,
+        "fin": 4.493
+      },
+      {
+        "texto": "estaban",
+        "inicio": 4.551,
+        "fin": 4.841
+      },
+      {
+        "texto": "apagadas",
+        "inicio": 4.888,
+        "fin": 5.48
+      },
+      {
+        "texto": "hasta",
+        "inicio": 5.561,
+        "fin": 5.817
+      },
+      {
+        "texto": "que",
+        "inicio": 5.863,
+        "fin": 5.956
+      },
+      {
+        "texto": "alguien",
+        "inicio": 5.991,
+        "fin": 6.258
+      },
+      {
+        "texto": "metía",
+        "inicio": 6.316,
+        "fin": 6.664
+      },
+      {
+        "texto": "un",
+        "inicio": 6.734,
+        "fin": 6.803
+      },
+      {
+        "texto": "código",
+        "inicio": 6.873,
+        "fin": 7.221
+      },
+      {
+        "texto": "para",
+        "inicio": 7.268,
+        "fin": 7.407
+      },
+      {
+        "texto": "pasar",
+        "inicio": 7.454,
+        "fin": 7.814
+      },
+      {
+        "texto": "a",
+        "inicio": 7.906,
+        "fin": 7.964
+      },
+      {
+        "texto": "una",
+        "inicio": 8.046,
+        "fin": 8.185
+      },
+      {
+        "texto": "supuesta",
+        "inicio": 8.231,
+        "fin": 8.684
+      },
+      {
+        "texto": "versión",
+        "inicio": 8.731,
+        "fin": 9.114
+      },
+      {
+        "texto": "Pro.",
+        "inicio": 9.172,
+        "fin": 9.485
+      },
+      {
+        "texto": "Los",
+        "inicio": 9.52,
+        "fin": 9.659
+      },
+      {
+        "texto": "investigadores",
+        "inicio": 9.718,
+        "fin": 10.472
+      },
+      {
+        "texto": "sospechan",
+        "inicio": 10.565,
+        "fin": 11.111
+      },
+      {
+        "texto": "que",
+        "inicio": 11.169,
+        "fin": 11.262
+      },
+      {
+        "texto": "ese",
+        "inicio": 11.308,
+        "fin": 11.471
+      },
+      {
+        "texto": "código",
+        "inicio": 11.517,
+        "fin": 11.889
+      },
+      {
+        "texto": "solo",
+        "inicio": 11.947,
+        "fin": 12.19
+      },
+      {
+        "texto": "se",
+        "inicio": 12.237,
+        "fin": 12.318
+      },
+      {
+        "texto": "daba",
+        "inicio": 12.388,
+        "fin": 12.655
+      },
+      {
+        "texto": "a",
+        "inicio": 12.701,
+        "fin": 12.725
+      },
+      {
+        "texto": "víctimas",
+        "inicio": 12.771,
+        "fin": 13.189
+      },
+      {
+        "texto": "elegidas,",
+        "inicio": 13.247,
+        "fin": 13.827
+      },
+      {
+        "texto": "y",
+        "inicio": 13.886,
+        "fin": 13.944
+      },
+      {
+        "texto": "ahí",
+        "inicio": 14.013,
+        "fin": 14.153
+      },
+      {
+        "texto": "se",
+        "inicio": 14.211,
+        "fin": 14.269
+      },
+      {
+        "texto": "activaba",
+        "inicio": 14.292,
+        "fin": 14.779
+      },
+      {
+        "texto": "la",
+        "inicio": 14.826,
+        "fin": 14.884
+      },
+      {
+        "texto": "vigilancia.",
+        "inicio": 14.919,
+        "fin": 15.743
+      }
+    ],
+    [
+      {
+        "texto": "Ya",
+        "inicio": 0,
+        "fin": 0.209
+      },
+      {
+        "texto": "activada,",
+        "inicio": 0.232,
+        "fin": 0.824
+      },
+      {
+        "texto": "podía",
+        "inicio": 0.859,
+        "fin": 1.103
+      },
+      {
+        "texto": "grabar",
+        "inicio": 1.149,
+        "fin": 1.451
+      },
+      {
+        "texto": "el",
+        "inicio": 1.498,
+        "fin": 1.544
+      },
+      {
+        "texto": "sonido",
+        "inicio": 1.602,
+        "fin": 1.904
+      },
+      {
+        "texto": "ambiente",
+        "inicio": 1.927,
+        "fin": 2.299
+      },
+      {
+        "texto": "con",
+        "inicio": 2.334,
+        "fin": 2.438
+      },
+      {
+        "texto": "el",
+        "inicio": 2.485,
+        "fin": 2.531
+      },
+      {
+        "texto": "micrófono,",
+        "inicio": 2.577,
+        "fin": 3.181
+      },
+      {
+        "texto": "seguir",
+        "inicio": 3.251,
+        "fin": 3.599
+      },
+      {
+        "texto": "tu",
+        "inicio": 3.646,
+        "fin": 3.727
+      },
+      {
+        "texto": "ubicación",
+        "inicio": 3.75,
+        "fin": 4.412
+      },
+      {
+        "texto": "y",
+        "inicio": 4.481,
+        "fin": 4.563
+      },
+      {
+        "texto": "copiar",
+        "inicio": 4.644,
+        "fin": 4.911
+      },
+      {
+        "texto": "contactos,",
+        "inicio": 4.981,
+        "fin": 5.747
+      },
+      {
+        "texto": "fotos",
+        "inicio": 5.817,
+        "fin": 6.374
+      },
+      {
+        "texto": "y",
+        "inicio": 6.49,
+        "fin": 6.548
+      },
+      {
+        "texto": "videos.",
+        "inicio": 6.618,
+        "fin": 7.256
+      },
+      {
+        "texto": "Para",
+        "inicio": 7.279,
+        "fin": 7.454
+      },
+      {
+        "texto": "pedir",
+        "inicio": 7.488,
+        "fin": 7.721
+      },
+      {
+        "texto": "permisos,",
+        "inicio": 7.755,
+        "fin": 8.382
+      },
+      {
+        "texto": "ofrecía",
+        "inicio": 8.452,
+        "fin": 8.847
+      },
+      {
+        "texto": "cosas",
+        "inicio": 8.893,
+        "fin": 9.137
+      },
+      {
+        "texto": "inocentes",
+        "inicio": 9.207,
+        "fin": 9.729
+      },
+      {
+        "texto": "como",
+        "inicio": 9.787,
+        "fin": 9.961
+      },
+      {
+        "texto": "una",
+        "inicio": 9.996,
+        "fin": 10.124
+      },
+      {
+        "texto": "prueba",
+        "inicio": 10.182,
+        "fin": 10.461
+      },
+      {
+        "texto": "de",
+        "inicio": 10.519,
+        "fin": 10.588
+      },
+      {
+        "texto": "audio",
+        "inicio": 10.646,
+        "fin": 11.029
+      },
+      {
+        "texto": "o",
+        "inicio": 11.204,
+        "fin": 11.262
+      },
+      {
+        "texto": "limpiar",
+        "inicio": 11.308,
+        "fin": 11.61
+      },
+      {
+        "texto": "contactos",
+        "inicio": 11.668,
+        "fin": 12.167
+      },
+      {
+        "texto": "duplicados.",
+        "inicio": 12.19,
+        "fin": 12.968
+      },
+      {
+        "texto": "Y",
+        "inicio": 13.038,
+        "fin": 13.096
+      },
+      {
+        "texto": "dejaba",
+        "inicio": 13.177,
+        "fin": 13.491
+      },
+      {
+        "texto": "de",
+        "inicio": 13.537,
+        "fin": 13.595
+      },
+      {
+        "texto": "grabar",
+        "inicio": 13.642,
+        "fin": 13.978
+      },
+      {
+        "texto": "cuando",
+        "inicio": 14.048,
+        "fin": 14.257
+      },
+      {
+        "texto": "desbloqueabas",
+        "inicio": 14.303,
+        "fin": 14.942
+      },
+      {
+        "texto": "el",
+        "inicio": 15,
+        "fin": 15.058
+      },
+      {
+        "texto": "teléfono,",
+        "inicio": 15.116,
+        "fin": 15.627
+      },
+      {
+        "texto": "para",
+        "inicio": 15.662,
+        "fin": 15.859
+      },
+      {
+        "texto": "no",
+        "inicio": 15.917,
+        "fin": 15.999
+      },
+      {
+        "texto": "delatarse.",
+        "inicio": 16.045,
+        "fin": 16.811
+      }
+    ],
+    [
+      {
+        "texto": "A",
+        "inicio": 0,
+        "fin": 0.07
+      },
+      {
+        "texto": "diferencia",
+        "inicio": 0.139,
+        "fin": 0.569
+      },
+      {
+        "texto": "de",
+        "inicio": 0.615,
+        "fin": 0.662
+      },
+      {
+        "texto": "Pegasus,",
+        "inicio": 0.72,
+        "fin": 1.358
+      },
+      {
+        "texto": "UltraMob",
+        "inicio": 1.405,
+        "fin": 1.881
+      },
+      {
+        "texto": "dependía",
+        "inicio": 1.939,
+        "fin": 2.392
+      },
+      {
+        "texto": "más",
+        "inicio": 2.461,
+        "fin": 2.647
+      },
+      {
+        "texto": "de",
+        "inicio": 2.705,
+        "fin": 2.752
+      },
+      {
+        "texto": "ingeniería",
+        "inicio": 2.786,
+        "fin": 3.251
+      },
+      {
+        "texto": "social:",
+        "inicio": 3.286,
+        "fin": 3.843
+      },
+      {
+        "texto": "te",
+        "inicio": 3.959,
+        "fin": 4.052
+      },
+      {
+        "texto": "engañaba",
+        "inicio": 4.075,
+        "fin": 4.574
+      },
+      {
+        "texto": "con",
+        "inicio": 4.621,
+        "fin": 4.725
+      },
+      {
+        "texto": "funciones",
+        "inicio": 4.783,
+        "fin": 5.236
+      },
+      {
+        "texto": "falsas.",
+        "inicio": 5.294,
+        "fin": 5.863
+      },
+      {
+        "texto": "Aun",
+        "inicio": 5.979,
+        "fin": 6.188
+      },
+      {
+        "texto": "así,",
+        "inicio": 6.235,
+        "fin": 6.653
+      },
+      {
+        "texto": "su",
+        "inicio": 6.769,
+        "fin": 6.885
+      },
+      {
+        "texto": "versión",
+        "inicio": 6.943,
+        "fin": 7.256
+      },
+      {
+        "texto": "más",
+        "inicio": 7.303,
+        "fin": 7.454
+      },
+      {
+        "texto": "reciente",
+        "inicio": 7.535,
+        "fin": 7.976
+      },
+      {
+        "texto": "explotaba",
+        "inicio": 8.011,
+        "fin": 8.603
+      },
+      {
+        "texto": "un",
+        "inicio": 8.649,
+        "fin": 8.707
+      },
+      {
+        "texto": "fallo",
+        "inicio": 8.8,
+        "fin": 9.056
+      },
+      {
+        "texto": "ya",
+        "inicio": 9.114,
+        "fin": 9.23
+      },
+      {
+        "texto": "conocido",
+        "inicio": 9.276,
+        "fin": 9.752
+      },
+      {
+        "texto": "para",
+        "inicio": 9.81,
+        "fin": 9.973
+      },
+      {
+        "texto": "leer",
+        "inicio": 10.019,
+        "fin": 10.228
+      },
+      {
+        "texto": "datos",
+        "inicio": 10.298,
+        "fin": 10.646
+      },
+      {
+        "texto": "de",
+        "inicio": 10.693,
+        "fin": 10.751
+      },
+      {
+        "texto": "WhatsApp.",
+        "inicio": 10.809,
+        "fin": 11.308
+      },
+      {
+        "texto": "Y",
+        "inicio": 11.366,
+        "fin": 11.413
+      },
+      {
+        "texto": "la",
+        "inicio": 11.494,
+        "fin": 11.552
+      },
+      {
+        "texto": "versión",
+        "inicio": 11.587,
+        "fin": 11.889
+      },
+      {
+        "texto": "de",
+        "inicio": 11.923,
+        "fin": 11.97
+      },
+      {
+        "texto": "Android,",
+        "inicio": 11.993,
+        "fin": 12.423
+      },
+      {
+        "texto": "fuera",
+        "inicio": 12.516,
+        "fin": 12.736
+      },
+      {
+        "texto": "de",
+        "inicio": 12.783,
+        "fin": 12.852
+      },
+      {
+        "texto": "Google",
+        "inicio": 12.91,
+        "fin": 13.177
+      },
+      {
+        "texto": "Play,",
+        "inicio": 13.201,
+        "fin": 13.595
+      },
+      {
+        "texto": "era",
+        "inicio": 13.688,
+        "fin": 13.862
+      },
+      {
+        "texto": "mucho",
+        "inicio": 13.897,
+        "fin": 14.129
+      },
+      {
+        "texto": "más",
+        "inicio": 14.164,
+        "fin": 14.28
+      },
+      {
+        "texto": "agresiva.",
+        "inicio": 14.315,
+        "fin": 15
+      }
+    ],
+    [
+      {
+        "texto": "Ojo",
+        "inicio": 0,
+        "fin": 0.325
+      },
+      {
+        "texto": "con",
+        "inicio": 0.372,
+        "fin": 0.488
+      },
+      {
+        "texto": "esto.",
+        "inicio": 0.557,
+        "fin": 0.929
+      },
+      {
+        "texto": "Apple",
+        "inicio": 0.975,
+        "fin": 1.3
+      },
+      {
+        "texto": "encontró",
+        "inicio": 1.324,
+        "fin": 1.707
+      },
+      {
+        "texto": "código",
+        "inicio": 1.788,
+        "fin": 2.101
+      },
+      {
+        "texto": "oculto",
+        "inicio": 2.125,
+        "fin": 2.519
+      },
+      {
+        "texto": "que",
+        "inicio": 2.577,
+        "fin": 2.647
+      },
+      {
+        "texto": "recogía",
+        "inicio": 2.705,
+        "fin": 3.1
+      },
+      {
+        "texto": "datos",
+        "inicio": 3.17,
+        "fin": 3.599
+      },
+      {
+        "texto": "sin",
+        "inicio": 3.669,
+        "fin": 3.889
+      },
+      {
+        "texto": "avisar,",
+        "inicio": 3.936,
+        "fin": 4.458
+      },
+      {
+        "texto": "y",
+        "inicio": 4.516,
+        "fin": 4.574
+      },
+      {
+        "texto": "eso",
+        "inicio": 4.644,
+        "fin": 4.783
+      },
+      {
+        "texto": "lo",
+        "inicio": 4.83,
+        "fin": 4.888
+      },
+      {
+        "texto": "confirmó",
+        "inicio": 4.923,
+        "fin": 5.375
+      },
+      {
+        "texto": "a",
+        "inicio": 5.41,
+        "fin": 5.433
+      },
+      {
+        "texto": "404",
+        "inicio": 5.55,
+        "fin": 6.455
+      },
+      {
+        "texto": "Media.",
+        "inicio": 6.571,
+        "fin": 6.908
+      },
+      {
+        "texto": "Que",
+        "inicio": 6.943,
+        "fin": 7.024
+      },
+      {
+        "texto": "fuera",
+        "inicio": 7.07,
+        "fin": 7.233
+      },
+      {
+        "texto": "el",
+        "inicio": 7.256,
+        "fin": 7.303
+      },
+      {
+        "texto": "primer",
+        "inicio": 7.349,
+        "fin": 7.616
+      },
+      {
+        "texto": "software",
+        "inicio": 7.674,
+        "fin": 8.104
+      },
+      {
+        "texto": "espía",
+        "inicio": 8.127,
+        "fin": 8.382
+      },
+      {
+        "texto": "italiano",
+        "inicio": 8.406,
+        "fin": 8.812
+      },
+      {
+        "texto": "de",
+        "inicio": 8.858,
+        "fin": 8.916
+      },
+      {
+        "texto": "bajo",
+        "inicio": 8.963,
+        "fin": 9.183
+      },
+      {
+        "texto": "costo",
+        "inicio": 9.23,
+        "fin": 9.59
+      },
+      {
+        "texto": "en",
+        "inicio": 9.659,
+        "fin": 9.729
+      },
+      {
+        "texto": "la",
+        "inicio": 9.799,
+        "fin": 9.868
+      },
+      {
+        "texto": "App",
+        "inicio": 9.961,
+        "fin": 10.147
+      },
+      {
+        "texto": "Store,",
+        "inicio": 10.263,
+        "fin": 10.704
+      },
+      {
+        "texto": "lo",
+        "inicio": 10.786,
+        "fin": 10.879
+      },
+      {
+        "texto": "sostiene",
+        "inicio": 10.925,
+        "fin": 11.331
+      },
+      {
+        "texto": "la",
+        "inicio": 11.378,
+        "fin": 11.424
+      },
+      {
+        "texto": "investigación.",
+        "inicio": 11.459,
+        "fin": 12.295
+      },
+      {
+        "texto": "Y",
+        "inicio": 12.365,
+        "fin": 12.434
+      },
+      {
+        "texto": "los",
+        "inicio": 12.516,
+        "fin": 12.62
+      },
+      {
+        "texto": "investigadores",
+        "inicio": 12.666,
+        "fin": 13.444
+      },
+      {
+        "texto": "no",
+        "inicio": 13.572,
+        "fin": 13.711
+      },
+      {
+        "texto": "han",
+        "inicio": 13.769,
+        "fin": 13.851
+      },
+      {
+        "texto": "encontrado",
+        "inicio": 13.886,
+        "fin": 14.362
+      },
+      {
+        "texto": "víctimas",
+        "inicio": 14.42,
+        "fin": 14.826
+      },
+      {
+        "texto": "infectadas.",
+        "inicio": 14.884,
+        "fin": 15.836
+      }
+    ],
+    [
+      {
+        "texto": "La",
+        "inicio": 0,
+        "fin": 0.139
+      },
+      {
+        "texto": "fuente",
+        "inicio": 0.197,
+        "fin": 0.557
+      },
+      {
+        "texto": "habla",
+        "inicio": 0.604,
+        "fin": 0.801
+      },
+      {
+        "texto": "de",
+        "inicio": 0.859,
+        "fin": 0.917
+      },
+      {
+        "texto": "usuarios",
+        "inicio": 0.964,
+        "fin": 1.393
+      },
+      {
+        "texto": "italianos,",
+        "inicio": 1.44,
+        "fin": 2.125
+      },
+      {
+        "texto": "no",
+        "inicio": 2.241,
+        "fin": 2.357
+      },
+      {
+        "texto": "de",
+        "inicio": 2.403,
+        "fin": 2.461
+      },
+      {
+        "texto": "México.",
+        "inicio": 2.508,
+        "fin": 3.019
+      },
+      {
+        "texto": "Pero",
+        "inicio": 3.077,
+        "fin": 3.274
+      },
+      {
+        "texto": "la",
+        "inicio": 3.32,
+        "fin": 3.379
+      },
+      {
+        "texto": "lección",
+        "inicio": 3.425,
+        "fin": 3.82
+      },
+      {
+        "texto": "sirve",
+        "inicio": 3.878,
+        "fin": 4.145
+      },
+      {
+        "texto": "para",
+        "inicio": 4.191,
+        "fin": 4.331
+      },
+      {
+        "texto": "todos:",
+        "inicio": 4.389,
+        "fin": 4.899
+      },
+      {
+        "texto": "desconfía",
+        "inicio": 5.05,
+        "fin": 5.515
+      },
+      {
+        "texto": "de",
+        "inicio": 5.561,
+        "fin": 5.631
+      },
+      {
+        "texto": "apps",
+        "inicio": 5.7,
+        "fin": 5.944
+      },
+      {
+        "texto": "que",
+        "inicio": 6.06,
+        "fin": 6.153
+      },
+      {
+        "texto": "piden",
+        "inicio": 6.211,
+        "fin": 6.455
+      },
+      {
+        "texto": "permisos",
+        "inicio": 6.502,
+        "fin": 6.978
+      },
+      {
+        "texto": "que",
+        "inicio": 7.024,
+        "fin": 7.094
+      },
+      {
+        "texto": "no",
+        "inicio": 7.14,
+        "fin": 7.21
+      },
+      {
+        "texto": "necesitan,",
+        "inicio": 7.245,
+        "fin": 7.906
+      },
+      {
+        "texto": "como",
+        "inicio": 7.953,
+        "fin": 8.15
+      },
+      {
+        "texto": "micrófono",
+        "inicio": 8.185,
+        "fin": 8.731
+      },
+      {
+        "texto": "o",
+        "inicio": 8.789,
+        "fin": 8.812
+      },
+      {
+        "texto": "contactos.",
+        "inicio": 8.87,
+        "fin": 9.613
+      },
+      {
+        "texto": "Instala",
+        "inicio": 9.683,
+        "fin": 10.112
+      },
+      {
+        "texto": "solo",
+        "inicio": 10.17,
+        "fin": 10.426
+      },
+      {
+        "texto": "lo",
+        "inicio": 10.472,
+        "fin": 10.542
+      },
+      {
+        "texto": "necesario",
+        "inicio": 10.577,
+        "fin": 11.215
+      },
+      {
+        "texto": "y",
+        "inicio": 11.331,
+        "fin": 11.401
+      },
+      {
+        "texto": "revisa",
+        "inicio": 11.482,
+        "fin": 11.842
+      },
+      {
+        "texto": "los",
+        "inicio": 11.877,
+        "fin": 11.981
+      },
+      {
+        "texto": "permisos",
+        "inicio": 12.04,
+        "fin": 12.458
+      },
+      {
+        "texto": "de",
+        "inicio": 12.492,
+        "fin": 12.539
+      },
+      {
+        "texto": "vez",
+        "inicio": 12.574,
+        "fin": 12.69
+      },
+      {
+        "texto": "en",
+        "inicio": 12.748,
+        "fin": 12.794
+      },
+      {
+        "texto": "cuando.",
+        "inicio": 12.829,
+        "fin": 13.421
+      }
+    ],
+    [
+      {
+        "texto": "Como",
+        "inicio": 0,
+        "fin": 0.244
+      },
+      {
+        "texto": "dice",
+        "inicio": 0.29,
+        "fin": 0.488
+      },
+      {
+        "texto": "Xataka,",
+        "inicio": 0.522,
+        "fin": 1.103
+      },
+      {
+        "texto": "el",
+        "inicio": 1.219,
+        "fin": 1.335
+      },
+      {
+        "texto": "eslabón",
+        "inicio": 1.393,
+        "fin": 1.753
+      },
+      {
+        "texto": "más",
+        "inicio": 1.811,
+        "fin": 1.962
+      },
+      {
+        "texto": "débil",
+        "inicio": 2.032,
+        "fin": 2.334
+      },
+      {
+        "texto": "no",
+        "inicio": 2.392,
+        "fin": 2.473
+      },
+      {
+        "texto": "está",
+        "inicio": 2.519,
+        "fin": 2.682
+      },
+      {
+        "texto": "bajo",
+        "inicio": 2.74,
+        "fin": 2.926
+      },
+      {
+        "texto": "la",
+        "inicio": 2.961,
+        "fin": 3.019
+      },
+      {
+        "texto": "pantalla,",
+        "inicio": 3.065,
+        "fin": 3.622
+      },
+      {
+        "texto": "sino",
+        "inicio": 3.704,
+        "fin": 3.959
+      },
+      {
+        "texto": "mirándola.",
+        "inicio": 4.005,
+        "fin": 4.609
+      },
+      {
+        "texto": "Dime",
+        "inicio": 4.69,
+        "fin": 4.923
+      },
+      {
+        "texto": "en",
+        "inicio": 4.946,
+        "fin": 4.992
+      },
+      {
+        "texto": "los",
+        "inicio": 5.039,
+        "fin": 5.143
+      },
+      {
+        "texto": "comentarios:",
+        "inicio": 5.19,
+        "fin": 5.968
+      },
+      {
+        "texto": "¿revisas",
+        "inicio": 5.991,
+        "fin": 6.397
+      },
+      {
+        "texto": "los",
+        "inicio": 6.432,
+        "fin": 6.536
+      },
+      {
+        "texto": "permisos",
+        "inicio": 6.594,
+        "fin": 6.966
+      },
+      {
+        "texto": "de",
+        "inicio": 7.001,
+        "fin": 7.047
+      },
+      {
+        "texto": "tus",
+        "inicio": 7.094,
+        "fin": 7.245
+      },
+      {
+        "texto": "apps?",
+        "inicio": 7.303,
+        "fin": 7.686
+      },
+      {
+        "texto": "Soy",
+        "inicio": 7.721,
+        "fin": 7.953
+      },
+      {
+        "texto": "DevMorado,",
+        "inicio": 8.034,
+        "fin": 8.719
+      },
+      {
+        "texto": "y",
+        "inicio": 8.766,
+        "fin": 8.824
+      },
+      {
+        "texto": "aquí",
+        "inicio": 8.87,
+        "fin": 9.056
+      },
+      {
+        "texto": "hablamos",
+        "inicio": 9.091,
+        "fin": 9.474
+      },
+      {
+        "texto": "de",
+        "inicio": 9.509,
+        "fin": 9.567
+      },
+      {
+        "texto": "tecnología",
+        "inicio": 9.613,
+        "fin": 10.263
+      },
+      {
+        "texto": "y",
+        "inicio": 10.344,
+        "fin": 10.391
+      },
+      {
+        "texto": "de",
+        "inicio": 10.472,
+        "fin": 10.519
+      },
+      {
+        "texto": "las",
+        "inicio": 10.565,
+        "fin": 10.67
+      },
+      {
+        "texto": "noticias",
+        "inicio": 10.716,
+        "fin": 11.122
+      },
+      {
+        "texto": "que",
+        "inicio": 11.169,
+        "fin": 11.238
+      },
+      {
+        "texto": "cambian",
+        "inicio": 11.285,
+        "fin": 11.575
+      },
+      {
+        "texto": "el",
+        "inicio": 11.622,
+        "fin": 11.68
+      },
+      {
+        "texto": "mundo.",
+        "inicio": 11.726,
+        "fin": 12.109
+      },
+      {
+        "texto": "Síguenos.",
+        "inicio": 12.132,
+        "fin": 12.957
+      }
+    ]
+  ]
+}

@@ -5,8 +5,9 @@ import vm from 'node:vm';
 import { z } from 'zod';
 import { MAX_COLUMNAS_CONSOLA, inicioDePasos, medidasDepurador, tiemposDePasos } from '../src/depurador';
 import { MAX_COLUMNAS_CONSOLA_ANIMACION, MAX_SALIDA_VISIBLE, medidasEditor } from '../src/medidas';
-import { clavesDe, momentosClave } from '../src/momentos';
-import { Canal, EscenaCodigo, Guion, GuionCodigo, ICONOS, ICONOS_CODIGO, Marca, VEREDICTOS, Timing, Visual } from '../src/types';
+import { clavesDe, momentosClave, tiemposFrase, ventanaImpacto } from '../src/momentos';
+import { MAX_CIFRA, textoCifra } from '../src/cifras';
+import { Canal, EscenaCodigo, Guion, GuionCodigo, ICONOS, ICONOS_CODIGO, Marca, NIVELES_ALERTA, TIPOS_LINEA, VEREDICTOS, Timing, Visual } from '../src/types';
 import { calcularAnimacion, verificarAnimacion } from './animaciones';
 import { trazar } from './traza';
 
@@ -123,6 +124,53 @@ const VisualSchema = z.discriminatedUnion('tipo', [
       .refine((xs) => xs.slice(1).every((x) => x.clave || x.texto), 'Desde la segunda foto, cada una necesita clave o texto para saber cuándo entra'),
     logo: z.object({ src: RutaPublica, clave: z.string().min(1).optional() }).optional(),
   }),
+  // Escenas animadas. Los límites de texto son los que caben en pantalla sin cortarse.
+  z.object({
+    tipo: z.literal('celular'),
+    app: z.string().min(1).max(18),
+    notificaciones: z.array(z.object({ titulo: z.string().min(1).max(26), texto: z.string().min(1).max(70), clave: z.string().min(1).optional() })).min(1).max(3),
+  }),
+  z.object({
+    tipo: z.literal('cifra'),
+    valor: z.number().nonnegative().max(999_999_999),
+    decimales: z.number().int().min(0).max(2).optional(),
+    prefijo: z.string().max(3).optional(),
+    sufijo: z.string().max(10).optional(),
+    texto: z.string().min(1).max(28),
+    detalle: z.string().max(40).optional(),
+    maximo: z.number().positive().optional(),
+    clave: z.string().min(1).optional(),
+  }).refine((v) => textoCifra(v).length <= MAX_CIFRA, `La cifra con prefijo y sufijo debe medir máximo ${MAX_CIFRA} caracteres: para cantidades grandes usa el sufijo (2,000 millones → valor 2000, sufijo " mil M" o texto "millones de dólares")`),
+  z.object({
+    tipo: z.literal('titular'),
+    medio: z.string().min(1).max(24),
+    titular: z.string().min(1).max(90),
+    resumen: z.string().max(120).optional(),
+    clave: z.string().min(1).optional(),
+    subrayar: z.string().min(1).optional(),
+    claveSubrayar: z.string().min(1).optional(),
+  }).refine((v) => !v.subrayar || v.titular.includes(v.subrayar), '"subrayar" debe ser un pedazo exacto del "titular"'),
+  z.object({
+    tipo: z.literal('grafica'),
+    titulo: z.string().max(30).optional(),
+    unidad: z.string().max(10).optional(),
+    barras: z.array(z.object({ etiqueta: z.string().min(1).max(12), valor: z.number().nonnegative(), clave: z.string().min(1).optional() })).min(2).max(5),
+    destacar: z.number().int().min(0).optional(),
+  }).refine((v) => v.destacar === undefined || v.destacar < v.barras.length, '"destacar" es el índice (desde 0) de una barra que existe')
+    .refine((v) => v.barras.some((b) => b.valor > 0), 'Al menos una barra debe valer más de 0'),
+  z.object({
+    tipo: z.literal('alerta'),
+    nivel: z.enum(NIVELES_ALERTA),
+    titulo: z.string().min(1).max(30),
+    texto: z.string().min(1).max(90),
+    boton: z.string().max(16).optional(),
+    clave: z.string().min(1).optional(),
+  }),
+  z.object({
+    tipo: z.literal('terminal'),
+    clave: z.string().min(1),
+    lineas: z.array(z.object({ texto: z.string().min(1).max(34), tipo: z.enum(TIPOS_LINEA).optional() })).min(2).max(6),
+  }),
 ]);
 
 const ClaveOpcional = z.string().min(1).optional();
@@ -183,6 +231,11 @@ export const GuionCodigoSchema = z.object({
         archivo: z.string().max(30).optional(),
         visual: VisualSchema.optional(),
         animacion: AnimacionSchema.optional(),
+        impacto: z
+          .object({ frase: z.string().min(1).max(30), resaltar: z.string().min(1).optional() })
+          .refine((i) => i.frase.trim().split(/\s+/).length <= 5, 'impacto.frase: máximo 5 palabras')
+          .refine((i) => !i.resaltar || i.frase.split(/\s+/).includes(i.resaltar), 'impacto.resaltar debe ser una palabra exacta de impacto.frase')
+          .optional(),
         depurar: z
           .object({
             marcas: z
@@ -379,11 +432,54 @@ export const verificarVisuales = (g: GuionCodigo): string[] => {
     { n: 'Gancho', ...g.gancho },
     ...g.escenas.map((e, i) => ({ n: `Escena ${i + 1} (${e.titulo})`, ...e })),
   ];
-  return bloques.flatMap(({ n, narracion, visual }) => {
+  const deVisuales = bloques.flatMap(({ n, narracion, visual }) => {
     if (!visual) return [];
     const claves = clavesDe(visual);
     return momentosClave(claves, narracion, 10)
       .map((m, i) => (m.ok ? null : `${n}: "${claves[i]}" no se dice en la narración (o no en ese orden); aparecerá en un tiempo estimado.`))
       .filter((a): a is string => a !== null);
   });
+  // La frase del golpe de texto debe existir tal cual: si no, no hay cuándo mostrarla
+  const deImpactos = g.escenas.flatMap((e, i) =>
+    e.impacto && !tiemposFrase(e.impacto.frase, e.narracion, 10)
+      ? [`Escena ${i + 1} (${e.titulo}): impacto.frase "${e.impacto.frase}" no está tal cual en la narración.`]
+      : [],
+  );
+  return [...deVisuales, ...deImpactos];
+};
+
+/**
+ * Golpes de texto que caerían encima de una clave del visual (lo taparían mientras aparece).
+ * No es un error del guion: el video simplemente no los muestra. Se avisa para saberlo.
+ */
+export const choquesDeImpacto = (g: GuionCodigo): string[] =>
+  g.escenas.flatMap((e, i) => {
+    if (!e.impacto || !e.visual) return [];
+    const ts = tiemposFrase(e.impacto.frase, e.narracion, 10);
+    if (!ts) return [];
+    const { desde, hasta } = ventanaImpacto(ts);
+    const claves = clavesDe(e.visual);
+    const k = momentosClave(claves, e.narracion, 10).findIndex((m) => m.ok && m.t > desde && m.t < hasta);
+    return k >= 0 ? [`Escena ${i + 1} (${e.titulo}): el golpe de texto "${e.impacto.frase}" coincide con "${claves[k]}" del visual; no se mostrará.`] : [];
+  });
+
+/** Palabras de narración de un guion: lo que se convierte en voz. */
+export const palabrasNarracion = (g: Guion) =>
+  [g.gancho, ...g.escenas, g.cierre].map((b) => b.narracion).join(' ').split(/\s+/).filter(Boolean).length;
+
+/**
+ * Largo de una noticia: se le piden 170–240 palabras (60–90 s de voz). El margen de ±10 evita
+ * gastar un intento más por un par de palabras de diferencia.
+ */
+export const LARGO_NOTICIA = { objetivo: [170, 240] as const, min: 160, max: 250 };
+
+/** Qué decirle a Claude si el guion se pasa o se queda corto; undefined si está bien. */
+export const problemaDeLargo = (g: Guion): string | undefined => {
+  const n = palabrasNarracion(g);
+  const [min, max] = LARGO_NOTICIA.objetivo;
+  if (n > LARGO_NOTICIA.max)
+    return `La narración suma ${n} palabras y debe sumar entre ${min} y ${max}. Recorta unas ${n - (max - 15)} palabras: acorta frases, quita detalles secundarios o une dos escenas. Conserva los hechos clave, el medio de la fuente y las claves de los visuales (si cambias una frase con clave, ajusta la clave).`;
+  if (n < LARGO_NOTICIA.min)
+    return `La narración suma ${n} palabras y debe sumar entre ${min} y ${max}. Agrega unas ${min + 15 - n} palabras con contexto o por qué importa, solo con hechos de la fuente.`;
+  return undefined;
 };
