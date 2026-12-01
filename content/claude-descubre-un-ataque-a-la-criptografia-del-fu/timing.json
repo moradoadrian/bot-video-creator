@@ -1,0 +1,1701 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    11.55,
+    16.74,
+    19.59,
+    16.25,
+    17.27,
+    14.29,
+    16.38,
+    12.49
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "¿Y",
+        "inicio": 0,
+        "fin": 0.093
+      },
+      {
+        "texto": "si",
+        "inicio": 0.163,
+        "fin": 0.244
+      },
+      {
+        "texto": "una",
+        "inicio": 0.325,
+        "fin": 0.453
+      },
+      {
+        "texto": "inteligencia",
+        "inicio": 0.476,
+        "fin": 1.022
+      },
+      {
+        "texto": "artificial",
+        "inicio": 1.045,
+        "fin": 1.591
+      },
+      {
+        "texto": "encontrara",
+        "inicio": 1.649,
+        "fin": 2.09
+      },
+      {
+        "texto": "una",
+        "inicio": 2.136,
+        "fin": 2.252
+      },
+      {
+        "texto": "grieta",
+        "inicio": 2.299,
+        "fin": 2.577
+      },
+      {
+        "texto": "en",
+        "inicio": 2.601,
+        "fin": 2.647
+      },
+      {
+        "texto": "los",
+        "inicio": 2.682,
+        "fin": 2.786
+      },
+      {
+        "texto": "candados",
+        "inicio": 2.833,
+        "fin": 3.228
+      },
+      {
+        "texto": "digitales",
+        "inicio": 3.262,
+        "fin": 3.715
+      },
+      {
+        "texto": "del",
+        "inicio": 3.75,
+        "fin": 3.843
+      },
+      {
+        "texto": "futuro?",
+        "inicio": 3.878,
+        "fin": 4.365
+      },
+      {
+        "texto": "Según",
+        "inicio": 4.4,
+        "fin": 4.667
+      },
+      {
+        "texto": "Xataka,",
+        "inicio": 4.702,
+        "fin": 5.166
+      },
+      {
+        "texto": "Claude",
+        "inicio": 5.201,
+        "fin": 5.526
+      },
+      {
+        "texto": "descubrió",
+        "inicio": 5.596,
+        "fin": 6.06
+      },
+      {
+        "texto": "un",
+        "inicio": 6.084,
+        "fin": 6.13
+      },
+      {
+        "texto": "ataque",
+        "inicio": 6.177,
+        "fin": 6.432
+      },
+      {
+        "texto": "teórico",
+        "inicio": 6.49,
+        "fin": 6.885
+      },
+      {
+        "texto": "contra",
+        "inicio": 6.931,
+        "fin": 7.198
+      },
+      {
+        "texto": "dos",
+        "inicio": 7.268,
+        "fin": 7.419
+      },
+      {
+        "texto": "estándares",
+        "inicio": 7.477,
+        "fin": 7.964
+      },
+      {
+        "texto": "de",
+        "inicio": 7.999,
+        "fin": 8.057
+      },
+      {
+        "texto": "seguridad",
+        "inicio": 8.104,
+        "fin": 8.545
+      },
+      {
+        "texto": "poscuánticos.",
+        "inicio": 8.591,
+        "fin": 9.404
+      },
+      {
+        "texto": "Pero",
+        "inicio": 9.451,
+        "fin": 9.648
+      },
+      {
+        "texto": "ojo,",
+        "inicio": 9.671,
+        "fin": 10.008
+      },
+      {
+        "texto": "no",
+        "inicio": 10.124,
+        "fin": 10.217
+      },
+      {
+        "texto": "es",
+        "inicio": 10.252,
+        "fin": 10.31
+      },
+      {
+        "texto": "tan",
+        "inicio": 10.356,
+        "fin": 10.461
+      },
+      {
+        "texto": "grave",
+        "inicio": 10.495,
+        "fin": 10.739
+      },
+      {
+        "texto": "como",
+        "inicio": 10.774,
+        "fin": 10.925
+      },
+      {
+        "texto": "suena.",
+        "inicio": 10.96,
+        "fin": 11.517
+      }
+    ],
+    [
+      {
+        "texto": "Anthropic",
+        "inicio": 0,
+        "fin": 0.546
+      },
+      {
+        "texto": "publicó",
+        "inicio": 0.592,
+        "fin": 0.952
+      },
+      {
+        "texto": "cuatro",
+        "inicio": 1.01,
+        "fin": 1.3
+      },
+      {
+        "texto": "trabajos",
+        "inicio": 1.335,
+        "fin": 1.718
+      },
+      {
+        "texto": "científicos",
+        "inicio": 1.741,
+        "fin": 2.38
+      },
+      {
+        "texto": "cuyos",
+        "inicio": 2.438,
+        "fin": 2.694
+      },
+      {
+        "texto": "descubrimientos",
+        "inicio": 2.717,
+        "fin": 3.402
+      },
+      {
+        "texto": "atribuye",
+        "inicio": 3.46,
+        "fin": 3.947
+      },
+      {
+        "texto": "a",
+        "inicio": 3.994,
+        "fin": 4.017
+      },
+      {
+        "texto": "un",
+        "inicio": 4.098,
+        "fin": 4.191
+      },
+      {
+        "texto": "modelo",
+        "inicio": 4.238,
+        "fin": 4.563
+      },
+      {
+        "texto": "interno",
+        "inicio": 4.609,
+        "fin": 5.004
+      },
+      {
+        "texto": "de",
+        "inicio": 5.05,
+        "fin": 5.097
+      },
+      {
+        "texto": "investigación",
+        "inicio": 5.132,
+        "fin": 5.77
+      },
+      {
+        "texto": "de",
+        "inicio": 5.805,
+        "fin": 5.851
+      },
+      {
+        "texto": "Claude.",
+        "inicio": 5.898,
+        "fin": 6.293
+      },
+      {
+        "texto": "El",
+        "inicio": 6.316,
+        "fin": 6.42
+      },
+      {
+        "texto": "más",
+        "inicio": 6.467,
+        "fin": 6.56
+      },
+      {
+        "texto": "importante",
+        "inicio": 6.618,
+        "fin": 7.082
+      },
+      {
+        "texto": "describe",
+        "inicio": 7.129,
+        "fin": 7.558
+      },
+      {
+        "texto": "un",
+        "inicio": 7.605,
+        "fin": 7.697
+      },
+      {
+        "texto": "nuevo",
+        "inicio": 7.721,
+        "fin": 7.976
+      },
+      {
+        "texto": "algoritmo,",
+        "inicio": 8.011,
+        "fin": 8.638
+      },
+      {
+        "texto": "pensado",
+        "inicio": 8.661,
+        "fin": 9.102
+      },
+      {
+        "texto": "para",
+        "inicio": 9.16,
+        "fin": 9.311
+      },
+      {
+        "texto": "ordenadores",
+        "inicio": 9.334,
+        "fin": 9.892
+      },
+      {
+        "texto": "cuánticos,",
+        "inicio": 9.938,
+        "fin": 10.519
+      },
+      {
+        "texto": "que",
+        "inicio": 10.588,
+        "fin": 10.658
+      },
+      {
+        "texto": "resuelve",
+        "inicio": 10.716,
+        "fin": 11.076
+      },
+      {
+        "texto": "ciertos",
+        "inicio": 11.111,
+        "fin": 11.471
+      },
+      {
+        "texto": "problemas",
+        "inicio": 11.529,
+        "fin": 11.993
+      },
+      {
+        "texto": "en",
+        "inicio": 12.051,
+        "fin": 12.11
+      },
+      {
+        "texto": "los",
+        "inicio": 12.156,
+        "fin": 12.26
+      },
+      {
+        "texto": "que",
+        "inicio": 12.295,
+        "fin": 12.365
+      },
+      {
+        "texto": "se",
+        "inicio": 12.411,
+        "fin": 12.458
+      },
+      {
+        "texto": "apoyan",
+        "inicio": 12.481,
+        "fin": 12.853
+      },
+      {
+        "texto": "dos",
+        "inicio": 12.911,
+        "fin": 13.05
+      },
+      {
+        "texto": "estándares",
+        "inicio": 13.12,
+        "fin": 13.584
+      },
+      {
+        "texto": "del",
+        "inicio": 13.619,
+        "fin": 13.735
+      },
+      {
+        "texto": "NIST:",
+        "inicio": 13.805,
+        "fin": 14.257
+      },
+      {
+        "texto": "ML-KEM",
+        "inicio": 14.432,
+        "fin": 15.128
+      },
+      {
+        "texto": "y",
+        "inicio": 15.372,
+        "fin": 15.523
+      },
+      {
+        "texto": "ML-DSA.",
+        "inicio": 15.651,
+        "fin": 16.719
+      }
+    ],
+    [
+      {
+        "texto": "Internet",
+        "inicio": 0,
+        "fin": 0.627
+      },
+      {
+        "texto": "lleva",
+        "inicio": 0.673,
+        "fin": 1.022
+      },
+      {
+        "texto": "años",
+        "inicio": 1.057,
+        "fin": 1.324
+      },
+      {
+        "texto": "preparándose",
+        "inicio": 1.37,
+        "fin": 1.939
+      },
+      {
+        "texto": "para",
+        "inicio": 1.997,
+        "fin": 2.136
+      },
+      {
+        "texto": "los",
+        "inicio": 2.171,
+        "fin": 2.287
+      },
+      {
+        "texto": "ordenadores",
+        "inicio": 2.345,
+        "fin": 2.879
+      },
+      {
+        "texto": "cuánticos,",
+        "inicio": 2.926,
+        "fin": 3.495
+      },
+      {
+        "texto": "que",
+        "inicio": 3.553,
+        "fin": 3.622
+      },
+      {
+        "texto": "podrían",
+        "inicio": 3.68,
+        "fin": 3.994
+      },
+      {
+        "texto": "comprometer",
+        "inicio": 4.04,
+        "fin": 4.574
+      },
+      {
+        "texto": "su",
+        "inicio": 4.621,
+        "fin": 4.702
+      },
+      {
+        "texto": "seguridad.",
+        "inicio": 4.748,
+        "fin": 5.283
+      },
+      {
+        "texto": "Por",
+        "inicio": 5.306,
+        "fin": 5.433
+      },
+      {
+        "texto": "eso,",
+        "inicio": 5.492,
+        "fin": 5.863
+      },
+      {
+        "texto": "en",
+        "inicio": 5.933,
+        "fin": 6.037
+      },
+      {
+        "texto": "agosto",
+        "inicio": 6.095,
+        "fin": 6.455
+      },
+      {
+        "texto": "de",
+        "inicio": 6.502,
+        "fin": 6.571
+      },
+      {
+        "texto": "dos",
+        "inicio": 6.618,
+        "fin": 6.769
+      },
+      {
+        "texto": "mil",
+        "inicio": 6.838,
+        "fin": 6.966
+      },
+      {
+        "texto": "veinticuatro,",
+        "inicio": 7.001,
+        "fin": 7.732
+      },
+      {
+        "texto": "el",
+        "inicio": 7.802,
+        "fin": 7.964
+      },
+      {
+        "texto": "NIST",
+        "inicio": 8.081,
+        "fin": 8.452
+      },
+      {
+        "texto": "de",
+        "inicio": 8.661,
+        "fin": 8.766
+      },
+      {
+        "texto": "Estados",
+        "inicio": 8.824,
+        "fin": 9.207
+      },
+      {
+        "texto": "Unidos",
+        "inicio": 9.276,
+        "fin": 9.613
+      },
+      {
+        "texto": "publicó",
+        "inicio": 9.683,
+        "fin": 10.077
+      },
+      {
+        "texto": "los",
+        "inicio": 10.112,
+        "fin": 10.24
+      },
+      {
+        "texto": "tres",
+        "inicio": 10.31,
+        "fin": 10.495
+      },
+      {
+        "texto": "primeros",
+        "inicio": 10.542,
+        "fin": 10.925
+      },
+      {
+        "texto": "estándares",
+        "inicio": 10.983,
+        "fin": 11.447
+      },
+      {
+        "texto": "poscuánticos.",
+        "inicio": 11.505,
+        "fin": 12.341
+      },
+      {
+        "texto": "Se",
+        "inicio": 12.492,
+        "fin": 12.644
+      },
+      {
+        "texto": "basan",
+        "inicio": 12.69,
+        "fin": 13.073
+      },
+      {
+        "texto": "en",
+        "inicio": 13.154,
+        "fin": 13.259
+      },
+      {
+        "texto": "problemas",
+        "inicio": 13.317,
+        "fin": 13.689
+      },
+      {
+        "texto": "matemáticos",
+        "inicio": 13.735,
+        "fin": 14.362
+      },
+      {
+        "texto": "que,",
+        "inicio": 14.432,
+        "fin": 14.815
+      },
+      {
+        "texto": "hasta",
+        "inicio": 14.884,
+        "fin": 15.221
+      },
+      {
+        "texto": "donde",
+        "inicio": 15.268,
+        "fin": 15.5
+      },
+      {
+        "texto": "se",
+        "inicio": 15.546,
+        "fin": 15.627
+      },
+      {
+        "texto": "sabe,",
+        "inicio": 15.674,
+        "fin": 16.08
+      },
+      {
+        "texto": "ni",
+        "inicio": 16.173,
+        "fin": 16.289
+      },
+      {
+        "texto": "con",
+        "inicio": 16.336,
+        "fin": 16.44
+      },
+      {
+        "texto": "computadoras",
+        "inicio": 16.498,
+        "fin": 17.102
+      },
+      {
+        "texto": "cuánticas",
+        "inicio": 17.172,
+        "fin": 17.648
+      },
+      {
+        "texto": "se",
+        "inicio": 17.671,
+        "fin": 17.74
+      },
+      {
+        "texto": "resuelven",
+        "inicio": 17.81,
+        "fin": 18.286
+      },
+      {
+        "texto": "de",
+        "inicio": 18.344,
+        "fin": 18.402
+      },
+      {
+        "texto": "forma",
+        "inicio": 18.46,
+        "fin": 18.716
+      },
+      {
+        "texto": "eficiente.",
+        "inicio": 18.739,
+        "fin": 19.552
+      }
+    ],
+    [
+      {
+        "texto": "La",
+        "inicio": 0,
+        "fin": 0.163
+      },
+      {
+        "texto": "base",
+        "inicio": 0.221,
+        "fin": 0.511
+      },
+      {
+        "texto": "son",
+        "inicio": 0.557,
+        "fin": 0.697
+      },
+      {
+        "texto": "las",
+        "inicio": 0.743,
+        "fin": 0.859
+      },
+      {
+        "texto": "retículas",
+        "inicio": 1.068,
+        "fin": 1.637
+      },
+      {
+        "texto": "matemáticas:",
+        "inicio": 1.707,
+        "fin": 2.566
+      },
+      {
+        "texto": "puntos",
+        "inicio": 2.601,
+        "fin": 2.914
+      },
+      {
+        "texto": "distribuidos",
+        "inicio": 2.937,
+        "fin": 3.553
+      },
+      {
+        "texto": "de",
+        "inicio": 3.599,
+        "fin": 3.657
+      },
+      {
+        "texto": "forma",
+        "inicio": 3.715,
+        "fin": 3.947
+      },
+      {
+        "texto": "regular",
+        "inicio": 4.005,
+        "fin": 4.47
+      },
+      {
+        "texto": "en",
+        "inicio": 4.551,
+        "fin": 4.644
+      },
+      {
+        "texto": "un",
+        "inicio": 4.725,
+        "fin": 4.783
+      },
+      {
+        "texto": "espacio",
+        "inicio": 4.83,
+        "fin": 5.236
+      },
+      {
+        "texto": "con",
+        "inicio": 5.283,
+        "fin": 5.41
+      },
+      {
+        "texto": "muchas",
+        "inicio": 5.445,
+        "fin": 5.724
+      },
+      {
+        "texto": "dimensiones.",
+        "inicio": 5.747,
+        "fin": 6.536
+      },
+      {
+        "texto": "Según",
+        "inicio": 6.583,
+        "fin": 6.896
+      },
+      {
+        "texto": "el",
+        "inicio": 6.954,
+        "fin": 7.012
+      },
+      {
+        "texto": "NIST,",
+        "inicio": 7.105,
+        "fin": 7.581
+      },
+      {
+        "texto": "su",
+        "inicio": 7.663,
+        "fin": 7.779
+      },
+      {
+        "texto": "dificultad",
+        "inicio": 7.825,
+        "fin": 8.348
+      },
+      {
+        "texto": "sirve",
+        "inicio": 8.406,
+        "fin": 8.696
+      },
+      {
+        "texto": "para",
+        "inicio": 8.742,
+        "fin": 8.963
+      },
+      {
+        "texto": "ML-KEM,",
+        "inicio": 9.079,
+        "fin": 9.961
+      },
+      {
+        "texto": "que",
+        "inicio": 9.996,
+        "fin": 10.089
+      },
+      {
+        "texto": "establece",
+        "inicio": 10.147,
+        "fin": 10.635
+      },
+      {
+        "texto": "claves",
+        "inicio": 10.67,
+        "fin": 11.018
+      },
+      {
+        "texto": "secretas",
+        "inicio": 11.041,
+        "fin": 11.471
+      },
+      {
+        "texto": "compartidas,",
+        "inicio": 11.517,
+        "fin": 12.307
+      },
+      {
+        "texto": "y",
+        "inicio": 12.341,
+        "fin": 12.411
+      },
+      {
+        "texto": "para",
+        "inicio": 12.504,
+        "fin": 12.725
+      },
+      {
+        "texto": "ML-DSA,",
+        "inicio": 12.817,
+        "fin": 13.804
+      },
+      {
+        "texto": "que",
+        "inicio": 13.839,
+        "fin": 13.92
+      },
+      {
+        "texto": "genera",
+        "inicio": 13.967,
+        "fin": 14.385
+      },
+      {
+        "texto": "y",
+        "inicio": 14.454,
+        "fin": 14.501
+      },
+      {
+        "texto": "verifica",
+        "inicio": 14.559,
+        "fin": 14.988
+      },
+      {
+        "texto": "firmas",
+        "inicio": 15.035,
+        "fin": 15.314
+      },
+      {
+        "texto": "digitales.",
+        "inicio": 15.348,
+        "fin": 16.208
+      }
+    ],
+    [
+      {
+        "texto": "Los",
+        "inicio": 0,
+        "fin": 0.186
+      },
+      {
+        "texto": "criptógrafos",
+        "inicio": 0.232,
+        "fin": 0.824
+      },
+      {
+        "texto": "hablan",
+        "inicio": 0.894,
+        "fin": 1.103
+      },
+      {
+        "texto": "de",
+        "inicio": 1.149,
+        "fin": 1.196
+      },
+      {
+        "texto": "una",
+        "inicio": 1.254,
+        "fin": 1.37
+      },
+      {
+        "texto": "ventaja",
+        "inicio": 1.405,
+        "fin": 1.776
+      },
+      {
+        "texto": "teórica:",
+        "inicio": 1.834,
+        "fin": 2.392
+      },
+      {
+        "texto": "el",
+        "inicio": 2.508,
+        "fin": 2.635
+      },
+      {
+        "texto": "costo",
+        "inicio": 2.705,
+        "fin": 3.019
+      },
+      {
+        "texto": "crece",
+        "inicio": 3.065,
+        "fin": 3.332
+      },
+      {
+        "texto": "más",
+        "inicio": 3.379,
+        "fin": 3.506
+      },
+      {
+        "texto": "lento.",
+        "inicio": 3.576,
+        "fin": 4.04
+      },
+      {
+        "texto": "Pero",
+        "inicio": 4.191,
+        "fin": 4.365
+      },
+      {
+        "texto": "por",
+        "inicio": 4.4,
+        "fin": 4.528
+      },
+      {
+        "texto": "ahora",
+        "inicio": 4.574,
+        "fin": 4.772
+      },
+      {
+        "texto": "no",
+        "inicio": 4.865,
+        "fin": 4.957
+      },
+      {
+        "texto": "es",
+        "inicio": 5.016,
+        "fin": 5.074
+      },
+      {
+        "texto": "un",
+        "inicio": 5.155,
+        "fin": 5.213
+      },
+      {
+        "texto": "ataque",
+        "inicio": 5.259,
+        "fin": 5.515
+      },
+      {
+        "texto": "viable.",
+        "inicio": 5.55,
+        "fin": 6.014
+      },
+      {
+        "texto": "El",
+        "inicio": 6.049,
+        "fin": 6.2
+      },
+      {
+        "texto": "CIRG,",
+        "inicio": 6.258,
+        "fin": 6.757
+      },
+      {
+        "texto": "un",
+        "inicio": 6.908,
+        "fin": 7.001
+      },
+      {
+        "texto": "grupo",
+        "inicio": 7.036,
+        "fin": 7.291
+      },
+      {
+        "texto": "independiente,",
+        "inicio": 7.326,
+        "fin": 8.162
+      },
+      {
+        "texto": "explica",
+        "inicio": 8.231,
+        "fin": 8.742
+      },
+      {
+        "texto": "que",
+        "inicio": 8.789,
+        "fin": 8.858
+      },
+      {
+        "texto": "necesita",
+        "inicio": 8.905,
+        "fin": 9.416
+      },
+      {
+        "texto": "muchos",
+        "inicio": 9.485,
+        "fin": 9.857
+      },
+      {
+        "texto": "más",
+        "inicio": 9.927,
+        "fin": 10.066
+      },
+      {
+        "texto": "recursos",
+        "inicio": 10.124,
+        "fin": 10.6
+      },
+      {
+        "texto": "que",
+        "inicio": 10.658,
+        "fin": 10.728
+      },
+      {
+        "texto": "los",
+        "inicio": 10.762,
+        "fin": 10.867
+      },
+      {
+        "texto": "mejores",
+        "inicio": 10.925,
+        "fin": 11.273
+      },
+      {
+        "texto": "ataques",
+        "inicio": 11.331,
+        "fin": 11.668
+      },
+      {
+        "texto": "conocidos.",
+        "inicio": 11.714,
+        "fin": 12.504
+      },
+      {
+        "texto": "Ni",
+        "inicio": 12.678,
+        "fin": 12.817
+      },
+      {
+        "texto": "dos",
+        "inicio": 12.852,
+        "fin": 12.98
+      },
+      {
+        "texto": "a",
+        "inicio": 13.038,
+        "fin": 13.061
+      },
+      {
+        "texto": "la",
+        "inicio": 13.096,
+        "fin": 13.154
+      },
+      {
+        "texto": "mil",
+        "inicio": 13.201,
+        "fin": 13.363
+      },
+      {
+        "texto": "operaciones",
+        "inicio": 13.456,
+        "fin": 14.014
+      },
+      {
+        "texto": "cuánticas",
+        "inicio": 14.06,
+        "fin": 14.501
+      },
+      {
+        "texto": "alcanzarían",
+        "inicio": 14.559,
+        "fin": 15.151
+      },
+      {
+        "texto": "contra",
+        "inicio": 15.209,
+        "fin": 15.476
+      },
+      {
+        "texto": "las",
+        "inicio": 15.511,
+        "fin": 15.616
+      },
+      {
+        "texto": "versiones",
+        "inicio": 15.674,
+        "fin": 16.161
+      },
+      {
+        "texto": "menos",
+        "inicio": 16.219,
+        "fin": 16.452
+      },
+      {
+        "texto": "seguras.",
+        "inicio": 16.475,
+        "fin": 17.229
+      }
+    ],
+    [
+      {
+        "texto": "Anthropic",
+        "inicio": 0,
+        "fin": 0.615
+      },
+      {
+        "texto": "reconoce",
+        "inicio": 0.766,
+        "fin": 1.207
+      },
+      {
+        "texto": "que",
+        "inicio": 1.254,
+        "fin": 1.347
+      },
+      {
+        "texto": "esto",
+        "inicio": 1.405,
+        "fin": 1.591
+      },
+      {
+        "texto": "reduce",
+        "inicio": 1.66,
+        "fin": 1.997
+      },
+      {
+        "texto": "su",
+        "inicio": 2.032,
+        "fin": 2.113
+      },
+      {
+        "texto": "confianza",
+        "inicio": 2.159,
+        "fin": 2.67
+      },
+      {
+        "texto": "a",
+        "inicio": 2.728,
+        "fin": 2.752
+      },
+      {
+        "texto": "largo",
+        "inicio": 2.798,
+        "fin": 3.077
+      },
+      {
+        "texto": "plazo",
+        "inicio": 3.111,
+        "fin": 3.437
+      },
+      {
+        "texto": "en",
+        "inicio": 3.471,
+        "fin": 3.529
+      },
+      {
+        "texto": "las",
+        "inicio": 3.576,
+        "fin": 3.704
+      },
+      {
+        "texto": "retículas",
+        "inicio": 3.878,
+        "fin": 4.423
+      },
+      {
+        "texto": "estructuradas,",
+        "inicio": 4.481,
+        "fin": 5.283
+      },
+      {
+        "texto": "mientras",
+        "inicio": 5.317,
+        "fin": 5.596
+      },
+      {
+        "texto": "sus",
+        "inicio": 5.619,
+        "fin": 5.735
+      },
+      {
+        "texto": "otros",
+        "inicio": 5.805,
+        "fin": 6.026
+      },
+      {
+        "texto": "tres",
+        "inicio": 6.072,
+        "fin": 6.246
+      },
+      {
+        "texto": "trabajos",
+        "inicio": 6.281,
+        "fin": 6.78
+      },
+      {
+        "texto": "refuerzan",
+        "inicio": 6.954,
+        "fin": 7.419
+      },
+      {
+        "texto": "la",
+        "inicio": 7.477,
+        "fin": 7.535
+      },
+      {
+        "texto": "que",
+        "inicio": 7.593,
+        "fin": 7.663
+      },
+      {
+        "texto": "tiene",
+        "inicio": 7.721,
+        "fin": 7.988
+      },
+      {
+        "texto": "en",
+        "inicio": 8.022,
+        "fin": 8.081
+      },
+      {
+        "texto": "las",
+        "inicio": 8.162,
+        "fin": 8.301
+      },
+      {
+        "texto": "no",
+        "inicio": 8.382,
+        "fin": 8.464
+      },
+      {
+        "texto": "estructuradas.",
+        "inicio": 8.51,
+        "fin": 9.427
+      },
+      {
+        "texto": "El",
+        "inicio": 9.555,
+        "fin": 9.741
+      },
+      {
+        "texto": "CIRG",
+        "inicio": 9.799,
+        "fin": 10.344
+      },
+      {
+        "texto": "espera",
+        "inicio": 10.519,
+        "fin": 10.879
+      },
+      {
+        "texto": "mejoras",
+        "inicio": 10.913,
+        "fin": 11.273
+      },
+      {
+        "texto": "del",
+        "inicio": 11.32,
+        "fin": 11.424
+      },
+      {
+        "texto": "algoritmo,",
+        "inicio": 11.471,
+        "fin": 12.098
+      },
+      {
+        "texto": "aunque",
+        "inicio": 12.167,
+        "fin": 12.399
+      },
+      {
+        "texto": "no",
+        "inicio": 12.446,
+        "fin": 12.516
+      },
+      {
+        "texto": "se",
+        "inicio": 12.562,
+        "fin": 12.632
+      },
+      {
+        "texto": "sabe",
+        "inicio": 12.666,
+        "fin": 12.91
+      },
+      {
+        "texto": "si",
+        "inicio": 12.957,
+        "fin": 13.026
+      },
+      {
+        "texto": "abaratarán",
+        "inicio": 13.061,
+        "fin": 13.595
+      },
+      {
+        "texto": "el",
+        "inicio": 13.642,
+        "fin": 13.7
+      },
+      {
+        "texto": "ataque.",
+        "inicio": 13.746,
+        "fin": 14.257
+      }
+    ],
+    [
+      {
+        "texto": "Los",
+        "inicio": 0,
+        "fin": 0.197
+      },
+      {
+        "texto": "especialistas",
+        "inicio": 0.255,
+        "fin": 1.033
+      },
+      {
+        "texto": "recomiendan",
+        "inicio": 1.207,
+        "fin": 1.718
+      },
+      {
+        "texto": "seguir",
+        "inicio": 1.776,
+        "fin": 2.09
+      },
+      {
+        "texto": "con",
+        "inicio": 2.148,
+        "fin": 2.252
+      },
+      {
+        "texto": "la",
+        "inicio": 2.299,
+        "fin": 2.345
+      },
+      {
+        "texto": "transición",
+        "inicio": 2.392,
+        "fin": 2.879
+      },
+      {
+        "texto": "poscuántica,",
+        "inicio": 2.937,
+        "fin": 3.704
+      },
+      {
+        "texto": "combinar",
+        "inicio": 3.738,
+        "fin": 4.122
+      },
+      {
+        "texto": "algoritmos",
+        "inicio": 4.168,
+        "fin": 4.725
+      },
+      {
+        "texto": "con",
+        "inicio": 4.795,
+        "fin": 4.888
+      },
+      {
+        "texto": "fundamentos",
+        "inicio": 4.934,
+        "fin": 5.433
+      },
+      {
+        "texto": "matemáticos",
+        "inicio": 5.492,
+        "fin": 6.084
+      },
+      {
+        "texto": "distintos",
+        "inicio": 6.13,
+        "fin": 6.78
+      },
+      {
+        "texto": "y",
+        "inicio": 6.896,
+        "fin": 6.954
+      },
+      {
+        "texto": "diseñar",
+        "inicio": 7.012,
+        "fin": 7.384
+      },
+      {
+        "texto": "sistemas",
+        "inicio": 7.442,
+        "fin": 7.964
+      },
+      {
+        "texto": "que",
+        "inicio": 8.011,
+        "fin": 8.081
+      },
+      {
+        "texto": "se",
+        "inicio": 8.127,
+        "fin": 8.197
+      },
+      {
+        "texto": "puedan",
+        "inicio": 8.243,
+        "fin": 8.498
+      },
+      {
+        "texto": "sustituir",
+        "inicio": 8.545,
+        "fin": 9.056
+      },
+      {
+        "texto": "rápido.",
+        "inicio": 9.114,
+        "fin": 9.59
+      },
+      {
+        "texto": "También",
+        "inicio": 9.613,
+        "fin": 9.915
+      },
+      {
+        "texto": "piden",
+        "inicio": 9.973,
+        "fin": 10.286
+      },
+      {
+        "texto": "que",
+        "inicio": 10.333,
+        "fin": 10.403
+      },
+      {
+        "texto": "los",
+        "inicio": 10.449,
+        "fin": 10.565
+      },
+      {
+        "texto": "laboratorios",
+        "inicio": 10.6,
+        "fin": 11.18
+      },
+      {
+        "texto": "de",
+        "inicio": 11.204,
+        "fin": 11.25
+      },
+      {
+        "texto": "inteligencia",
+        "inicio": 11.273,
+        "fin": 11.807
+      },
+      {
+        "texto": "artificial",
+        "inicio": 11.83,
+        "fin": 12.504
+      },
+      {
+        "texto": "colaboren",
+        "inicio": 12.597,
+        "fin": 13.131
+      },
+      {
+        "texto": "con",
+        "inicio": 13.177,
+        "fin": 13.282
+      },
+      {
+        "texto": "la",
+        "inicio": 13.328,
+        "fin": 13.386
+      },
+      {
+        "texto": "comunidad",
+        "inicio": 13.433,
+        "fin": 13.909
+      },
+      {
+        "texto": "criptográfica",
+        "inicio": 13.955,
+        "fin": 14.71
+      },
+      {
+        "texto": "para",
+        "inicio": 14.768,
+        "fin": 14.919
+      },
+      {
+        "texto": "mejorar",
+        "inicio": 14.965,
+        "fin": 15.325
+      },
+      {
+        "texto": "nuestras",
+        "inicio": 15.371,
+        "fin": 15.697
+      },
+      {
+        "texto": "defensas.",
+        "inicio": 15.72,
+        "fin": 16.347
+      }
+    ],
+    [
+      {
+        "texto": "La",
+        "inicio": 0,
+        "fin": 0.197
+      },
+      {
+        "texto": "IA",
+        "inicio": 0.221,
+        "fin": 0.488
+      },
+      {
+        "texto": "ya",
+        "inicio": 0.639,
+        "fin": 0.778
+      },
+      {
+        "texto": "no",
+        "inicio": 0.824,
+        "fin": 0.894
+      },
+      {
+        "texto": "solo",
+        "inicio": 0.94,
+        "fin": 1.115
+      },
+      {
+        "texto": "escribe",
+        "inicio": 1.138,
+        "fin": 1.474
+      },
+      {
+        "texto": "textos:",
+        "inicio": 1.533,
+        "fin": 2.183
+      },
+      {
+        "texto": "ahora",
+        "inicio": 2.241,
+        "fin": 2.461
+      },
+      {
+        "texto": "aporta",
+        "inicio": 2.485,
+        "fin": 2.856
+      },
+      {
+        "texto": "a",
+        "inicio": 2.891,
+        "fin": 2.914
+      },
+      {
+        "texto": "las",
+        "inicio": 2.949,
+        "fin": 3.053
+      },
+      {
+        "texto": "matemáticas",
+        "inicio": 3.111,
+        "fin": 3.727
+      },
+      {
+        "texto": "de",
+        "inicio": 3.773,
+        "fin": 3.82
+      },
+      {
+        "texto": "la",
+        "inicio": 3.866,
+        "fin": 3.924
+      },
+      {
+        "texto": "seguridad.",
+        "inicio": 3.971,
+        "fin": 4.516
+      },
+      {
+        "texto": "Cuéntame",
+        "inicio": 4.563,
+        "fin": 4.934
+      },
+      {
+        "texto": "en",
+        "inicio": 4.957,
+        "fin": 5.004
+      },
+      {
+        "texto": "los",
+        "inicio": 5.05,
+        "fin": 5.155
+      },
+      {
+        "texto": "comentarios:",
+        "inicio": 5.201,
+        "fin": 5.944
+      },
+      {
+        "texto": "¿confiarías",
+        "inicio": 5.968,
+        "fin": 6.478
+      },
+      {
+        "texto": "en",
+        "inicio": 6.536,
+        "fin": 6.594
+      },
+      {
+        "texto": "una",
+        "inicio": 6.664,
+        "fin": 6.803
+      },
+      {
+        "texto": "IA",
+        "inicio": 6.85,
+        "fin": 7.082
+      },
+      {
+        "texto": "para",
+        "inicio": 7.129,
+        "fin": 7.279
+      },
+      {
+        "texto": "encontrar",
+        "inicio": 7.303,
+        "fin": 7.721
+      },
+      {
+        "texto": "fallas",
+        "inicio": 7.79,
+        "fin": 8.104
+      },
+      {
+        "texto": "en",
+        "inicio": 8.15,
+        "fin": 8.197
+      },
+      {
+        "texto": "la",
+        "inicio": 8.255,
+        "fin": 8.301
+      },
+      {
+        "texto": "criptografía?",
+        "inicio": 8.336,
+        "fin": 9.195
+      },
+      {
+        "texto": "Soy",
+        "inicio": 9.242,
+        "fin": 9.462
+      },
+      {
+        "texto": "DevMorado,",
+        "inicio": 9.543,
+        "fin": 10.263
+      },
+      {
+        "texto": "sígueme",
+        "inicio": 10.31,
+        "fin": 10.658
+      },
+      {
+        "texto": "para",
+        "inicio": 10.704,
+        "fin": 10.855
+      },
+      {
+        "texto": "más",
+        "inicio": 10.89,
+        "fin": 11.018
+      },
+      {
+        "texto": "noticias",
+        "inicio": 11.076,
+        "fin": 11.447
+      },
+      {
+        "texto": "de",
+        "inicio": 11.482,
+        "fin": 11.54
+      },
+      {
+        "texto": "tecnología.",
+        "inicio": 11.587,
+        "fin": 12.446
+      }
+    ]
+  ]
+}
