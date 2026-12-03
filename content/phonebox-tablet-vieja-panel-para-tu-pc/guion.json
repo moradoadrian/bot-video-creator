@@ -1,0 +1,98 @@
+{
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "slug": "phonebox-tablet-vieja-panel-para-tu-pc",
+  "tema": "PhoneBox: convierte tu tablet o celular viejo en un panel para tu PC",
+  "etiqueta": "Herramientas para devs",
+  "gancho": {
+    "titulo": "Tu tablet vieja, ahora panel de tu PC",
+    "narracion": "¿Tienes una tablet o un celular viejo guardado en un cajón? Con PhoneBox lo conviertes en un panel para tu computadora. Te enseño cómo se instala y todo lo que puede hacer.",
+    "visual": {
+      "tipo": "imagen",
+      "imagenes": [
+        { "src": "phonebox/panel-sistema.png" },
+        { "src": "phonebox/panel-dev.png", "texto": "PhoneBox", "detalle": "Gratis y open source", "clave": "panel" }
+      ]
+    }
+  },
+  "escenas": [
+    {
+      "titulo": "¿Qué es PhoneBox?",
+      "narracion": "PhoneBox es un proyecto gratis y de código abierto que tiene dos partes: una app para Android, que va en tu tablet o celular, y un pequeño agente que corre en tu computadora, con Windows, Linux o Mac. Juntos forman un panel para tu PC, sin crear cuenta y sin nube.",
+      "visual": {
+        "tipo": "suma",
+        "partes": [
+          { "texto": "App Android", "detalle": "En tu tablet o celular", "icono": "pantalla", "clave": "una app" },
+          { "texto": "Agente de escritorio", "detalle": "Windows, Linux o Mac", "icono": "servidor", "clave": "agente" }
+        ],
+        "resultado": { "texto": "Panel para tu PC", "detalle": "Sin cuenta y sin nube", "icono": "rayo", "clave": "panel para tu PC" }
+      }
+    },
+    {
+      "titulo": "¿Cómo funciona?",
+      "narracion": "El agente lee lo que pasa en tu computadora: el procesador, la memoria, la música y hasta tus sesiones de inteligencia artificial. Lo manda por cable USB o por Wi-Fi, y la tablet lo muestra en vivo. Y también funciona al revés: tocas un botón en la tablet y tu PC obedece.",
+      "visual": {
+        "tipo": "flujo",
+        "pasos": [
+          { "texto": "Tu PC", "detalle": "CPU, música, sesiones IA", "icono": "servidor", "clave": "lee" },
+          { "texto": "USB o Wi-Fi", "detalle": "Solo dentro de tu red", "icono": "antena", "clave": "cable" },
+          { "texto": "Tu tablet", "detalle": "Lo muestra en vivo", "icono": "pantalla", "clave": "muestra" }
+        ],
+        "regreso": { "texto": "Tu PC obedece", "clave": "tocas" }
+      }
+    },
+    {
+      "titulo": "Se instala con un comando",
+      "narracion": "Instalarlo en Windows es un solo comando. Abre PowerShell normal, sin administrador, y pega esto. Descarga la última versión, revisa que el archivo no venga alterado y lo instala. Ojo: Windows puede darte un aviso porque el programa todavía no está firmado. En Linux o Mac es un comando parecido con curl.",
+      "archivo": "PowerShell",
+      "codigo": "# PowerShell normal (sin admin)\n$u = 'https://raw.githubuser' +\n  'content.com/ersinkoc/' +\n  'phonebox/main/setup.ps1'\n\nirm $u | iex",
+      "resaltar": [6]
+    },
+    {
+      "titulo": "Conecta tu tablet",
+      "narracion": "Ahora la tablet. Entra a ajustes, acerca del dispositivo, y toca siete veces el número de compilación. Activa la depuración USB, conecta el cable y toca permitir. El instalador pone la app solita y abre el panel.",
+      "visual": {
+        "tipo": "flujo",
+        "pasos": [
+          { "texto": "Modo desarrollador", "detalle": "7 toques en compilación", "icono": "engrane", "clave": "siete veces" },
+          { "texto": "Depuración USB", "detalle": "Actívala en ajustes", "icono": "codigo", "clave": "depuración" },
+          { "texto": "Conecta el cable", "detalle": "Y toca Permitir", "icono": "usuario", "clave": "conecta el cable" }
+        ],
+        "final": { "texto": "App instalada", "detalle": "El panel abre solo", "icono": "check", "clave": "solita" }
+      }
+    },
+    {
+      "titulo": "Así quedó el mío",
+      "narracion": "Y esto es lo que yo armé para programar: mi procesador, la memoria y mis sesiones de Claude Code en vivo; atajos para abrir VS Code, la terminal o mis proyectos con un toque; y cuánto llevo usado de mis límites de IA. Trae 149 widgets y 30 plantillas, y todo se edita desde el navegador.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          { "src": "phonebox/panel-dev.png", "texto": "Tu PC en vivo", "detalle": "CPU, RAM y sesiones de IA" },
+          { "src": "phonebox/panel-atajos.png", "texto": "Atajos de un toque", "detalle": "VS Code y tus proyectos", "clave": "atajos" },
+          { "src": "phonebox/panel-ia.png", "texto": "Límites de IA", "detalle": "Claude y más", "clave": "límites" }
+        ]
+      }
+    },
+    {
+      "titulo": "El extra para los que usan IA",
+      "narracion": "Y un extra para los que programamos con IA: cuando Claude Code te pide permiso para ejecutar algo, te aparece en la tablet y lo apruebas o lo rechazas desde ahí, sin regresar a la computadora.",
+      "visual": {
+        "tipo": "celular",
+        "app": "PhoneBox",
+        "notificaciones": [
+          { "titulo": "Claude Code pide permiso", "texto": "Quiere ejecutar: npm install. ¿Permitir o denegar?", "clave": "pide permiso" }
+        ]
+      }
+    }
+  ],
+  "cierre": {
+    "titulo": "¿Lo vas a probar?",
+    "narracion": "Es gratis, de código abierto, y lo encuentras en GitHub como phonebox, del usuario ersinkoc. ¿Tienes un celular viejo que convertirías en panel? Cuéntame en los comentarios y sígueme en DevMorado para más herramientas de programación."
+  },
+  "descripcion": "PhoneBox convierte una tablet o celular Android viejo en un panel para tu PC: estadísticas, sesiones de Claude Code, música y atajos, por USB o Wi-Fi, sin cuenta ni nube. Instálalo en Windows con PowerShell (sin admin): irm https://raw.githubusercontent.com/ersinkoc/phonebox/main/setup.ps1 | iex  · Repo: github.com/ersinkoc/phonebox",
+  "hashtags": ["#programacion", "#desarrolloweb", "#android", "#opensource", "#setup", "#claudecode", "#productividad", "#DevMorado"],
+  "portada": {
+    "titulo": "Tu tablet vieja como panel de tu PC",
+    "frase": "Gratis y de código abierto"
+  }
+}

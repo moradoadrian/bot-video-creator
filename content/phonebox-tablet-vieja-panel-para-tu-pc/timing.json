@@ -1,0 +1,1791 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    9.8,
+    16.85,
+    17.95,
+    19.8,
+    15.49,
+    20.19,
+    10.53,
+    13.17
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "¿Tienes",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "una",
+        "inicio": 0.4,
+        "fin": 0.48
+      },
+      {
+        "texto": "tablet",
+        "inicio": 0.56,
+        "fin": 1.04
+      },
+      {
+        "texto": "o",
+        "inicio": 1.08,
+        "fin": 1.12
+      },
+      {
+        "texto": "un",
+        "inicio": 1.2,
+        "fin": 1.28
+      },
+      {
+        "texto": "celular",
+        "inicio": 1.36,
+        "fin": 1.68
+      },
+      {
+        "texto": "viejo",
+        "inicio": 1.76,
+        "fin": 2.08
+      },
+      {
+        "texto": "guardado",
+        "inicio": 2.2,
+        "fin": 2.48
+      },
+      {
+        "texto": "en",
+        "inicio": 2.52,
+        "fin": 2.56
+      },
+      {
+        "texto": "un",
+        "inicio": 2.6,
+        "fin": 2.64
+      },
+      {
+        "texto": "cajón?",
+        "inicio": 2.72,
+        "fin": 3.12
+      },
+      {
+        "texto": "Con",
+        "inicio": 3.6,
+        "fin": 3.68
+      },
+      {
+        "texto": "PhoneBox",
+        "inicio": 3.84,
+        "fin": 4.32
+      },
+      {
+        "texto": "lo",
+        "inicio": 4.4,
+        "fin": 4.48
+      },
+      {
+        "texto": "conviertes",
+        "inicio": 4.56,
+        "fin": 4.96
+      },
+      {
+        "texto": "en",
+        "inicio": 5,
+        "fin": 5.04
+      },
+      {
+        "texto": "un",
+        "inicio": 5.12,
+        "fin": 5.2
+      },
+      {
+        "texto": "panel",
+        "inicio": 5.28,
+        "fin": 5.52
+      },
+      {
+        "texto": "para",
+        "inicio": 5.6,
+        "fin": 5.68
+      },
+      {
+        "texto": "tu",
+        "inicio": 5.76,
+        "fin": 5.84
+      },
+      {
+        "texto": "computadora.",
+        "inicio": 5.92,
+        "fin": 6.56
+      },
+      {
+        "texto": "Te",
+        "inicio": 6.88,
+        "fin": 6.96
+      },
+      {
+        "texto": "enseño",
+        "inicio": 7.08,
+        "fin": 7.36
+      },
+      {
+        "texto": "cómo",
+        "inicio": 7.4,
+        "fin": 7.52
+      },
+      {
+        "texto": "se",
+        "inicio": 7.6,
+        "fin": 7.68
+      },
+      {
+        "texto": "instala",
+        "inicio": 7.8,
+        "fin": 8.16
+      },
+      {
+        "texto": "y",
+        "inicio": 8.24,
+        "fin": 8.32
+      },
+      {
+        "texto": "todo",
+        "inicio": 8.56,
+        "fin": 8.8
+      },
+      {
+        "texto": "lo",
+        "inicio": 8.84,
+        "fin": 8.88
+      },
+      {
+        "texto": "que",
+        "inicio": 8.96,
+        "fin": 9.04
+      },
+      {
+        "texto": "puede",
+        "inicio": 9.12,
+        "fin": 9.28
+      },
+      {
+        "texto": "hacer.",
+        "inicio": 9.387,
+        "fin": 9.76
+      }
+    ],
+    [
+      {
+        "texto": "PhoneBox",
+        "inicio": 0,
+        "fin": 0.64
+      },
+      {
+        "texto": "es",
+        "inicio": 0.72,
+        "fin": 0.8
+      },
+      {
+        "texto": "un",
+        "inicio": 0.84,
+        "fin": 0.88
+      },
+      {
+        "texto": "proyecto",
+        "inicio": 0.96,
+        "fin": 1.36
+      },
+      {
+        "texto": "gratis",
+        "inicio": 1.6,
+        "fin": 1.84
+      },
+      {
+        "texto": "y",
+        "inicio": 1.92,
+        "fin": 1.96
+      },
+      {
+        "texto": "de",
+        "inicio": 2,
+        "fin": 2.08
+      },
+      {
+        "texto": "código",
+        "inicio": 2.16,
+        "fin": 2.4
+      },
+      {
+        "texto": "abierto",
+        "inicio": 2.48,
+        "fin": 2.88
+      },
+      {
+        "texto": "que",
+        "inicio": 2.96,
+        "fin": 3.04
+      },
+      {
+        "texto": "tiene",
+        "inicio": 3.08,
+        "fin": 3.44
+      },
+      {
+        "texto": "dos",
+        "inicio": 3.56,
+        "fin": 3.68
+      },
+      {
+        "texto": "partes:",
+        "inicio": 3.8,
+        "fin": 4.6
+      },
+      {
+        "texto": "una",
+        "inicio": 4.64,
+        "fin": 4.8
+      },
+      {
+        "texto": "app",
+        "inicio": 4.92,
+        "fin": 5.04
+      },
+      {
+        "texto": "para",
+        "inicio": 5.16,
+        "fin": 5.28
+      },
+      {
+        "texto": "Android,",
+        "inicio": 5.52,
+        "fin": 5.787
+      },
+      {
+        "texto": "que",
+        "inicio": 5.813,
+        "fin": 5.84
+      },
+      {
+        "texto": "va",
+        "inicio": 5.92,
+        "fin": 6
+      },
+      {
+        "texto": "en",
+        "inicio": 6.04,
+        "fin": 6.08
+      },
+      {
+        "texto": "tu",
+        "inicio": 6.16,
+        "fin": 6.24
+      },
+      {
+        "texto": "tablet",
+        "inicio": 6.44,
+        "fin": 6.64
+      },
+      {
+        "texto": "o",
+        "inicio": 6.68,
+        "fin": 6.72
+      },
+      {
+        "texto": "celular,",
+        "inicio": 6.8,
+        "fin": 7.547
+      },
+      {
+        "texto": "y",
+        "inicio": 7.573,
+        "fin": 7.6
+      },
+      {
+        "texto": "un",
+        "inicio": 7.68,
+        "fin": 7.76
+      },
+      {
+        "texto": "pequeño",
+        "inicio": 7.84,
+        "fin": 8.16
+      },
+      {
+        "texto": "agente",
+        "inicio": 8.28,
+        "fin": 8.64
+      },
+      {
+        "texto": "que",
+        "inicio": 8.72,
+        "fin": 8.8
+      },
+      {
+        "texto": "corre",
+        "inicio": 8.88,
+        "fin": 9.04
+      },
+      {
+        "texto": "en",
+        "inicio": 9.08,
+        "fin": 9.12
+      },
+      {
+        "texto": "tu",
+        "inicio": 9.16,
+        "fin": 9.2
+      },
+      {
+        "texto": "computadora,",
+        "inicio": 9.28,
+        "fin": 10.133
+      },
+      {
+        "texto": "con",
+        "inicio": 10.187,
+        "fin": 10.24
+      },
+      {
+        "texto": "Windows,",
+        "inicio": 10.32,
+        "fin": 10.88
+      },
+      {
+        "texto": "Linux",
+        "inicio": 10.96,
+        "fin": 11.36
+      },
+      {
+        "texto": "o",
+        "inicio": 11.44,
+        "fin": 11.48
+      },
+      {
+        "texto": "Mac.",
+        "inicio": 11.52,
+        "fin": 12.36
+      },
+      {
+        "texto": "Juntos",
+        "inicio": 12.4,
+        "fin": 12.88
+      },
+      {
+        "texto": "forman",
+        "inicio": 12.96,
+        "fin": 13.12
+      },
+      {
+        "texto": "un",
+        "inicio": 13.2,
+        "fin": 13.36
+      },
+      {
+        "texto": "panel",
+        "inicio": 13.52,
+        "fin": 13.68
+      },
+      {
+        "texto": "para",
+        "inicio": 13.76,
+        "fin": 13.84
+      },
+      {
+        "texto": "tu",
+        "inicio": 13.92,
+        "fin": 14
+      },
+      {
+        "texto": "PC,",
+        "inicio": 14.04,
+        "fin": 14.56
+      },
+      {
+        "texto": "sin",
+        "inicio": 14.68,
+        "fin": 14.8
+      },
+      {
+        "texto": "crear",
+        "inicio": 14.92,
+        "fin": 15.04
+      },
+      {
+        "texto": "cuenta",
+        "inicio": 15.12,
+        "fin": 15.6
+      },
+      {
+        "texto": "y",
+        "inicio": 15.68,
+        "fin": 15.76
+      },
+      {
+        "texto": "sin",
+        "inicio": 15.88,
+        "fin": 16
+      },
+      {
+        "texto": "nube.",
+        "inicio": 16.04,
+        "fin": 16.88
+      }
+    ],
+    [
+      {
+        "texto": "El",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "agente",
+        "inicio": 0.16,
+        "fin": 0.56
+      },
+      {
+        "texto": "lee",
+        "inicio": 0.68,
+        "fin": 0.8
+      },
+      {
+        "texto": "lo",
+        "inicio": 0.88,
+        "fin": 0.96
+      },
+      {
+        "texto": "que",
+        "inicio": 1.04,
+        "fin": 1.12
+      },
+      {
+        "texto": "pasa",
+        "inicio": 1.16,
+        "fin": 1.28
+      },
+      {
+        "texto": "en",
+        "inicio": 1.32,
+        "fin": 1.36
+      },
+      {
+        "texto": "tu",
+        "inicio": 1.44,
+        "fin": 1.52
+      },
+      {
+        "texto": "computadora:",
+        "inicio": 1.68,
+        "fin": 2.52
+      },
+      {
+        "texto": "el",
+        "inicio": 2.56,
+        "fin": 2.64
+      },
+      {
+        "texto": "procesador,",
+        "inicio": 2.72,
+        "fin": 3.547
+      },
+      {
+        "texto": "la",
+        "inicio": 3.573,
+        "fin": 3.6
+      },
+      {
+        "texto": "memoria,",
+        "inicio": 3.68,
+        "fin": 4.373
+      },
+      {
+        "texto": "la",
+        "inicio": 4.427,
+        "fin": 4.48
+      },
+      {
+        "texto": "música",
+        "inicio": 4.52,
+        "fin": 5.2
+      },
+      {
+        "texto": "y",
+        "inicio": 5.24,
+        "fin": 5.28
+      },
+      {
+        "texto": "hasta",
+        "inicio": 5.36,
+        "fin": 5.6
+      },
+      {
+        "texto": "tus",
+        "inicio": 5.627,
+        "fin": 5.68
+      },
+      {
+        "texto": "sesiones",
+        "inicio": 5.76,
+        "fin": 6.16
+      },
+      {
+        "texto": "de",
+        "inicio": 6.187,
+        "fin": 6.213
+      },
+      {
+        "texto": "inteligencia",
+        "inicio": 6.24,
+        "fin": 6.72
+      },
+      {
+        "texto": "artificial.",
+        "inicio": 6.8,
+        "fin": 7.96
+      },
+      {
+        "texto": "Lo",
+        "inicio": 8,
+        "fin": 8.08
+      },
+      {
+        "texto": "manda",
+        "inicio": 8.2,
+        "fin": 8.32
+      },
+      {
+        "texto": "por",
+        "inicio": 8.4,
+        "fin": 8.48
+      },
+      {
+        "texto": "cable",
+        "inicio": 8.56,
+        "fin": 8.88
+      },
+      {
+        "texto": "USB",
+        "inicio": 8.96,
+        "fin": 9.6
+      },
+      {
+        "texto": "o",
+        "inicio": 9.68,
+        "fin": 9.76
+      },
+      {
+        "texto": "por",
+        "inicio": 9.84,
+        "fin": 9.92
+      },
+      {
+        "texto": "Wi-Fi,",
+        "inicio": 10,
+        "fin": 10.68
+      },
+      {
+        "texto": "y",
+        "inicio": 10.72,
+        "fin": 10.76
+      },
+      {
+        "texto": "la",
+        "inicio": 10.8,
+        "fin": 10.96
+      },
+      {
+        "texto": "tablet",
+        "inicio": 11.16,
+        "fin": 11.36
+      },
+      {
+        "texto": "lo",
+        "inicio": 11.44,
+        "fin": 11.52
+      },
+      {
+        "texto": "muestra",
+        "inicio": 11.56,
+        "fin": 11.84
+      },
+      {
+        "texto": "en",
+        "inicio": 11.88,
+        "fin": 11.92
+      },
+      {
+        "texto": "vivo.",
+        "inicio": 12,
+        "fin": 12.92
+      },
+      {
+        "texto": "Y",
+        "inicio": 12.96,
+        "fin": 13
+      },
+      {
+        "texto": "también",
+        "inicio": 13.04,
+        "fin": 13.28
+      },
+      {
+        "texto": "funciona",
+        "inicio": 13.36,
+        "fin": 13.68
+      },
+      {
+        "texto": "al",
+        "inicio": 13.72,
+        "fin": 13.76
+      },
+      {
+        "texto": "revés:",
+        "inicio": 13.84,
+        "fin": 14.6
+      },
+      {
+        "texto": "tocas",
+        "inicio": 14.64,
+        "fin": 14.88
+      },
+      {
+        "texto": "un",
+        "inicio": 14.96,
+        "fin": 15
+      },
+      {
+        "texto": "botón",
+        "inicio": 15.04,
+        "fin": 15.28
+      },
+      {
+        "texto": "en",
+        "inicio": 15.32,
+        "fin": 15.36
+      },
+      {
+        "texto": "la",
+        "inicio": 15.44,
+        "fin": 15.52
+      },
+      {
+        "texto": "tablet",
+        "inicio": 15.76,
+        "fin": 16
+      },
+      {
+        "texto": "y",
+        "inicio": 16.04,
+        "fin": 16.08
+      },
+      {
+        "texto": "tu",
+        "inicio": 16.16,
+        "fin": 16.24
+      },
+      {
+        "texto": "PC",
+        "inicio": 16.32,
+        "fin": 16.72
+      },
+      {
+        "texto": "obedece.",
+        "inicio": 16.8,
+        "fin": 18
+      }
+    ],
+    [
+      {
+        "texto": "Instalarlo",
+        "inicio": 0,
+        "fin": 0.48
+      },
+      {
+        "texto": "en",
+        "inicio": 0.56,
+        "fin": 0.64
+      },
+      {
+        "texto": "Windows",
+        "inicio": 0.88,
+        "fin": 1.12
+      },
+      {
+        "texto": "es",
+        "inicio": 1.24,
+        "fin": 1.36
+      },
+      {
+        "texto": "un",
+        "inicio": 1.44,
+        "fin": 1.6
+      },
+      {
+        "texto": "solo",
+        "inicio": 1.64,
+        "fin": 1.84
+      },
+      {
+        "texto": "comando.",
+        "inicio": 1.92,
+        "fin": 2.827
+      },
+      {
+        "texto": "Abre",
+        "inicio": 2.853,
+        "fin": 3.04
+      },
+      {
+        "texto": "PowerShell",
+        "inicio": 3.2,
+        "fin": 3.52
+      },
+      {
+        "texto": "normal,",
+        "inicio": 3.8,
+        "fin": 4.12
+      },
+      {
+        "texto": "sin",
+        "inicio": 4.16,
+        "fin": 4.24
+      },
+      {
+        "texto": "administrador,",
+        "inicio": 4.32,
+        "fin": 5.253
+      },
+      {
+        "texto": "y",
+        "inicio": 5.307,
+        "fin": 5.36
+      },
+      {
+        "texto": "pega",
+        "inicio": 5.4,
+        "fin": 5.6
+      },
+      {
+        "texto": "esto.",
+        "inicio": 6.12,
+        "fin": 6.72
+      },
+      {
+        "texto": "Descarga",
+        "inicio": 6.8,
+        "fin": 7.04
+      },
+      {
+        "texto": "la",
+        "inicio": 7.12,
+        "fin": 7.2
+      },
+      {
+        "texto": "última",
+        "inicio": 7.28,
+        "fin": 7.6
+      },
+      {
+        "texto": "versión,",
+        "inicio": 7.72,
+        "fin": 8.28
+      },
+      {
+        "texto": "revisa",
+        "inicio": 8.32,
+        "fin": 8.64
+      },
+      {
+        "texto": "que",
+        "inicio": 8.68,
+        "fin": 8.72
+      },
+      {
+        "texto": "el",
+        "inicio": 8.747,
+        "fin": 8.773
+      },
+      {
+        "texto": "archivo",
+        "inicio": 8.8,
+        "fin": 9.2
+      },
+      {
+        "texto": "no",
+        "inicio": 9.28,
+        "fin": 9.36
+      },
+      {
+        "texto": "venga",
+        "inicio": 9.4,
+        "fin": 9.6
+      },
+      {
+        "texto": "alterado",
+        "inicio": 9.76,
+        "fin": 10.24
+      },
+      {
+        "texto": "y",
+        "inicio": 10.32,
+        "fin": 10.36
+      },
+      {
+        "texto": "lo",
+        "inicio": 10.4,
+        "fin": 10.48
+      },
+      {
+        "texto": "instala.",
+        "inicio": 10.6,
+        "fin": 11.56
+      },
+      {
+        "texto": "Ojo:",
+        "inicio": 11.6,
+        "fin": 12.2
+      },
+      {
+        "texto": "Windows",
+        "inicio": 12.24,
+        "fin": 12.64
+      },
+      {
+        "texto": "puede",
+        "inicio": 12.72,
+        "fin": 12.88
+      },
+      {
+        "texto": "darte",
+        "inicio": 12.92,
+        "fin": 13.12
+      },
+      {
+        "texto": "un",
+        "inicio": 13.2,
+        "fin": 13.24
+      },
+      {
+        "texto": "aviso",
+        "inicio": 13.28,
+        "fin": 13.6
+      },
+      {
+        "texto": "porque",
+        "inicio": 13.68,
+        "fin": 13.893
+      },
+      {
+        "texto": "el",
+        "inicio": 13.947,
+        "fin": 14
+      },
+      {
+        "texto": "programa",
+        "inicio": 14.16,
+        "fin": 14.48
+      },
+      {
+        "texto": "todavía",
+        "inicio": 14.6,
+        "fin": 14.96
+      },
+      {
+        "texto": "no",
+        "inicio": 15,
+        "fin": 15.04
+      },
+      {
+        "texto": "está",
+        "inicio": 15.12,
+        "fin": 15.28
+      },
+      {
+        "texto": "firmado.",
+        "inicio": 15.4,
+        "fin": 16.44
+      },
+      {
+        "texto": "En",
+        "inicio": 16.48,
+        "fin": 16.56
+      },
+      {
+        "texto": "Linux",
+        "inicio": 16.76,
+        "fin": 16.96
+      },
+      {
+        "texto": "o",
+        "inicio": 16.987,
+        "fin": 17.013
+      },
+      {
+        "texto": "Mac",
+        "inicio": 17.04,
+        "fin": 17.36
+      },
+      {
+        "texto": "es",
+        "inicio": 17.44,
+        "fin": 17.52
+      },
+      {
+        "texto": "un",
+        "inicio": 17.56,
+        "fin": 17.6
+      },
+      {
+        "texto": "comando",
+        "inicio": 17.68,
+        "fin": 18
+      },
+      {
+        "texto": "parecido",
+        "inicio": 18.12,
+        "fin": 18.48
+      },
+      {
+        "texto": "con",
+        "inicio": 18.56,
+        "fin": 18.8
+      },
+      {
+        "texto": "curl.",
+        "inicio": 19.28,
+        "fin": 19.84
+      }
+    ],
+    [
+      {
+        "texto": "Ahora",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "la",
+        "inicio": 0.32,
+        "fin": 0.4
+      },
+      {
+        "texto": "tablet.",
+        "inicio": 0.48,
+        "fin": 1.28
+      },
+      {
+        "texto": "Entra",
+        "inicio": 1.36,
+        "fin": 1.68
+      },
+      {
+        "texto": "a",
+        "inicio": 1.76,
+        "fin": 1.84
+      },
+      {
+        "texto": "ajustes,",
+        "inicio": 1.92,
+        "fin": 2.84
+      },
+      {
+        "texto": "acerca",
+        "inicio": 2.88,
+        "fin": 3.2
+      },
+      {
+        "texto": "del",
+        "inicio": 3.28,
+        "fin": 3.36
+      },
+      {
+        "texto": "dispositivo,",
+        "inicio": 3.44,
+        "fin": 4.267
+      },
+      {
+        "texto": "y",
+        "inicio": 4.293,
+        "fin": 4.32
+      },
+      {
+        "texto": "toca",
+        "inicio": 4.4,
+        "fin": 4.8
+      },
+      {
+        "texto": "siete",
+        "inicio": 4.84,
+        "fin": 5.12
+      },
+      {
+        "texto": "veces",
+        "inicio": 5.2,
+        "fin": 5.52
+      },
+      {
+        "texto": "el",
+        "inicio": 5.6,
+        "fin": 5.68
+      },
+      {
+        "texto": "número",
+        "inicio": 5.72,
+        "fin": 5.92
+      },
+      {
+        "texto": "de",
+        "inicio": 6,
+        "fin": 6.08
+      },
+      {
+        "texto": "compilación.",
+        "inicio": 6.16,
+        "fin": 7.4
+      },
+      {
+        "texto": "Activa",
+        "inicio": 7.44,
+        "fin": 7.76
+      },
+      {
+        "texto": "la",
+        "inicio": 7.8,
+        "fin": 7.84
+      },
+      {
+        "texto": "depuración",
+        "inicio": 7.92,
+        "fin": 8.48
+      },
+      {
+        "texto": "USB,",
+        "inicio": 8.64,
+        "fin": 9.48
+      },
+      {
+        "texto": "conecta",
+        "inicio": 9.52,
+        "fin": 9.8
+      },
+      {
+        "texto": "el",
+        "inicio": 9.84,
+        "fin": 9.92
+      },
+      {
+        "texto": "cable",
+        "inicio": 9.96,
+        "fin": 10.4
+      },
+      {
+        "texto": "y",
+        "inicio": 10.48,
+        "fin": 10.56
+      },
+      {
+        "texto": "toca",
+        "inicio": 10.6,
+        "fin": 11.04
+      },
+      {
+        "texto": "permitir.",
+        "inicio": 11.24,
+        "fin": 12.2
+      },
+      {
+        "texto": "El",
+        "inicio": 12.24,
+        "fin": 12.32
+      },
+      {
+        "texto": "instalador",
+        "inicio": 12.44,
+        "fin": 12.88
+      },
+      {
+        "texto": "pone",
+        "inicio": 13,
+        "fin": 13.12
+      },
+      {
+        "texto": "la",
+        "inicio": 13.16,
+        "fin": 13.2
+      },
+      {
+        "texto": "app",
+        "inicio": 13.28,
+        "fin": 13.44
+      },
+      {
+        "texto": "solita",
+        "inicio": 13.56,
+        "fin": 14.08
+      },
+      {
+        "texto": "y",
+        "inicio": 14.16,
+        "fin": 14.2
+      },
+      {
+        "texto": "abre",
+        "inicio": 14.24,
+        "fin": 14.4
+      },
+      {
+        "texto": "el",
+        "inicio": 14.44,
+        "fin": 14.48
+      },
+      {
+        "texto": "panel.",
+        "inicio": 14.56,
+        "fin": 15.52
+      }
+    ],
+    [
+      {
+        "texto": "Y",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "esto",
+        "inicio": 0.16,
+        "fin": 0.4
+      },
+      {
+        "texto": "es",
+        "inicio": 0.48,
+        "fin": 0.64
+      },
+      {
+        "texto": "lo",
+        "inicio": 0.68,
+        "fin": 0.72
+      },
+      {
+        "texto": "que",
+        "inicio": 0.8,
+        "fin": 0.88
+      },
+      {
+        "texto": "yo",
+        "inicio": 0.96,
+        "fin": 1.12
+      },
+      {
+        "texto": "armé",
+        "inicio": 1.24,
+        "fin": 1.44
+      },
+      {
+        "texto": "para",
+        "inicio": 1.52,
+        "fin": 1.6
+      },
+      {
+        "texto": "programar:",
+        "inicio": 1.68,
+        "fin": 2.64
+      },
+      {
+        "texto": "mi",
+        "inicio": 2.68,
+        "fin": 2.72
+      },
+      {
+        "texto": "procesador,",
+        "inicio": 2.8,
+        "fin": 3.68
+      },
+      {
+        "texto": "la",
+        "inicio": 3.76,
+        "fin": 3.8
+      },
+      {
+        "texto": "memoria",
+        "inicio": 3.84,
+        "fin": 4.48
+      },
+      {
+        "texto": "y",
+        "inicio": 4.56,
+        "fin": 4.6
+      },
+      {
+        "texto": "mis",
+        "inicio": 4.64,
+        "fin": 4.72
+      },
+      {
+        "texto": "sesiones",
+        "inicio": 4.84,
+        "fin": 5.2
+      },
+      {
+        "texto": "de",
+        "inicio": 5.24,
+        "fin": 5.28
+      },
+      {
+        "texto": "Claude",
+        "inicio": 5.36,
+        "fin": 5.6
+      },
+      {
+        "texto": "Code",
+        "inicio": 5.72,
+        "fin": 5.84
+      },
+      {
+        "texto": "en",
+        "inicio": 5.92,
+        "fin": 6
+      },
+      {
+        "texto": "vivo;",
+        "inicio": 6.04,
+        "fin": 6.72
+      },
+      {
+        "texto": "atajos",
+        "inicio": 6.88,
+        "fin": 7.2
+      },
+      {
+        "texto": "para",
+        "inicio": 7.28,
+        "fin": 7.44
+      },
+      {
+        "texto": "abrir",
+        "inicio": 7.48,
+        "fin": 7.76
+      },
+      {
+        "texto": "VS",
+        "inicio": 7.84,
+        "fin": 8.16
+      },
+      {
+        "texto": "Code,",
+        "inicio": 8.32,
+        "fin": 8.64
+      },
+      {
+        "texto": "la",
+        "inicio": 8.72,
+        "fin": 8.8
+      },
+      {
+        "texto": "terminal",
+        "inicio": 9.08,
+        "fin": 9.36
+      },
+      {
+        "texto": "o",
+        "inicio": 9.44,
+        "fin": 9.52
+      },
+      {
+        "texto": "mis",
+        "inicio": 9.6,
+        "fin": 9.68
+      },
+      {
+        "texto": "proyectos",
+        "inicio": 9.76,
+        "fin": 10.16
+      },
+      {
+        "texto": "con",
+        "inicio": 10.24,
+        "fin": 10.32
+      },
+      {
+        "texto": "un",
+        "inicio": 10.4,
+        "fin": 10.48
+      },
+      {
+        "texto": "toque;",
+        "inicio": 10.56,
+        "fin": 11.24
+      },
+      {
+        "texto": "y",
+        "inicio": 11.28,
+        "fin": 11.44
+      },
+      {
+        "texto": "cuánto",
+        "inicio": 11.48,
+        "fin": 11.76
+      },
+      {
+        "texto": "llevo",
+        "inicio": 11.84,
+        "fin": 12
+      },
+      {
+        "texto": "usado",
+        "inicio": 12.12,
+        "fin": 12.4
+      },
+      {
+        "texto": "de",
+        "inicio": 12.44,
+        "fin": 12.48
+      },
+      {
+        "texto": "mis",
+        "inicio": 12.56,
+        "fin": 12.64
+      },
+      {
+        "texto": "límites",
+        "inicio": 12.72,
+        "fin": 13.04
+      },
+      {
+        "texto": "de",
+        "inicio": 13.12,
+        "fin": 13.2
+      },
+      {
+        "texto": "IA.",
+        "inicio": 13.28,
+        "fin": 14.28
+      },
+      {
+        "texto": "Trae",
+        "inicio": 14.32,
+        "fin": 14.72
+      },
+      {
+        "texto": "149",
+        "inicio": 14.8,
+        "fin": 15.12
+      },
+      {
+        "texto": "widgets",
+        "inicio": 15.16,
+        "fin": 16.24
+      },
+      {
+        "texto": "y",
+        "inicio": 16.32,
+        "fin": 16.48
+      },
+      {
+        "texto": "30",
+        "inicio": 16.56,
+        "fin": 16.8
+      },
+      {
+        "texto": "plantillas,",
+        "inicio": 16.88,
+        "fin": 17.64
+      },
+      {
+        "texto": "y",
+        "inicio": 17.68,
+        "fin": 17.84
+      },
+      {
+        "texto": "todo",
+        "inicio": 17.92,
+        "fin": 18.16
+      },
+      {
+        "texto": "se",
+        "inicio": 18.2,
+        "fin": 18.24
+      },
+      {
+        "texto": "edita",
+        "inicio": 18.32,
+        "fin": 18.64
+      },
+      {
+        "texto": "desde",
+        "inicio": 18.72,
+        "fin": 18.84
+      },
+      {
+        "texto": "el",
+        "inicio": 18.88,
+        "fin": 18.92
+      },
+      {
+        "texto": "navegador.",
+        "inicio": 18.96,
+        "fin": 20.24
+      }
+    ],
+    [
+      {
+        "texto": "Y",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "un",
+        "inicio": 0.16,
+        "fin": 0.24
+      },
+      {
+        "texto": "extra",
+        "inicio": 0.4,
+        "fin": 0.56
+      },
+      {
+        "texto": "para",
+        "inicio": 0.64,
+        "fin": 0.72
+      },
+      {
+        "texto": "los",
+        "inicio": 0.8,
+        "fin": 0.88
+      },
+      {
+        "texto": "que",
+        "inicio": 0.92,
+        "fin": 0.96
+      },
+      {
+        "texto": "programamos",
+        "inicio": 1.04,
+        "fin": 1.6
+      },
+      {
+        "texto": "con",
+        "inicio": 1.68,
+        "fin": 1.76
+      },
+      {
+        "texto": "IA:",
+        "inicio": 1.84,
+        "fin": 2.62
+      },
+      {
+        "texto": "cuando",
+        "inicio": 2.68,
+        "fin": 2.8
+      },
+      {
+        "texto": "Claude",
+        "inicio": 2.88,
+        "fin": 3.04
+      },
+      {
+        "texto": "Code",
+        "inicio": 3.16,
+        "fin": 3.28
+      },
+      {
+        "texto": "te",
+        "inicio": 3.36,
+        "fin": 3.44
+      },
+      {
+        "texto": "pide",
+        "inicio": 3.52,
+        "fin": 3.68
+      },
+      {
+        "texto": "permiso",
+        "inicio": 3.8,
+        "fin": 4.08
+      },
+      {
+        "texto": "para",
+        "inicio": 4.16,
+        "fin": 4.24
+      },
+      {
+        "texto": "ejecutar",
+        "inicio": 4.32,
+        "fin": 4.72
+      },
+      {
+        "texto": "algo,",
+        "inicio": 4.8,
+        "fin": 5.227
+      },
+      {
+        "texto": "te",
+        "inicio": 5.253,
+        "fin": 5.28
+      },
+      {
+        "texto": "aparece",
+        "inicio": 5.36,
+        "fin": 5.64
+      },
+      {
+        "texto": "en",
+        "inicio": 5.68,
+        "fin": 5.72
+      },
+      {
+        "texto": "la",
+        "inicio": 5.76,
+        "fin": 5.84
+      },
+      {
+        "texto": "tablet",
+        "inicio": 5.92,
+        "fin": 6.32
+      },
+      {
+        "texto": "y",
+        "inicio": 6.36,
+        "fin": 6.4
+      },
+      {
+        "texto": "lo",
+        "inicio": 6.44,
+        "fin": 6.48
+      },
+      {
+        "texto": "apruebas",
+        "inicio": 6.56,
+        "fin": 7.04
+      },
+      {
+        "texto": "o",
+        "inicio": 7.08,
+        "fin": 7.12
+      },
+      {
+        "texto": "lo",
+        "inicio": 7.2,
+        "fin": 7.28
+      },
+      {
+        "texto": "rechazas",
+        "inicio": 7.36,
+        "fin": 7.76
+      },
+      {
+        "texto": "desde",
+        "inicio": 7.84,
+        "fin": 8
+      },
+      {
+        "texto": "ahí,",
+        "inicio": 8.08,
+        "fin": 8.44
+      },
+      {
+        "texto": "sin",
+        "inicio": 8.48,
+        "fin": 8.64
+      },
+      {
+        "texto": "regresar",
+        "inicio": 8.72,
+        "fin": 9.12
+      },
+      {
+        "texto": "a",
+        "inicio": 9.147,
+        "fin": 9.173
+      },
+      {
+        "texto": "la",
+        "inicio": 9.2,
+        "fin": 9.28
+      },
+      {
+        "texto": "computadora.",
+        "inicio": 9.44,
+        "fin": 10.56
+      }
+    ],
+    [
+      {
+        "texto": "Es",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "gratis,",
+        "inicio": 0.4,
+        "fin": 0.8
+      },
+      {
+        "texto": "de",
+        "inicio": 0.84,
+        "fin": 0.88
+      },
+      {
+        "texto": "código",
+        "inicio": 0.96,
+        "fin": 1.2
+      },
+      {
+        "texto": "abierto,",
+        "inicio": 1.28,
+        "fin": 1.76
+      },
+      {
+        "texto": "y",
+        "inicio": 1.8,
+        "fin": 1.84
+      },
+      {
+        "texto": "lo",
+        "inicio": 1.88,
+        "fin": 1.92
+      },
+      {
+        "texto": "encuentras",
+        "inicio": 2,
+        "fin": 2.4
+      },
+      {
+        "texto": "en",
+        "inicio": 2.44,
+        "fin": 2.48
+      },
+      {
+        "texto": "GitHub",
+        "inicio": 2.56,
+        "fin": 2.96
+      },
+      {
+        "texto": "como",
+        "inicio": 3.04,
+        "fin": 3.28
+      },
+      {
+        "texto": "phonebox,",
+        "inicio": 3.36,
+        "fin": 4.16
+      },
+      {
+        "texto": "del",
+        "inicio": 4.2,
+        "fin": 4.24
+      },
+      {
+        "texto": "usuario",
+        "inicio": 4.32,
+        "fin": 4.8
+      },
+      {
+        "texto": "ersinkoc.",
+        "inicio": 4.88,
+        "fin": 5.92
+      },
+      {
+        "texto": "¿Tienes",
+        "inicio": 6.24,
+        "fin": 6.48
+      },
+      {
+        "texto": "un",
+        "inicio": 6.56,
+        "fin": 6.6
+      },
+      {
+        "texto": "celular",
+        "inicio": 6.64,
+        "fin": 6.96
+      },
+      {
+        "texto": "viejo",
+        "inicio": 7.04,
+        "fin": 7.28
+      },
+      {
+        "texto": "que",
+        "inicio": 7.36,
+        "fin": 7.44
+      },
+      {
+        "texto": "convertirías",
+        "inicio": 7.6,
+        "fin": 8
+      },
+      {
+        "texto": "en",
+        "inicio": 8.08,
+        "fin": 8.16
+      },
+      {
+        "texto": "panel?",
+        "inicio": 8.32,
+        "fin": 8.96
+      },
+      {
+        "texto": "Cuéntame",
+        "inicio": 9,
+        "fin": 9.28
+      },
+      {
+        "texto": "en",
+        "inicio": 9.307,
+        "fin": 9.333
+      },
+      {
+        "texto": "los",
+        "inicio": 9.36,
+        "fin": 9.44
+      },
+      {
+        "texto": "comentarios",
+        "inicio": 9.52,
+        "fin": 10.08
+      },
+      {
+        "texto": "y",
+        "inicio": 10.16,
+        "fin": 10.24
+      },
+      {
+        "texto": "sígueme",
+        "inicio": 10.267,
+        "fin": 10.56
+      },
+      {
+        "texto": "en",
+        "inicio": 10.64,
+        "fin": 10.72
+      },
+      {
+        "texto": "DevMorado",
+        "inicio": 10.84,
+        "fin": 11.28
+      },
+      {
+        "texto": "para",
+        "inicio": 11.36,
+        "fin": 11.6
+      },
+      {
+        "texto": "más",
+        "inicio": 11.64,
+        "fin": 11.76
+      },
+      {
+        "texto": "herramientas",
+        "inicio": 11.8,
+        "fin": 12.24
+      },
+      {
+        "texto": "de",
+        "inicio": 12.28,
+        "fin": 12.32
+      },
+      {
+        "texto": "programación.",
+        "inicio": 12.4,
+        "fin": 13.2
+      }
+    ]
+  ]
+}
