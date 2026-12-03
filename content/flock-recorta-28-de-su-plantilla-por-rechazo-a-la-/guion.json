@@ -1,0 +1,165 @@
+{
+  "slug": "flock-recorta-28-de-su-plantilla-por-rechazo-a-la-",
+  "tema": "Flock recorta 28% de su plantilla por rechazo a la vigilancia",
+  "gancho": {
+    "titulo": "Flock despide a 28% del equipo",
+    "narracion": "Una empresa de vigilancia con inteligencia artificial, valuada en más de ocho mil millones de dólares, despidió a casi tres de cada diez empleados.",
+    "visual": {
+      "tipo": "cifra",
+      "valor": 28,
+      "decimales": 0,
+      "prefijo": "",
+      "sufijo": "%",
+      "texto": "De la plantilla de Flock",
+      "detalle": "Recorte anunciado este miércoles",
+      "maximo": 100,
+      "clave": "casi tres de cada diez"
+    }
+  },
+  "cierre": {
+    "titulo": "¿Seguridad o vigilancia?",
+    "narracion": "Cámaras que ayudan a la policía, pero que también preocupan por la privacidad. Dime en los comentarios: ¿dónde pondrías el límite? Soy DevMorado, y aquí te explico la tecnología sin rollos. Síguenos."
+  },
+  "descripcion": "Según Ars Technica, Flock Safety recortará 28% de su plantilla por el crecimiento lento y el rechazo a su tecnología de vigilancia. Te cuento qué pasó y qué sigue.",
+  "hashtags": [
+    "#flock",
+    "#vigilancia",
+    "#privacidad",
+    "#inteligenciaartificial",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué pasó?",
+      "narracion": "Según Ars Technica, Flock Safety recortará veintiocho por ciento de su plantilla, más de trescientos cincuenta empleos. La empresa habla de crecimiento más lento y de rechazo público a su tecnología.",
+      "visual": {
+        "tipo": "titular",
+        "medio": "Ars Technica",
+        "titular": "Flock recorta 28% de su plantilla mientras crece el rechazo a la vigilancia",
+        "clave": "Ars Technica",
+        "subrayar": "28% de su plantilla",
+        "claveSubrayar": "veintiocho por ciento"
+      }
+    },
+    {
+      "titulo": "¿Qué hace Flock?",
+      "narracion": "Hay decenas de miles de cámaras y lectores de placas. Flock junta sus datos para las policías de Estados Unidos. Y lleva tiempo bajo la lupa por problemas de privacidad.",
+      "visual": {
+        "tipo": "flujo",
+        "pasos": [
+          {
+            "texto": "Cámaras",
+            "detalle": "Y lectores de placas",
+            "icono": "pantalla",
+            "clave": "cámaras"
+          },
+          {
+            "texto": "Flock",
+            "detalle": "Reúne los datos",
+            "icono": "base-datos",
+            "clave": "junta sus datos"
+          },
+          {
+            "texto": "Policías",
+            "detalle": "De Estados Unidos",
+            "icono": "escudo",
+            "clave": "policías"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "bajo la lupa",
+        "resaltar": "lupa"
+      }
+    },
+    {
+      "titulo": "El rechazo político",
+      "narracion": "En agosto, Florida ordenó quitar de sus carreteras cámaras como las de Flock, y Texas cortó fondos estatales. En septiembre, legisladores republicanos presentaron la llamada Flock-Off Act para retener dinero federal.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          {
+            "texto": "Florida",
+            "detalle": "Quitar cámaras de carreteras",
+            "icono": "alerta",
+            "clave": "Florida"
+          },
+          {
+            "texto": "Texas",
+            "detalle": "Sin fondos estatales",
+            "icono": "candado",
+            "clave": "Texas"
+          },
+          {
+            "texto": "Flock-Off Act",
+            "detalle": "Frena fondos federales",
+            "icono": "lista",
+            "clave": "Flock-Off Act"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Los despidos",
+      "narracion": "Ojo: ya había un recorte de dieciocho por ciento en octubre. Ahora son veintiocho por ciento. Habrá liquidación y apoyo para encontrar nuevo trabajo. Los fundadores dicen que es su año más difícil.",
+      "visual": {
+        "tipo": "grafica",
+        "titulo": "Recortes de plantilla",
+        "unidad": "%",
+        "barras": [
+          {
+            "etiqueta": "Octubre",
+            "valor": 18,
+            "clave": "dieciocho por ciento"
+          },
+          {
+            "etiqueta": "Ahora",
+            "valor": 28,
+            "clave": "veintiocho por ciento"
+          }
+        ],
+        "destacar": 1
+      },
+      "impacto": {
+        "frase": "su año más difícil",
+        "resaltar": "difícil"
+      }
+    },
+    {
+      "titulo": "¿Qué sigue?",
+      "narracion": "Flock dice que se enfocará en drones, su línea de más rápido crecimiento. Y en las próximas semanas lanzará un producto con la eficacia de sus lectores de placas, pero con más protecciones contra abusos.",
+      "visual": {
+        "tipo": "recorrido",
+        "pasos": [
+          {
+            "texto": "Drones",
+            "detalle": "Su línea más rápida",
+            "icono": "avion",
+            "clave": "drones"
+          },
+          {
+            "texto": "Nuevo producto",
+            "detalle": "En las próximas semanas",
+            "icono": "rayo",
+            "clave": "próximas semanas"
+          },
+          {
+            "texto": "Más protecciones",
+            "detalle": "Contra abusos",
+            "icono": "escudo",
+            "clave": "protecciones"
+          }
+        ]
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 3 dic 2026",
+  "portada": {
+    "titulo": "Flock despide a 28%",
+    "frase": "El rechazo a la vigilancia pega"
+  }
+}

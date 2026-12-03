@@ -1,0 +1,193 @@
+{
+  "slug": "alertas-de-emergencia-en-celulares-sin-internet-ni",
+  "tema": "Alertas de emergencia en celulares sin internet ni saldo: así llegarán en México",
+  "gancho": {
+    "titulo": "Alertas sin internet ni saldo",
+    "narracion": "Según Wired, México prepara alertas para tu celular por huracanes y tsunamis, sin internet ni saldo. Te cuento cómo funcionan.",
+    "visual": {
+      "tipo": "titular",
+      "medio": "Wired en español",
+      "titular": "Sin internet ni saldo: así llegarán las alertas de huracanes a celulares en México",
+      "resumen": "El sistema se probará el 19 de marzo del próximo año.",
+      "clave": "Wired",
+      "subrayar": "Sin internet ni saldo",
+      "claveSubrayar": "internet ni saldo"
+    }
+  },
+  "cierre": {
+    "titulo": "¿Ya revisaste tu celular?",
+    "narracion": "Dime en los comentarios: ¿ya revisaste si tienes activadas las alertas de emergencia? Soy DevMorado, y aquí te explico la tecnología sin rollos. Síguenos para más noticias que sí te importan."
+  },
+  "descripcion": "Según Wired en español, México tendrá alertas en celulares por huracanes, tsunamis y lluvias severas, sin internet ni saldo. Se probarán el 19 de marzo de 2027. Te explico cómo prepararte.",
+  "hashtags": [
+    "#alertas",
+    "#proteccioncivil",
+    "#huracanes",
+    "#mexico",
+    "#celulares",
+    "#tecnologia",
+    "#noticias"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué viene?",
+      "narracion": "México tendrá un sistema que enviará avisos a los celulares en zonas de riesgo por huracanes, tsunamis y lluvias severas. Funcionará parecido a la alerta sísmica y la presentó la presidenta Claudia Sheinbaum.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          {
+            "texto": "Huracanes",
+            "detalle": "Zonas de riesgo",
+            "icono": "alerta",
+            "clave": "huracanes"
+          },
+          {
+            "texto": "Tsunamis",
+            "detalle": "Aviso al celular",
+            "icono": "antena",
+            "clave": "tsunamis"
+          },
+          {
+            "texto": "Lluvias severas",
+            "detalle": "Aviso al celular",
+            "icono": "gota",
+            "clave": "lluvias severas"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "parecido a la alerta sísmica",
+        "resaltar": "sísmica"
+      }
+    },
+    {
+      "titulo": "¿Cómo llega el aviso?",
+      "narracion": "Cada instancia evalúa su fenómeno: el Servicio Meteorológico Nacional las lluvias, la Secretaría de Marina los tsunamis. Protección Civil procesa la información y la retransmite por redes móviles cinco G, cuatro G, tres G y dos G.",
+      "visual": {
+        "tipo": "recorrido",
+        "pasos": [
+          {
+            "texto": "Evaluación",
+            "detalle": "SMN, Marina y otros",
+            "icono": "lista",
+            "clave": "evalúa"
+          },
+          {
+            "texto": "Protección Civil",
+            "detalle": "Procesa la información",
+            "icono": "escudo",
+            "clave": "Protección Civil"
+          },
+          {
+            "texto": "Redes móviles",
+            "detalle": "5G, 4G, 3G y 2G",
+            "icono": "antena",
+            "clave": "redes móviles"
+          },
+          {
+            "texto": "Tu celular",
+            "detalle": "Zona vulnerable",
+            "icono": "pantalla",
+            "clave": "cinco G"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Sin app ni saldo",
+      "narracion": "Las autoridades dicen que no tendrás que descargar nada ni tener internet, saldo o datos. Y aseguran que tu privacidad estará protegida, porque la plataforma no necesita tu número telefónico.",
+      "visual": {
+        "tipo": "celular",
+        "app": "Emergencias",
+        "notificaciones": [
+          {
+            "titulo": "Sin descargar app",
+            "texto": "No necesitas instalar nada para recibir los avisos.",
+            "clave": "descargar"
+          },
+          {
+            "titulo": "Sin internet ni saldo",
+            "texto": "Tampoco datos móviles, según las autoridades.",
+            "clave": "internet, saldo o datos"
+          },
+          {
+            "titulo": "Privacidad protegida",
+            "texto": "La plataforma no requiere tu número telefónico.",
+            "clave": "privacidad"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "no necesita tu número",
+        "resaltar": "número"
+      }
+    },
+    {
+      "titulo": "Prepara tu celular",
+      "narracion": "Recomiendan instalar la última versión del sistema operativo y entrar a Ajustes para revisar que estén encendidas las alertas de emergencia inalámbricas. También activa la ubicación y usa la zona horaria de México.",
+      "visual": {
+        "tipo": "flujo",
+        "pasos": [
+          {
+            "texto": "Actualiza",
+            "detalle": "Última versión",
+            "icono": "engrane",
+            "clave": "última versión"
+          },
+          {
+            "texto": "Ajustes",
+            "detalle": "Alertas inalámbricas",
+            "icono": "menu",
+            "clave": "Ajustes"
+          },
+          {
+            "texto": "Interruptor",
+            "detalle": "Déjalo encendido",
+            "icono": "check",
+            "clave": "encendidas"
+          },
+          {
+            "texto": "Ubicación",
+            "detalle": "Zona horaria de México",
+            "icono": "antena",
+            "clave": "ubicación"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "¿Qué sigue?",
+      "narracion": "La primera prueba será el diecinueve de marzo de dos mil veintisiete, y ahí conocerás el sonido nuevo de las alertas graves. Según las autoridades, el sistema entrará en operación antes de la próxima temporada de huracanes.",
+      "visual": {
+        "tipo": "recorrido",
+        "pasos": [
+          {
+            "texto": "Primera prueba",
+            "detalle": "19 mar 2027",
+            "icono": "reloj",
+            "clave": "diecinueve de marzo"
+          },
+          {
+            "texto": "Sonido nuevo",
+            "detalle": "Alertas graves",
+            "icono": "alerta",
+            "clave": "sonido nuevo"
+          },
+          {
+            "texto": "En operación",
+            "detalle": "Antes de huracanes",
+            "icono": "check",
+            "clave": "temporada de huracanes"
+          }
+        ]
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 2 dic 2026",
+  "portada": {
+    "titulo": "Alertas sin internet ni saldo",
+    "frase": "Así llegarán a tu celular"
+  }
+}

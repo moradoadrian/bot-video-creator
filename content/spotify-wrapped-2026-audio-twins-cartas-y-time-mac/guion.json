@@ -1,0 +1,175 @@
+{
+  "slug": "spotify-wrapped-2026-audio-twins-cartas-y-time-mac",
+  "tema": "Spotify Wrapped 2026: Audio Twins, cartas y Time Machine",
+  "gancho": {
+    "titulo": "¡Ya llegó tu Wrapped 2026!",
+    "narracion": "Ya salió tu Spotify Wrapped y este año te empareja con un gemelo musical en algún lugar del mundo. Te cuento qué trae de nuevo.",
+    "visual": {
+      "tipo": "versus",
+      "lados": [
+        {
+          "texto": "Tú",
+          "detalle": "Tu música del año",
+          "icono": "usuario",
+          "clave": "Spotify Wrapped"
+        },
+        {
+          "texto": "Audio Twin",
+          "detalle": "Alguien en el mundo",
+          "icono": "antena",
+          "clave": "gemelo musical"
+        }
+      ]
+    }
+  },
+  "cierre": {
+    "titulo": "¿Cómo te salió?",
+    "narracion": "Dime en los comentarios: ¿qué Sound Status te tocó y cuál es tu Listening Age? Soy DevMorado, y aquí te explico la tecnología sin rollos. Síguenos para más noticias."
+  },
+  "descripcion": "Según TechCrunch, el Spotify Wrapped 2026 trae Audio Twins, tarjetas de artistas, Sound Status y una Time Machine. Ya está disponible en la app de iOS y Android.",
+  "hashtags": [
+    "#spotify",
+    "#spotifywrapped",
+    "#wrapped2026",
+    "#musica",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "Qué trae el Wrapped",
+      "narracion": "Según TechCrunch, el Wrapped de dos mil veintiséis suma el Audio Twin, tarjetas coleccionables de tus artistas favoritos y una Time Machine para ver cómo ha cambiado tu gusto musical con los años.",
+      "visual": {
+        "tipo": "titular",
+        "medio": "TechCrunch",
+        "titular": "Spotify Wrapped 2026 introduce Audio Twins, cartas de artistas y una Time Machine",
+        "clave": "TechCrunch",
+        "subrayar": "Audio Twins",
+        "claveSubrayar": "Audio Twin"
+      }
+    },
+    {
+      "titulo": "Tu Audio Twin",
+      "narracion": "Spotify te empareja de forma anónima con alguien cuyo gusto es parecido al tuyo y te deja ver en qué parte del mundo vive. Además te muestra una de sus canciones favoritas, que según Spotify te va a encantar.",
+      "visual": {
+        "tipo": "recorrido",
+        "pasos": [
+          {
+            "texto": "Emparejamiento",
+            "detalle": "Anónimo",
+            "icono": "usuario",
+            "clave": "de forma anónima"
+          },
+          {
+            "texto": "Dónde vive",
+            "detalle": "Ubicación en el mundo",
+            "icono": "antena",
+            "clave": "en qué parte del mundo"
+          },
+          {
+            "texto": "Su canción top",
+            "detalle": "Una que te gustaría",
+            "icono": "rayo",
+            "clave": "una de sus canciones favoritas"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "te va a encantar",
+        "resaltar": "encantar"
+      }
+    },
+    {
+      "titulo": "Cartas y Sound Status",
+      "narracion": "Tus artistas más escuchados se vuelven tarjetas coleccionables para compartir, con el tiempo que les dedicaste. Y el Sound Status te clasifica: puede que andes soltero con música nueva o en un triángulo amoroso entre dos favoritos.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          {
+            "texto": "Cartas de artistas",
+            "detalle": "Para compartir",
+            "icono": "imagen",
+            "clave": "tarjetas coleccionables"
+          },
+          {
+            "texto": "Soltero",
+            "detalle": "Abierto a artistas nuevos",
+            "icono": "usuario",
+            "clave": "soltero"
+          },
+          {
+            "texto": "Triángulo amoroso",
+            "detalle": "Dos favoritos",
+            "icono": "rayo",
+            "clave": "triángulo amoroso"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Time Machine y más",
+      "narracion": "La Time Machine mira tus gustos de años pasados, ideal si llevas tiempo en Spotify. También regresan el Wrapped Party con hasta nueve amigos, que ahora tienen veinticuatro horas para unirse, y la Edad de Escucha.",
+      "visual": {
+        "tipo": "cascada",
+        "fichas": [
+          {
+            "texto": "Time Machine",
+            "detalle": "Cómo cambió tu gusto",
+            "icono": "reloj",
+            "clave": "Time Machine"
+          },
+          {
+            "texto": "Wrapped Party",
+            "detalle": "Hasta nueve amigos",
+            "icono": "usuario",
+            "clave": "nueve amigos"
+          },
+          {
+            "texto": "24 horas",
+            "detalle": "Para unirse",
+            "icono": "reloj",
+            "clave": "veinticuatro horas"
+          },
+          {
+            "texto": "Listening Age",
+            "detalle": "Adivina tu edad",
+            "icono": "check",
+            "clave": "Edad de Escucha"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Dónde lo ves",
+      "narracion": "Wrapped salió este miércoles dos de diciembre en la app de Spotify para iOS y Android. Ojo: necesitas tener la última versión instalada, así que actualiza antes de entrar.",
+      "visual": {
+        "tipo": "celular",
+        "app": "Spotify",
+        "notificaciones": [
+          {
+            "titulo": "Tu Wrapped 2026",
+            "texto": "Disponible en iOS y Android",
+            "clave": "iOS y Android"
+          },
+          {
+            "titulo": "Actualiza la app",
+            "texto": "Necesitas la última versión",
+            "clave": "última versión"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "actualiza antes de entrar",
+        "resaltar": "actualiza"
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 2 dic 2026",
+  "portada": {
+    "titulo": "Spotify Wrapped 2026",
+    "frase": "Conoce a tu Audio Twin"
+  }
+}

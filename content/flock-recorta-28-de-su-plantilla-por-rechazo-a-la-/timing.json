@@ -1,0 +1,1108 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    8.52,
+    12.93,
+    10.92,
+    14.45,
+    13.64,
+    11.96,
+    13.01
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "Una",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "empresa",
+        "inicio": 0.36,
+        "fin": 0.56
+      },
+      {
+        "texto": "de",
+        "inicio": 0.6,
+        "fin": 0.64
+      },
+      {
+        "texto": "vigilancia",
+        "inicio": 0.72,
+        "fin": 1.2
+      },
+      {
+        "texto": "con",
+        "inicio": 1.28,
+        "fin": 1.36
+      },
+      {
+        "texto": "inteligencia",
+        "inicio": 1.44,
+        "fin": 1.92
+      },
+      {
+        "texto": "artificial,",
+        "inicio": 2,
+        "fin": 2.8
+      },
+      {
+        "texto": "valuada",
+        "inicio": 2.88,
+        "fin": 3.2
+      },
+      {
+        "texto": "en",
+        "inicio": 3.28,
+        "fin": 3.36
+      },
+      {
+        "texto": "más",
+        "inicio": 3.4,
+        "fin": 3.52
+      },
+      {
+        "texto": "de",
+        "inicio": 3.56,
+        "fin": 3.6
+      },
+      {
+        "texto": "ocho",
+        "inicio": 3.68,
+        "fin": 3.84
+      },
+      {
+        "texto": "mil",
+        "inicio": 4.08,
+        "fin": 4.24
+      },
+      {
+        "texto": "millones",
+        "inicio": 4.32,
+        "fin": 4.8
+      },
+      {
+        "texto": "de",
+        "inicio": 4.84,
+        "fin": 4.88
+      },
+      {
+        "texto": "dólares,",
+        "inicio": 4.96,
+        "fin": 5.68
+      },
+      {
+        "texto": "despidió",
+        "inicio": 5.76,
+        "fin": 6.08
+      },
+      {
+        "texto": "a",
+        "inicio": 6.16,
+        "fin": 6.24
+      },
+      {
+        "texto": "casi",
+        "inicio": 6.373,
+        "fin": 6.64
+      },
+      {
+        "texto": "tres",
+        "inicio": 6.8,
+        "fin": 6.96
+      },
+      {
+        "texto": "de",
+        "inicio": 7.04,
+        "fin": 7.12
+      },
+      {
+        "texto": "cada",
+        "inicio": 7.2,
+        "fin": 7.36
+      },
+      {
+        "texto": "diez",
+        "inicio": 7.44,
+        "fin": 7.68
+      },
+      {
+        "texto": "empleados.",
+        "inicio": 7.84,
+        "fin": 8.48
+      }
+    ],
+    [
+      {
+        "texto": "Según",
+        "inicio": 0,
+        "fin": 0.4
+      },
+      {
+        "texto": "Ars",
+        "inicio": 0.48,
+        "fin": 0.72
+      },
+      {
+        "texto": "Technica,",
+        "inicio": 0.8,
+        "fin": 1.52
+      },
+      {
+        "texto": "Flock",
+        "inicio": 1.56,
+        "fin": 1.76
+      },
+      {
+        "texto": "Safety",
+        "inicio": 1.84,
+        "fin": 2.32
+      },
+      {
+        "texto": "recortará",
+        "inicio": 2.4,
+        "fin": 2.88
+      },
+      {
+        "texto": "veintiocho",
+        "inicio": 2.96,
+        "fin": 3.52
+      },
+      {
+        "texto": "por",
+        "inicio": 3.6,
+        "fin": 3.76
+      },
+      {
+        "texto": "ciento",
+        "inicio": 3.8,
+        "fin": 4
+      },
+      {
+        "texto": "de",
+        "inicio": 4.08,
+        "fin": 4.16
+      },
+      {
+        "texto": "su",
+        "inicio": 4.2,
+        "fin": 4.24
+      },
+      {
+        "texto": "plantilla,",
+        "inicio": 4.32,
+        "fin": 5.147
+      },
+      {
+        "texto": "más",
+        "inicio": 5.173,
+        "fin": 5.28
+      },
+      {
+        "texto": "de",
+        "inicio": 5.36,
+        "fin": 5.44
+      },
+      {
+        "texto": "trescientos",
+        "inicio": 5.56,
+        "fin": 6.08
+      },
+      {
+        "texto": "cincuenta",
+        "inicio": 6.12,
+        "fin": 6.56
+      },
+      {
+        "texto": "empleos.",
+        "inicio": 6.72,
+        "fin": 7.867
+      },
+      {
+        "texto": "La",
+        "inicio": 7.893,
+        "fin": 7.92
+      },
+      {
+        "texto": "empresa",
+        "inicio": 8.2,
+        "fin": 8.48
+      },
+      {
+        "texto": "habla",
+        "inicio": 8.56,
+        "fin": 8.72
+      },
+      {
+        "texto": "de",
+        "inicio": 8.8,
+        "fin": 8.88
+      },
+      {
+        "texto": "crecimiento",
+        "inicio": 8.96,
+        "fin": 9.44
+      },
+      {
+        "texto": "más",
+        "inicio": 9.48,
+        "fin": 9.68
+      },
+      {
+        "texto": "lento",
+        "inicio": 9.72,
+        "fin": 10.16
+      },
+      {
+        "texto": "y",
+        "inicio": 10.24,
+        "fin": 10.4
+      },
+      {
+        "texto": "de",
+        "inicio": 10.44,
+        "fin": 10.48
+      },
+      {
+        "texto": "rechazo",
+        "inicio": 10.56,
+        "fin": 11.04
+      },
+      {
+        "texto": "público",
+        "inicio": 11.08,
+        "fin": 11.44
+      },
+      {
+        "texto": "a",
+        "inicio": 11.48,
+        "fin": 11.52
+      },
+      {
+        "texto": "su",
+        "inicio": 11.56,
+        "fin": 11.6
+      },
+      {
+        "texto": "tecnología.",
+        "inicio": 11.68,
+        "fin": 12.96
+      }
+    ],
+    [
+      {
+        "texto": "Hay",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "decenas",
+        "inicio": 0.32,
+        "fin": 0.72
+      },
+      {
+        "texto": "de",
+        "inicio": 0.8,
+        "fin": 0.88
+      },
+      {
+        "texto": "miles",
+        "inicio": 0.96,
+        "fin": 1.2
+      },
+      {
+        "texto": "de",
+        "inicio": 1.28,
+        "fin": 1.36
+      },
+      {
+        "texto": "cámaras",
+        "inicio": 1.44,
+        "fin": 1.84
+      },
+      {
+        "texto": "y",
+        "inicio": 1.92,
+        "fin": 1.96
+      },
+      {
+        "texto": "lectores",
+        "inicio": 2,
+        "fin": 2.4
+      },
+      {
+        "texto": "de",
+        "inicio": 2.48,
+        "fin": 2.56
+      },
+      {
+        "texto": "placas.",
+        "inicio": 2.6,
+        "fin": 3.56
+      },
+      {
+        "texto": "Flock",
+        "inicio": 3.6,
+        "fin": 4
+      },
+      {
+        "texto": "junta",
+        "inicio": 4.08,
+        "fin": 4.32
+      },
+      {
+        "texto": "sus",
+        "inicio": 4.4,
+        "fin": 4.56
+      },
+      {
+        "texto": "datos",
+        "inicio": 4.72,
+        "fin": 4.88
+      },
+      {
+        "texto": "para",
+        "inicio": 4.96,
+        "fin": 5.04
+      },
+      {
+        "texto": "las",
+        "inicio": 5.12,
+        "fin": 5.28
+      },
+      {
+        "texto": "policías",
+        "inicio": 5.387,
+        "fin": 5.76
+      },
+      {
+        "texto": "de",
+        "inicio": 5.8,
+        "fin": 5.84
+      },
+      {
+        "texto": "Estados",
+        "inicio": 5.96,
+        "fin": 6.24
+      },
+      {
+        "texto": "Unidos.",
+        "inicio": 6.32,
+        "fin": 7.467
+      },
+      {
+        "texto": "Y",
+        "inicio": 7.493,
+        "fin": 7.52
+      },
+      {
+        "texto": "lleva",
+        "inicio": 7.56,
+        "fin": 7.84
+      },
+      {
+        "texto": "tiempo",
+        "inicio": 7.92,
+        "fin": 8.16
+      },
+      {
+        "texto": "bajo",
+        "inicio": 8.24,
+        "fin": 8.4
+      },
+      {
+        "texto": "la",
+        "inicio": 8.48,
+        "fin": 8.56
+      },
+      {
+        "texto": "lupa",
+        "inicio": 8.6,
+        "fin": 8.88
+      },
+      {
+        "texto": "por",
+        "inicio": 9,
+        "fin": 9.12
+      },
+      {
+        "texto": "problemas",
+        "inicio": 9.2,
+        "fin": 9.52
+      },
+      {
+        "texto": "de",
+        "inicio": 9.6,
+        "fin": 9.68
+      },
+      {
+        "texto": "privacidad.",
+        "inicio": 9.76,
+        "fin": 10.96
+      }
+    ],
+    [
+      {
+        "texto": "En",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "agosto,",
+        "inicio": 0.24,
+        "fin": 0.88
+      },
+      {
+        "texto": "Florida",
+        "inicio": 0.96,
+        "fin": 1.36
+      },
+      {
+        "texto": "ordenó",
+        "inicio": 1.52,
+        "fin": 1.72
+      },
+      {
+        "texto": "quitar",
+        "inicio": 1.76,
+        "fin": 2.08
+      },
+      {
+        "texto": "de",
+        "inicio": 2.12,
+        "fin": 2.16
+      },
+      {
+        "texto": "sus",
+        "inicio": 2.24,
+        "fin": 2.32
+      },
+      {
+        "texto": "carreteras",
+        "inicio": 2.4,
+        "fin": 3.04
+      },
+      {
+        "texto": "cámaras",
+        "inicio": 3.12,
+        "fin": 3.52
+      },
+      {
+        "texto": "como",
+        "inicio": 3.6,
+        "fin": 3.68
+      },
+      {
+        "texto": "las",
+        "inicio": 3.76,
+        "fin": 3.84
+      },
+      {
+        "texto": "de",
+        "inicio": 3.92,
+        "fin": 4
+      },
+      {
+        "texto": "Flock,",
+        "inicio": 4.04,
+        "fin": 4.72
+      },
+      {
+        "texto": "y",
+        "inicio": 4.8,
+        "fin": 4.88
+      },
+      {
+        "texto": "Texas",
+        "inicio": 5.12,
+        "fin": 5.36
+      },
+      {
+        "texto": "cortó",
+        "inicio": 5.44,
+        "fin": 5.76
+      },
+      {
+        "texto": "fondos",
+        "inicio": 5.84,
+        "fin": 6.16
+      },
+      {
+        "texto": "estatales.",
+        "inicio": 6.24,
+        "fin": 7.467
+      },
+      {
+        "texto": "En",
+        "inicio": 7.493,
+        "fin": 7.52
+      },
+      {
+        "texto": "septiembre,",
+        "inicio": 7.6,
+        "fin": 8.373
+      },
+      {
+        "texto": "legisladores",
+        "inicio": 8.427,
+        "fin": 8.96
+      },
+      {
+        "texto": "republicanos",
+        "inicio": 9.04,
+        "fin": 9.68
+      },
+      {
+        "texto": "presentaron",
+        "inicio": 9.88,
+        "fin": 10.24
+      },
+      {
+        "texto": "la",
+        "inicio": 10.28,
+        "fin": 10.32
+      },
+      {
+        "texto": "llamada",
+        "inicio": 10.36,
+        "fin": 10.88
+      },
+      {
+        "texto": "Flock-Off",
+        "inicio": 10.96,
+        "fin": 11.6
+      },
+      {
+        "texto": "Act",
+        "inicio": 11.68,
+        "fin": 12.16
+      },
+      {
+        "texto": "para",
+        "inicio": 12.28,
+        "fin": 12.4
+      },
+      {
+        "texto": "retener",
+        "inicio": 12.52,
+        "fin": 12.88
+      },
+      {
+        "texto": "dinero",
+        "inicio": 13,
+        "fin": 13.28
+      },
+      {
+        "texto": "federal.",
+        "inicio": 13.32,
+        "fin": 14.48
+      }
+    ],
+    [
+      {
+        "texto": "Ojo:",
+        "inicio": 0,
+        "fin": 0.8
+      },
+      {
+        "texto": "ya",
+        "inicio": 0.88,
+        "fin": 0.96
+      },
+      {
+        "texto": "había",
+        "inicio": 1.04,
+        "fin": 1.28
+      },
+      {
+        "texto": "un",
+        "inicio": 1.32,
+        "fin": 1.36
+      },
+      {
+        "texto": "recorte",
+        "inicio": 1.44,
+        "fin": 1.84
+      },
+      {
+        "texto": "de",
+        "inicio": 1.92,
+        "fin": 2
+      },
+      {
+        "texto": "dieciocho",
+        "inicio": 2.12,
+        "fin": 2.56
+      },
+      {
+        "texto": "por",
+        "inicio": 2.64,
+        "fin": 2.72
+      },
+      {
+        "texto": "ciento",
+        "inicio": 2.8,
+        "fin": 3.04
+      },
+      {
+        "texto": "en",
+        "inicio": 3.08,
+        "fin": 3.12
+      },
+      {
+        "texto": "octubre.",
+        "inicio": 3.24,
+        "fin": 4
+      },
+      {
+        "texto": "Ahora",
+        "inicio": 4.08,
+        "fin": 4.48
+      },
+      {
+        "texto": "son",
+        "inicio": 4.56,
+        "fin": 4.8
+      },
+      {
+        "texto": "veintiocho",
+        "inicio": 4.84,
+        "fin": 5.44
+      },
+      {
+        "texto": "por",
+        "inicio": 5.52,
+        "fin": 5.6
+      },
+      {
+        "texto": "ciento.",
+        "inicio": 5.64,
+        "fin": 6.747
+      },
+      {
+        "texto": "Habrá",
+        "inicio": 6.773,
+        "fin": 6.96
+      },
+      {
+        "texto": "liquidación",
+        "inicio": 7.12,
+        "fin": 7.68
+      },
+      {
+        "texto": "y",
+        "inicio": 7.76,
+        "fin": 7.8
+      },
+      {
+        "texto": "apoyo",
+        "inicio": 7.84,
+        "fin": 8.24
+      },
+      {
+        "texto": "para",
+        "inicio": 8.32,
+        "fin": 8.4
+      },
+      {
+        "texto": "encontrar",
+        "inicio": 8.48,
+        "fin": 8.88
+      },
+      {
+        "texto": "nuevo",
+        "inicio": 8.96,
+        "fin": 9.2
+      },
+      {
+        "texto": "trabajo.",
+        "inicio": 9.28,
+        "fin": 10.28
+      },
+      {
+        "texto": "Los",
+        "inicio": 10.32,
+        "fin": 10.4
+      },
+      {
+        "texto": "fundadores",
+        "inicio": 10.52,
+        "fin": 10.96
+      },
+      {
+        "texto": "dicen",
+        "inicio": 11.04,
+        "fin": 11.28
+      },
+      {
+        "texto": "que",
+        "inicio": 11.32,
+        "fin": 11.36
+      },
+      {
+        "texto": "es",
+        "inicio": 11.44,
+        "fin": 11.52
+      },
+      {
+        "texto": "su",
+        "inicio": 11.56,
+        "fin": 11.6
+      },
+      {
+        "texto": "año",
+        "inicio": 11.68,
+        "fin": 12
+      },
+      {
+        "texto": "más",
+        "inicio": 12.08,
+        "fin": 12.24
+      },
+      {
+        "texto": "difícil.",
+        "inicio": 12.32,
+        "fin": 13.68
+      }
+    ],
+    [
+      {
+        "texto": "Flock",
+        "inicio": 0,
+        "fin": 0.4
+      },
+      {
+        "texto": "dice",
+        "inicio": 0.48,
+        "fin": 0.72
+      },
+      {
+        "texto": "que",
+        "inicio": 0.76,
+        "fin": 0.8
+      },
+      {
+        "texto": "se",
+        "inicio": 0.88,
+        "fin": 0.92
+      },
+      {
+        "texto": "enfocará",
+        "inicio": 0.96,
+        "fin": 1.36
+      },
+      {
+        "texto": "en",
+        "inicio": 1.44,
+        "fin": 1.52
+      },
+      {
+        "texto": "drones,",
+        "inicio": 1.56,
+        "fin": 2.28
+      },
+      {
+        "texto": "su",
+        "inicio": 2.32,
+        "fin": 2.4
+      },
+      {
+        "texto": "línea",
+        "inicio": 2.48,
+        "fin": 2.72
+      },
+      {
+        "texto": "de",
+        "inicio": 2.8,
+        "fin": 2.88
+      },
+      {
+        "texto": "más",
+        "inicio": 2.96,
+        "fin": 3.12
+      },
+      {
+        "texto": "rápido",
+        "inicio": 3.2,
+        "fin": 3.52
+      },
+      {
+        "texto": "crecimiento.",
+        "inicio": 3.6,
+        "fin": 4.76
+      },
+      {
+        "texto": "Y",
+        "inicio": 4.8,
+        "fin": 4.827
+      },
+      {
+        "texto": "en",
+        "inicio": 4.853,
+        "fin": 4.88
+      },
+      {
+        "texto": "las",
+        "inicio": 4.96,
+        "fin": 5.04
+      },
+      {
+        "texto": "próximas",
+        "inicio": 5.08,
+        "fin": 5.36
+      },
+      {
+        "texto": "semanas",
+        "inicio": 5.44,
+        "fin": 5.92
+      },
+      {
+        "texto": "lanzará",
+        "inicio": 6,
+        "fin": 6.24
+      },
+      {
+        "texto": "un",
+        "inicio": 6.32,
+        "fin": 6.4
+      },
+      {
+        "texto": "producto",
+        "inicio": 6.6,
+        "fin": 6.8
+      },
+      {
+        "texto": "con",
+        "inicio": 6.88,
+        "fin": 6.96
+      },
+      {
+        "texto": "la",
+        "inicio": 7,
+        "fin": 7.04
+      },
+      {
+        "texto": "eficacia",
+        "inicio": 7.12,
+        "fin": 7.6
+      },
+      {
+        "texto": "de",
+        "inicio": 7.64,
+        "fin": 7.68
+      },
+      {
+        "texto": "sus",
+        "inicio": 7.76,
+        "fin": 7.84
+      },
+      {
+        "texto": "lectores",
+        "inicio": 7.92,
+        "fin": 8.24
+      },
+      {
+        "texto": "de",
+        "inicio": 8.32,
+        "fin": 8.4
+      },
+      {
+        "texto": "placas,",
+        "inicio": 8.44,
+        "fin": 9.08
+      },
+      {
+        "texto": "pero",
+        "inicio": 9.12,
+        "fin": 9.32
+      },
+      {
+        "texto": "con",
+        "inicio": 9.36,
+        "fin": 9.6
+      },
+      {
+        "texto": "más",
+        "inicio": 9.64,
+        "fin": 9.84
+      },
+      {
+        "texto": "protecciones",
+        "inicio": 9.92,
+        "fin": 10.4
+      },
+      {
+        "texto": "contra",
+        "inicio": 10.52,
+        "fin": 10.64
+      },
+      {
+        "texto": "abusos.",
+        "inicio": 10.72,
+        "fin": 12
+      }
+    ],
+    [
+      {
+        "texto": "Cámaras",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "que",
+        "inicio": 0.4,
+        "fin": 0.44
+      },
+      {
+        "texto": "ayudan",
+        "inicio": 0.48,
+        "fin": 0.72
+      },
+      {
+        "texto": "a",
+        "inicio": 0.8,
+        "fin": 0.84
+      },
+      {
+        "texto": "la",
+        "inicio": 0.88,
+        "fin": 0.96
+      },
+      {
+        "texto": "policía,",
+        "inicio": 1,
+        "fin": 1.72
+      },
+      {
+        "texto": "pero",
+        "inicio": 1.76,
+        "fin": 2.08
+      },
+      {
+        "texto": "que",
+        "inicio": 2.16,
+        "fin": 2.24
+      },
+      {
+        "texto": "también",
+        "inicio": 2.28,
+        "fin": 2.64
+      },
+      {
+        "texto": "preocupan",
+        "inicio": 2.72,
+        "fin": 3.12
+      },
+      {
+        "texto": "por",
+        "inicio": 3.16,
+        "fin": 3.2
+      },
+      {
+        "texto": "la",
+        "inicio": 3.28,
+        "fin": 3.36
+      },
+      {
+        "texto": "privacidad.",
+        "inicio": 3.44,
+        "fin": 4.68
+      },
+      {
+        "texto": "Dime",
+        "inicio": 4.72,
+        "fin": 4.8
+      },
+      {
+        "texto": "en",
+        "inicio": 4.84,
+        "fin": 4.88
+      },
+      {
+        "texto": "los",
+        "inicio": 4.96,
+        "fin": 5.04
+      },
+      {
+        "texto": "comentarios:",
+        "inicio": 5.08,
+        "fin": 6.107
+      },
+      {
+        "texto": "¿dónde",
+        "inicio": 6.133,
+        "fin": 6.4
+      },
+      {
+        "texto": "pondrías",
+        "inicio": 6.52,
+        "fin": 6.8
+      },
+      {
+        "texto": "el",
+        "inicio": 6.88,
+        "fin": 6.96
+      },
+      {
+        "texto": "límite?",
+        "inicio": 7.04,
+        "fin": 8.2
+      },
+      {
+        "texto": "Soy",
+        "inicio": 8.24,
+        "fin": 8.4
+      },
+      {
+        "texto": "DevMorado,",
+        "inicio": 8.48,
+        "fin": 9.227
+      },
+      {
+        "texto": "y",
+        "inicio": 9.253,
+        "fin": 9.28
+      },
+      {
+        "texto": "aquí",
+        "inicio": 9.36,
+        "fin": 9.48
+      },
+      {
+        "texto": "te",
+        "inicio": 9.52,
+        "fin": 9.56
+      },
+      {
+        "texto": "explico",
+        "inicio": 9.6,
+        "fin": 9.92
+      },
+      {
+        "texto": "la",
+        "inicio": 10,
+        "fin": 10.08
+      },
+      {
+        "texto": "tecnología",
+        "inicio": 10.12,
+        "fin": 10.96
+      },
+      {
+        "texto": "sin",
+        "inicio": 11.04,
+        "fin": 11.2
+      },
+      {
+        "texto": "rollos.",
+        "inicio": 11.28,
+        "fin": 12.12
+      },
+      {
+        "texto": "Síguenos.",
+        "inicio": 12.16,
+        "fin": 13.04
+      }
+    ]
+  ]
+}

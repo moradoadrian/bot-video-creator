@@ -1,0 +1,1133 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    8.2,
+    12.36,
+    15.57,
+    11.89,
+    12.83,
+    12.75,
+    11.55
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "Según",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "Wired,",
+        "inicio": 0.4,
+        "fin": 1.04
+      },
+      {
+        "texto": "México",
+        "inicio": 1.12,
+        "fin": 1.52
+      },
+      {
+        "texto": "prepara",
+        "inicio": 1.6,
+        "fin": 1.84
+      },
+      {
+        "texto": "alertas",
+        "inicio": 2,
+        "fin": 2.32
+      },
+      {
+        "texto": "para",
+        "inicio": 2.4,
+        "fin": 2.48
+      },
+      {
+        "texto": "tu",
+        "inicio": 2.56,
+        "fin": 2.64
+      },
+      {
+        "texto": "celular",
+        "inicio": 2.72,
+        "fin": 3.12
+      },
+      {
+        "texto": "por",
+        "inicio": 3.2,
+        "fin": 3.28
+      },
+      {
+        "texto": "huracanes",
+        "inicio": 3.307,
+        "fin": 3.84
+      },
+      {
+        "texto": "y",
+        "inicio": 3.92,
+        "fin": 3.96
+      },
+      {
+        "texto": "tsunamis,",
+        "inicio": 4,
+        "fin": 4.8
+      },
+      {
+        "texto": "sin",
+        "inicio": 4.92,
+        "fin": 5.04
+      },
+      {
+        "texto": "internet",
+        "inicio": 5.32,
+        "fin": 5.6
+      },
+      {
+        "texto": "ni",
+        "inicio": 5.84,
+        "fin": 5.92
+      },
+      {
+        "texto": "saldo.",
+        "inicio": 6,
+        "fin": 6.64
+      },
+      {
+        "texto": "Te",
+        "inicio": 6.88,
+        "fin": 6.96
+      },
+      {
+        "texto": "cuento",
+        "inicio": 7,
+        "fin": 7.2
+      },
+      {
+        "texto": "cómo",
+        "inicio": 7.28,
+        "fin": 7.44
+      },
+      {
+        "texto": "funcionan.",
+        "inicio": 7.56,
+        "fin": 8.16
+      }
+    ],
+    [
+      {
+        "texto": "México",
+        "inicio": 0,
+        "fin": 0.4
+      },
+      {
+        "texto": "tendrá",
+        "inicio": 0.48,
+        "fin": 0.72
+      },
+      {
+        "texto": "un",
+        "inicio": 0.76,
+        "fin": 0.8
+      },
+      {
+        "texto": "sistema",
+        "inicio": 0.84,
+        "fin": 1.28
+      },
+      {
+        "texto": "que",
+        "inicio": 1.36,
+        "fin": 1.44
+      },
+      {
+        "texto": "enviará",
+        "inicio": 1.52,
+        "fin": 1.8
+      },
+      {
+        "texto": "avisos",
+        "inicio": 1.84,
+        "fin": 2.24
+      },
+      {
+        "texto": "a",
+        "inicio": 2.28,
+        "fin": 2.32
+      },
+      {
+        "texto": "los",
+        "inicio": 2.36,
+        "fin": 2.4
+      },
+      {
+        "texto": "celulares",
+        "inicio": 2.48,
+        "fin": 3.04
+      },
+      {
+        "texto": "en",
+        "inicio": 3.12,
+        "fin": 3.2
+      },
+      {
+        "texto": "zonas",
+        "inicio": 3.28,
+        "fin": 3.52
+      },
+      {
+        "texto": "de",
+        "inicio": 3.6,
+        "fin": 3.68
+      },
+      {
+        "texto": "riesgo",
+        "inicio": 3.8,
+        "fin": 4.08
+      },
+      {
+        "texto": "por",
+        "inicio": 4.16,
+        "fin": 4.24
+      },
+      {
+        "texto": "huracanes,",
+        "inicio": 4.293,
+        "fin": 5.067
+      },
+      {
+        "texto": "tsunamis",
+        "inicio": 5.093,
+        "fin": 5.68
+      },
+      {
+        "texto": "y",
+        "inicio": 5.76,
+        "fin": 5.84
+      },
+      {
+        "texto": "lluvias",
+        "inicio": 5.88,
+        "fin": 6.16
+      },
+      {
+        "texto": "severas.",
+        "inicio": 6.2,
+        "fin": 7.16
+      },
+      {
+        "texto": "Funcionará",
+        "inicio": 7.2,
+        "fin": 7.68
+      },
+      {
+        "texto": "parecido",
+        "inicio": 7.8,
+        "fin": 8.08
+      },
+      {
+        "texto": "a",
+        "inicio": 8.16,
+        "fin": 8.24
+      },
+      {
+        "texto": "la",
+        "inicio": 8.267,
+        "fin": 8.293
+      },
+      {
+        "texto": "alerta",
+        "inicio": 8.32,
+        "fin": 8.64
+      },
+      {
+        "texto": "sísmica",
+        "inicio": 8.72,
+        "fin": 9.36
+      },
+      {
+        "texto": "y",
+        "inicio": 9.4,
+        "fin": 9.44
+      },
+      {
+        "texto": "la",
+        "inicio": 9.48,
+        "fin": 9.52
+      },
+      {
+        "texto": "presentó",
+        "inicio": 9.6,
+        "fin": 9.96
+      },
+      {
+        "texto": "la",
+        "inicio": 10,
+        "fin": 10.08
+      },
+      {
+        "texto": "presidenta",
+        "inicio": 10.2,
+        "fin": 10.72
+      },
+      {
+        "texto": "Claudia",
+        "inicio": 10.8,
+        "fin": 11.12
+      },
+      {
+        "texto": "Sheinbaum.",
+        "inicio": 11.2,
+        "fin": 12.4
+      }
+    ],
+    [
+      {
+        "texto": "Cada",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "instancia",
+        "inicio": 0.24,
+        "fin": 0.88
+      },
+      {
+        "texto": "evalúa",
+        "inicio": 0.96,
+        "fin": 1.36
+      },
+      {
+        "texto": "su",
+        "inicio": 1.44,
+        "fin": 1.52
+      },
+      {
+        "texto": "fenómeno:",
+        "inicio": 1.6,
+        "fin": 2.427
+      },
+      {
+        "texto": "el",
+        "inicio": 2.453,
+        "fin": 2.48
+      },
+      {
+        "texto": "Servicio",
+        "inicio": 2.56,
+        "fin": 2.88
+      },
+      {
+        "texto": "Meteorológico",
+        "inicio": 2.96,
+        "fin": 3.6
+      },
+      {
+        "texto": "Nacional",
+        "inicio": 3.68,
+        "fin": 4.24
+      },
+      {
+        "texto": "las",
+        "inicio": 4.32,
+        "fin": 4.48
+      },
+      {
+        "texto": "lluvias,",
+        "inicio": 4.52,
+        "fin": 5.32
+      },
+      {
+        "texto": "la",
+        "inicio": 5.36,
+        "fin": 5.4
+      },
+      {
+        "texto": "Secretaría",
+        "inicio": 5.44,
+        "fin": 5.92
+      },
+      {
+        "texto": "de",
+        "inicio": 5.96,
+        "fin": 6
+      },
+      {
+        "texto": "Marina",
+        "inicio": 6.08,
+        "fin": 6.56
+      },
+      {
+        "texto": "los",
+        "inicio": 6.64,
+        "fin": 6.72
+      },
+      {
+        "texto": "tsunamis.",
+        "inicio": 6.8,
+        "fin": 7.893
+      },
+      {
+        "texto": "Protección",
+        "inicio": 7.947,
+        "fin": 8.24
+      },
+      {
+        "texto": "Civil",
+        "inicio": 8.32,
+        "fin": 8.64
+      },
+      {
+        "texto": "procesa",
+        "inicio": 8.72,
+        "fin": 9.08
+      },
+      {
+        "texto": "la",
+        "inicio": 9.12,
+        "fin": 9.227
+      },
+      {
+        "texto": "información",
+        "inicio": 9.333,
+        "fin": 9.92
+      },
+      {
+        "texto": "y",
+        "inicio": 9.96,
+        "fin": 10
+      },
+      {
+        "texto": "la",
+        "inicio": 10.08,
+        "fin": 10.16
+      },
+      {
+        "texto": "retransmite",
+        "inicio": 10.24,
+        "fin": 10.8
+      },
+      {
+        "texto": "por",
+        "inicio": 10.88,
+        "fin": 10.96
+      },
+      {
+        "texto": "redes",
+        "inicio": 11.04,
+        "fin": 11.2
+      },
+      {
+        "texto": "móviles",
+        "inicio": 11.28,
+        "fin": 11.84
+      },
+      {
+        "texto": "cinco",
+        "inicio": 11.92,
+        "fin": 12.24
+      },
+      {
+        "texto": "G,",
+        "inicio": 12.48,
+        "fin": 12.76
+      },
+      {
+        "texto": "cuatro",
+        "inicio": 12.8,
+        "fin": 13.04
+      },
+      {
+        "texto": "G,",
+        "inicio": 13.2,
+        "fin": 13.64
+      },
+      {
+        "texto": "tres",
+        "inicio": 13.68,
+        "fin": 13.92
+      },
+      {
+        "texto": "G",
+        "inicio": 14,
+        "fin": 14.32
+      },
+      {
+        "texto": "y",
+        "inicio": 14.4,
+        "fin": 14.48
+      },
+      {
+        "texto": "dos",
+        "inicio": 14.6,
+        "fin": 14.72
+      },
+      {
+        "texto": "G.",
+        "inicio": 14.8,
+        "fin": 15.52
+      }
+    ],
+    [
+      {
+        "texto": "Las",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "autoridades",
+        "inicio": 0.28,
+        "fin": 0.8
+      },
+      {
+        "texto": "dicen",
+        "inicio": 0.92,
+        "fin": 1.2
+      },
+      {
+        "texto": "que",
+        "inicio": 1.28,
+        "fin": 1.36
+      },
+      {
+        "texto": "no",
+        "inicio": 1.44,
+        "fin": 1.6
+      },
+      {
+        "texto": "tendrás",
+        "inicio": 1.653,
+        "fin": 1.92
+      },
+      {
+        "texto": "que",
+        "inicio": 2,
+        "fin": 2.08
+      },
+      {
+        "texto": "descargar",
+        "inicio": 2.2,
+        "fin": 2.64
+      },
+      {
+        "texto": "nada",
+        "inicio": 2.68,
+        "fin": 3.04
+      },
+      {
+        "texto": "ni",
+        "inicio": 3.12,
+        "fin": 3.2
+      },
+      {
+        "texto": "tener",
+        "inicio": 3.28,
+        "fin": 3.52
+      },
+      {
+        "texto": "internet,",
+        "inicio": 3.88,
+        "fin": 4.28
+      },
+      {
+        "texto": "saldo",
+        "inicio": 4.32,
+        "fin": 4.8
+      },
+      {
+        "texto": "o",
+        "inicio": 4.88,
+        "fin": 4.92
+      },
+      {
+        "texto": "datos.",
+        "inicio": 4.96,
+        "fin": 5.86
+      },
+      {
+        "texto": "Y",
+        "inicio": 5.88,
+        "fin": 5.9
+      },
+      {
+        "texto": "aseguran",
+        "inicio": 5.92,
+        "fin": 6.32
+      },
+      {
+        "texto": "que",
+        "inicio": 6.4,
+        "fin": 6.48
+      },
+      {
+        "texto": "tu",
+        "inicio": 6.52,
+        "fin": 6.56
+      },
+      {
+        "texto": "privacidad",
+        "inicio": 6.68,
+        "fin": 7.12
+      },
+      {
+        "texto": "estará",
+        "inicio": 7.2,
+        "fin": 7.44
+      },
+      {
+        "texto": "protegida,",
+        "inicio": 7.52,
+        "fin": 8.293
+      },
+      {
+        "texto": "porque",
+        "inicio": 8.347,
+        "fin": 8.48
+      },
+      {
+        "texto": "la",
+        "inicio": 8.52,
+        "fin": 8.56
+      },
+      {
+        "texto": "plataforma",
+        "inicio": 8.6,
+        "fin": 9.28
+      },
+      {
+        "texto": "no",
+        "inicio": 9.36,
+        "fin": 9.52
+      },
+      {
+        "texto": "necesita",
+        "inicio": 9.573,
+        "fin": 10.08
+      },
+      {
+        "texto": "tu",
+        "inicio": 10.12,
+        "fin": 10.16
+      },
+      {
+        "texto": "número",
+        "inicio": 10.24,
+        "fin": 10.48
+      },
+      {
+        "texto": "telefónico.",
+        "inicio": 10.6,
+        "fin": 11.84
+      }
+    ],
+    [
+      {
+        "texto": "Recomiendan",
+        "inicio": 0,
+        "fin": 0.56
+      },
+      {
+        "texto": "instalar",
+        "inicio": 0.68,
+        "fin": 1.04
+      },
+      {
+        "texto": "la",
+        "inicio": 1.12,
+        "fin": 1.2
+      },
+      {
+        "texto": "última",
+        "inicio": 1.28,
+        "fin": 1.6
+      },
+      {
+        "texto": "versión",
+        "inicio": 1.72,
+        "fin": 1.92
+      },
+      {
+        "texto": "del",
+        "inicio": 2,
+        "fin": 2.08
+      },
+      {
+        "texto": "sistema",
+        "inicio": 2.12,
+        "fin": 2.48
+      },
+      {
+        "texto": "operativo",
+        "inicio": 2.6,
+        "fin": 3.2
+      },
+      {
+        "texto": "y",
+        "inicio": 3.28,
+        "fin": 3.32
+      },
+      {
+        "texto": "entrar",
+        "inicio": 3.36,
+        "fin": 3.68
+      },
+      {
+        "texto": "a",
+        "inicio": 3.72,
+        "fin": 3.76
+      },
+      {
+        "texto": "Ajustes",
+        "inicio": 3.84,
+        "fin": 4.48
+      },
+      {
+        "texto": "para",
+        "inicio": 4.56,
+        "fin": 4.64
+      },
+      {
+        "texto": "revisar",
+        "inicio": 4.72,
+        "fin": 5.12
+      },
+      {
+        "texto": "que",
+        "inicio": 5.2,
+        "fin": 5.24
+      },
+      {
+        "texto": "estén",
+        "inicio": 5.28,
+        "fin": 5.52
+      },
+      {
+        "texto": "encendidas",
+        "inicio": 5.64,
+        "fin": 6.16
+      },
+      {
+        "texto": "las",
+        "inicio": 6.24,
+        "fin": 6.32
+      },
+      {
+        "texto": "alertas",
+        "inicio": 6.48,
+        "fin": 6.72
+      },
+      {
+        "texto": "de",
+        "inicio": 6.8,
+        "fin": 6.84
+      },
+      {
+        "texto": "emergencia",
+        "inicio": 6.88,
+        "fin": 7.36
+      },
+      {
+        "texto": "inalámbricas.",
+        "inicio": 7.44,
+        "fin": 8.747
+      },
+      {
+        "texto": "También",
+        "inicio": 8.773,
+        "fin": 9.2
+      },
+      {
+        "texto": "activa",
+        "inicio": 9.28,
+        "fin": 9.6
+      },
+      {
+        "texto": "la",
+        "inicio": 9.64,
+        "fin": 9.68
+      },
+      {
+        "texto": "ubicación",
+        "inicio": 9.8,
+        "fin": 10.4
+      },
+      {
+        "texto": "y",
+        "inicio": 10.48,
+        "fin": 10.52
+      },
+      {
+        "texto": "usa",
+        "inicio": 10.56,
+        "fin": 10.8
+      },
+      {
+        "texto": "la",
+        "inicio": 10.88,
+        "fin": 10.96
+      },
+      {
+        "texto": "zona",
+        "inicio": 11,
+        "fin": 11.2
+      },
+      {
+        "texto": "horaria",
+        "inicio": 11.28,
+        "fin": 11.6
+      },
+      {
+        "texto": "de",
+        "inicio": 11.64,
+        "fin": 11.68
+      },
+      {
+        "texto": "México.",
+        "inicio": 11.72,
+        "fin": 12.88
+      }
+    ],
+    [
+      {
+        "texto": "La",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "primera",
+        "inicio": 0.16,
+        "fin": 0.48
+      },
+      {
+        "texto": "prueba",
+        "inicio": 0.52,
+        "fin": 0.8
+      },
+      {
+        "texto": "será",
+        "inicio": 0.88,
+        "fin": 1.067
+      },
+      {
+        "texto": "el",
+        "inicio": 1.093,
+        "fin": 1.12
+      },
+      {
+        "texto": "diecinueve",
+        "inicio": 1.2,
+        "fin": 1.76
+      },
+      {
+        "texto": "de",
+        "inicio": 1.84,
+        "fin": 1.92
+      },
+      {
+        "texto": "marzo",
+        "inicio": 2.04,
+        "fin": 2.24
+      },
+      {
+        "texto": "de",
+        "inicio": 2.28,
+        "fin": 2.32
+      },
+      {
+        "texto": "dos",
+        "inicio": 2.4,
+        "fin": 2.56
+      },
+      {
+        "texto": "mil",
+        "inicio": 2.64,
+        "fin": 2.72
+      },
+      {
+        "texto": "veintisiete,",
+        "inicio": 2.76,
+        "fin": 3.64
+      },
+      {
+        "texto": "y",
+        "inicio": 3.68,
+        "fin": 3.72
+      },
+      {
+        "texto": "ahí",
+        "inicio": 3.76,
+        "fin": 4.08
+      },
+      {
+        "texto": "conocerás",
+        "inicio": 4.16,
+        "fin": 4.56
+      },
+      {
+        "texto": "el",
+        "inicio": 4.64,
+        "fin": 4.72
+      },
+      {
+        "texto": "sonido",
+        "inicio": 4.8,
+        "fin": 5.12
+      },
+      {
+        "texto": "nuevo",
+        "inicio": 5.16,
+        "fin": 5.44
+      },
+      {
+        "texto": "de",
+        "inicio": 5.48,
+        "fin": 5.52
+      },
+      {
+        "texto": "las",
+        "inicio": 5.6,
+        "fin": 5.68
+      },
+      {
+        "texto": "alertas",
+        "inicio": 5.76,
+        "fin": 6.16
+      },
+      {
+        "texto": "graves.",
+        "inicio": 6.2,
+        "fin": 7.16
+      },
+      {
+        "texto": "Según",
+        "inicio": 7.2,
+        "fin": 7.36
+      },
+      {
+        "texto": "las",
+        "inicio": 7.44,
+        "fin": 7.52
+      },
+      {
+        "texto": "autoridades,",
+        "inicio": 7.68,
+        "fin": 8.36
+      },
+      {
+        "texto": "el",
+        "inicio": 8.4,
+        "fin": 8.48
+      },
+      {
+        "texto": "sistema",
+        "inicio": 8.52,
+        "fin": 8.88
+      },
+      {
+        "texto": "entrará",
+        "inicio": 9,
+        "fin": 9.28
+      },
+      {
+        "texto": "en",
+        "inicio": 9.32,
+        "fin": 9.36
+      },
+      {
+        "texto": "operación",
+        "inicio": 9.44,
+        "fin": 10
+      },
+      {
+        "texto": "antes",
+        "inicio": 10.08,
+        "fin": 10.32
+      },
+      {
+        "texto": "de",
+        "inicio": 10.36,
+        "fin": 10.4
+      },
+      {
+        "texto": "la",
+        "inicio": 10.48,
+        "fin": 10.56
+      },
+      {
+        "texto": "próxima",
+        "inicio": 10.64,
+        "fin": 11.04
+      },
+      {
+        "texto": "temporada",
+        "inicio": 11.16,
+        "fin": 11.52
+      },
+      {
+        "texto": "de",
+        "inicio": 11.56,
+        "fin": 11.6
+      },
+      {
+        "texto": "huracanes.",
+        "inicio": 11.627,
+        "fin": 12.8
+      }
+    ],
+    [
+      {
+        "texto": "Dime",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "en",
+        "inicio": 0.2,
+        "fin": 0.24
+      },
+      {
+        "texto": "los",
+        "inicio": 0.32,
+        "fin": 0.4
+      },
+      {
+        "texto": "comentarios:",
+        "inicio": 0.48,
+        "fin": 1.44
+      },
+      {
+        "texto": "¿ya",
+        "inicio": 1.493,
+        "fin": 1.6
+      },
+      {
+        "texto": "revisaste",
+        "inicio": 1.64,
+        "fin": 2.16
+      },
+      {
+        "texto": "si",
+        "inicio": 2.24,
+        "fin": 2.32
+      },
+      {
+        "texto": "tienes",
+        "inicio": 2.4,
+        "fin": 2.56
+      },
+      {
+        "texto": "activadas",
+        "inicio": 2.72,
+        "fin": 3.12
+      },
+      {
+        "texto": "las",
+        "inicio": 3.2,
+        "fin": 3.28
+      },
+      {
+        "texto": "alertas",
+        "inicio": 3.44,
+        "fin": 3.68
+      },
+      {
+        "texto": "de",
+        "inicio": 3.72,
+        "fin": 3.76
+      },
+      {
+        "texto": "emergencia?",
+        "inicio": 3.8,
+        "fin": 5.2
+      },
+      {
+        "texto": "Soy",
+        "inicio": 5.24,
+        "fin": 5.44
+      },
+      {
+        "texto": "DevMorado,",
+        "inicio": 5.56,
+        "fin": 6.267
+      },
+      {
+        "texto": "y",
+        "inicio": 6.293,
+        "fin": 6.32
+      },
+      {
+        "texto": "aquí",
+        "inicio": 6.4,
+        "fin": 6.52
+      },
+      {
+        "texto": "te",
+        "inicio": 6.56,
+        "fin": 6.6
+      },
+      {
+        "texto": "explico",
+        "inicio": 6.64,
+        "fin": 6.96
+      },
+      {
+        "texto": "la",
+        "inicio": 7,
+        "fin": 7.04
+      },
+      {
+        "texto": "tecnología",
+        "inicio": 7.12,
+        "fin": 7.84
+      },
+      {
+        "texto": "sin",
+        "inicio": 7.96,
+        "fin": 8.08
+      },
+      {
+        "texto": "rollos.",
+        "inicio": 8.16,
+        "fin": 8.987
+      },
+      {
+        "texto": "Síguenos",
+        "inicio": 9.013,
+        "fin": 9.36
+      },
+      {
+        "texto": "para",
+        "inicio": 9.44,
+        "fin": 9.52
+      },
+      {
+        "texto": "más",
+        "inicio": 9.56,
+        "fin": 9.68
+      },
+      {
+        "texto": "noticias",
+        "inicio": 9.8,
+        "fin": 10.24
+      },
+      {
+        "texto": "que",
+        "inicio": 10.32,
+        "fin": 10.56
+      },
+      {
+        "texto": "sí",
+        "inicio": 10.6,
+        "fin": 10.72
+      },
+      {
+        "texto": "te",
+        "inicio": 10.8,
+        "fin": 10.84
+      },
+      {
+        "texto": "importan.",
+        "inicio": 10.88,
+        "fin": 11.6
+      }
+    ]
+  ]
+}

@@ -1,0 +1,1168 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    7.81,
+    12.12,
+    13.17,
+    13.95,
+    12.75,
+    10.92,
+    10.68
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "Ya",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "salió",
+        "inicio": 0.24,
+        "fin": 0.48
+      },
+      {
+        "texto": "tu",
+        "inicio": 0.52,
+        "fin": 0.56
+      },
+      {
+        "texto": "Spotify",
+        "inicio": 0.64,
+        "fin": 1.12
+      },
+      {
+        "texto": "Wrapped",
+        "inicio": 1.2,
+        "fin": 1.6
+      },
+      {
+        "texto": "y",
+        "inicio": 1.84,
+        "fin": 1.92
+      },
+      {
+        "texto": "este",
+        "inicio": 2,
+        "fin": 2.24
+      },
+      {
+        "texto": "año",
+        "inicio": 2.32,
+        "fin": 2.56
+      },
+      {
+        "texto": "te",
+        "inicio": 2.64,
+        "fin": 2.68
+      },
+      {
+        "texto": "empareja",
+        "inicio": 2.72,
+        "fin": 3.12
+      },
+      {
+        "texto": "con",
+        "inicio": 3.2,
+        "fin": 3.28
+      },
+      {
+        "texto": "un",
+        "inicio": 3.32,
+        "fin": 3.36
+      },
+      {
+        "texto": "gemelo",
+        "inicio": 3.44,
+        "fin": 3.76
+      },
+      {
+        "texto": "musical",
+        "inicio": 3.84,
+        "fin": 4.32
+      },
+      {
+        "texto": "en",
+        "inicio": 4.4,
+        "fin": 4.48
+      },
+      {
+        "texto": "algún",
+        "inicio": 4.64,
+        "fin": 4.88
+      },
+      {
+        "texto": "lugar",
+        "inicio": 4.92,
+        "fin": 5.2
+      },
+      {
+        "texto": "del",
+        "inicio": 5.28,
+        "fin": 5.36
+      },
+      {
+        "texto": "mundo.",
+        "inicio": 5.44,
+        "fin": 5.76
+      },
+      {
+        "texto": "Te",
+        "inicio": 6.16,
+        "fin": 6.24
+      },
+      {
+        "texto": "cuento",
+        "inicio": 6.28,
+        "fin": 6.56
+      },
+      {
+        "texto": "qué",
+        "inicio": 6.72,
+        "fin": 6.8
+      },
+      {
+        "texto": "trae",
+        "inicio": 6.88,
+        "fin": 7.12
+      },
+      {
+        "texto": "de",
+        "inicio": 7.16,
+        "fin": 7.2
+      },
+      {
+        "texto": "nuevo.",
+        "inicio": 7.28,
+        "fin": 7.76
+      }
+    ],
+    [
+      {
+        "texto": "Según",
+        "inicio": 0,
+        "fin": 0.4
+      },
+      {
+        "texto": "TechCrunch,",
+        "inicio": 0.56,
+        "fin": 1.2
+      },
+      {
+        "texto": "el",
+        "inicio": 1.28,
+        "fin": 1.36
+      },
+      {
+        "texto": "Wrapped",
+        "inicio": 1.44,
+        "fin": 1.76
+      },
+      {
+        "texto": "de",
+        "inicio": 1.84,
+        "fin": 1.92
+      },
+      {
+        "texto": "dos",
+        "inicio": 2,
+        "fin": 2.08
+      },
+      {
+        "texto": "mil",
+        "inicio": 2.16,
+        "fin": 2.24
+      },
+      {
+        "texto": "veintiséis",
+        "inicio": 2.28,
+        "fin": 2.96
+      },
+      {
+        "texto": "suma",
+        "inicio": 3.12,
+        "fin": 3.28
+      },
+      {
+        "texto": "el",
+        "inicio": 3.44,
+        "fin": 3.6
+      },
+      {
+        "texto": "Audio",
+        "inicio": 3.68,
+        "fin": 3.92
+      },
+      {
+        "texto": "Twin,",
+        "inicio": 4.08,
+        "fin": 4.8
+      },
+      {
+        "texto": "tarjetas",
+        "inicio": 4.92,
+        "fin": 5.28
+      },
+      {
+        "texto": "coleccionables",
+        "inicio": 5.32,
+        "fin": 5.92
+      },
+      {
+        "texto": "de",
+        "inicio": 5.96,
+        "fin": 6
+      },
+      {
+        "texto": "tus",
+        "inicio": 6.08,
+        "fin": 6.16
+      },
+      {
+        "texto": "artistas",
+        "inicio": 6.24,
+        "fin": 6.64
+      },
+      {
+        "texto": "favoritos",
+        "inicio": 6.76,
+        "fin": 7.44
+      },
+      {
+        "texto": "y",
+        "inicio": 7.52,
+        "fin": 7.56
+      },
+      {
+        "texto": "una",
+        "inicio": 7.6,
+        "fin": 7.84
+      },
+      {
+        "texto": "Time",
+        "inicio": 7.96,
+        "fin": 8.08
+      },
+      {
+        "texto": "Machine",
+        "inicio": 8.16,
+        "fin": 8.56
+      },
+      {
+        "texto": "para",
+        "inicio": 8.68,
+        "fin": 8.8
+      },
+      {
+        "texto": "ver",
+        "inicio": 8.92,
+        "fin": 9.04
+      },
+      {
+        "texto": "cómo",
+        "inicio": 9.12,
+        "fin": 9.28
+      },
+      {
+        "texto": "ha",
+        "inicio": 9.36,
+        "fin": 9.44
+      },
+      {
+        "texto": "cambiado",
+        "inicio": 9.48,
+        "fin": 9.92
+      },
+      {
+        "texto": "tu",
+        "inicio": 9.96,
+        "fin": 10
+      },
+      {
+        "texto": "gusto",
+        "inicio": 10.08,
+        "fin": 10.32
+      },
+      {
+        "texto": "musical",
+        "inicio": 10.4,
+        "fin": 10.8
+      },
+      {
+        "texto": "con",
+        "inicio": 10.84,
+        "fin": 10.88
+      },
+      {
+        "texto": "los",
+        "inicio": 10.96,
+        "fin": 11.04
+      },
+      {
+        "texto": "años.",
+        "inicio": 11.12,
+        "fin": 12.16
+      }
+    ],
+    [
+      {
+        "texto": "Spotify",
+        "inicio": 0,
+        "fin": 0.64
+      },
+      {
+        "texto": "te",
+        "inicio": 0.68,
+        "fin": 0.72
+      },
+      {
+        "texto": "empareja",
+        "inicio": 0.84,
+        "fin": 1.2
+      },
+      {
+        "texto": "de",
+        "inicio": 1.28,
+        "fin": 1.36
+      },
+      {
+        "texto": "forma",
+        "inicio": 1.52,
+        "fin": 1.68
+      },
+      {
+        "texto": "anónima",
+        "inicio": 1.8,
+        "fin": 2.24
+      },
+      {
+        "texto": "con",
+        "inicio": 2.32,
+        "fin": 2.4
+      },
+      {
+        "texto": "alguien",
+        "inicio": 2.48,
+        "fin": 2.8
+      },
+      {
+        "texto": "cuyo",
+        "inicio": 2.84,
+        "fin": 3.12
+      },
+      {
+        "texto": "gusto",
+        "inicio": 3.16,
+        "fin": 3.44
+      },
+      {
+        "texto": "es",
+        "inicio": 3.52,
+        "fin": 3.6
+      },
+      {
+        "texto": "parecido",
+        "inicio": 3.72,
+        "fin": 4
+      },
+      {
+        "texto": "al",
+        "inicio": 4.08,
+        "fin": 4.16
+      },
+      {
+        "texto": "tuyo",
+        "inicio": 4.2,
+        "fin": 4.72
+      },
+      {
+        "texto": "y",
+        "inicio": 4.8,
+        "fin": 4.84
+      },
+      {
+        "texto": "te",
+        "inicio": 4.88,
+        "fin": 4.96
+      },
+      {
+        "texto": "deja",
+        "inicio": 5,
+        "fin": 5.2
+      },
+      {
+        "texto": "ver",
+        "inicio": 5.24,
+        "fin": 5.28
+      },
+      {
+        "texto": "en",
+        "inicio": 5.36,
+        "fin": 5.52
+      },
+      {
+        "texto": "qué",
+        "inicio": 5.64,
+        "fin": 5.76
+      },
+      {
+        "texto": "parte",
+        "inicio": 5.88,
+        "fin": 6.08
+      },
+      {
+        "texto": "del",
+        "inicio": 6.16,
+        "fin": 6.24
+      },
+      {
+        "texto": "mundo",
+        "inicio": 6.28,
+        "fin": 6.48
+      },
+      {
+        "texto": "vive.",
+        "inicio": 6.56,
+        "fin": 7.48
+      },
+      {
+        "texto": "Además",
+        "inicio": 7.52,
+        "fin": 8.08
+      },
+      {
+        "texto": "te",
+        "inicio": 8.12,
+        "fin": 8.16
+      },
+      {
+        "texto": "muestra",
+        "inicio": 8.2,
+        "fin": 8.56
+      },
+      {
+        "texto": "una",
+        "inicio": 8.64,
+        "fin": 8.72
+      },
+      {
+        "texto": "de",
+        "inicio": 8.76,
+        "fin": 8.8
+      },
+      {
+        "texto": "sus",
+        "inicio": 8.88,
+        "fin": 8.96
+      },
+      {
+        "texto": "canciones",
+        "inicio": 9.04,
+        "fin": 9.44
+      },
+      {
+        "texto": "favoritas,",
+        "inicio": 9.56,
+        "fin": 10.267
+      },
+      {
+        "texto": "que",
+        "inicio": 10.373,
+        "fin": 10.48
+      },
+      {
+        "texto": "según",
+        "inicio": 10.56,
+        "fin": 10.72
+      },
+      {
+        "texto": "Spotify",
+        "inicio": 10.8,
+        "fin": 11.52
+      },
+      {
+        "texto": "te",
+        "inicio": 11.6,
+        "fin": 11.68
+      },
+      {
+        "texto": "va",
+        "inicio": 11.72,
+        "fin": 11.76
+      },
+      {
+        "texto": "a",
+        "inicio": 11.787,
+        "fin": 11.813
+      },
+      {
+        "texto": "encantar.",
+        "inicio": 11.84,
+        "fin": 13.2
+      }
+    ],
+    [
+      {
+        "texto": "Tus",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "artistas",
+        "inicio": 0.32,
+        "fin": 0.64
+      },
+      {
+        "texto": "más",
+        "inicio": 0.72,
+        "fin": 0.88
+      },
+      {
+        "texto": "escuchados",
+        "inicio": 0.96,
+        "fin": 1.52
+      },
+      {
+        "texto": "se",
+        "inicio": 1.56,
+        "fin": 1.6
+      },
+      {
+        "texto": "vuelven",
+        "inicio": 1.68,
+        "fin": 2
+      },
+      {
+        "texto": "tarjetas",
+        "inicio": 2.08,
+        "fin": 2.48
+      },
+      {
+        "texto": "coleccionables",
+        "inicio": 2.52,
+        "fin": 3.2
+      },
+      {
+        "texto": "para",
+        "inicio": 3.28,
+        "fin": 3.36
+      },
+      {
+        "texto": "compartir,",
+        "inicio": 3.44,
+        "fin": 4.2
+      },
+      {
+        "texto": "con",
+        "inicio": 4.24,
+        "fin": 4.32
+      },
+      {
+        "texto": "el",
+        "inicio": 4.4,
+        "fin": 4.56
+      },
+      {
+        "texto": "tiempo",
+        "inicio": 4.6,
+        "fin": 4.88
+      },
+      {
+        "texto": "que",
+        "inicio": 4.92,
+        "fin": 4.96
+      },
+      {
+        "texto": "les",
+        "inicio": 5.04,
+        "fin": 5.12
+      },
+      {
+        "texto": "dedicaste.",
+        "inicio": 5.2,
+        "fin": 6.347
+      },
+      {
+        "texto": "Y",
+        "inicio": 6.373,
+        "fin": 6.4
+      },
+      {
+        "texto": "el",
+        "inicio": 6.48,
+        "fin": 6.56
+      },
+      {
+        "texto": "Sound",
+        "inicio": 6.68,
+        "fin": 6.8
+      },
+      {
+        "texto": "Status",
+        "inicio": 6.88,
+        "fin": 7.28
+      },
+      {
+        "texto": "te",
+        "inicio": 7.36,
+        "fin": 7.44
+      },
+      {
+        "texto": "clasifica:",
+        "inicio": 7.56,
+        "fin": 8.62
+      },
+      {
+        "texto": "puede",
+        "inicio": 8.68,
+        "fin": 8.8
+      },
+      {
+        "texto": "que",
+        "inicio": 8.84,
+        "fin": 8.88
+      },
+      {
+        "texto": "andes",
+        "inicio": 9,
+        "fin": 9.12
+      },
+      {
+        "texto": "soltero",
+        "inicio": 9.24,
+        "fin": 9.52
+      },
+      {
+        "texto": "con",
+        "inicio": 9.6,
+        "fin": 9.68
+      },
+      {
+        "texto": "música",
+        "inicio": 9.72,
+        "fin": 10.08
+      },
+      {
+        "texto": "nueva",
+        "inicio": 10.12,
+        "fin": 10.64
+      },
+      {
+        "texto": "o",
+        "inicio": 10.72,
+        "fin": 10.96
+      },
+      {
+        "texto": "en",
+        "inicio": 11,
+        "fin": 11.04
+      },
+      {
+        "texto": "un",
+        "inicio": 11.12,
+        "fin": 11.28
+      },
+      {
+        "texto": "triángulo",
+        "inicio": 11.36,
+        "fin": 11.68
+      },
+      {
+        "texto": "amoroso",
+        "inicio": 11.76,
+        "fin": 12.16
+      },
+      {
+        "texto": "entre",
+        "inicio": 12.32,
+        "fin": 12.48
+      },
+      {
+        "texto": "dos",
+        "inicio": 12.56,
+        "fin": 12.64
+      },
+      {
+        "texto": "favoritos.",
+        "inicio": 12.72,
+        "fin": 14
+      }
+    ],
+    [
+      {
+        "texto": "La",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "Time",
+        "inicio": 0.28,
+        "fin": 0.4
+      },
+      {
+        "texto": "Machine",
+        "inicio": 0.6,
+        "fin": 0.8
+      },
+      {
+        "texto": "mira",
+        "inicio": 0.84,
+        "fin": 1.04
+      },
+      {
+        "texto": "tus",
+        "inicio": 1.08,
+        "fin": 1.2
+      },
+      {
+        "texto": "gustos",
+        "inicio": 1.28,
+        "fin": 1.6
+      },
+      {
+        "texto": "de",
+        "inicio": 1.64,
+        "fin": 1.68
+      },
+      {
+        "texto": "años",
+        "inicio": 1.76,
+        "fin": 2
+      },
+      {
+        "texto": "pasados,",
+        "inicio": 2.12,
+        "fin": 2.84
+      },
+      {
+        "texto": "ideal",
+        "inicio": 2.88,
+        "fin": 3.36
+      },
+      {
+        "texto": "si",
+        "inicio": 3.4,
+        "fin": 3.44
+      },
+      {
+        "texto": "llevas",
+        "inicio": 3.48,
+        "fin": 3.76
+      },
+      {
+        "texto": "tiempo",
+        "inicio": 3.8,
+        "fin": 4
+      },
+      {
+        "texto": "en",
+        "inicio": 4.04,
+        "fin": 4.08
+      },
+      {
+        "texto": "Spotify.",
+        "inicio": 4.16,
+        "fin": 5.227
+      },
+      {
+        "texto": "También",
+        "inicio": 5.253,
+        "fin": 5.44
+      },
+      {
+        "texto": "regresan",
+        "inicio": 5.52,
+        "fin": 5.92
+      },
+      {
+        "texto": "el",
+        "inicio": 6,
+        "fin": 6.08
+      },
+      {
+        "texto": "Wrapped",
+        "inicio": 6.24,
+        "fin": 6.4
+      },
+      {
+        "texto": "Party",
+        "inicio": 6.48,
+        "fin": 6.8
+      },
+      {
+        "texto": "con",
+        "inicio": 6.88,
+        "fin": 6.96
+      },
+      {
+        "texto": "hasta",
+        "inicio": 7.067,
+        "fin": 7.28
+      },
+      {
+        "texto": "nueve",
+        "inicio": 7.32,
+        "fin": 7.52
+      },
+      {
+        "texto": "amigos,",
+        "inicio": 7.6,
+        "fin": 8.187
+      },
+      {
+        "texto": "que",
+        "inicio": 8.213,
+        "fin": 8.24
+      },
+      {
+        "texto": "ahora",
+        "inicio": 8.32,
+        "fin": 8.56
+      },
+      {
+        "texto": "tienen",
+        "inicio": 8.667,
+        "fin": 8.88
+      },
+      {
+        "texto": "veinticuatro",
+        "inicio": 8.92,
+        "fin": 9.68
+      },
+      {
+        "texto": "horas",
+        "inicio": 9.76,
+        "fin": 9.92
+      },
+      {
+        "texto": "para",
+        "inicio": 10,
+        "fin": 10.16
+      },
+      {
+        "texto": "unirse,",
+        "inicio": 10.24,
+        "fin": 10.96
+      },
+      {
+        "texto": "y",
+        "inicio": 11.04,
+        "fin": 11.28
+      },
+      {
+        "texto": "la",
+        "inicio": 11.32,
+        "fin": 11.36
+      },
+      {
+        "texto": "Edad",
+        "inicio": 11.44,
+        "fin": 11.68
+      },
+      {
+        "texto": "de",
+        "inicio": 11.72,
+        "fin": 11.76
+      },
+      {
+        "texto": "Escucha.",
+        "inicio": 11.88,
+        "fin": 12.8
+      }
+    ],
+    [
+      {
+        "texto": "Wrapped",
+        "inicio": 0,
+        "fin": 0.4
+      },
+      {
+        "texto": "salió",
+        "inicio": 0.48,
+        "fin": 0.88
+      },
+      {
+        "texto": "este",
+        "inicio": 0.96,
+        "fin": 1.2
+      },
+      {
+        "texto": "miércoles",
+        "inicio": 1.24,
+        "fin": 1.68
+      },
+      {
+        "texto": "dos",
+        "inicio": 1.76,
+        "fin": 1.92
+      },
+      {
+        "texto": "de",
+        "inicio": 1.96,
+        "fin": 2
+      },
+      {
+        "texto": "diciembre",
+        "inicio": 2.04,
+        "fin": 2.56
+      },
+      {
+        "texto": "en",
+        "inicio": 2.64,
+        "fin": 2.72
+      },
+      {
+        "texto": "la",
+        "inicio": 2.76,
+        "fin": 2.8
+      },
+      {
+        "texto": "app",
+        "inicio": 2.88,
+        "fin": 2.96
+      },
+      {
+        "texto": "de",
+        "inicio": 3,
+        "fin": 3.04
+      },
+      {
+        "texto": "Spotify",
+        "inicio": 3.12,
+        "fin": 3.68
+      },
+      {
+        "texto": "para",
+        "inicio": 3.8,
+        "fin": 3.92
+      },
+      {
+        "texto": "iOS",
+        "inicio": 4.08,
+        "fin": 4.48
+      },
+      {
+        "texto": "y",
+        "inicio": 4.56,
+        "fin": 4.64
+      },
+      {
+        "texto": "Android.",
+        "inicio": 4.72,
+        "fin": 5.56
+      },
+      {
+        "texto": "Ojo:",
+        "inicio": 5.6,
+        "fin": 6.187
+      },
+      {
+        "texto": "necesitas",
+        "inicio": 6.213,
+        "fin": 6.72
+      },
+      {
+        "texto": "tener",
+        "inicio": 6.84,
+        "fin": 6.96
+      },
+      {
+        "texto": "la",
+        "inicio": 7.04,
+        "fin": 7.2
+      },
+      {
+        "texto": "última",
+        "inicio": 7.28,
+        "fin": 7.6
+      },
+      {
+        "texto": "versión",
+        "inicio": 7.72,
+        "fin": 7.92
+      },
+      {
+        "texto": "instalada,",
+        "inicio": 8.04,
+        "fin": 8.6
+      },
+      {
+        "texto": "así",
+        "inicio": 8.64,
+        "fin": 8.8
+      },
+      {
+        "texto": "que",
+        "inicio": 8.88,
+        "fin": 9.04
+      },
+      {
+        "texto": "actualiza",
+        "inicio": 9.12,
+        "fin": 9.68
+      },
+      {
+        "texto": "antes",
+        "inicio": 9.76,
+        "fin": 10
+      },
+      {
+        "texto": "de",
+        "inicio": 10.027,
+        "fin": 10.053
+      },
+      {
+        "texto": "entrar.",
+        "inicio": 10.08,
+        "fin": 10.96
+      }
+    ],
+    [
+      {
+        "texto": "Dime",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "en",
+        "inicio": 0.28,
+        "fin": 0.32
+      },
+      {
+        "texto": "los",
+        "inicio": 0.4,
+        "fin": 0.48
+      },
+      {
+        "texto": "comentarios:",
+        "inicio": 0.56,
+        "fin": 1.48
+      },
+      {
+        "texto": "¿qué",
+        "inicio": 1.52,
+        "fin": 1.6
+      },
+      {
+        "texto": "Sound",
+        "inicio": 1.68,
+        "fin": 1.92
+      },
+      {
+        "texto": "Status",
+        "inicio": 2,
+        "fin": 2.4
+      },
+      {
+        "texto": "te",
+        "inicio": 2.44,
+        "fin": 2.48
+      },
+      {
+        "texto": "tocó",
+        "inicio": 2.64,
+        "fin": 3.04
+      },
+      {
+        "texto": "y",
+        "inicio": 3.12,
+        "fin": 3.28
+      },
+      {
+        "texto": "cuál",
+        "inicio": 3.36,
+        "fin": 3.52
+      },
+      {
+        "texto": "es",
+        "inicio": 3.6,
+        "fin": 3.68
+      },
+      {
+        "texto": "tu",
+        "inicio": 3.76,
+        "fin": 3.84
+      },
+      {
+        "texto": "Listening",
+        "inicio": 4.04,
+        "fin": 4.24
+      },
+      {
+        "texto": "Age?",
+        "inicio": 4.32,
+        "fin": 5.16
+      },
+      {
+        "texto": "Soy",
+        "inicio": 5.2,
+        "fin": 5.36
+      },
+      {
+        "texto": "DevMorado,",
+        "inicio": 5.48,
+        "fin": 6.187
+      },
+      {
+        "texto": "y",
+        "inicio": 6.213,
+        "fin": 6.24
+      },
+      {
+        "texto": "aquí",
+        "inicio": 6.32,
+        "fin": 6.44
+      },
+      {
+        "texto": "te",
+        "inicio": 6.48,
+        "fin": 6.52
+      },
+      {
+        "texto": "explico",
+        "inicio": 6.56,
+        "fin": 6.88
+      },
+      {
+        "texto": "la",
+        "inicio": 6.96,
+        "fin": 7.04
+      },
+      {
+        "texto": "tecnología",
+        "inicio": 7.08,
+        "fin": 7.84
+      },
+      {
+        "texto": "sin",
+        "inicio": 7.92,
+        "fin": 8.08
+      },
+      {
+        "texto": "rollos.",
+        "inicio": 8.16,
+        "fin": 8.92
+      },
+      {
+        "texto": "Síguenos",
+        "inicio": 8.96,
+        "fin": 9.36
+      },
+      {
+        "texto": "para",
+        "inicio": 9.48,
+        "fin": 9.6
+      },
+      {
+        "texto": "más",
+        "inicio": 9.64,
+        "fin": 9.76
+      },
+      {
+        "texto": "noticias.",
+        "inicio": 9.88,
+        "fin": 10.72
+      }
+    ]
+  ]
+}
