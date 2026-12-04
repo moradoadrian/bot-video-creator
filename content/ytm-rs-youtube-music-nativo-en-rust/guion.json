@@ -1,0 +1,107 @@
+{
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "slug": "ytm-rs-youtube-music-nativo-en-rust",
+  "tema": "ytm-rs: YouTube Music en una app nativa hecha en Rust, sin Electron",
+  "etiqueta": "Herramientas para devs",
+  "gancho": {
+    "titulo": "YouTube Music sin Electron, en Rust",
+    "narracion": "¿Escuchas YouTube Music en tu computadora? Casi todas esas apps son un navegador escondido. ytm-rs es una app nativa, hecha en Rust, que usa casi cuatro veces menos memoria que Chrome.",
+    "visual": {
+      "tipo": "imagen",
+      "imagenes": [
+        { "src": "ytm-rs/hero.jpg", "texto": "ytm-rs", "detalle": "Gratis y open source", "clave": "app nativa" }
+      ],
+      "logo": { "src": "ytm-rs/icon.png", "clave": "ytm-rs" }
+    }
+  },
+  "escenas": [
+    {
+      "titulo": "¿Cuánta memoria usa?",
+      "narracion": "Con una canción sonando, ytm-rs usa unos ciento treinta megas de memoria. YouTube Music en Chrome, casi quinientos. Y Pear Desktop, otra app muy popular, más de seiscientos. Además, el instalador para Windows pesa solo once megas.",
+      "visual": {
+        "tipo": "grafica",
+        "titulo": "Memoria con una canción",
+        "unidad": "MB",
+        "barras": [
+          { "etiqueta": "ytm-rs", "valor": 130, "clave": "ciento treinta" },
+          { "etiqueta": "Chrome", "valor": 496, "clave": "Chrome" },
+          { "etiqueta": "Pear Desktop", "valor": 638, "clave": "Pear Desktop" }
+        ],
+        "destacar": 0
+      }
+    },
+    {
+      "titulo": "¿Por qué es tan ligera?",
+      "narracion": "Casi todas estas apps usan Electron: es la página de YouTube Music corriendo dentro de un navegador oculto. ytm-rs, en cambio, dibuja toda la interfaz por su cuenta con egui, y reproduce el audio con rodio, dos librerías de Rust. Por eso arranca rápido y deja tu memoria libre.",
+      "visual": {
+        "tipo": "versus",
+        "lados": [
+          { "texto": "Apps con Electron", "detalle": "Un navegador escondido", "icono": "capas", "clave": "Electron" },
+          { "texto": "ytm-rs", "detalle": "Rust nativo: egui y rodio", "icono": "rayo", "clave": "dibuja" }
+        ]
+      }
+    },
+    {
+      "titulo": "Letras karaoke y 30 temas",
+      "narracion": "Trae letras tipo karaoke, sincronizadas palabra por palabra y con traducción. La portada del disco se mueve con la música detrás de todo. Y puedes elegir entre treinta temas, como Apple Music o Material 3, en modo claro u oscuro.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          { "src": "ytm-rs/hero.jpg", "texto": "Letras karaoke", "detalle": "Palabra por palabra" },
+          { "src": "ytm-rs/themes-grid.jpg", "texto": "30 temas", "detalle": "En modo claro u oscuro", "clave": "treinta temas" }
+        ]
+      }
+    },
+    {
+      "titulo": "Lo que más me gustó",
+      "narracion": "Y no se queda en lo básico. Puedes escuchar juntos la misma canción con hasta dieciséis personas, ajustar el sonido con un ecualizador de diez bandas, pasar tus playlists desde Spotify, descargar canciones para oírlas sin Internet, y en los videos musicales salta las partes que no son música.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          { "texto": "Escuchar juntos", "detalle": "Hasta 16 personas", "icono": "usuario", "clave": "escuchar juntos" },
+          { "texto": "Ecualizador", "detalle": "10 bandas con presets", "icono": "engrane", "clave": "ecualizador" },
+          { "texto": "Desde Spotify", "detalle": "Pasa tus playlists", "icono": "lista", "clave": "Spotify" },
+          { "texto": "Descargas", "detalle": "Escucha sin Internet", "icono": "nube", "clave": "descargar" },
+          { "texto": "Salta lo que sobra", "detalle": "Con SponsorBlock", "icono": "rayo", "clave": "salta" }
+        ]
+      }
+    },
+    {
+      "titulo": "¿Cómo lo instalo?",
+      "narracion": "Si eres dev, lo puedes compilar tú mismo: clonas el repo y corres cargo build en modo release. Y si no, en Windows descargas el instalador desde los releases del repo, sin ser administrador. También hay versión para Mac y para Linux.",
+      "visual": {
+        "tipo": "terminal",
+        "clave": "compilar",
+        "lineas": [
+          { "texto": "gh repo clone grapedjuice/ytm-rs", "tipo": "comando" },
+          { "texto": "cd ytm-rs", "tipo": "comando" },
+          { "texto": "cargo build --release", "tipo": "comando" },
+          { "texto": "Compiling ytm-rs v0.4.1", "tipo": "salida" },
+          { "texto": "Finished `release` profile", "tipo": "ok" }
+        ]
+      }
+    },
+    {
+      "titulo": "Antes de instalarlo",
+      "narracion": "Un detalle: es un cliente no oficial. Si YouTube Music cambia algo, la reproducción o las letras pueden fallar un tiempo. Eso sí, es gratis, de código abierto, y no recopila nada sobre ti.",
+      "visual": {
+        "tipo": "alerta",
+        "nivel": "aviso",
+        "titulo": "Cliente no oficial",
+        "texto": "Si YouTube Music cambia algo, la reproducción o las letras pueden fallar.",
+        "clave": "no oficial"
+      }
+    }
+  ],
+  "cierre": {
+    "titulo": "¿Lo vas a probar?",
+    "narracion": "Lo encuentras en GitHub como ytm-rs, del usuario grapedjuice, y ya pasa de dos mil ochocientas estrellas. ¿Qué app usas tú para escuchar música mientras programas? Cuéntame en los comentarios y sígueme en DevMorado para más herramientas."
+  },
+  "descripcion": "ytm-rs es una app de escritorio de YouTube Music hecha en Rust (egui + rodio), sin Electron: ~130 MB de memoria contra 496 MB de Chrome. Letras karaoke, 30 temas, escuchar en grupo, ecualizador, descargas y más. Windows, macOS y Linux. Gratis y open source (GPL-3.0). Cliente no oficial. Repo: github.com/grapedjuice/ytm-rs",
+  "hashtags": ["#programacion", "#rust", "#opensource", "#youtubemusic", "#desarrolloweb", "#productividad", "#setup", "#DevMorado"],
+  "portada": {
+    "titulo": "YouTube Music sin Electron",
+    "frase": "Hecho en Rust, 4 veces más ligero"
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "slug": "telegram-lanza-dictator-su-nuevo-agente-de-ia",
+  "tema": "Telegram lanza Dictator, su nuevo agente de IA para Mac que resume grupos y escribe lo que le dictas",
+  "gancho": {
+    "titulo": "Telegram ya tiene su agente IA",
+    "narracion": "Telegram lanzó Dictator, un agente de IA que resume tus grupos, ordena tus chats y escribe lo que le dictas. Ya puedes probarlo.",
+    "visual": {
+      "tipo": "titular",
+      "medio": "Xataka",
+      "titular": "He probado Dictator, el nuevo agente IA de Telegram: resume tus grupos y ordena tus chats",
+      "resumen": "Una app de IA, de momento solo para Mac",
+      "clave": "Dictator",
+      "subrayar": "resume tus grupos",
+      "claveSubrayar": "resume tus grupos"
+    }
+  },
+  "cierre": {
+    "titulo": "¿Lo usarías?",
+    "narracion": "Telegram quiere meterse de lleno en los agentes de IA. Dime en los comentarios: ¿dejarías que un agente lea tus chats? Soy DevMorado, y te explico la tecnología sin rollos. Síguenos para más."
+  },
+  "descripcion": "Según Xataka, Telegram presentó Dictator, un agente de IA para Mac que resume grupos, ordena chats y transcribe lo que le dictas. Te cuento qué hace, cómo lo controlas y cuáles son sus límites.",
+  "hashtags": [
+    "#telegram",
+    "#dictator",
+    "#inteligenciaartificial",
+    "#agentesia",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué es Dictator?",
+      "narracion": "Según Xataka, Pavel Durov lo presentó ayer en Dubái. Es una app aparte, de momento solo para Mac, que conecta Telegram con un agente que tiene su propio ordenador virtual y está basado en Hermes.",
+      "visual": {
+        "tipo": "flujo",
+        "pasos": [
+          {
+            "texto": "Dictator",
+            "detalle": "App aparte para Mac",
+            "icono": "pantalla",
+            "clave": "app aparte"
+          },
+          {
+            "texto": "Telegram",
+            "detalle": "Tus chats",
+            "icono": "usuario",
+            "clave": "Telegram"
+          },
+          {
+            "texto": "Agente Hermes",
+            "detalle": "Ordenador virtual",
+            "icono": "servidor",
+            "clave": "Hermes"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Lo que hace",
+      "narracion": "Puede resumir la conversación pendiente de un grupo, responder una pregunta que se quedó colgada y limpiar tus Mensajes guardados. Eso sí, no entra a los chats secretos y solo funciona en local.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          {
+            "texto": "Resumir grupos",
+            "detalle": "Lo pendiente",
+            "icono": "lista",
+            "clave": "resumir"
+          },
+          {
+            "texto": "Responder preguntas",
+            "detalle": "Las que quedaron colgadas",
+            "icono": "formulario",
+            "clave": "responder"
+          },
+          {
+            "texto": "Limpiar guardados",
+            "detalle": "Y buscar ahí",
+            "icono": "base-datos",
+            "clave": "Mensajes guardados"
+          },
+          {
+            "texto": "Chats secretos",
+            "detalle": "No tiene acceso",
+            "icono": "candado",
+            "clave": "chats secretos"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "solo funciona en local",
+        "resaltar": "local"
+      }
+    },
+    {
+      "titulo": "Habla y se escribe",
+      "narracion": "También dicta. Tras bajar un modelo local de Whisper, mantienes pulsada la tecla Option y hablas: Dictator transcribe y pega el texto donde estés, o lo copia al portapapeles.",
+      "visual": {
+        "tipo": "recorrido",
+        "pasos": [
+          {
+            "texto": "Tecla Option",
+            "detalle": "Mantenla pulsada",
+            "icono": "cursor",
+            "clave": "Option"
+          },
+          {
+            "texto": "Hablas",
+            "detalle": "Whisper local",
+            "icono": "antena",
+            "clave": "hablas"
+          },
+          {
+            "texto": "Se transcribe",
+            "detalle": "Se pega en pantalla",
+            "icono": "pantalla",
+            "clave": "transcribe"
+          },
+          {
+            "texto": "Portapapeles",
+            "detalle": "Si no, se copia",
+            "icono": "lista",
+            "clave": "portapapeles"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Tú mandas",
+      "narracion": "Cada acción en Telegram, como leer, enviar o borrar mensajes, se configura como permitir, preguntar o nunca. También admite plugins como Claude Code, Xcode, Notion o Linear. Tú decides cuánta autonomía tiene.",
+      "visual": {
+        "tipo": "cascada",
+        "fichas": [
+          {
+            "texto": "Permitir",
+            "detalle": "Lo hace solo",
+            "icono": "check",
+            "clave": "permitir"
+          },
+          {
+            "texto": "Preguntar",
+            "detalle": "Te pide permiso",
+            "icono": "alerta",
+            "clave": "preguntar"
+          },
+          {
+            "texto": "Nunca",
+            "detalle": "Acción bloqueada",
+            "icono": "candado",
+            "clave": "nunca"
+          },
+          {
+            "texto": "Plugins",
+            "detalle": "Notion, Linear, Xcode",
+            "icono": "capas",
+            "clave": "plugins"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "Tú decides cuánta autonomía",
+        "resaltar": "decides"
+      }
+    },
+    {
+      "titulo": "Los peros",
+      "narracion": "El autor de Xataka dice que es un buen comienzo, pero naufraga al ir más allá de Telegram y no es tan eficiente como parte de su competencia. No hay versión para Windows y necesita un cerebro de IA aparte.",
+      "visual": {
+        "tipo": "versus",
+        "lados": [
+          {
+            "texto": "Lo bueno",
+            "detalle": "Buen comienzo en Telegram",
+            "icono": "check",
+            "clave": "buen comienzo"
+          },
+          {
+            "texto": "Lo malo",
+            "detalle": "Sin Windows, cerebro aparte",
+            "icono": "alerta",
+            "clave": "Windows"
+          }
+        ]
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 3 dic 2026",
+  "portada": {
+    "titulo": "Telegram lanza Dictator",
+    "frase": "Su nuevo agente de IA para Mac"
+  }
+}
