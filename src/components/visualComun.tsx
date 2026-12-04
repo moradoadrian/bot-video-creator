@@ -29,7 +29,7 @@ export const Textos: React.FC<{ item: ItemVisual; tam: number; centro?: boolean;
   <div style={{ display: 'flex', flexDirection: 'column', gap: 6, textAlign: centro ? 'center' : 'left', minWidth: 0 }}>
     <div style={{ fontFamily: TITULO, fontWeight: 800, fontSize: tam, lineHeight: 1.04, color, textWrap: 'balance' }}>{item.texto}</div>
     {item.detalle && (
-      <div style={{ fontFamily: TEXTO, fontWeight: 800, fontSize: tam * 0.62, lineHeight: 1.18, color: tenue }}>{item.detalle}</div>
+      <div style={{ fontFamily: TEXTO, fontWeight: 600, fontSize: tam * 0.6, lineHeight: 1.24, color: tenue }}>{item.detalle}</div>
     )}
   </div>
 );

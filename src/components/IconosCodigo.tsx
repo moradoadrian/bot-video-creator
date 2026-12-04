@@ -1,197 +1,271 @@
 import React from 'react';
+import {
+  AirplaneTilt,
+  ArrowsLeftRight,
+  Broadcast,
+  CellTower,
+  CheckCircle,
+  Clock,
+  Cloud,
+  Code,
+  Cpu,
+  CursorClick,
+  Database,
+  DownloadSimple,
+  Drop,
+  GearSix,
+  HardDrives,
+  Headphones,
+  Image as ImageIcon,
+  Lightning,
+  List,
+  ListChecks,
+  LockKey,
+  Monitor,
+  MusicNotes,
+  NotePencil,
+  ShieldCheck,
+  ShoppingCart,
+  SkipForward,
+  SlidersHorizontal,
+  Sparkle,
+  Stack,
+  TerminalWindow,
+  User,
+  UsersThree,
+  Warning,
+  WifiSlash,
+  type Icon as PhosphorIcon,
+} from '@phosphor-icons/react';
+import {
+  siAndroid,
+  siAngular,
+  siAnthropic,
+  siApple,
+  siArchlinux,
+  siClaude,
+  siCloudflare,
+  siDiscord,
+  siDocker,
+  siElectron,
+  siFirebase,
+  siFirefox,
+  siGit,
+  siGithub,
+  siGo,
+  siGoogle,
+  siGooglechrome,
+  siIos,
+  siJavascript,
+  siKotlin,
+  siKubernetes,
+  siLinux,
+  siMeta,
+  siMongodb,
+  siNextdotjs,
+  siNodedotjs,
+  siNvidia,
+  siPhp,
+  siPostgresql,
+  siPython,
+  siReact,
+  siRedis,
+  siRust,
+  siSpotify,
+  siSupabase,
+  siSwift,
+  siTailwindcss,
+  siTelegram,
+  siTwitch,
+  siTypescript,
+  siUbuntu,
+  siVite,
+  siVuedotjs,
+  siYoutube,
+  siYoutubemusic,
+  type SimpleIcon,
+} from 'simple-icons';
+import { FONDO } from '../temaCodigo';
 import { IconoCodigo } from '../types';
 
-/** Íconos de trazo para los diagramas del canal código (cuadrícula de 48). */
-const trazos = (tipo: IconoCodigo, color: string): React.ReactNode => {
-  const relleno = { fill: color, stroke: 'none' };
-  switch (tipo) {
-    case 'pantalla':
-      return (
-        <>
-          <rect x="5" y="8" width="38" height="25" rx="3" />
-          <path d="M24 33v7M16 40h16" />
-        </>
-      );
-    case 'servidor':
-      return (
-        <>
-          <rect x="7" y="6" width="34" height="15" rx="3" />
-          <rect x="7" y="27" width="34" height="15" rx="3" />
-          <circle cx="14" cy="13.5" r="2" {...relleno} />
-          <circle cx="14" cy="34.5" r="2" {...relleno} />
-          <path d="M22 13.5h12M22 34.5h12" />
-        </>
-      );
-    case 'base-datos':
-      return (
-        <>
-          <ellipse cx="24" cy="11" rx="15" ry="5.5" />
-          <path d="M9 11v26c0 3 6.7 5.5 15 5.5s15-2.5 15-5.5V11" />
-          <path d="M9 24c0 3 6.7 5.5 15 5.5s15-2.5 15-5.5" />
-        </>
-      );
-    case 'api':
-      return <path d="M8 17h30l-7-7M40 31H10l7 7" />;
-    case 'cursor':
-      return (
-        <>
-          <rect x="4" y="9" width="30" height="15" rx="7.5" />
-          <path d="M26 20l15 7-6 2.5-2.5 6.5z" />
-        </>
-      );
-    case 'imagen':
-      return (
-        <>
-          <rect x="5" y="8" width="38" height="32" rx="3" />
-          <circle cx="17" cy="18" r="3.5" />
-          <path d="M5 35l12-11 9 8 6-5 11 9" />
-        </>
-      );
-    case 'formulario':
-      return (
-        <>
-          <rect x="8" y="5" width="32" height="38" rx="3" />
-          <path d="M14 13h20" />
-          <rect x="14" y="19" width="20" height="7" rx="1.5" />
-          <rect x="14" y="31" width="12" height="6" rx="3" />
-        </>
-      );
-    case 'menu':
-      return <path d="M9 13h30M9 24h30M9 35h30" />;
-    case 'engrane':
-      return (
-        <>
-          <circle cx="24" cy="24" r="6" />
-          <circle cx="24" cy="24" r="12.5" />
-          {[0, 45, 90, 135, 180, 225, 270, 315].map((a) => {
-            const r = (a * Math.PI) / 180;
-            const p = (d: number) => `${24 + Math.cos(r) * d} ${24 + Math.sin(r) * d}`;
-            return <path key={a} d={`M${p(13)}L${p(19)}`} strokeWidth="5" />;
-          })}
-        </>
-      );
-    case 'escudo':
-      return (
-        <>
-          <path d="M24 5l15 6v11c0 10-7 17-15 21-8-4-15-11-15-21V11z" />
-          <path d="M17 24l5 5 9-10" />
-        </>
-      );
-    case 'lista':
-      return (
-        <>
-          <rect x="7" y="5" width="34" height="38" rx="3" />
-          <path d="M13 16l3 3 5-5M26 16h9M13 30l3 3 5-5M26 30h9" />
-        </>
-      );
-    case 'capas':
-      return <path d="M24 6l18 9-18 9-18-9zM6 24l18 9 18-9M6 33l18 9 18-9" />;
-    case 'check':
-      return (
-        <>
-          <circle cx="24" cy="24" r="18" />
-          <path d="M15 24l6 6 12-12" />
-        </>
-      );
-    case 'carrito':
-      return (
-        <>
-          <path d="M4 8h6l5 22h21l4-15H13" />
-          <circle cx="18" cy="38" r="2.5" />
-          <circle cx="33" cy="38" r="2.5" />
-        </>
-      );
-    case 'codigo':
-      return <path d="M16 14L6 24l10 10M32 14l10 10-10 10M27 9l-6 30" />;
-    case 'rayo':
-      return <path d="M27 4L10 27h12l-3 17 17-23H24z" />;
-    case 'gota':
-      return <path d="M24 5c8 10 13 16 13 23a13 13 0 0 1-26 0c0-7 5-13 13-23z" />;
-    case 'usuario':
-      return (
-        <>
-          <circle cx="24" cy="16" r="8" />
-          <path d="M8 42c2-9 8-13 16-13s14 4 16 13" />
-        </>
-      );
-    case 'nube':
-      return <path d="M14 37h21a8 8 0 0 0 1-16 11 11 0 0 0-21-2 9 9 0 0 0-1 18z" />;
-    case 'candado':
-      return (
-        <>
-          <rect x="10" y="21" width="28" height="21" rx="3" />
-          <path d="M16 21v-6a8 8 0 0 1 16 0v6" />
-        </>
-      );
-    case 'avion':
-      return <path d="M24 4c2 0 3 2 3 5v9l15 9v4l-15-4v9l5 4v3l-8-2-8 2v-3l5-4v-9L6 31v-4l15-9V9c0-3 1-5 3-5z" />;
-    case 'torre':
-      return (
-        <>
-          <path d="M13 7h22l-4 11H17z" />
-          <path d="M19 18v24M29 18v24M13 42h22M19 28h10" />
-        </>
-      );
-    case 'alerta':
-      return (
-        <>
-          <path d="M24 6L43 40H5z" />
-          <path d="M24 18v10" />
-          <circle cx="24" cy="34" r="2" {...relleno} />
-        </>
-      );
-    case 'reloj':
-      return (
-        <>
-          <circle cx="24" cy="24" r="18" />
-          <path d="M24 13v11l7 5" />
-        </>
-      );
-    case 'antena':
-      return (
-        <>
-          <circle cx="24" cy="18" r="3" {...relleno} />
-          <path d="M24 22v20M17 42h14" />
-          <path d="M17 11a10 10 0 0 0 0 14M31 11a10 10 0 0 1 0 14M11 5a18 18 0 0 0 0 26M37 5a18 18 0 0 1 0 26" />
-        </>
-      );
-  }
+/** Mapeo de los 25 íconos del esquema a Phosphor Duotone. */
+const PHOSPHOR_POR_TIPO: Record<IconoCodigo, PhosphorIcon> = {
+  pantalla: Monitor,
+  servidor: HardDrives,
+  'base-datos': Database,
+  api: ArrowsLeftRight,
+  cursor: CursorClick,
+  imagen: ImageIcon,
+  formulario: NotePencil,
+  menu: List,
+  engrane: GearSix,
+  escudo: ShieldCheck,
+  lista: ListChecks,
+  capas: Stack,
+  check: CheckCircle,
+  carrito: ShoppingCart,
+  codigo: Code,
+  rayo: Lightning,
+  gota: Drop,
+  usuario: User,
+  nube: Cloud,
+  candado: LockKey,
+  avion: AirplaneTilt,
+  torre: CellTower,
+  alerta: Warning,
+  reloj: Clock,
+  antena: Broadcast,
 };
 
-export const IconoCodigoVista: React.FC<{ tipo: IconoCodigo; color: string; size: number }> = ({ tipo, color, size }) => (
-  <svg
-    width={size}
-    height={size}
-    viewBox="0 0 48 48"
-    fill="none"
-    stroke={color}
-    strokeWidth={3.5}
-    strokeLinecap="round"
-    strokeLinejoin="round"
-  >
-    {trazos(tipo, color)}
+/** Logos oficiales de marcas/tecnologías (tree-shakeable de simple-icons). */
+const MARCAS: [RegExp, SimpleIcon][] = [
+  [/\byoutube\s*music\b/i, siYoutubemusic],
+  [/\bspotify\b/i, siSpotify],
+  [/\belectron\b/i, siElectron],
+  [/\brust\b/i, siRust],
+  [/\bgithub\b/i, siGithub],
+  [/\bchrome\b/i, siGooglechrome],
+  [/\bfirefox\b/i, siFirefox],
+  [/\bclaude\b/i, siClaude],
+  [/\banthropic\b/i, siAnthropic],
+  [/\bapple\b|\bmacos\b|\biphone\b/i, siApple],
+  [/\bios\b/i, siIos],
+  [/\bandroid\b/i, siAndroid],
+  [/\bpython\b/i, siPython],
+  [/\btypescript\b/i, siTypescript],
+  [/\bjavascript\b|\bjs\b/i, siJavascript],
+  [/\bnode(?:\.js|js)?\b/i, siNodedotjs],
+  [/\bnext(?:\.js|js)?\b/i, siNextdotjs],
+  [/\breact\b/i, siReact],
+  [/\bvue(?:\.js|js)?\b/i, siVuedotjs],
+  [/\bangular\b/i, siAngular],
+  [/\btailwind\b/i, siTailwindcss],
+  [/\bvite\b/i, siVite],
+  [/\bdocker\b/i, siDocker],
+  [/\bkubernetes\b|\bk8s\b/i, siKubernetes],
+  [/\blinux\b/i, siLinux],
+  [/\bubuntu\b/i, siUbuntu],
+  [/\barch\s*linux\b/i, siArchlinux],
+  [/\btelegram\b/i, siTelegram],
+  [/\bdiscord\b/i, siDiscord],
+  [/\btwitch\b/i, siTwitch],
+  [/\byoutube\b/i, siYoutube],
+  [/\bmeta\b/i, siMeta],
+  [/\bnvidia\b/i, siNvidia],
+  [/\bgoogle\b/i, siGoogle],
+  [/\bphp\b/i, siPhp],
+  [/\bpostgres(?:ql)?\b/i, siPostgresql],
+  [/\bmongodb\b/i, siMongodb],
+  [/\bredis\b/i, siRedis],
+  [/\bsupabase\b/i, siSupabase],
+  [/\bfirebase\b/i, siFirebase],
+  [/\bcloudflare\b/i, siCloudflare],
+  [/\bswift\b/i, siSwift],
+  [/\bkotlin\b/i, siKotlin],
+  [/\bgolang\b/i, siGo],
+  [/\bgit\b/i, siGit],
+];
+
+/** Refinamiento semántico con Phosphor Duotone para conceptos que antes caían en íconos genéricos. */
+const CONTEXTO_PHOSPHOR: [RegExp, PhosphorIcon][] = [
+  [/ecualizador|bandas|presets/i, SlidersHorizontal],
+  [/escuchar\s+juntos|juntos|personas|equipo|comunidad/i, UsersThree],
+  [/sin\s+internet|offline|sin\s+conexi[oó]n/i, WifiSlash],
+  [/descarg/i, DownloadSimple],
+  [/salta|saltar|omitir|skip/i, SkipForward],
+  [/aud[ií]fonos|sonido|audio/i, Headphones],
+  [/m[uú]sica|canci[oó]n|playlist|karaoke|letras/i, MusicNotes],
+  [/terminal|consola|comando|cli/i, TerminalWindow],
+  [/inteligencia\s+artificial|\bia\b|agente|prompt|llm/i, Sparkle],
+  [/procesador|chip|cpu|gpu|memoria|ram/i, Cpu],
+];
+
+const limpiarAcentos = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+
+export const buscarMarca = (texto?: string): SimpleIcon | null => {
+  if (!texto) return null;
+  const limpio = limpiarAcentos(texto);
+  for (const [re, icono] of MARCAS) {
+    if (re.test(limpio)) return icono;
+  }
+  return null;
+};
+
+const buscarContexto = (texto?: string): PhosphorIcon | null => {
+  if (!texto) return null;
+  for (const [re, Icono] of CONTEXTO_PHOSPHOR) {
+    if (re.test(texto)) return Icono;
+  }
+  return null;
+};
+
+/** Logo vectorial de una marca tecnológica (de simple-icons). */
+export const LogoMarca: React.FC<{ icono: SimpleIcon; color: string; size: number }> = ({ icono, color, size }) => (
+  <svg width={size} height={size} viewBox="0 0 24 24" fill={color} aria-label={icono.title}>
+    <path d={icono.path} />
   </svg>
 );
 
-/** Ícono dentro de un círculo de color. */
-export const IconoCirculo: React.FC<{ tipo?: IconoCodigo; fondo: string; tinta: string; size: number }> = ({
+export const IconoCodigoVista: React.FC<{ tipo: IconoCodigo; color: string; size: number; contexto?: string }> = ({
+  tipo,
+  color,
+  size,
+  contexto,
+}) => {
+  const marca = buscarMarca(contexto);
+  if (marca) return <LogoMarca icono={marca} color={color} size={size * 0.92} />;
+  const Semantico = buscarContexto(contexto);
+  const Componente = Semantico ?? PHOSPHOR_POR_TIPO[tipo] ?? Code;
+  return <Componente size={size} color={color} weight="duotone" />;
+};
+
+/**
+ * Medallón Dark Glass translúcido con brillo del color de acento e ícono Phosphor Duotone
+ * (o logo vectorial oficial si el texto menciona una tecnología/marca conocida).
+ */
+export const IconoCirculo: React.FC<{ tipo?: IconoCodigo; fondo: string; tinta: string; size: number; contexto?: string }> = ({
   tipo,
   fondo,
   tinta,
   size,
-}) => (
-  <div
-    style={{
-      width: size,
-      height: size,
-      borderRadius: size / 2,
-      background: fondo,
-      display: 'flex',
-      alignItems: 'center',
-      justifyContent: 'center',
-      flex: `0 0 ${size}px`,
-    }}
-  >
-    {tipo && <IconoCodigoVista tipo={tipo} color={tinta} size={size * 0.6} />}
-  </div>
-);
+  contexto,
+}) => {
+  const enBannerClaro = fondo === FONDO;
+  const colorIcono = enBannerClaro ? tinta : fondo;
+  return (
+    <div
+      style={{
+        width: size,
+        height: size,
+        borderRadius: size * 0.34,
+        background: enBannerClaro
+          ? FONDO
+          : `linear-gradient(145deg, ${fondo}38 0%, ${fondo}14 100%)`,
+        border: enBannerClaro
+          ? '1.5px solid rgba(244, 241, 255, 0.2)'
+          : `1.5px solid ${fondo}7A`,
+        boxShadow: enBannerClaro
+          ? '0 10px 24px rgba(0, 0, 0, 0.35)'
+          : `inset 0 1px 0 rgba(255, 255, 255, 0.28), 0 12px 28px ${fondo}2E`,
+        display: 'flex',
+        alignItems: 'center',
+        justifyContent: 'center',
+        flex: `0 0 ${size}px`,
+        boxSizing: 'border-box',
+      }}
+    >
+      {(tipo || contexto) && (
+        <div
+          style={{
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            filter: enBannerClaro ? 'none' : `drop-shadow(0 0 10px ${fondo}55)`,
+          }}
+        >
+          <IconoCodigoVista tipo={tipo ?? 'codigo'} color={colorIcono} size={size * 0.58} contexto={contexto} />
+        </div>
+      )}
+    </div>
+  );
+};

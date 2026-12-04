@@ -1,0 +1,62 @@
+{
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "slug": "demo-escenas-nuevas",
+  "tema": "Muestra de nuevas escenas 3D, D3 y trazos a mano",
+  "etiqueta": "Demo visual",
+  "gancho": {
+    "titulo": "Nuevas escenas de estudio",
+    "narracion": "Mira estas tres escenas nuevas creadas con D3, RoughJS y Three.js para que tus videos luzcan aún más profesionales."
+  },
+  "escenas": [
+    {
+      "titulo": "Mockup 3D en vivo",
+      "narracion": "Primero, un dispositivo en tres dimensiones real que gira suavemente con reflejos de estudio y muestra tu aplicación en pantalla.",
+      "visual": {
+        "tipo": "dispositivo3d",
+        "forma": "laptop",
+        "imagen": "ytm-rs/hero.jpg",
+        "titulo": "ytm-rs en WebGL",
+        "detalle": "Chasis metálico con reflejos de estudio",
+        "clave": "dispositivo"
+      }
+    },
+    {
+      "titulo": "Curva de tendencia",
+      "narracion": "Segundo, una gráfica de línea suave que se dibuja en vivo desde enero, sube en marzo, acelera en mayo y rompe récord en julio.",
+      "visual": {
+        "tipo": "tendencia",
+        "titulo": "Estrellas en GitHub",
+        "unidad": "K",
+        "puntos": [
+          { "etiqueta": "Ene", "valor": 0.4, "clave": "enero" },
+          { "etiqueta": "Mar", "valor": 1.1, "clave": "marzo" },
+          { "etiqueta": "May", "valor": 1.9, "clave": "mayo" },
+          { "etiqueta": "Jul", "valor": 2.8, "clave": "julio" }
+        ],
+        "destacar": 3
+      }
+    },
+    {
+      "titulo": "Escala real por área",
+      "narracion": "Y tercero, un comparador de esferas proporcionales: ytm-rs usa ciento treinta megas, Chrome casi quinientos y Pear Desktop más de seiscientos.",
+      "visual": {
+        "tipo": "escala",
+        "titulo": "Consumo real de RAM",
+        "unidad": "MB",
+        "items": [
+          { "etiqueta": "ytm-rs", "valor": 130, "detalle": "Rust nativo", "clave": "ciento treinta" },
+          { "etiqueta": "Chrome", "valor": 496, "detalle": "Navegador", "clave": "quinientos" },
+          { "etiqueta": "Pear", "valor": 637, "detalle": "Electron", "clave": "seiscientos" }
+        ],
+        "destacar": 0
+      }
+    }
+  ],
+  "cierre": {
+    "titulo": "¿Cuál te gustó más?",
+    "narracion": "Cuéntame en comentarios qué escena quieres usar en tu próximo video y sígueme en DevMorado."
+  },
+  "descripcion": "Demo de nuevas escenas 3D, D3 y anotaciones a mano alzada.",
+  "hashtags": ["#devmorado", "#programacion", "#remotion"]
+}

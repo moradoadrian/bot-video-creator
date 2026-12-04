@@ -12,6 +12,9 @@ import { interpolate } from 'remotion';
 import { formatoCifra, textoCifra } from '../cifras';
 import { BORDE, EDITOR, FONDO, MONO, SIN_LIGADURAS, TENUE, TEXTO, TINTA, TITULO } from '../temaCodigo';
 import { NivelAlerta, Visual } from '../types';
+import { AnotacionMano } from './AnotacionMano';
+import { Dispositivo3D } from './Dispositivo3D';
+import { Escala, Tendencia } from './EscenasDatos';
 import { Particulas } from './Movimiento';
 import { Ctx, entrada, fijar, panelGlass, sacudida } from './visualComun';
 
@@ -511,19 +514,35 @@ export const Grafica: React.FC<Base & { v: Extract<Visual, { tipo: 'grafica' }> 
               </div>
             )}
             {destacada && sb > 0 && (
-              <svg
-                width={38}
-                height={26}
-                viewBox="0 0 44 30"
-                style={{
-                  position: 'absolute',
-                  left: x + anchoBarra / 2 - 19,
-                  top: BASE - h - 108 + Math.sin(c.t * 5.5) * 6,
-                  filter: `drop-shadow(0 0 10px ${acento})`,
-                }}
-              >
-                <path d="M6 6 H38 L22 25 Z" fill={acento} />
-              </svg>
+              <>
+                <AnotacionMano
+                  forma="circulo"
+                  ancho={146}
+                  alto={78}
+                  color={acento}
+                  progreso={(c.t - (ms[i] + 0.45)) / 0.5}
+                  grosor={4}
+                  semilla={i + 19}
+                  style={{
+                    position: 'absolute',
+                    left: x + anchoBarra / 2 - 73,
+                    top: BASE - h - 77,
+                  }}
+                />
+                <svg
+                  width={34}
+                  height={24}
+                  viewBox="0 0 44 30"
+                  style={{
+                    position: 'absolute',
+                    left: x + anchoBarra / 2 - 17,
+                    top: BASE - h - 114 + Math.sin(c.t * 5.5) * 5,
+                    filter: `drop-shadow(0 0 10px ${acento})`,
+                  }}
+                >
+                  <path d="M6 6 H38 L22 25 Z" fill={acento} />
+                </svg>
+              </>
             )}
             <div
               style={{
@@ -853,7 +872,7 @@ export const Terminal: React.FC<Base & { v: Extract<Visual, { tipo: 'terminal' }
 };
 
 /** Tipos de visual que son escenas animadas. */
-export const TIPOS_ESCENA = ['celular', 'cifra', 'titular', 'grafica', 'alerta', 'terminal'] as const;
+export const TIPOS_ESCENA = ['celular', 'cifra', 'titular', 'grafica', 'alerta', 'terminal', 'tendencia', 'escala', 'dispositivo3d'] as const;
 
 /** Elige la escena según el tipo. */
 export const EscenaVista: React.FC<Base & { v: Visual; ancho: number; alto: number }> = ({ v, ancho, alto, ...base }) => {
@@ -864,6 +883,9 @@ export const EscenaVista: React.FC<Base & { v: Visual; ancho: number; alto: numb
     : v.tipo === 'grafica' ? <Grafica v={v} {...base} />
     : v.tipo === 'alerta' ? <Alerta v={v} {...base} />
     : v.tipo === 'terminal' ? <Terminal v={v} {...base} />
+    : v.tipo === 'tendencia' ? <Tendencia v={v} {...base} />
+    : v.tipo === 'escala' ? <Escala v={v} {...base} />
+    : v.tipo === 'dispositivo3d' ? <Dispositivo3D v={v} acento={base.acento} paleta={base.paleta} />
     : null;
   return (
     <Ajuste ancho={ancho} alto={alto}>

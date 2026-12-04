@@ -3,6 +3,7 @@
  * las tres piezas llegan volando desde direcciones distintas, se arman con rebote y luego flotan.
  * En el cierre, cubos pequeños orbitan alrededor.
  */
+import { Environment, Lightformer } from '@react-three/drei';
 import { ThreeCanvas } from '@remotion/three';
 import React, { useMemo } from 'react';
 import { random, spring, useCurrentFrame, useVideoConfig } from 'remotion';
@@ -79,6 +80,11 @@ export const Logo3D: React.FC<{ ancho: number; alto: number; colores: string[]; 
       <directionalLight position={[-5, 2, -4]} intensity={1.4} color={acento} />
       <pointLight position={[-4, -2, 3]} intensity={22} color={segundo} />
       <pointLight position={[3, -3, -3]} intensity={16} color="#B79CFF" />
+      <Environment resolution={128}>
+        <Lightformer form="rect" intensity={2.4} color="#F4F1FF" position={[0, 5, 4]} scale={[8, 2, 1]} target={[0, 0, 0]} />
+        <Lightformer form="rect" intensity={2.5} color={acento} position={[-5, 0, 2]} scale={[3, 6, 1]} target={[0, 0, 0]} />
+        <Lightformer form="rect" intensity={2.0} color={segundo} position={[5, -2, -2]} scale={[3, 6, 1]} target={[0, 0, 0]} />
+      </Environment>
       <group rotation={[giroX, giroY, 0]} position={[0, flota, 0]} scale={tamano}>
         <Pieza geometria={chevron} color={acento} brillo={acento} posicion={[-1.55 - (1 - sIzq) * 5, (1 - sIzq) * 2, (1 - sIzq) * -4]} giro={[0, 0, (1 - sIzq) * 2]} />
         <Pieza geometria={diagonal} color={tinta} brillo={segundo} posicion={[0, (1 - sDiag) * 5, (1 - sDiag) * 2]} giro={[(1 - sDiag) * 3, 0, 0]} />

@@ -3,7 +3,7 @@ import { Img, interpolate, random, spring, staticFile, useCurrentFrame, useVideo
 import { clavesDe, momentosClave } from '../momentos';
 import { BORDE, EDITOR, FONDO, MONO, TENUE, TEXTO, TINTA, TITULO } from '../temaCodigo';
 import { ItemVisual, Palabra, Veredicto, Visual } from '../types';
-import { IconoCirculo } from './IconosCodigo';
+import { IconoCirculo, LogoMarca, buscarMarca } from './IconosCodigo';
 import { EscenaVista, TIPOS_ESCENA } from './Escenas';
 import { Ctx, Textos, entrada, fijar, panelGlass, pop, sacudida, siluetaGlass, tarjeta, ultimo } from './visualComun';
 import {
@@ -51,8 +51,10 @@ const Tarjetas: React.FC<{ v: Extract<Visual, { tipo: 'tarjetas' }>; ms: number[
         {v.items.map((item, i) => {
           const color = paleta[i % paleta.length];
           const s = entrada(c, ms[i]);
+          const esBentoAncho = enCuadricula && n % 2 === 1 && i === n - 1;
+          const esColumna = enCuadricula && !esBentoAncho;
           return (
-            <div key={i} style={{ position: 'relative' }}>
+            <div key={i} style={{ position: 'relative', gridColumn: esBentoAncho ? '1 / -1' : undefined }}>
               {s < 1 && (
                 <div
                   style={{
@@ -68,14 +70,15 @@ const Tarjetas: React.FC<{ v: Extract<Visual, { tipo: 'tarjetas' }>; ms: number[
                   ...tarjeta(color, i === activa),
                   ...pop(s),
                   display: 'flex',
-                  flexDirection: enCuadricula ? 'column' : 'row',
+                  flexDirection: esColumna ? 'column' : 'row',
                   alignItems: 'center',
-                  gap: enCuadricula ? 18 : 28,
-                  padding: enCuadricula ? '30px 20px 28px' : '24px 30px',
+                  justifyContent: esBentoAncho ? 'center' : undefined,
+                  gap: esColumna ? 16 : 26,
+                  padding: esColumna ? '26px 20px 24px' : '22px 30px',
                 }}
               >
-                <IconoCirculo tipo={item.icono} fondo={color} tinta={FONDO} size={enCuadricula ? 116 : 104} />
-                <Textos item={item} tam={enCuadricula ? 46 : 50} centro={enCuadricula} />
+                <IconoCirculo tipo={item.icono} fondo={color} tinta={FONDO} size={esColumna ? 108 : 96} contexto={`${item.texto} ${item.detalle ?? ''}`} />
+                <Textos item={item} tam={esColumna ? 44 : 46} centro={esColumna} />
               </div>
             </div>
           );
@@ -89,21 +92,27 @@ const Tarjetas: React.FC<{ v: Extract<Visual, { tipo: 'tarjetas' }>; ms: number[
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 16 }}>
             {v.etiquetas.lista.map((e, i) => {
               const s = entrada(c, tEtiquetas + i * 0.22, 220);
+              const marca = buscarMarca(e);
               return (
                 <div
                   key={e}
                   style={{
                     ...pop(s, 20),
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: 12,
                     fontFamily: MONO,
                     fontWeight: 700,
-                    fontSize: 36,
+                    fontSize: 34,
                     color: acento,
-                    background: `${acento}22`,
-                    border: `3px solid ${acento}`,
+                    background: `${acento}1F`,
+                    border: `1.5px solid ${acento}88`,
+                    boxShadow: `inset 0 1px 0 rgba(255,255,255,0.2), 0 8px 20px ${acento}22`,
                     borderRadius: 999,
-                    padding: '10px 26px',
+                    padding: '10px 24px',
                   }}
                 >
+                  {marca && <LogoMarca icono={marca} color={acento} size={30} />}
                   {e}
                 </div>
               );
@@ -203,7 +212,7 @@ const Flujo: React.FC<{ v: Extract<Visual, { tipo: 'flujo' }>; ms: number[]; c: 
               boxSizing: 'border-box',
             }}
           >
-            <IconoCirculo tipo={item.icono} fondo={color} tinta={FONDO} size={92} />
+            <IconoCirculo tipo={item.icono} fondo={color} tinta={FONDO} size={92} contexto={`${item.texto} ${item.detalle ?? ''}`} />
             <Textos item={item} tam={NODO >= 128 ? 48 : 44} />
           </div>
         );
@@ -326,7 +335,7 @@ const Suma: React.FC<{ v: Extract<Visual, { tipo: 'suma' }>; ms: number[]; c: Ct
                   padding: 20,
                 }}
               >
-                <IconoCirculo tipo={item.icono} fondo={color} tinta={FONDO} size={136} />
+                <IconoCirculo tipo={item.icono} fondo={color} tinta={FONDO} size={136} contexto={`${item.texto} ${item.detalle ?? ''}`} />
                 <Textos item={item} tam={52} centro />
               </div>
             </React.Fragment>
@@ -400,7 +409,7 @@ const Versus: React.FC<{ v: Extract<Visual, { tipo: 'versus' }>; ms: number[]; c
                 padding: 24,
               }}
             >
-              <IconoCirculo tipo={item.icono} fondo={color} tinta={FONDO} size={Math.min(160, alto * 0.32)} />
+              <IconoCirculo tipo={item.icono} fondo={color} tinta={FONDO} size={Math.min(160, alto * 0.32)} contexto={`${item.texto} ${item.detalle ?? ''}`} />
               <Textos item={item} tam={56} centro />
             </div>
           </div>
@@ -706,7 +715,7 @@ const Recorrido: React.FC<{
                   padding: '0 28px 0 26px',
                 }}
               >
-                <IconoCirculo tipo={item.icono} fondo={color} tinta={FONDO} size={110} />
+                <IconoCirculo tipo={item.icono} fondo={color} tinta={FONDO} size={110} contexto={`${item.texto} ${item.detalle ?? ''}`} />
                 <Textos item={item} tam={50} />
               </div>
               <Impacto centro={p} t={c.t} desde={tm.llegadas[i]} color={color} w={NODO_W} h={NODO_H} />
@@ -890,7 +899,7 @@ const Red: React.FC<{ v: Extract<Visual, { tipo: 'red' }>; ms: number[]; c: Ctx;
               padding: 14,
             }}
           >
-            <IconoCirculo tipo={item.icono} fondo={fallo ? TENUE : color} tinta={FONDO} size={78} />
+            <IconoCirculo tipo={item.icono} fondo={fallo ? TENUE : color} tinta={FONDO} size={78} contexto={`${item.texto} ${item.detalle ?? ''}`} />
             <Textos item={item} tam={36} centro />
           </div>
         );
@@ -919,7 +928,7 @@ const Red: React.FC<{ v: Extract<Visual, { tipo: 'red' }>; ms: number[]; c: Ctx;
           padding: 18,
         }}
       >
-        <IconoCirculo tipo={fallo ? 'alerta' : v.centro.icono} fondo={colorCentro} tinta={FONDO} size={100} />
+        <IconoCirculo tipo={fallo ? 'alerta' : v.centro.icono} fondo={colorCentro} tinta={FONDO} size={100} contexto={fallo ? undefined : `${v.centro.texto} ${v.centro.detalle ?? ''}`} />
         <Textos
           item={fallo && v.falla ? { texto: v.centro.texto, detalle: v.falla.texto } : v.centro}
           tam={44}
@@ -989,7 +998,7 @@ const Cascada: React.FC<{ v: Extract<Visual, { tipo: 'cascada' }>; ms: number[];
                 padding: '0 26px 0 22px',
               }}
             >
-              <IconoCirculo tipo={item.icono} fondo={golpeada ? ALARMA : color} tinta={FONDO} size={Math.min(92, H - 30)} />
+              <IconoCirculo tipo={item.icono} fondo={golpeada ? ALARMA : color} tinta={FONDO} size={Math.min(92, H - 30)} contexto={`${item.texto} ${item.detalle ?? ''}`} />
               <Textos item={item} tam={H >= 140 ? 46 : 40} />
             </div>
             {i > 0 && (
@@ -1079,7 +1088,7 @@ const Verificar: React.FC<{ v: Extract<Visual, { tipo: 'verificar' }>; ms: numbe
               padding: '0 315px 0 24px',
             }}
           >
-            <IconoCirculo tipo={item.icono} fondo={sellado ? sello.color : TENUE} tinta={FONDO} size={Math.min(96, H - 40)} />
+            <IconoCirculo tipo={item.icono} fondo={sellado ? sello.color : TENUE} tinta={FONDO} size={Math.min(96, H - 40)} contexto={`${item.texto} ${item.detalle ?? ''}`} />
             <div style={{ flex: 1, minWidth: 0, opacity: sellado && item.veredicto !== 'confirmado' ? 0.7 : 1 }}>
               <Textos item={item} tam={44} />
             </div>

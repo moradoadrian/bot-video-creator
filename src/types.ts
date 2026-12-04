@@ -208,7 +208,13 @@ export type Visual =
   /** Un aviso del sistema que salta con alarma: fallas, vulnerabilidades, cambios obligatorios. */
   | { tipo: 'alerta'; nivel: NivelAlerta; titulo: string; texto: string; boton?: string; clave?: string }
   /** Una terminal que escribe comandos y muestra su salida, para noticias de herramientas de programación. */
-  | { tipo: 'terminal'; clave: string; lineas: LineaTerminal[] };
+  | { tipo: 'terminal'; clave: string; lineas: LineaTerminal[] }
+  /** Gráfica de línea/área suave (d3-shape) dibujándose en vivo con anotación a mano alzada. */
+  | { tipo: 'tendencia'; titulo?: string; unidad?: string; puntos: { etiqueta: string; valor: number; clave?: string }[]; destacar?: number }
+  /** Comparador visual por área proporcional real (d3 scaleSqrt) con relación automática. */
+  | { tipo: 'escala'; titulo?: string; unidad?: string; items: { etiqueta: string; valor: number; detalle?: string; clave?: string }[]; destacar?: number }
+  /** Dispositivo 3D real en WebGL (laptop, tablet o celular) mostrando una captura con reflejos de estudio. */
+  | { tipo: 'dispositivo3d'; forma?: 'laptop' | 'tablet' | 'celular'; imagen: string; titulo?: string; detalle?: string; clave?: string };
 
 export const NIVELES_ALERTA = ['peligro', 'aviso', 'info'] as const;
 export type NivelAlerta = (typeof NIVELES_ALERTA)[number];

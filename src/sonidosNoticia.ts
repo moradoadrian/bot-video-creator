@@ -90,6 +90,11 @@ export const sonidosDeVisual = (v: Visual, ms: number[], fps = 30): Efecto[] => 
     case 'imagen':
       // Las fotos entran con su cortinilla: suena el aire de la cortinilla, no una pieza que cae
       return efectos(BANCO.marcador, ms, fps);
+    case 'tendencia':
+      return efectos(BANCO.barra, ms, fps);
+    case 'escala':
+    case 'dispositivo3d':
+      return efectos(BANCO.aparece, ms, fps);
     default:
       return efectos(BANCO.aparece, ms, fps);
   }

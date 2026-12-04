@@ -1,11 +1,13 @@
 import '@fontsource/bricolage-grotesque/800.css';
 import '@fontsource/jetbrains-mono/500.css';
 import '@fontsource/jetbrains-mono/700.css';
-import '@fontsource/nunito/800.css';
+import '@fontsource/plus-jakarta-sans/600.css';
+import '@fontsource/plus-jakarta-sans/700.css';
+import '@fontsource/plus-jakarta-sans/800.css';
 import React from 'react';
 import { AbsoluteFill } from 'remotion';
 import { Personaje } from './components/Personaje';
-import { LineaCodigo } from './components/Resaltado';
+import { LineaCodigo, lenguajeDeArchivo } from './components/Resaltado';
 import { GuionCodigo, Marca } from './types';
 
 export type PortadaProps = { guion: GuionCodigo; marca: Marca };
@@ -20,7 +22,9 @@ export const Portada: React.FC<PortadaProps> = ({ guion, marca }) => {
   const acento = marca.colores[0];
   const titulo = guion.portada?.titulo ?? guion.gancho.titulo;
   const frase = guion.portada?.frase;
-  const linea = guion.escenas.find((e) => e.codigo)?.codigo?.split('\n')[0];
+  const primeraCodigo = guion.escenas.find((e) => e.codigo);
+  const linea = primeraCodigo?.codigo?.split('\n')[0];
+  const lenguaje = lenguajeDeArchivo(primeraCodigo?.archivo);
   const tamTitulo = titulo.length <= 14 ? 170 : titulo.length <= 26 ? 130 : 104;
 
   return (
@@ -52,8 +56,8 @@ export const Portada: React.FC<PortadaProps> = ({ guion, marca }) => {
           <div
             style={{
               alignSelf: 'flex-start',
-              fontFamily: 'Nunito, sans-serif',
-              fontWeight: 800,
+              fontFamily: '"Plus Jakarta Sans", sans-serif',
+              fontWeight: 700,
               fontSize: 62,
               lineHeight: 1.1,
               background: 'linear-gradient(165deg, rgba(26, 22, 52, 0.9) 0%, rgba(14, 12, 30, 0.95) 100%)',
@@ -82,7 +86,7 @@ export const Portada: React.FC<PortadaProps> = ({ guion, marca }) => {
               whiteSpace: 'pre',
             }}
           >
-            <LineaCodigo linea={linea} />
+            <LineaCodigo linea={linea} lenguaje={lenguaje} />
           </div>
         )}
         <div style={{ display: 'flex', alignItems: 'center', gap: 34 }}>

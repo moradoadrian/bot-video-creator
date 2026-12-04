@@ -18,7 +18,8 @@ import { EscenaCodigo, Palabra, PasoTraza, Traza } from '../types';
 import { ANCHO_ANIMACION } from '../medidas';
 import { VistaEscenario, columnaEscenario, panel3D } from './Escenario';
 import { Particulas } from './Movimiento';
-import { LineaCodigo, SINTAXIS } from './Resaltado';
+import { LineaCodigo, SINTAXIS, lenguajeDeArchivo } from './Resaltado';
+import { LogoMarca, buscarMarca } from './IconosCodigo';
 
 const valorPrevio = (paso: PasoTraza | undefined, etiqueta: string, nombre: string) =>
   paso?.grupos.find((g) => g.etiqueta === etiqueta)?.variables.find((v) => v.nombre === nombre)?.valor;
@@ -153,6 +154,8 @@ export const EditorDepurador: React.FC<{
   const lineaAnterior = previo && previo.linea > 0 ? previo.linea : (paso?.linea ?? 1);
   const yFranja = ((lineaAnterior + ((paso?.linea ?? 1) - lineaAnterior) * viaje) - 1) * lh;
   const pulso = 0.4 + 0.12 * Math.sin(frame / 7);
+  const lenguaje = lenguajeDeArchivo(archivo);
+  const logoLenguaje = buscarMarca(lenguaje);
 
   return (
     <div style={{ position: 'absolute', top: 400, left: 50, width: 885, display: 'flex', flexDirection: 'column', gap: 26, ...columnaEscenario(escena) }}>
@@ -184,7 +187,10 @@ export const EditorDepurador: React.FC<{
           {['#FF7A8A', '#FFB454', '#7FD1B9'].map((c) => (
             <div key={c} style={{ width: 18, height: 18, borderRadius: 9, background: c }} />
           ))}
-          <div style={{ marginLeft: 14, fontFamily: MONO, fontWeight: 500, fontSize: 26, color: TENUE }}>{archivo}</div>
+          <div style={{ marginLeft: 14, display: 'inline-flex', alignItems: 'center', gap: 10, fontFamily: MONO, fontWeight: 500, fontSize: 26, color: TENUE }}>
+            {logoLenguaje && <LogoMarca icono={logoLenguaje} color={acento} size={24} />}
+            {archivo}
+          </div>
         </div>
         <div style={{ padding: '22px 0 26px' }}>
           <div style={{ position: 'relative' }}>
@@ -223,7 +229,7 @@ export const EditorDepurador: React.FC<{
                 >
                   <span style={{ width: 60, textAlign: 'right', paddingRight: 20, color: 'rgba(244,241,255,0.28)', flex: '0 0 60px' }}>{i + 1}</span>
                   <span>
-                    <LineaCodigo linea={l} />
+                    <LineaCodigo linea={l} lenguaje={lenguaje} />
                   </span>
                 </div>
               );

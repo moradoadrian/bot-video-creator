@@ -2,7 +2,10 @@ import '@fontsource/bricolage-grotesque/700.css';
 import '@fontsource/bricolage-grotesque/800.css';
 import '@fontsource/jetbrains-mono/500.css';
 import '@fontsource/jetbrains-mono/700.css';
-import '@fontsource/nunito/800.css';
+import '@fontsource/plus-jakarta-sans/600.css';
+import '@fontsource/plus-jakarta-sans/700.css';
+import '@fontsource/plus-jakarta-sans/800.css';
+import { noise2D } from '@remotion/noise';
 import React from 'react';
 import {
   AbsoluteFill,
@@ -19,7 +22,8 @@ import { framesPorBloque, trozos } from './FiestaVideo';
 import { EditorDepurador } from './components/EditorDepurador';
 import { Confeti } from './components/Confeti';
 import { Personaje, RetratoHero } from './components/Personaje';
-import { LineaCodigo, SINTAXIS } from './components/Resaltado';
+import { LineaCodigo, SINTAXIS, lenguajeDeArchivo } from './components/Resaltado';
+import { LogoMarca, buscarMarca } from './components/IconosCodigo';
 import { ALTO_ANIMACION, ANCHO_ANIMACION, MAX_SALIDA_VISIBLE, SEPARACION_FILA, medidasEditor } from './medidas';
 import { RitmoSalida, tiemposEditor } from './editor';
 import { planAnimacion, ritmoConAnimacion, tieneAnimacion } from './animaciones/plan';
@@ -50,7 +54,7 @@ import { EDITOR, FONDO, MONO, SIN_LIGADURAS, TENUE, TEXTO, TINTA, TITULO, segAFr
 import { CodigoProps, ConfigPersonaje, EscenaCodigo, Palabra, Visual } from './types';
 
 type Bloque =
-  | { tipo: 'gancho'; titulo: string; narracion: string; codigo?: string; visual?: Visual; etiqueta?: string }
+  | { tipo: 'gancho'; titulo: string; narracion: string; codigo?: string; archivo?: string; visual?: Visual; etiqueta?: string }
   | { tipo: 'cierre'; titulo: string; narracion: string }
   | ({ tipo: 'escena'; numero: number } & EscenaCodigo);
 
@@ -66,8 +70,8 @@ const Fondo: React.FC<{ colores: string[] }> = ({ colores }) => {
   const t = frame / fps;
   const manchas = [0, 1, 2].map((i) => ({
     color: colores[i % colores.length],
-    x: width * (0.2 + 0.6 * ((i * 0.37) % 1)) + Math.sin(t * 0.3 + i * 2.1) * 200,
-    y: height * (0.15 + 0.35 * i) + Math.cos(t * 0.25 + i * 1.3) * 160,
+    x: width * (0.2 + 0.6 * ((i * 0.37) % 1)) + noise2D(`mancha-x-${i}`, t * 0.09, i * 1.7) * 260,
+    y: height * (0.15 + 0.35 * i) + noise2D(`mancha-y-${i}`, i * 2.3, t * 0.08) * 210,
   }));
   const mascaraPuntos = 'radial-gradient(ellipse 74% 56% at 50% 44%, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0.42) 55%, transparent 92%)';
   return (
@@ -277,12 +281,14 @@ const tiemposVisual = (v: Visual, narracion: string, duracionSeg: number, palabr
  * En noticias (`dinamico`), además cada golpe salta a otro encuadre, como un corte de edición.
  */
 const movimientoCamara = (frame: number, fps: number, duracionSeg: number, golpes: number[], dinamico = false) => {
-  const r = dinamico ? reencuadre(frame / fps, golpes) : { x: 0, y: 0, giro: 0, zoom: 0, desenfoque: 0 };
+  const t = frame / fps;
+  const r = dinamico ? reencuadre(t, golpes) : { x: 0, y: 0, giro: 0, zoom: 0, desenfoque: 0 };
   return {
-    escala: zoomCamara(frame / fps, duracionSeg, golpes) + r.zoom,
-    x: Math.sin(frame / 40) * 5 + r.x,
-    y: Math.cos(frame / 55) * 4 + r.y,
-    giro: r.giro,
+    escala: zoomCamara(t, duracionSeg, golpes) + r.zoom,
+    // Deriva orgánica con ruido Simplex determinista (gimbal cinematográfico en vez de seno mecánico)
+    x: noise2D('cam-x', t * 0.22, 0.5) * 7 + r.x,
+    y: noise2D('cam-y', 0.5, t * 0.19) * 6 + r.y,
+    giro: r.giro + noise2D('cam-rot', t * 0.15, 2.1) * 0.18,
     desenfoque: r.desenfoque,
   };
 };
@@ -462,10 +468,17 @@ const Efectos: React.FC<{ en: number[]; archivo: string; volumen: number; frames
 };
 
 /** Una línea de código con solo sus primeros n caracteres. Monoespaciada: recortar en "ch" no rompe el resaltado. */
-const LineaParcial: React.FC<{ linea: string; n: number; cursor: boolean; acento: string; alto: number }> = ({ linea, n, cursor, acento, alto }) => (
+const LineaParcial: React.FC<{ linea: string; n: number; cursor: boolean; acento: string; alto: number; lenguaje?: string }> = ({
+  linea,
+  n,
+  cursor,
+  acento,
+  alto,
+  lenguaje,
+}) => (
   <span style={{ display: 'inline-flex', alignItems: 'center' }}>
     <span style={{ display: 'inline-block', width: `${n}ch`, overflow: 'hidden', whiteSpace: 'pre' }}>
-      <LineaCodigo linea={linea} />
+      <LineaCodigo linea={linea} lenguaje={lenguaje} />
     </span>
     {cursor && <span style={{ display: 'inline-block', width: 4, height: alto, background: acento, marginLeft: 3 }} />}
   </span>
@@ -480,11 +493,12 @@ const tiemposTecleo = (codigo: string, duracionSeg: number) => {
 };
 
 /** Código del gancho escrito carácter por carácter. Cada línea ocupa su lugar desde el inicio: nada salta. */
-const CodigoTecleado: React.FC<{ codigo: string; duracionSeg: number; acento: string; sonidos?: boolean }> = ({
+const CodigoTecleado: React.FC<{ codigo: string; duracionSeg: number; acento: string; sonidos?: boolean; lenguaje?: string }> = ({
   codigo,
   duracionSeg,
   acento,
   sonidos,
+  lenguaje,
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -521,7 +535,7 @@ const CodigoTecleado: React.FC<{ codigo: string; duracionSeg: number; acento: st
       {sonidos && <Efectos en={momentosDeTecla(lineas, inicio, dur)} archivo="tecla.wav" volumen={0.1} frames={6} />}
       {lineas.map((l, i) => (
         <div key={i} style={{ height: 60 }}>
-          <LineaParcial linea={l} n={visibles[i]} cursor={i === cursor && parpadeo} acento={acento} alto={44} />
+          <LineaParcial linea={l} n={visibles[i]} cursor={i === cursor && parpadeo} acento={acento} alto={44} lenguaje={lenguaje} />
         </div>
       ))}
     </div>
@@ -572,6 +586,8 @@ const Editor: React.FC<{
   const sExito = exito ? spring({ frame: frame - segAFrames(tUltima, fps), fps, config: { damping: 8, stiffness: 200 } }) : 0;
   const brillo = exito ? Math.max(0, 1 - (t - tUltima) / 0.8) : 0;
   const VERDE = SINTAXIS.cadena;
+  const lenguaje = lenguajeDeArchivo(archivo);
+  const logoLenguaje = buscarMarca(lenguaje);
 
   return (
     <div style={{ position: 'absolute', top: 400, left: 50, width: 885, display: 'flex', flexDirection: 'column', gap: SEPARACION_FILA, ...columnaEscenario(escena) }}>
@@ -599,7 +615,10 @@ const Editor: React.FC<{
           {['#FF7A8A', '#FFB454', '#7FD1B9'].map((c) => (
             <div key={c} style={{ width: 18, height: 18, borderRadius: 9, background: c }} />
           ))}
-          <div style={{ marginLeft: 14, fontFamily: MONO, fontWeight: 500, fontSize: 26, color: TENUE }}>{archivo}</div>
+          <div style={{ marginLeft: 14, display: 'inline-flex', alignItems: 'center', gap: 10, fontFamily: MONO, fontWeight: 500, fontSize: 26, color: TENUE }}>
+            {logoLenguaje && <LogoMarca icono={logoLenguaje} color={acento} size={24} />}
+            {archivo}
+          </div>
         </div>
         <div style={{ padding: '22px 0 26px' }}>
           {lineas.map((l, i) => {
@@ -643,6 +662,7 @@ const Editor: React.FC<{
                   cursor={empezo && i === cursorLinea && t < tResaltar + 0.6 && parpadeo}
                   acento={acento}
                   alto={FS + 4}
+                  lenguaje={lenguaje}
                 />
               </div>
             );
@@ -1030,7 +1050,9 @@ const BloqueVista: React.FC<{
             acento={acento}
             style={{ fontFamily: TITULO, fontWeight: 800, fontSize: 112, lineHeight: 0.98, color: TINTA, textWrap: 'balance' }}
           />
-          {conCodigo && <CodigoTecleado codigo={conCodigo} duracionSeg={duracionSeg} acento={acento} sonidos={sonidos} />}
+          {conCodigo && (
+            <CodigoTecleado codigo={conCodigo} duracionSeg={duracionSeg} acento={acento} sonidos={sonidos} lenguaje={lenguajeDeArchivo(b.archivo ?? archivo)} />
+          )}
         </div>
         {b.visual && visual(b.visual, 790, 480)}
         {/* Momento estelar en 3D: el logo se arma bajo el título (si el gancho no trae diagrama) */}
@@ -1211,8 +1233,9 @@ const Ambiente: React.FC<{ frames: number[]; conVoz: boolean }> = ({ frames, con
 };
 
 export const CodigoVideo: React.FC<CodigoProps> = ({ guion, timing, marca }) => {
+  const primeraConCodigo = guion.escenas.find((e) => e.codigo);
   const bloques: Bloque[] = [
-    { tipo: 'gancho', ...guion.gancho, codigo: guion.escenas.find((e) => e.codigo)?.codigo, etiqueta: guion.etiqueta },
+    { tipo: 'gancho', ...guion.gancho, codigo: primeraConCodigo?.codigo, archivo: primeraConCodigo?.archivo, etiqueta: guion.etiqueta },
     ...guion.escenas.map((e, i) => ({ tipo: 'escena' as const, numero: i + 1, ...e })),
     { tipo: 'cierre', ...guion.cierre },
   ];

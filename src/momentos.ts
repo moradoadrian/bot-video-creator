@@ -53,6 +53,12 @@ export const clavesDe = (v: Visual): string[] => {
       return [v.clave ?? v.titulo];
     case 'terminal':
       return [v.clave];
+    case 'tendencia':
+      return v.puntos.map((p) => p.clave ?? p.etiqueta);
+    case 'escala':
+      return v.items.map((x) => x.clave ?? x.etiqueta);
+    case 'dispositivo3d':
+      return v.clave ? [v.clave] : v.titulo ? [v.titulo] : [];
   }
 };
 

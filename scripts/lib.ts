@@ -171,6 +171,28 @@ const VisualSchema = z.discriminatedUnion('tipo', [
     clave: z.string().min(1),
     lineas: z.array(z.object({ texto: z.string().min(1).max(34), tipo: z.enum(TIPOS_LINEA).optional() })).min(2).max(6),
   }),
+  z.object({
+    tipo: z.literal('tendencia'),
+    titulo: z.string().max(30).optional(),
+    unidad: z.string().max(10).optional(),
+    puntos: z.array(z.object({ etiqueta: z.string().min(1).max(12), valor: z.number(), clave: z.string().min(1).optional() })).min(3).max(7),
+    destacar: z.number().int().min(0).optional(),
+  }).refine((v) => v.destacar === undefined || v.destacar < v.puntos.length, '"destacar" es el índice (desde 0) de un punto que existe'),
+  z.object({
+    tipo: z.literal('escala'),
+    titulo: z.string().max(30).optional(),
+    unidad: z.string().max(10).optional(),
+    items: z.array(z.object({ etiqueta: z.string().min(1).max(14), valor: z.number().positive(), detalle: z.string().max(24).optional(), clave: z.string().min(1).optional() })).min(2).max(3),
+    destacar: z.number().int().min(0).optional(),
+  }).refine((v) => v.destacar === undefined || v.destacar < v.items.length, '"destacar" es el índice (desde 0) de un elemento que existe'),
+  z.object({
+    tipo: z.literal('dispositivo3d'),
+    forma: z.enum(['laptop', 'tablet', 'celular']).optional(),
+    imagen: RutaPublica,
+    titulo: z.string().max(34).optional(),
+    detalle: z.string().max(50).optional(),
+    clave: z.string().min(1).optional(),
+  }),
 ]);
 
 const ClaveOpcional = z.string().min(1).optional();
