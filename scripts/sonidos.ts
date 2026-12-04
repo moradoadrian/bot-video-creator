@@ -115,6 +115,27 @@ const impacto = generar(0.55, (t) => {
   return Math.tanh((cuerpo + chasquido) * 1.6) * 0.8;
 });
 
+// Cama ambiental tech (12 s en bucle perfecto: todas las frecuencias son múltiplos exactos de 1/12 Hz)
+// Acorde cálido Am9 en graves/medios suaves para no competir con la voz humana
+const DUR_AMBIENTE = 12;
+const VOCES_PAD: { f: number; amp: number; lfo: number; fase: number }[] = [
+  { f: 55, amp: 0.28, lfo: 1 / 12, fase: 0 }, // A1 (sub suave)
+  { f: 82.5, amp: 0.2, lfo: 2 / 12, fase: 1.1 }, // E2 (quinta)
+  { f: 110, amp: 0.18, lfo: 1 / 12, fase: 2.3 }, // A2
+  { f: 165, amp: 0.11, lfo: 3 / 12, fase: 0.7 }, // E3
+  { f: 196, amp: 0.08, lfo: 2 / 12, fase: 3.8 }, // G3
+  { f: 247, amp: 0.06, lfo: 3 / 12, fase: 5.1 }, // B3 (novena)
+];
+const ambiente = generar(DUR_AMBIENTE, (t) => {
+  let suma = 0;
+  for (const v of VOCES_PAD) {
+    const respira = 0.72 + 0.28 * Math.sin(2 * Math.PI * v.lfo * t + v.fase);
+    const deriva = 0.08 * Math.sin(2 * Math.PI * (1 / DUR_AMBIENTE) * t + v.fase);
+    suma += Math.sin(2 * Math.PI * v.f * t + deriva) * v.amp * respira;
+  }
+  return Math.tanh(suma * 1.15) * 0.65;
+});
+
 const dir = path.join(RAIZ, 'public', 'sfx');
 mkdirSync(dir, { recursive: true });
 writeFileSync(path.join(dir, 'tecla.wav'), wav(tecla));
@@ -128,4 +149,5 @@ writeFileSync(path.join(dir, 'caida.wav'), wav(caida));
 writeFileSync(path.join(dir, 'morph.wav'), wav(morph));
 writeFileSync(path.join(dir, 'brillo.wav'), wav(brillo));
 writeFileSync(path.join(dir, 'impacto.wav'), wav(impacto));
+writeFileSync(path.join(dir, 'ambiente.wav'), wav(ambiente));
 console.log('✔ Sonidos en public/sfx. Actívalos con "sonidos": true en config/marca-codigo.json');

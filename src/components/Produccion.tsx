@@ -9,28 +9,27 @@ import { AbsoluteFill, interpolate, random, useCurrentFrame, useVideoConfig } fr
 
 const fijar = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
 
-/** Bordes oscurecidos: llevan la mirada al centro y le quitan lo plano al fondo. */
+/** Bordes oscurecidos: llevan la mirada al centro y cohesionan todas las capas del cuadro. */
 const Vineta: React.FC = () => (
   <AbsoluteFill
     style={{
       pointerEvents: 'none',
-      background: 'radial-gradient(ellipse 75% 62% at 50% 44%, transparent 55%, rgba(6,4,16,0.38) 82%, rgba(6,4,16,0.62) 100%)',
+      background: 'radial-gradient(ellipse 78% 66% at 50% 45%, transparent 56%, rgba(6,4,16,0.28) 82%, rgba(6,4,16,0.54) 100%)',
     }}
   />
 );
 
 /**
- * Grano de película: ruido que cambia cada dos cuadros. Se dibuja a media resolución y se
- * escala, porque el filtro de turbulencia a 1080×1920 por cuadro haría el render mucho más lento.
+ * Grano de película sutil: unifica los degradados oscuros (evita banding) y da textura orgánica.
  */
 const Grano: React.FC = () => {
   const frame = useCurrentFrame();
   const semilla = Math.floor(frame / 2) % 12;
   return (
-    <AbsoluteFill style={{ pointerEvents: 'none', opacity: 0.07, mixBlendMode: 'overlay' }}>
-      <svg width={540} height={960} style={{ width: '100%', height: '100%' }} preserveAspectRatio="none">
+    <AbsoluteFill style={{ pointerEvents: 'none', opacity: 0.045, mixBlendMode: 'overlay' }}>
+      <svg width={720} height={1280} style={{ width: '100%', height: '100%' }} preserveAspectRatio="none">
         <filter id={`grano-${semilla}`}>
-          <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves={2} seed={semilla} stitchTiles="stitch" />
+          <feTurbulence type="fractalNoise" baseFrequency="1.15" numOctaves={2} seed={semilla} stitchTiles="stitch" />
           <feColorMatrix type="saturate" values="0" />
         </filter>
         <rect width="100%" height="100%" filter={`url(#grano-${semilla})`} />
@@ -43,7 +42,7 @@ const Grano: React.FC = () => {
  * Polvo de luz: motas desenfocadas de los colores de la marca a tres profundidades.
  * Las cercanas son grandes, tenues y rápidas; las lejanas, chicas y lentas.
  */
-const Polvo: React.FC<{ colores: string[] }> = ({ colores }) => {
+export const Polvo: React.FC<{ colores: string[] }> = ({ colores }) => {
   const frame = useCurrentFrame();
   const { fps, width, height } = useVideoConfig();
   const t = frame / fps;
@@ -78,12 +77,19 @@ const Polvo: React.FC<{ colores: string[] }> = ({ colores }) => {
   );
 };
 
+/** Capas de posproceso sobre todo el contenido: viñeta y grano unifican escenas, tarjetas y texto. */
+export const PostProceso: React.FC = () => (
+  <>
+    <Vineta />
+    <Grano />
+  </>
+);
+
 /** Capas fijas sobre todo el video. */
 export const Acabado: React.FC<{ colores: string[] }> = ({ colores }) => (
   <>
     <Polvo colores={colores} />
-    <Vineta />
-    <Grano />
+    <PostProceso />
   </>
 );
 

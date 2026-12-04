@@ -40,7 +40,7 @@ const Pieza: React.FC<{ geometria: THREE.BufferGeometry; color: string; brillo: 
   escala = [1, 1, 1],
 }) => (
   <mesh geometry={geometria} position={posicion} rotation={giro} scale={escala}>
-    <meshStandardMaterial color={color} emissive={brillo} emissiveIntensity={0.25} metalness={0.35} roughness={0.32} />
+    <meshStandardMaterial color={color} emissive={brillo} emissiveIntensity={0.28} metalness={0.48} roughness={0.22} />
   </mesh>
 );
 
@@ -74,9 +74,11 @@ export const Logo3D: React.FC<{ ancho: number; alto: number; colores: string[]; 
 
   return (
     <ThreeCanvas width={ancho} height={alto} camera={{ position: [0, 0, 8], fov: 32 }} style={{ pointerEvents: 'none' }}>
-      <ambientLight intensity={0.55} />
-      <directionalLight position={[3, 4, 5]} intensity={1.6} />
-      <pointLight position={[-4, -2, 3]} intensity={18} color={segundo} />
+      <ambientLight intensity={0.45} />
+      <directionalLight position={[4, 5, 6]} intensity={2.1} color="#F4F1FF" />
+      <directionalLight position={[-5, 2, -4]} intensity={1.4} color={acento} />
+      <pointLight position={[-4, -2, 3]} intensity={22} color={segundo} />
+      <pointLight position={[3, -3, -3]} intensity={16} color="#B79CFF" />
       <group rotation={[giroX, giroY, 0]} position={[0, flota, 0]} scale={tamano}>
         <Pieza geometria={chevron} color={acento} brillo={acento} posicion={[-1.55 - (1 - sIzq) * 5, (1 - sIzq) * 2, (1 - sIzq) * -4]} giro={[0, 0, (1 - sIzq) * 2]} />
         <Pieza geometria={diagonal} color={tinta} brillo={segundo} posicion={[0, (1 - sDiag) * 5, (1 - sDiag) * 2]} giro={[(1 - sDiag) * 3, 0, 0]} />

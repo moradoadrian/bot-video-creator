@@ -13,7 +13,7 @@ import { formatoCifra, textoCifra } from '../cifras';
 import { BORDE, EDITOR, FONDO, MONO, SIN_LIGADURAS, TENUE, TEXTO, TINTA, TITULO } from '../temaCodigo';
 import { NivelAlerta, Visual } from '../types';
 import { Particulas } from './Movimiento';
-import { Ctx, entrada, fijar, sacudida } from './visualComun';
+import { Ctx, entrada, fijar, panelGlass, sacudida } from './visualComun';
 
 export const ANCHO_ESCENA = 885;
 export const ALTO_ESCENA = 900;
@@ -341,7 +341,7 @@ export const Titular: React.FC<Base & { v: Extract<Visual, { tipo: 'titular' }> 
   const resumen = interpolate(c.t, [tEscribe + durEscribe, tEscribe + durEscribe + 0.4], [0, 1], fijar);
   return (
     <div style={{ position: 'relative', width: ANCHO_ESCENA, height: ALTO_ESCENA, display: 'flex', alignItems: 'center' }}>
-      <div style={{ width: '100%', background: EDITOR, borderRadius: 30, border: `3px solid ${BORDE}`, boxShadow: `12px 12px 0 ${acento}`, overflow: 'hidden', ...entradaVentana(c) }}>
+      <div style={{ width: '100%', ...panelGlass(acento, true, 30), overflow: 'hidden', ...entradaVentana(c) }}>
         {/* Barra del navegador */}
         <div style={{ display: 'flex', alignItems: 'center', gap: 22, padding: '20px 26px', borderBottom: `2px solid ${BORDE}`, background: 'rgba(244,241,255,0.03)' }}>
           <Puntos />
@@ -412,38 +412,64 @@ export const Titular: React.FC<Base & { v: Extract<Visual, { tipo: 'titular' }> 
 export const Grafica: React.FC<Base & { v: Extract<Visual, { tipo: 'grafica' }> }> = ({ v, ms, c, acento, paleta }) => {
   const n = v.barras.length;
   const maximo = Math.max(...v.barras.map((b) => b.valor));
-  const BASE = 730;
-  const ALTO_MAX = 440;
-  const X0 = 50;
-  const ANCHO = ANCHO_ESCENA - 100;
-  const hueco = 28;
+  const BASE = 720;
+  const ALTO_MAX = 430;
+  const X0 = 56;
+  const ANCHO = ANCHO_ESCENA - 112;
+  const hueco = n <= 4 ? 40 : 26;
   const anchoBarra = Math.min(150, (ANCHO - hueco * (n - 1)) / n);
   const inicioX = X0 + (ANCHO - (anchoBarra * n + hueco * (n - 1))) / 2;
   const tTodas = Math.max(...ms) + 0.5;
   const apagar = v.destacar !== undefined ? interpolate(c.t, [tTodas, tTodas + 0.4], [0, 1], fijar) : 0;
   const decimales = v.barras.some((b) => !Number.isInteger(b.valor)) ? 1 : 0;
   return (
-    <div style={{ position: 'relative', width: ANCHO_ESCENA, height: ALTO_ESCENA, background: EDITOR, borderRadius: 30, border: `3px solid ${BORDE}`, boxShadow: `12px 12px 0 ${acento}`, ...entradaVentana(c) }}>
+    <div style={{ position: 'relative', width: ANCHO_ESCENA, height: ALTO_ESCENA, ...panelGlass(acento, true, 30), ...entradaVentana(c) }}>
       {(v.titulo || v.unidad) && (
-        <div style={{ position: 'absolute', top: 40, left: 50, right: 50, display: 'flex', alignItems: 'baseline', justifyContent: 'space-between', gap: 20 }}>
-          <div style={{ fontFamily: TITULO, fontWeight: 800, fontSize: 50, lineHeight: 1, color: TINTA }}>{v.titulo}</div>
-          {v.unidad && <div style={{ fontFamily: MONO, fontWeight: 700, fontSize: 26, color: TENUE, whiteSpace: 'nowrap' }}>{v.unidad}</div>}
+        <div style={{ position: 'absolute', top: 44, left: 56, right: 56, display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 20 }}>
+          <div style={{ fontFamily: TITULO, fontWeight: 800, fontSize: 48, lineHeight: 1.05, color: TINTA }}>{v.titulo}</div>
+          {v.unidad && (
+            <div
+              style={{
+                fontFamily: MONO,
+                fontWeight: 700,
+                fontSize: 24,
+                color: acento,
+                background: `${acento}1A`,
+                border: `1px solid ${acento}44`,
+                borderRadius: 999,
+                padding: '6px 16px',
+                whiteSpace: 'nowrap',
+              }}
+            >
+              {v.unidad}
+            </div>
+          )}
         </div>
       )}
       {/* Líneas guía */}
       {[0.25, 0.5, 0.75, 1].map((f) => (
-        <div key={f} style={{ position: 'absolute', left: X0, right: 50, top: BASE - ALTO_MAX * f, borderTop: '2px dashed rgba(244,241,255,0.08)' }} />
+        <div key={f} style={{ position: 'absolute', left: X0, right: 56, top: BASE - ALTO_MAX * f, borderTop: '1.5px dashed rgba(244,241,255,0.09)' }} />
       ))}
-      <div style={{ position: 'absolute', left: X0, right: 50, top: BASE, height: 4, borderRadius: 2, background: 'rgba(244,241,255,0.25)' }} />
+      <div
+        style={{
+          position: 'absolute',
+          left: X0,
+          right: 56,
+          top: BASE,
+          height: 2,
+          borderRadius: 2,
+          background: 'linear-gradient(90deg, rgba(244,241,255,0.12), rgba(244,241,255,0.34), rgba(244,241,255,0.12))',
+        }}
+      />
       {v.barras.map((b, i) => {
-        const sb = c.t < ms[i] ? 0 : entrada(c, ms[i], 120);
+        const sb = c.t < ms[i] ? 0 : entrada(c, ms[i], 140);
         const cuenta = easeOut((c.t - ms[i]) / 0.9);
         const destacada = v.destacar === i;
         const color = destacada ? acento : paleta[i % paleta.length];
         const h = Math.max(0, (b.valor / maximo) * ALTO_MAX * sb);
         const x = inicioX + i * (anchoBarra + hueco);
-        const brillo = destacada ? 0.6 + 0.4 * Math.sin(c.t * 5) : 0;
-        const tenue = destacada ? 1 : 1 - 0.5 * apagar;
+        const brillo = destacada ? 0.6 + 0.4 * Math.sin(c.t * 4.5) : 0;
+        const tenue = destacada ? 1 : 1 - 0.34 * apagar;
         return (
           <React.Fragment key={i}>
             <div
@@ -454,25 +480,29 @@ export const Grafica: React.FC<Base & { v: Extract<Visual, { tipo: 'grafica' }> 
                 top: BASE - h,
                 height: h,
                 borderRadius: '18px 18px 4px 4px',
-                background: `linear-gradient(to top, ${color}CC, ${color})`,
-                boxShadow: destacada && sb > 0 ? `0 0 ${30 + 30 * brillo}px ${color}AA` : 'none',
+                background: `linear-gradient(180deg, ${color} 0%, ${color}CC 55%, ${color}66 100%)`,
+                border: `1.5px solid ${destacada ? color : `${color}88`}`,
+                borderBottom: 'none',
+                boxShadow: destacada && sb > 0
+                  ? `inset 0 2px 0 rgba(255,255,255,0.5), 0 0 ${24 + 22 * brillo}px ${color}88, 0 12px 28px rgba(0,0,0,0.4)`
+                  : `inset 0 1.5px 0 rgba(255,255,255,0.3), 0 10px 24px rgba(0,0,0,0.32)`,
                 opacity: tenue,
+                boxSizing: 'border-box',
               }}
-            >
-              <div style={{ position: 'absolute', left: 10, right: 10, top: 8, height: 10, borderRadius: 5, background: 'rgba(255,255,255,0.35)', opacity: h > 30 ? 1 : 0 }} />
-            </div>
+            />
             {sb > 0 && (
               <div
                 style={{
                   position: 'absolute',
                   left: x - 40,
                   width: anchoBarra + 80,
-                  top: BASE - h - 62,
+                  top: BASE - h - 64,
                   textAlign: 'center',
                   fontFamily: TITULO,
                   fontWeight: 800,
-                  fontSize: anchoBarra > 120 ? 46 : 38,
+                  fontSize: anchoBarra > 120 ? 48 : 38,
                   color: destacada ? acento : TINTA,
+                  textShadow: destacada ? `0 0 24px ${acento}88` : 'none',
                   fontVariantNumeric: 'tabular-nums',
                   opacity: tenue,
                 }}
@@ -481,23 +511,33 @@ export const Grafica: React.FC<Base & { v: Extract<Visual, { tipo: 'grafica' }> 
               </div>
             )}
             {destacada && sb > 0 && (
-              <svg width={44} height={30} viewBox="0 0 44 30" style={{ position: 'absolute', left: x + anchoBarra / 2 - 22, top: BASE - h - 110 + Math.sin(c.t * 6) * 8 }}>
-                <path d="M4 4 H40 L22 26 Z" fill={acento} />
+              <svg
+                width={38}
+                height={26}
+                viewBox="0 0 44 30"
+                style={{
+                  position: 'absolute',
+                  left: x + anchoBarra / 2 - 19,
+                  top: BASE - h - 108 + Math.sin(c.t * 5.5) * 6,
+                  filter: `drop-shadow(0 0 10px ${acento})`,
+                }}
+              >
+                <path d="M6 6 H38 L22 25 Z" fill={acento} />
               </svg>
             )}
             <div
               style={{
                 position: 'absolute',
-                left: x - 30,
-                width: anchoBarra + 60,
-                top: BASE + 22,
+                left: x - 28,
+                width: anchoBarra + 56,
+                top: BASE + 24,
                 textAlign: 'center',
                 fontFamily: TEXTO,
                 fontWeight: 800,
-                fontSize: anchoBarra > 120 ? 32 : 26,
-                lineHeight: 1.1,
+                fontSize: anchoBarra > 120 ? 31 : 25,
+                lineHeight: 1.15,
                 color: destacada ? TINTA : TENUE,
-                opacity: Math.max(0.35, Math.min(1, sb * 2)) * tenue,
+                opacity: Math.max(0.45, Math.min(1, sb * 2)) * tenue,
               }}
             >
               {b.etiqueta}
@@ -550,9 +590,7 @@ export const Alerta: React.FC<Base & { v: Extract<Visual, { tipo: 'alerta' }> }>
             alignItems: 'center',
             gap: 22,
             padding: '28px 40px',
-            borderRadius: 26,
-            background: EDITOR,
-            border: `3px solid ${BORDE}`,
+            ...panelGlass(VERDE, false, 26),
             fontFamily: MONO,
             fontWeight: 700,
             fontSize: 34,
@@ -594,10 +632,9 @@ export const Alerta: React.FC<Base & { v: Extract<Visual, { tipo: 'alerta' }> }>
           style={{
             position: 'relative',
             width: 780,
-            background: EDITOR,
-            borderRadius: 34,
-            border: `4px solid ${color}`,
-            boxShadow: `0 0 ${40 + 50 * latido}px ${color}66, 14px 14px 0 ${color}`,
+            ...panelGlass(color, true, 34),
+            border: `2px solid ${color}`,
+            boxShadow: `inset 0 1px 0 rgba(244,241,255,0.24), 0 28px 64px rgba(0,0,0,0.62), 0 0 ${42 + 44 * latido}px ${color}55`,
             overflow: 'hidden',
             opacity: Math.min(1, s * 1.8),
             transform: `translateX(${temblor}px) scale(${1.35 - 0.35 * s}) rotate(${(1 - s) * -4 + temblor * 0.08}deg)`,
@@ -658,6 +695,53 @@ export const tiemposTerminal = (lineas: { texto: string; tipo?: string }[], inic
   });
 };
 
+/** Resalta un comando de terminal: binario, banderas (--flag) y argumentos. */
+const ComandoColoreado: React.FC<{ texto: string; acento: string }> = ({ texto, acento }) => {
+  let primerToken = true;
+  const partes = texto.split(/(\s+)/);
+  return (
+    <>
+      {partes.map((tk, i) => {
+        if (!tk || /^\s+$/.test(tk)) return <React.Fragment key={i}>{tk}</React.Fragment>;
+        if (primerToken) {
+          primerToken = false;
+          return (
+            <span key={i} style={{ color: '#6CC4FF' }}>
+              {tk}
+            </span>
+          );
+        }
+        if (tk.startsWith('-')) {
+          return (
+            <span key={i} style={{ color: '#B79CFF' }}>
+              {tk}
+            </span>
+          );
+        }
+        if (/^["'`]/.test(tk)) {
+          return (
+            <span key={i} style={{ color: VERDE }}>
+              {tk}
+            </span>
+          );
+        }
+        if (tk.includes('/') || tk.includes(':')) {
+          return (
+            <span key={i} style={{ color: acento }}>
+              {tk}
+            </span>
+          );
+        }
+        return (
+          <span key={i} style={{ color: TINTA }}>
+            {tk}
+          </span>
+        );
+      })}
+    </>
+  );
+};
+
 /** Una terminal que, cuando la voz dice la clave, teclea sus comandos y escupe la salida línea por línea. */
 export const Terminal: React.FC<Base & { v: Extract<Visual, { tipo: 'terminal' }> }> = ({ v, ms, c, acento, paleta }) => {
   const tiempos = tiemposTerminal(v.lineas, ms[0] + 0.15);
@@ -666,39 +750,87 @@ export const Terminal: React.FC<Base & { v: Extract<Visual, { tipo: 'terminal' }
   const tFin = tiempos[tiempos.length - 1].hasta;
   return (
     <div style={{ position: 'relative', width: ANCHO_ESCENA, height: ALTO_ESCENA, display: 'flex', alignItems: 'center' }}>
-      <div style={{ position: 'relative', width: '100%', background: '#0A0816', borderRadius: 30, border: `3px solid ${BORDE}`, boxShadow: `12px 12px 0 ${acento}`, ...entradaVentana(c) }}>
-        <div style={{ display: 'flex', alignItems: 'center', gap: 22, padding: '20px 26px', borderBottom: `2px solid ${BORDE}` }}>
+      <div
+        style={{
+          position: 'relative',
+          width: '100%',
+          background: 'linear-gradient(170deg, rgba(18, 14, 38, 0.92) 0%, rgba(10, 8, 22, 0.96) 100%)',
+          backdropFilter: 'blur(18px)',
+          WebkitBackdropFilter: 'blur(18px)',
+          borderRadius: 30,
+          border: `1.5px solid rgba(244, 241, 255, 0.16)`,
+          boxShadow: `inset 0 1px 0 rgba(244, 241, 255, 0.24), 0 28px 64px rgba(0, 0, 0, 0.65), 0 0 38px ${acento}24`,
+          overflow: 'hidden',
+          ...entradaVentana(c),
+        }}
+      >
+        <div
+          style={{
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between',
+            padding: '20px 28px',
+            borderBottom: `1.5px solid rgba(244, 241, 255, 0.09)`,
+            background: 'rgba(244, 241, 255, 0.03)',
+          }}
+        >
           <Puntos />
-          <div style={{ fontFamily: MONO, fontWeight: 500, fontSize: 24, color: TENUE }}>terminal</div>
+          <div style={{ fontFamily: MONO, fontWeight: 500, fontSize: 22, color: TENUE, letterSpacing: '0.03em' }}>zsh — terminal</div>
+          <div style={{ width: 78 }} />
         </div>
-        <div style={{ padding: '30px 34px 40px', minHeight: v.lineas.length * 62 + 20 }}>
+        <div style={{ padding: '30px 34px 40px', minHeight: v.lineas.length * 64 + 20, display: 'flex', flexDirection: 'column', gap: 4 }}>
           {v.lineas.map((l, i) => {
             if (i > actual) return null;
             const tipo = l.tipo ?? 'comando';
             const { desde, hasta } = tiempos[i];
             const n = tipo === 'comando' ? Math.min(l.texto.length, Math.floor((c.t - desde) * TECLEO_POR_SEG)) : l.texto.length;
-            const sl = tipo === 'comando' ? 1 : easeOut((c.t - desde) / 0.18);
+            const sl = tipo === 'comando' ? 1 : easeOut((c.t - desde) / 0.12);
             const prefijo = tipo === 'comando' ? '$ ' : tipo === 'ok' ? '✓ ' : tipo === 'error' ? '✗ ' : '  ';
             const color = tipo === 'comando' ? TINTA : tipo === 'ok' ? VERDE : tipo === 'error' ? ROJO : TENUE;
-            const cursor = i === actual && (c.t < hasta || parpadea(c));
+            const esEstado = tipo === 'ok' || tipo === 'error';
+            // El cursor solo aparece al teclear comandos (no sobre líneas de resultado)
+            const cursor = tipo === 'comando' && i === actual && (c.t < hasta || parpadea(c));
             return (
               <div
                 key={i}
                 style={{
                   fontFamily: MONO,
-                  fontWeight: tipo === 'comando' ? 700 : 500,
-                  fontSize: 34,
-                  lineHeight: '62px',
+                  fontWeight: tipo === 'comando' || esEstado ? 700 : 500,
+                  fontSize: 33,
+                  lineHeight: '58px',
                   whiteSpace: 'pre',
                   color,
                   opacity: sl,
-                  transform: `translateX(${(1 - sl) * -30}px)`,
+                  transform: `translateX(${(1 - sl) * -22}px)`,
+                  ...(esEstado
+                    ? {
+                        marginTop: 6,
+                        padding: '2px 16px',
+                        borderRadius: 12,
+                        background: `${color}1A`,
+                        borderLeft: `4px solid ${color}`,
+                        boxShadow: `0 0 24px ${color}1F`,
+                      }
+                    : {}),
                   ...SIN_LIGADURAS,
                 }}
               >
                 <span style={{ color: tipo === 'comando' ? acento : color }}>{prefijo}</span>
-                {l.texto.slice(0, n)}
-                {cursor && <span style={{ display: 'inline-block', width: 18, height: 38, marginLeft: 4, verticalAlign: 'middle', background: acento }} />}
+                {tipo === 'comando' ? <ComandoColoreado texto={l.texto.slice(0, n)} acento={acento} /> : l.texto.slice(0, n)}
+                {cursor && (
+                  <span
+                    style={{
+                      display: 'inline-block',
+                      width: 14,
+                      height: 36,
+                      marginLeft: 4,
+                      verticalAlign: 'middle',
+                      borderRadius: 3,
+                      background: acento,
+                      boxShadow: `0 0 12px ${acento}`,
+                    }}
+                  />
+                )}
               </div>
             );
           })}

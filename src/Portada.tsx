@@ -32,7 +32,9 @@ export const Portada: React.FC<PortadaProps> = ({ guion, marca }) => {
       }}
     >
       <div style={{ position: 'absolute', top: 430, left: 70, width: 850, display: 'flex', flexDirection: 'column', gap: 40 }}>
-        <div style={{ fontFamily: '"JetBrains Mono", monospace', fontWeight: 700, fontSize: 40, color: acento }}>// JavaScript desde cero</div>
+        <div style={{ fontFamily: '"JetBrains Mono", monospace', fontWeight: 700, fontSize: 40, color: acento }}>
+          // {guion.etiqueta ?? 'JavaScript desde cero'}
+        </div>
         <div
           style={{
             fontFamily: '"Bricolage Grotesque", sans-serif',
@@ -54,11 +56,12 @@ export const Portada: React.FC<PortadaProps> = ({ guion, marca }) => {
               fontWeight: 800,
               fontSize: 62,
               lineHeight: 1.1,
-              background: TINTA,
-              color: FONDO,
+              background: 'linear-gradient(165deg, rgba(26, 22, 52, 0.9) 0%, rgba(14, 12, 30, 0.95) 100%)',
+              color: TINTA,
+              border: `1.5px solid ${acento}88`,
               padding: '18px 30px',
               borderRadius: 24,
-              boxShadow: `8px 8px 0 ${acento}`,
+              boxShadow: `inset 0 1px 0 rgba(244,241,255,0.24), 0 22px 50px rgba(0,0,0,0.55), 0 0 36px ${acento}33`,
             }}
           >
             {frase}

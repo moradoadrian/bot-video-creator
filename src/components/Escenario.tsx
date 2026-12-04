@@ -83,8 +83,9 @@ export const FondoCercano: React.FC<{ camara: MovimientoCamara; semilla: string;
               fontWeight: 700,
               fontSize: 150 + r('t') * 110,
               color: colores[i % colores.length],
-              opacity: 0.05,
-              transform: `rotate(${(r('r') - 0.5) * 30 + t * (r('v') - 0.5) * 6}deg)`,
+              opacity: 0.032,
+              filter: 'blur(3.5px)',
+              transform: `rotate(${(r('r') - 0.5) * 24 + t * (r('v') - 0.5) * 5}deg)`,
               whiteSpace: 'pre',
             }}
           >
@@ -97,24 +98,21 @@ export const FondoCercano: React.FC<{ camara: MovimientoCamara; semilla: string;
 };
 
 /**
- * Primer plano: formas que pasan más rápido que la cámara (1.6×), solo por los bordes:
- * la franja de arriba y el margen izquierdo, lejos del código, del subtítulo y de la zona de TikTok.
+ * Primer plano: orbes bokeh muy desenfocados que pasan más rápido que la cámara (1.5×)
+ * por los bordes superior e izquierdo, dando profundidad óptica sin distraer con figuras duras.
  */
 export const PrimerPlano: React.FC<{ camara: MovimientoCamara; semilla: string; colores: string[] }> = ({ camara, semilla, colores }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const t = frame / fps;
-  const f = 1.6;
-  const formas = Array.from({ length: 5 }, (_, i) => {
+  const f = 1.5;
+  const orbes = Array.from({ length: 5 }, (_, i) => {
     const r = (k: string) => random(`${semilla}-frente-${i}-${k}`);
-    // Tres en la franja superior y dos en el margen izquierdo
     const arriba = i < 3;
     return {
-      // Arriba: entre el borde y la barra de progreso. Izquierda: medio fuera de cuadro, sin tocar los paneles
-      x: arriba ? 120 + r('x') * 700 : -52 + r('x') * 24,
-      y: arriba ? 18 + r('y') * 50 : 450 + r('y') * 700,
-      tam: arriba ? 22 + r('t') * 26 : 40 + r('t') * 30,
-      tipo: Math.floor(r('k') * 3),
+      x: arriba ? 110 + r('x') * 780 : -65 + r('x') * 32,
+      y: arriba ? -16 + r('y') * 68 : 420 + r('y') * 780,
+      tam: arriba ? 68 + r('t') * 64 : 95 + r('t') * 70,
       color: colores[i % colores.length],
       fase: r('f') * 6,
     };
@@ -126,32 +124,31 @@ export const PrimerPlano: React.FC<{ camara: MovimientoCamara; semilla: string; 
         pointerEvents: 'none',
       }}
     >
-      {formas.map((s, i) => (
+      {orbes.map((s, i) => (
         <div
           key={i}
           style={{
             position: 'absolute',
-            left: s.x + Math.sin(t * 0.7 + s.fase) * 18,
-            top: s.y + Math.cos(t * 0.5 + s.fase) * 14,
+            left: s.x + Math.sin(t * 0.55 + s.fase) * 20,
+            top: s.y + Math.cos(t * 0.42 + s.fase) * 14,
             width: s.tam,
             height: s.tam,
-            borderRadius: s.tipo === 0 ? '50%' : s.tipo === 1 ? 8 : 0,
-            border: s.tipo === 2 ? 'none' : `4px solid ${s.color}`,
-            background: s.tipo === 2 ? `radial-gradient(circle, ${s.color} 0%, transparent 70%)` : 'transparent',
-            opacity: 0.16,
-            transform: `rotate(${t * 20 * (i % 2 ? 1 : -1) + s.fase * 30}deg) scale(${1 + (camara.escala - 1) * 2})`,
+            borderRadius: '50%',
+            background: `radial-gradient(circle, ${s.color}55 0%, ${s.color}1A 45%, transparent 72%)`,
+            opacity: 0.22 + 0.08 * Math.sin(t * 0.9 + s.fase),
+            transform: `scale(${1 + (camara.escala - 1) * 1.8})`,
           }}
         />
       ))}
-      {/* Destello que cruza la franja superior de vez en cuando */}
+      {/* Destello sutil que cruza la franja superior de vez en cuando */}
       <div
         style={{
           position: 'absolute',
           top: 0,
           left: ((t * 180) % 2400) - 600,
           width: 260,
-          height: 300,
-          background: `linear-gradient(100deg, transparent, ${TINTA}0A, transparent)`,
+          height: 260,
+          background: `linear-gradient(100deg, transparent, ${TINTA}08, transparent)`,
           transform: 'skewX(-18deg)',
         }}
       />

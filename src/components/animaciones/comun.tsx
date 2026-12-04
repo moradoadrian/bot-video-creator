@@ -46,10 +46,10 @@ export const Panel: React.FC<{ ancho: number; alto: number; s: number; borde?: s
       style={{
         position: 'absolute',
         inset: 0,
-        background: EDITOR,
+        background: 'linear-gradient(165deg, rgba(24, 20, 48, 0.88) 0%, rgba(14, 12, 30, 0.94) 100%)',
         borderRadius: 26,
-        border: `2px solid ${borde ?? 'rgba(244,241,255,0.12)'}`,
-        boxShadow: brillo ?? 'none',
+        border: `1.5px solid ${borde ?? 'rgba(244,241,255,0.14)'}`,
+        boxShadow: brillo ? `inset 0 1px 0 rgba(244,241,255,0.22), ${brillo}` : 'inset 0 1px 0 rgba(244,241,255,0.2), 0 18px 42px rgba(0,0,0,0.48)',
         opacity: Math.min(1, s * 1.4),
         transform: `scale(${0.94 + 0.06 * s})`,
       }}
@@ -94,10 +94,10 @@ export const Ficha: React.FC<{ codigo: string; fs: number; color: string; style?
       ...SIN_LIGADURAS,
       whiteSpace: 'pre',
       background: relleno ?? FONDO,
-      border: `2px solid ${color}`,
+      border: `1.5px solid ${color}`,
       borderRadius: 12,
       padding: '4px 12px',
-      boxShadow: `4px 4px 0 ${color}`,
+      boxShadow: `0 8px 20px rgba(0,0,0,0.38), 0 0 18px ${color}33`,
       ...style,
     }}
   >

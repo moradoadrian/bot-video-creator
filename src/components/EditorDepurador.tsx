@@ -24,9 +24,10 @@ const valorPrevio = (paso: PasoTraza | undefined, etiqueta: string, nombre: stri
   paso?.grupos.find((g) => g.etiqueta === etiqueta)?.variables.find((v) => v.nombre === nombre)?.valor;
 
 const estiloPanel: React.CSSProperties = {
-  background: EDITOR,
+  background: 'linear-gradient(165deg, rgba(24, 20, 48, 0.88) 0%, rgba(14, 12, 30, 0.94) 100%)',
   borderRadius: 22,
-  border: '2px solid rgba(244,241,255,0.12)',
+  border: '1.5px solid rgba(244,241,255,0.14)',
+  boxShadow: 'inset 0 1px 0 rgba(244,241,255,0.2), 0 18px 40px rgba(0,0,0,0.48)',
   padding: '16px 22px 20px',
   boxSizing: 'border-box',
   overflow: 'hidden',
@@ -171,9 +172,10 @@ export const EditorDepurador: React.FC<{
         )}
       <div
         style={{
-          background: EDITOR,
+          background: 'linear-gradient(165deg, rgba(24, 20, 48, 0.90) 0%, rgba(14, 12, 30, 0.95) 100%)',
           borderRadius: 26,
-          border: '2px solid rgba(244,241,255,0.12)',
+          border: '1.5px solid rgba(244,241,255,0.14)',
+          boxShadow: `inset 0 1px 0 rgba(244,241,255,0.22), 0 24px 54px rgba(0,0,0,0.55), 0 0 32px ${acento}1C`,
           overflow: 'hidden',
           ...(escena ? panel3D(escena.pesoEditor, -1, escena.entraEditor, escena.viaja) : {}),
         }}

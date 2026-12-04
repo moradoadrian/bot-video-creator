@@ -5,7 +5,7 @@ import { BORDE, EDITOR, FONDO, MONO, TENUE, TEXTO, TINTA, TITULO } from '../tema
 import { ItemVisual, Palabra, Veredicto, Visual } from '../types';
 import { IconoCirculo } from './IconosCodigo';
 import { EscenaVista, TIPOS_ESCENA } from './Escenas';
-import { Ctx, Textos, entrada, fijar, pop, sacudida, tarjeta, ultimo } from './visualComun';
+import { Ctx, Textos, entrada, fijar, panelGlass, pop, sacudida, siluetaGlass, tarjeta, ultimo } from './visualComun';
 import {
   Curva,
   DUR_REGRESO,
@@ -52,20 +52,31 @@ const Tarjetas: React.FC<{ v: Extract<Visual, { tipo: 'tarjetas' }>; ms: number[
           const color = paleta[i % paleta.length];
           const s = entrada(c, ms[i]);
           return (
-            <div
-              key={i}
-              style={{
-                ...tarjeta(color, i === activa),
-                ...pop(s),
-                display: 'flex',
-                flexDirection: enCuadricula ? 'column' : 'row',
-                alignItems: 'center',
-                gap: enCuadricula ? 18 : 28,
-                padding: enCuadricula ? '30px 20px 28px' : '24px 30px',
-              }}
-            >
-              <IconoCirculo tipo={item.icono} fondo={color} tinta={FONDO} size={enCuadricula ? 116 : 104} />
-              <Textos item={item} tam={enCuadricula ? 46 : 50} centro={enCuadricula} />
+            <div key={i} style={{ position: 'relative' }}>
+              {s < 1 && (
+                <div
+                  style={{
+                    position: 'absolute',
+                    inset: 0,
+                    ...siluetaGlass(30),
+                    opacity: Math.max(0, 1 - s),
+                  }}
+                />
+              )}
+              <div
+                style={{
+                  ...tarjeta(color, i === activa),
+                  ...pop(s),
+                  display: 'flex',
+                  flexDirection: enCuadricula ? 'column' : 'row',
+                  alignItems: 'center',
+                  gap: enCuadricula ? 18 : 28,
+                  padding: enCuadricula ? '30px 20px 28px' : '24px 30px',
+                }}
+              >
+                <IconoCirculo tipo={item.icono} fondo={color} tinta={FONDO} size={enCuadricula ? 116 : 104} />
+                <Textos item={item} tam={enCuadricula ? 46 : 50} centro={enCuadricula} />
+              </div>
             </div>
           );
         })}
@@ -360,26 +371,38 @@ const Versus: React.FC<{ v: Extract<Visual, { tipo: 'versus' }>; ms: number[]; c
       {v.lados.map((item, i) => {
         const color = paleta[i % paleta.length];
         const s = entrada(c, ms[i]);
+        const h = Math.min(alto, 520);
         return (
-          <div
-            key={i}
-            style={{
-              width: w,
-              height: Math.min(alto, 520),
-              boxSizing: 'border-box',
-              ...tarjeta(color, ultimo(ms, c.t) === i),
-              opacity: Math.min(1, s * 1.4),
-              transform: `translateX(${(1 - s) * (i === 0 ? -90 : 90)}px)`,
-              display: 'flex',
-              flexDirection: 'column',
-              alignItems: 'center',
-              justifyContent: 'center',
-              gap: 26,
-              padding: 24,
-            }}
-          >
-            <IconoCirculo tipo={item.icono} fondo={color} tinta={FONDO} size={Math.min(160, alto * 0.32)} />
-            <Textos item={item} tam={56} centro />
+          <div key={i} style={{ position: 'relative', width: w, height: h }}>
+            {s < 1 && (
+              <div
+                style={{
+                  position: 'absolute',
+                  inset: 0,
+                  ...siluetaGlass(30),
+                  opacity: Math.max(0, 1 - s),
+                }}
+              />
+            )}
+            <div
+              style={{
+                width: w,
+                height: h,
+                boxSizing: 'border-box',
+                ...tarjeta(color, ultimo(ms, c.t) === i),
+                opacity: Math.min(1, s * 1.4),
+                transform: `translateX(${(1 - s) * (i === 0 ? -90 : 90)}px)`,
+                display: 'flex',
+                flexDirection: 'column',
+                alignItems: 'center',
+                justifyContent: 'center',
+                gap: 26,
+                padding: 24,
+              }}
+            >
+              <IconoCirculo tipo={item.icono} fondo={color} tinta={FONDO} size={Math.min(160, alto * 0.32)} />
+              <Textos item={item} tam={56} centro />
+            </div>
           </div>
         );
       })}
@@ -672,7 +695,9 @@ const Recorrido: React.FC<{
                   height: NODO_H,
                   boxSizing: 'border-box',
                   ...tarjeta(color, activo),
-                  boxShadow: activo ? `10px 10px 0 ${color}, 0 0 60px ${color}66` : `6px 6px 0 ${color}55`,
+                  boxShadow: activo
+                    ? `inset 0 1px 0 rgba(244,241,255,0.28), 0 24px 56px rgba(0,0,0,0.6), 0 0 60px ${color}55`
+                    : `inset 0 1px 0 rgba(244,241,255,0.14), 0 16px 36px rgba(0,0,0,0.45)`,
                   opacity: Math.min(1, s * 1.4),
                   transform: `scale(${0.7 + 0.3 * s})`,
                   display: 'flex',
@@ -854,7 +879,7 @@ const Red: React.FC<{ v: Extract<Visual, { tipo: 'red' }>; ms: number[]; c: Ctx;
               height: 180,
               boxSizing: 'border-box',
               ...tarjeta(fallo ? BORDE : color, false),
-              boxShadow: fallo ? 'none' : `6px 6px 0 ${color}55`,
+              boxShadow: fallo ? 'none' : `inset 0 1px 0 rgba(244,241,255,0.16), 0 14px 32px rgba(0,0,0,0.45), 0 0 20px ${color}20`,
               ...pop(s),
               opacity: Math.min(1, s * 1.4) * apagado,
               display: 'flex',
@@ -880,8 +905,10 @@ const Red: React.FC<{ v: Extract<Visual, { tipo: 'red' }>; ms: number[]; c: Ctx;
           height: 250,
           boxSizing: 'border-box',
           ...tarjeta(colorCentro, true),
-          background: fallo ? `linear-gradient(${EDITOR}, ${ALARMA}33)` : EDITOR,
-          boxShadow: `10px 10px 0 ${colorCentro}, 0 0 ${fallo ? 70 : 40}px ${colorCentro}66`,
+          background: fallo
+            ? `linear-gradient(165deg, rgba(26,22,52,0.92), ${ALARMA}33)`
+            : 'linear-gradient(165deg, rgba(26, 22, 52, 0.90) 0%, rgba(14, 12, 30, 0.95) 100%)',
+          boxShadow: `inset 0 1px 0 rgba(244,241,255,0.28), 0 24px 56px rgba(0,0,0,0.62), 0 0 ${fallo ? 70 : 44}px ${colorCentro}55`,
           opacity: Math.min(1, sCentro * 1.4) * (parpadeo ? 0.45 : 1),
           transform: `scale(${0.6 + 0.4 * sCentro})`,
           display: 'flex',
@@ -1043,7 +1070,6 @@ const Verificar: React.FC<{ v: Extract<Visual, { tipo: 'verificar' }>; ms: numbe
               height: H,
               boxSizing: 'border-box',
               ...tarjeta(sellado ? sello.color : BORDE, sellado),
-              boxShadow: sellado ? `10px 10px 0 ${sello.color}` : `6px 6px 0 ${TENUE}33`,
               ...pop(s),
               transform: `translateY(${(1 - s) * 30 + dy}px) scale(${0.82 + 0.18 * s})`,
               display: 'flex',
@@ -1109,21 +1135,74 @@ const Imagenes: React.FC<{ v: Extract<Visual, { tipo: 'imagen' }>; ms: number[];
   const inicios = v.imagenes.map((_, i) => (i === 0 ? 0 : ms[i - 1]));
   const tLogo = v.logo?.clave ? ms[n - 1] : 0.3;
   const actual = ultimo(inicios, c.t);
-  const radio = 34;
+  const radio = 32;
+  const BARRA = 46;
+  const altoVista = alto - BARRA;
+  const rotuloActual = v.imagenes[actual]?.texto;
   return (
     <div
       style={{
         position: 'relative',
         width: ancho,
         height: alto,
-        borderRadius: radio,
+        ...panelGlass(acento, true, radio),
         overflow: 'hidden',
-        border: `3px solid ${acento}`,
-        boxShadow: `10px 10px 0 ${acento}`,
-        background: EDITOR,
         opacity: Math.min(1, entrada(c, 0, 200) * 1.6),
       }}
     >
+      {/* Barra superior estilo ventana macOS/app translúcida */}
+      <div
+        style={{
+          position: 'relative',
+          zIndex: 4,
+          height: BARRA,
+          padding: '0 24px',
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between',
+          background: 'rgba(14, 12, 30, 0.90)',
+          borderBottom: '1px solid rgba(244, 241, 255, 0.1)',
+        }}
+      >
+        <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+          {['#FF7A8A', '#FFB454', '#7FD1B9'].map((col) => (
+            <div key={col} style={{ width: 13, height: 13, borderRadius: '50%', background: col, opacity: 0.9 }} />
+          ))}
+        </div>
+        {rotuloActual && (
+          <div
+            style={{
+              fontFamily: MONO,
+              fontWeight: 500,
+              fontSize: 19,
+              color: TENUE,
+              letterSpacing: '0.03em',
+              maxWidth: ancho * 0.52,
+              overflow: 'hidden',
+              textOverflow: 'ellipsis',
+              whiteSpace: 'nowrap',
+            }}
+          >
+            {rotuloActual}
+          </div>
+        )}
+        <div style={{ display: 'flex', alignItems: 'center', gap: 8, minWidth: 60, justifyContent: 'flex-end' }}>
+          {n > 1 &&
+            v.imagenes.map((_, i) => (
+              <div
+                key={i}
+                style={{
+                  width: i === actual ? 28 : 10,
+                  height: 10,
+                  borderRadius: 5,
+                  background: i <= actual ? acento : 'rgba(244,241,255,0.24)',
+                  boxShadow: i === actual ? `0 0 10px ${acento}88` : 'none',
+                }}
+              />
+            ))}
+        </div>
+      </div>
+      <div style={{ position: 'relative', width: ancho, height: altoVista, overflow: 'hidden', background: EDITOR }}>
       {v.imagenes.map((im, i) => {
         const desde = inicios[i];
         if (c.t < desde - 0.05) return null;
@@ -1190,9 +1269,17 @@ const Imagenes: React.FC<{ v: Extract<Visual, { tipo: 'imagen' }>; ms: number[];
           </div>
         );
       })}
-      {/* Viñeta y degradado inferior para que el rótulo siempre se lea */}
-      <div style={{ position: 'absolute', inset: 0, background: 'radial-gradient(ellipse at 50% 45%, transparent 55%, rgba(0,0,0,0.55) 100%)' }} />
-      <div style={{ position: 'absolute', left: 0, right: 0, bottom: 0, height: alto * 0.38, background: 'linear-gradient(transparent, rgba(8,6,20,0.85))' }} />
+      {/* Reflejo sutil de cristal + viñeta y degradado inferior para que el rótulo siempre se lea */}
+      <div
+        style={{
+          position: 'absolute',
+          inset: 0,
+          background: 'linear-gradient(128deg, rgba(255,255,255,0.06) 0%, transparent 30%, transparent 72%, rgba(255,255,255,0.025) 100%)',
+          pointerEvents: 'none',
+        }}
+      />
+      <div style={{ position: 'absolute', inset: 0, background: 'radial-gradient(ellipse at 50% 45%, transparent 56%, rgba(8,6,20,0.48) 100%)' }} />
+      <div style={{ position: 'absolute', left: 0, right: 0, bottom: 0, height: altoVista * 0.4, background: 'linear-gradient(transparent 0%, rgba(10,8,22,0.72) 45%, rgba(10,8,22,0.94) 100%)' }} />
       {/* Destello que barre la foto cuando entra */}
       {inicios.map((desde, i) => {
         const d = c.t - desde;
@@ -1214,59 +1301,73 @@ const Imagenes: React.FC<{ v: Extract<Visual, { tipo: 'imagen' }>; ms: number[];
           />
         );
       })}
+      {/* Badge flotante Dark Glass para el logo en la esquina superior derecha */}
       {v.logo &&
         (() => {
-          const s = entrada(c, tLogo, 140);
+          const s = entrada(c, tLogo, 170);
           if (s <= 0) return null;
+          const badgeTam = altoVista < 500 ? 96 : 114;
           return (
-            <Img
-              src={staticFile(v.logo.src)}
+            <div
               style={{
                 position: 'absolute',
-                left: ancho * 0.2,
-                top: alto * 0.05,
-                width: ancho * 0.6,
-                height: alto * 0.36,
-                objectFit: 'contain',
-                opacity: Math.min(1, s * 1.5),
-                transform: `scale(${1.5 - 0.5 * s}) rotate(${(1 - s) * -6}deg)`,
-                filter: `drop-shadow(0 0 ${18 + 20 * (1 - s)}px ${acento}) drop-shadow(0 10px 18px rgba(0,0,0,0.6))`,
+                right: 24,
+                top: 22,
+                width: badgeTam,
+                height: badgeTam,
+                borderRadius: 26,
+                background: 'rgba(14, 12, 30, 0.84)',
+                backdropFilter: 'blur(14px)',
+                WebkitBackdropFilter: 'blur(14px)',
+                border: `1.5px solid ${acento}88`,
+                boxShadow: `inset 0 1px 0 rgba(255,255,255,0.24), 0 16px 36px rgba(0,0,0,0.6), 0 0 28px ${acento}44`,
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                padding: 14,
+                boxSizing: 'border-box',
+                opacity: Math.min(1, s * 1.6),
+                transform: `scale(${0.8 + 0.2 * s}) translateY(${(1 - s) * -18}px)`,
               }}
-            />
+            >
+              <Img
+                src={staticFile(v.logo.src)}
+                style={{
+                  width: '100%',
+                  height: '100%',
+                  objectFit: 'contain',
+                  borderRadius: 14,
+                }}
+              />
+            </div>
           );
         })()}
       {/* Rótulo de la foto actual */}
       {(() => {
         const im = v.imagenes[actual];
         if (!im?.texto) return null;
-        const s = entrada(c, inicios[actual] + 0.25, 180);
+        const s = entrada(c, inicios[actual] + 0.22, 190);
         return (
           <div
             key={`rotulo-${actual}`}
             style={{
               position: 'absolute',
-              left: 34,
-              right: 34,
-              bottom: 34,
+              left: 30,
+              right: 30,
+              bottom: 26,
               display: 'flex',
               alignItems: 'stretch',
-              gap: 20,
-              opacity: Math.min(1, s * 1.5),
-              transform: `translateY(${(1 - s) * 60}px)`,
+              gap: 18,
+              opacity: Math.min(1, s * 1.6),
+              transform: `translateY(${(1 - s) * 32}px)`,
             }}
           >
-            <div style={{ width: 12, borderRadius: 6, background: acento, transform: `scaleY(${s})` }} />
-            <Textos item={{ texto: im.texto, detalle: im.detalle }} tam={62} color="#FFFFFF" tenue="rgba(255,255,255,0.82)" />
+            <div style={{ width: 8, borderRadius: 4, background: acento, boxShadow: `0 0 16px ${acento}99`, transform: `scaleY(${s})` }} />
+            <Textos item={{ texto: im.texto, detalle: im.detalle }} tam={altoVista < 500 ? 52 : 58} color="#FFFFFF" tenue="rgba(244,241,255,0.82)" />
           </div>
         );
       })()}
-      {n > 1 && (
-        <div style={{ position: 'absolute', top: 26, right: 28, display: 'flex', gap: 10 }}>
-          {v.imagenes.map((_, i) => (
-            <div key={i} style={{ width: i === actual ? 34 : 14, height: 14, borderRadius: 7, background: i <= actual ? acento : 'rgba(255,255,255,0.35)' }} />
-          ))}
-        </div>
-      )}
+      </div>
     </div>
   );
 };

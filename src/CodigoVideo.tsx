@@ -18,7 +18,7 @@ import {
 import { framesPorBloque, trozos } from './FiestaVideo';
 import { EditorDepurador } from './components/EditorDepurador';
 import { Confeti } from './components/Confeti';
-import { Personaje } from './components/Personaje';
+import { Personaje, RetratoHero } from './components/Personaje';
 import { LineaCodigo, SINTAXIS } from './components/Resaltado';
 import { ALTO_ANIMACION, ANCHO_ANIMACION, MAX_SALIDA_VISIBLE, SEPARACION_FILA, medidasEditor } from './medidas';
 import { RitmoSalida, tiemposEditor } from './editor';
@@ -41,7 +41,7 @@ const fijar01 = (x: number) => Math.min(1, Math.max(0, x));
 import { agruparPalabras, esClave, indiceActual, palabrasClave } from './subtitulos';
 import { VisualVista } from './components/Visual';
 import { conRelleno, golpesDeCamara, reencuadre, zoomCamara } from './camara';
-import { Acabado, BarridoLuz, DestelloCorte } from './components/Produccion';
+import { BarridoLuz, DestelloCorte, Polvo, PostProceso } from './components/Produccion';
 import { BANCO, sonidosDeImpacto, sonidosDeVisual } from './sonidosNoticia';
 import { duracionTecleo, iniciosDeLinea, lineaDelCursor, momentosDeTecla, visiblesPorLinea } from './tecleo';
 import { clavesDe, momentosClave, tiemposFrase, ventanaImpacto } from './momentos';
@@ -54,11 +54,11 @@ type Bloque =
   | { tipo: 'cierre'; titulo: string; narracion: string }
   | ({ tipo: 'escena'; numero: number } & EscenaCodigo);
 
-const SIMBOLOS = ['{ }', ';', '=>', '( )', '[ ]', '</>', '++', '===', '//', '&&', '$', '#'];
+const SIMBOLOS = ['{ }', '=>', '( )', '[ ]', '</>', '===', '//', '#'];
 
 /**
- * Fondo vivo pero discreto: la cuadrícula de puntos se desliza, tres manchas de color
- * flotan despacio y suben símbolos de código casi transparentes.
+ * Fondo vivo pero discreto: manchas suaves de color, cuadrícula de puntos con foco radial
+ * (spotlight) y símbolos de código muy tenues desenfocados en profundidad.
  */
 const Fondo: React.FC<{ colores: string[] }> = ({ colores }) => {
   const frame = useCurrentFrame();
@@ -66,9 +66,10 @@ const Fondo: React.FC<{ colores: string[] }> = ({ colores }) => {
   const t = frame / fps;
   const manchas = [0, 1, 2].map((i) => ({
     color: colores[i % colores.length],
-    x: width * (0.2 + 0.6 * ((i * 0.37) % 1)) + Math.sin(t * 0.35 + i * 2.1) * 220,
-    y: height * (0.15 + 0.35 * i) + Math.cos(t * 0.28 + i * 1.3) * 180,
+    x: width * (0.2 + 0.6 * ((i * 0.37) % 1)) + Math.sin(t * 0.3 + i * 2.1) * 200,
+    y: height * (0.15 + 0.35 * i) + Math.cos(t * 0.25 + i * 1.3) * 160,
   }));
+  const mascaraPuntos = 'radial-gradient(ellipse 74% 56% at 50% 44%, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0.42) 55%, transparent 92%)';
   return (
     <AbsoluteFill style={{ background: FONDO, overflow: 'hidden' }}>
       {manchas.map((m, i) => (
@@ -76,38 +77,41 @@ const Fondo: React.FC<{ colores: string[] }> = ({ colores }) => {
           key={i}
           style={{
             position: 'absolute',
-            left: m.x - 500,
-            top: m.y - 500,
-            width: 1000,
-            height: 1000,
-            background: `radial-gradient(circle, ${m.color}26 0%, ${m.color}0D 40%, transparent 68%)`,
+            left: m.x - 520,
+            top: m.y - 520,
+            width: 1040,
+            height: 1040,
+            background: `radial-gradient(circle, ${m.color}22 0%, ${m.color}0A 42%, transparent 68%)`,
           }}
         />
       ))}
       <AbsoluteFill
         style={{
-          backgroundImage: 'radial-gradient(rgba(244,241,255,0.07) 2px, transparent 2px)',
+          backgroundImage: 'radial-gradient(rgba(244,241,255,0.085) 1.8px, transparent 1.8px)',
           backgroundSize: '44px 44px',
-          backgroundPosition: `${(t * 12) % 44}px ${(t * -18) % 44}px`,
+          backgroundPosition: `${(t * 10) % 44}px ${(t * -14) % 44}px`,
+          maskImage: mascaraPuntos,
+          WebkitMaskImage: mascaraPuntos,
         }}
       />
       {SIMBOLOS.map((s, i) => {
         const r = (k: string) => random(`simbolo-${i}-${k}`);
-        const vel = 25 + r('v') * 35;
+        const vel = 18 + r('v') * 24;
         const y = height + 150 - ((r('y') * (height + 300) + t * vel) % (height + 300));
         return (
           <div
             key={i}
             style={{
               position: 'absolute',
-              left: r('x') * (width - 160) + Math.sin(t * 0.6 + i) * 25,
+              left: r('x') * (width - 180) + Math.sin(t * 0.45 + i) * 20,
               top: y,
               fontFamily: MONO,
               fontWeight: 700,
-              fontSize: 44 + r('t') * 56,
+              fontSize: 42 + r('t') * 48,
               color: TINTA,
-              opacity: 0.045 + r('o') * 0.04,
-              transform: `rotate(${(r('r') - 0.5) * 30 + Math.sin(t * 0.5 + i) * 6}deg)`,
+              opacity: 0.026 + r('o') * 0.024,
+              filter: 'blur(1.2px)',
+              transform: `rotate(${(r('r') - 0.5) * 20 + Math.sin(t * 0.4 + i) * 4}deg)`,
               whiteSpace: 'pre',
             }}
           >
@@ -126,7 +130,7 @@ type Dicha = { texto: string; inicio: number };
  * recibe un inicio estimado para poder resaltarla igual que con la voz real.
  */
 const porLongitud = (texto: string, duracionSeg: number, t: number) => {
-  const partes = trozos(texto);
+  const partes = trozos(texto, 4);
   const total = partes.reduce((a, p) => a + p.length, 0);
   let acc = 0;
   const frases = partes.map((p) => {
@@ -144,9 +148,9 @@ const porLongitud = (texto: string, duracionSeg: number, t: number) => {
   return frases[indiceActual(frases, (f) => f.inicio, t)];
 };
 
-/** Frase actual según los tiempos reales de la voz. */
+/** Frase actual según los tiempos reales de la voz (bloques cortos de hasta 4 palabras). */
 const porPalabras = (palabras: Palabra[], t: number) => {
-  const grupos = agruparPalabras(palabras);
+  const grupos = agruparPalabras(palabras, 4);
   const grupo = grupos[indiceActual(grupos, (g) => g[0].inicio, t)];
   return { inicio: grupo[0].inicio, palabras: grupo.map((p): Dicha => ({ texto: p.texto, inicio: p.inicio })) };
 };
@@ -171,11 +175,10 @@ const Subtitulo: React.FC<{
   const t = frame / fps;
   const frase = palabras?.length ? porPalabras(palabras, t) : porLongitud(texto, duracionSeg, t);
   const activa = indiceActual(frase.palabras, (p) => p.inicio, t);
-  // Cada frase nueva entra con un rebote y una ligera inclinación, alternando el lado
-  const pop = spring({ frame: Math.max(0, t - frase.inicio) * fps, fps, config: { damping: 11, stiffness: 230 } });
-  const lado = Math.round(frase.inicio * 10) % 2 ? 1 : -1;
+  // Entrada firme tipo editorial (sin giro caricaturesco)
+  const pop = spring({ frame: Math.max(0, t - frase.inicio) * fps, fps, config: { damping: 17, stiffness: 260 } });
   return (
-    <div style={{ position: 'absolute', top: 1310, left: 60, right: 160, height: 220, display: 'flex', alignItems: 'center', gap: 34 }}>
+    <div style={{ position: 'absolute', top: 1335, left: 60, right: 155, height: 220, display: 'flex', alignItems: 'center', gap: 38 }}>
       {/* Por defecto, la foto de la marca; con "animado": true, el personaje en SVG con poses */}
       {personaje?.animado === true ? (
         <PersonajeAnimado audio={audio} tam={tamPersonaje} acento={acento} gestos={limpiarGestos(gestos, duracionSeg)} semilla={semilla} />
@@ -184,48 +187,82 @@ const Subtitulo: React.FC<{
       )}
       <div
         style={{
-          fontFamily: TEXTO,
-          fontWeight: 800,
-          fontSize: 50,
-          lineHeight: 1.15,
-          color: FONDO,
-          background: TINTA,
+          position: 'relative',
+          flex: '0 1 auto',
+          minWidth: 0,
+          display: 'flex',
+          alignItems: 'center',
+          background: 'rgba(14, 12, 30, 0.84)',
+          backdropFilter: 'blur(16px)',
+          WebkitBackdropFilter: 'blur(16px)',
+          border: '1.5px solid rgba(244, 241, 255, 0.14)',
           borderRadius: 24,
-          padding: '18px 26px',
-          textAlign: 'center',
-          boxShadow: `8px 8px 0 ${acento}`,
-          transform: `translateY(${(1 - pop) * 24}px) scale(${0.82 + pop * 0.18}) rotate(${(1 - pop) * 4 * lado}deg)`,
-          opacity: 1 - ocultar,
+          padding: '18px 26px 18px 30px',
+          boxShadow: `inset 0 1px 0 rgba(244, 241, 255, 0.2), 0 18px 42px rgba(0, 0, 0, 0.52), 0 0 28px ${acento}22`,
+          transform: `translateY(${(1 - pop) * 14}px) scale(${0.95 + pop * 0.05})`,
+          opacity: (1 - ocultar) * Math.min(1, pop * 2.2),
         }}
       >
-        {frase.palabras.map((p, i) => {
-          const esActiva = i === activa && t >= p.inicio;
-          const s = esActiva ? spring({ frame: Math.max(0, (t - p.inicio) * fps), fps, config: { damping: 9, stiffness: 260 } }) : 1;
-          const clave = esClave(p.texto, claves);
-          return (
-            <React.Fragment key={i}>
+        {/* Barra lateral de acento que enlaza el subtítulo con el personaje */}
+        <div
+          style={{
+            position: 'absolute',
+            left: 11,
+            top: 16,
+            bottom: 16,
+            width: 5,
+            borderRadius: 3,
+            background: acento,
+            boxShadow: `0 0 12px ${acento}99`,
+          }}
+        />
+        <div
+          style={{
+            display: 'flex',
+            flexWrap: 'wrap',
+            alignItems: 'center',
+            columnGap: 10,
+            rowGap: 6,
+            fontFamily: TITULO,
+            fontWeight: 700,
+            fontSize: 46,
+            lineHeight: 1.18,
+            letterSpacing: '-0.01em',
+          }}
+        >
+          {frase.palabras.map((p, i) => {
+            const esActiva = i === activa && t >= p.inicio;
+            const yaDicha = i < activa;
+            const s = esActiva ? spring({ frame: Math.max(0, (t - p.inicio) * fps), fps, config: { damping: 14, stiffness: 280 } }) : 1;
+            const clave = esClave(p.texto, claves);
+            return (
               <span
+                key={i}
                 style={{
                   display: 'inline-block',
-                  padding: '0 8px',
-                  borderRadius: 10,
-                  // La palabra que se dice se invierte y salta; las palabras clave llevan un trazo de marcador
-                  background: esActiva
+                  padding: esActiva ? '2px 11px' : '2px 2px',
+                  borderRadius: 11,
+                  background: esActiva ? (clave ? acento : `${acento}2B`) : 'transparent',
+                  border: esActiva && !clave ? `1px solid ${acento}66` : '1px solid transparent',
+                  boxShadow: esActiva && clave ? `0 0 18px ${acento}66` : 'none',
+                  color: esActiva
                     ? clave
-                      ? acento
-                      : FONDO
-                    : clave
-                      ? `linear-gradient(transparent 58%, ${acento} 58%, ${acento} 92%, transparent 92%)`
-                      : 'transparent',
-                  color: esActiva ? (clave ? FONDO : TINTA) : FONDO,
-                  transform: esActiva ? `scale(${0.92 + 0.16 * s}) rotate(${(1 - s) * -5}deg)` : 'none',
+                      ? FONDO
+                      : TINTA
+                    : yaDicha
+                      ? clave
+                        ? acento
+                        : TINTA
+                      : TENUE,
+                  fontWeight: esActiva || clave ? 800 : 700,
+                  transform: esActiva ? `scale(${0.96 + 0.09 * s})` : 'none',
                 }}
               >
                 {p.texto}
-              </span>{' '}
-            </React.Fragment>
-          );
-        })}
+              </span>
+            );
+          })}
+        </div>
       </div>
     </div>
   );
@@ -288,84 +325,124 @@ const palabraFuerte = (palabras: string[]) => {
 };
 
 /**
- * Texto cinético del gancho: cada palabra llega volando desde un lado distinto, girando en 3D,
- * estirada por la velocidad y con una estela de su color; aterriza con rebote. La palabra fuerte
- * llega al final con un golpe de escala y en el color de acento. Luego todo ondea suave y se dibuja la raya.
+ * Revelación editorial por palabras (masked slide-up): cada palabra emerge desde abajo con un
+ * frenado limpio y firme, en orden de lectura. La palabra fuerte destaca con el color de acento
+ * y un brillo suave; luego se dibuja la barra luminosa inferior sin ondeos ni giros bruscos.
  */
 const TituloPorPalabras: React.FC<{ texto: string; acento: string; style: React.CSSProperties; sinRaya?: boolean; conRaya?: boolean }> = ({ texto, acento, style, sinRaya, conRaya = true }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const t = frame / fps;
   const palabras = texto.split(/\s+/).filter(Boolean);
   const fuerte = palabraFuerte(palabras);
-  // Adelantado: la primera palabra ya se ve en el primer cuadro
-  const ADELANTO = 6;
-  const RETRASO = 3;
-  // La palabra fuerte se guarda para el final
-  const turno = (i: number) => (i === fuerte ? palabras.length : i < fuerte || fuerte < 0 ? i : i - 1);
-  const tFin = (palabras.length + 1) * RETRASO;
-  const raya = spring({ frame: Math.max(0, frame - tFin), fps, config: { damping: 18, stiffness: 140 } });
-  const DIRECCIONES = [
-    [0, 110],
-    [-160, 0],
-    [0, -110],
-    [160, 0],
-  ];
+  // Adelantado: la primera palabra ya aparece desde el cuadro 0
+  const ADELANTO = 5;
+  const RETRASO = 2.4;
+  const tFin = Math.round(palabras.length * RETRASO) + 2;
+  const raya = spring({ frame: Math.max(0, frame - tFin), fps, config: { damping: 20, stiffness: 170 } });
   return (
-    <div style={{ ...style, perspective: 900 }}>
+    <div style={style}>
       {palabras.map((p, i) => {
-        const f = frame + ADELANTO - turno(i) * RETRASO;
-        const s = f < 0 ? 0 : spring({ frame: f, fps, config: { damping: 9, stiffness: 190 } });
-        const [dx, dy] = DIRECCIONES[i % 4];
+        const f = frame + ADELANTO - i * RETRASO;
+        const s = f < 0 ? 0 : spring({ frame: f, fps, config: { damping: 18, stiffness: 230 } });
         const falta = 1 - s;
         const esFuerte = i === fuerte;
-        // Golpe de la palabra fuerte al aterrizar, y un leve ondeo cuando todo ya llegó
-        const golpe = esFuerte && f > 0 ? Math.exp(-Math.max(0, f - 8) / 5) * Math.max(0, Math.sin(Math.min(f, 20) / 3)) * 0.18 : 0;
-        const ondeo = frame > tFin ? Math.sin(t * 3 + i * 0.7) * 3 : 0;
-        const estira = 1 + Math.min(0.45, Math.abs(falta) * 0.6);
-        const horizontal = dx !== 0;
+        // Micro-pulso sutil al asentarse la palabra destacada
+        const golpe = esFuerte && f > 0 ? Math.exp(-Math.max(0, f - 6) / 6) * Math.max(0, Math.sin(Math.min(f, 16) / 3)) * 0.06 : 0;
         return (
           <React.Fragment key={i}>
             <span
               style={{
                 display: 'inline-block',
-                opacity: Math.min(1, s * 2.5),
-                color: esFuerte ? acento : undefined,
-                transform: `translate(${dx * falta}px, ${dy * falta + ondeo}px) rotateX(${falta * (horizontal ? 0 : 70)}deg) rotateY(${falta * (horizontal ? 60 : 0)}deg) rotate(${falta * (i % 2 ? 10 : -10)}deg) scale(${(0.5 + 0.5 * s + golpe) * (horizontal ? estira : 1)}, ${(0.5 + 0.5 * s + golpe) * (horizontal ? 1 : estira)})`,
-                // Estela de color mientras viaja
-                textShadow: falta > 0.05 ? `${-dx * falta * 0.25}px ${-dy * falta * 0.25}px 0 ${acento}66, ${-dx * falta * 0.5}px ${-dy * falta * 0.5}px 0 ${acento}33` : 'none',
+                overflow: 'hidden',
+                verticalAlign: 'top',
+                paddingTop: '0.08em',
+                paddingBottom: '0.16em',
+                marginTop: '-0.08em',
+                marginBottom: '-0.16em',
               }}
             >
-              {p}
+              <span
+                style={{
+                  display: 'inline-block',
+                  opacity: Math.min(1, s * 2.2),
+                  color: esFuerte ? acento : undefined,
+                  textShadow: esFuerte ? `0 0 28px ${acento}44` : 'none',
+                  transform: `translateY(${falta * 108}%) scale(${1 + golpe})`,
+                  transformOrigin: 'left bottom',
+                }}
+              >
+                {p}
+              </span>
             </span>{' '}
           </React.Fragment>
         );
       })}
       {/* Al final del gancho la raya despega y se convierte en el número de la primera escena */}
-      {conRaya && <div style={{ height: 14, width: 320 * raya, borderRadius: 7, background: acento, marginTop: 22, opacity: sinRaya ? 0 : 1 }} />}
+      {conRaya && (
+        <div
+          style={{
+            height: 14,
+            width: 320 * raya,
+            borderRadius: 7,
+            background: `linear-gradient(90deg, ${acento}CC, ${acento})`,
+            boxShadow: `0 0 20px ${acento}55`,
+            marginTop: 22,
+            opacity: sinRaya ? 0 : 1,
+          }}
+        />
+      )}
     </div>
   );
 };
 
-/** Etiqueta que se escribe sola, con un glitch de color al inicio y cada dos segundos. */
+/** Etiqueta de categoría: se escribe al entrar con un micro-glitch solo en el arranque y luego queda nítida. */
 const EtiquetaGlitch: React.FC<{ texto: string; color: string }> = ({ texto, color }) => {
   const frame = useCurrentFrame();
-  const visibles = Math.min(texto.length, Math.floor((frame + 4) * 1.4));
-  const enGlitch = frame < 12 || frame % 60 < 3;
-  const dx = enGlitch ? (random(`glitch-${frame}`) - 0.5) * 16 : 0;
+  const { fps } = useVideoConfig();
+  const entra = spring({ frame: frame + 4, fps, config: { damping: 18, stiffness: 220 } });
+  const visibles = Math.min(texto.length, Math.floor((frame + 5) * 1.6));
+  const enGlitch = frame < 8;
+  const dx = enGlitch ? (random(`glitch-${frame}`) - 0.5) * 8 : 0;
+  const pulso = 0.6 + 0.4 * Math.sin(frame / 10);
   return (
     <div
       style={{
-        fontFamily: MONO,
-        fontWeight: 700,
-        fontSize: 38,
-        color,
-        whiteSpace: 'pre',
-        textShadow: dx ? `${dx}px 0 #FF7A8A, ${-dx}px 0 #6CC4FF` : 'none',
-        transform: dx ? `translateX(${dx * 0.4}px)` : 'none',
+        alignSelf: 'flex-start',
+        display: 'inline-flex',
+        alignItems: 'center',
+        gap: 14,
+        background: 'rgba(14, 12, 30, 0.72)',
+        border: `1.5px solid ${color}55`,
+        borderRadius: 999,
+        padding: '10px 24px 10px 18px',
+        boxShadow: `inset 0 1px 0 rgba(244, 241, 255, 0.18), 0 0 24px ${color}22`,
+        opacity: Math.min(1, entra * 1.8),
+        transform: `translateX(${dx * 0.35}px) translateY(${(1 - entra) * 10}px)`,
       }}
     >
-      {texto.slice(0, visibles)}
+      <span
+        style={{
+          width: 12,
+          height: 12,
+          borderRadius: '50%',
+          background: color,
+          boxShadow: `0 0 ${8 + pulso * 10}px ${color}`,
+          flex: '0 0 auto',
+        }}
+      />
+      <span
+        style={{
+          fontFamily: MONO,
+          fontWeight: 700,
+          fontSize: 32,
+          letterSpacing: '0.02em',
+          color,
+          whiteSpace: 'pre',
+          textShadow: dx ? `${dx}px 0 #FF7A8A, ${-dx}px 0 #6CC4FF` : 'none',
+        }}
+      >
+        {texto.slice(0, visibles)}
+      </span>
     </div>
   );
 };
@@ -421,10 +498,14 @@ const CodigoTecleado: React.FC<{ codigo: string; duracionSeg: number; acento: st
   return (
     <div
       style={{
-        background: EDITOR,
+        background: 'linear-gradient(165deg, rgba(26, 22, 52, 0.88) 0%, rgba(14, 12, 30, 0.94) 100%)',
+        backdropFilter: 'blur(16px)',
+        WebkitBackdropFilter: 'blur(16px)',
         borderRadius: 26,
-        border: `2px solid ${listo ? acento : 'rgba(244,241,255,0.12)'}`,
-        boxShadow: listo ? `8px 8px 0 ${acento}` : 'none',
+        border: `1.5px solid ${listo ? `${acento}99` : 'rgba(244,241,255,0.14)'}`,
+        boxShadow: listo
+          ? `inset 0 1px 0 rgba(244,241,255,0.24), 0 24px 54px rgba(0,0,0,0.55), 0 0 34px ${acento}33`
+          : 'inset 0 1px 0 rgba(244,241,255,0.14), 0 18px 40px rgba(0,0,0,0.45)',
         padding: '26px 28px',
         fontFamily: MONO,
         fontWeight: 500,
@@ -432,7 +513,7 @@ const CodigoTecleado: React.FC<{ codigo: string; duracionSeg: number; acento: st
         lineHeight: '60px',
         whiteSpace: 'pre',
         opacity: Math.min(1, entra * 1.5),
-        transform: `scale(${0.85 + 0.15 * entra}) rotate(${(1 - entra) * -3}deg)`,
+        transform: `scale(${0.92 + 0.08 * entra}) translateY(${(1 - entra) * 18}px)`,
         transformOrigin: 'left top',
         ...SIN_LIGADURAS,
       }}
@@ -504,11 +585,13 @@ const Editor: React.FC<{
       )}
       <div
         style={{
-          background: EDITOR,
+          background: 'linear-gradient(165deg, rgba(24, 20, 48, 0.90) 0%, rgba(14, 12, 30, 0.95) 100%)',
           borderRadius: 26,
-          border: `2px solid rgba(244,241,255,0.12)`,
+          border: '1.5px solid rgba(244,241,255,0.14)',
           overflow: 'hidden',
-          boxShadow: escena ? `0 ${30 * escena.pesoEditor}px 60px rgba(0,0,0,${0.25 + 0.2 * escena.pesoEditor})` : 'none',
+          boxShadow: escena
+            ? `inset 0 1px 0 rgba(244,241,255,0.22), 0 ${30 * escena.pesoEditor}px 60px rgba(0,0,0,${0.32 + 0.22 * escena.pesoEditor}), 0 0 32px ${acento}1C`
+            : `inset 0 1px 0 rgba(244,241,255,0.2), 0 22px 48px rgba(0,0,0,0.5)`,
           ...(escena ? panel3D(escena.pesoEditor, -1, escena.entraEditor, escena.viaja) : {}),
         }}
       >
@@ -665,13 +748,13 @@ const BloqueVista: React.FC<{
   const transicionContenido: React.CSSProperties = dinamico
     ? {
         opacity: llega * (1 - sale ** 2),
-        transform: `scale(${1 + 0.35 * sale ** 2 - 0.12 * (1 - llegaSuave)}) rotate(${(1 - llegaSuave) * -2}deg)`,
-        filter: sale + (1 - llega) > 0.02 ? `blur(${16 * sale ** 2 + 12 * (1 - llegaSuave)}px)` : undefined,
+        transform: `scale(${1 + 0.14 * sale ** 2 - 0.06 * (1 - llegaSuave)})`,
+        filter: sale + (1 - llega) > 0.02 ? `blur(${8 * sale ** 2 + 6 * (1 - llegaSuave)}px)` : undefined,
         transformOrigin: '50% 42%',
       }
     : {
         opacity: llega * (1 - sale),
-        transform: `translateY(${-40 * sale ** 2}px) scale(${1 - 0.05 * sale}) rotateX(${10 * sale}deg)`,
+        transform: `translateY(${-30 * sale ** 2}px) scale(${1 - 0.04 * sale})`,
         transformOrigin: '50% 40%',
       };
   // Adelantado para que el primer cuadro nunca salga vacío
@@ -719,6 +802,14 @@ const BloqueVista: React.FC<{
     const semilla = `${b.tipo}-${b.titulo}`;
     return (
       <AbsoluteFill>
+        {/* Luz ambiental reactiva al color de acento de la escena actual */}
+        <AbsoluteFill
+          style={{
+            pointerEvents: 'none',
+            background: `radial-gradient(ellipse 68% 46% at 48% 45%, ${acento}1F 0%, ${acento}08 42%, transparent 72%)`,
+            opacity: llega * (1 - sale * 0.7),
+          }}
+        />
         <FondoCercano camara={mov} semilla={semilla} colores={paleta} />
         <Camara duracionSeg={duracionSeg} golpes={golpes} dinamico={dinamico} velo={velo}>
           <AbsoluteFill style={transicionContenido}>{escenario}</AbsoluteFill>
@@ -875,6 +966,7 @@ const BloqueVista: React.FC<{
               background: acento,
               borderRadius: 14,
               padding: '8px 18px',
+              boxShadow: `inset 0 1px 0 rgba(255,255,255,0.4), 0 8px 22px ${acento}44`,
               // La insignia la trae la transición: aparece cuando la pieza aterriza y se va cuando despega
               opacity: frame < DESPUES || frame >= durationInFrames - ANTES ? 0 : 1,
               transform: `scale(${frame < DESPUES ? 0 : 1 + 0.06 * Math.max(0, 1 - (frame - DESPUES) / 5)})`,
@@ -1007,8 +1099,24 @@ const BloqueVista: React.FC<{
       >
         {b.titulo}
       </div>
-      <div style={{ position: 'absolute', top: 990, left: 70, right: 160, display: 'flex', flexDirection: 'column', gap: 22 }}>
-        <div style={{ display: 'flex', alignItems: 'center', gap: 28 }}>
+      {personaje && personaje.animado !== true && (
+        <div style={{ position: 'absolute', left: 555, top: 855, width: 355, height: 415 }}>
+          <RetratoHero config={personaje} acento={acento} ancho={355} alto={415} />
+        </div>
+      )}
+      <div
+        style={{
+          position: 'absolute',
+          top: 990,
+          left: 70,
+          width: personaje && personaje.animado !== true ? 460 : undefined,
+          right: personaje && personaje.animado !== true ? undefined : 160,
+          display: 'flex',
+          flexDirection: 'column',
+          gap: 22,
+        }}
+      >
+        <div style={{ display: 'flex', alignItems: 'center', gap: 20 }}>
           <div
             style={{
               fontFamily: MONO,
@@ -1018,21 +1126,22 @@ const BloqueVista: React.FC<{
               background: acento,
               borderRadius: 999,
               padding: '18px 42px',
-              boxShadow: `8px 8px 0 ${TINTA}`,
+              boxShadow: `0 16px 38px rgba(0,0,0,0.48), 0 0 34px ${acento}77`,
               opacity: Math.min(1, sBoton * 2),
-              transform: `scale(${sBoton * (1 + latido)}) rotate(${(1 - sBoton) * -12}deg)`,
+              transform: `scale(${sBoton * (1 + latido)})`,
               transformOrigin: 'left center',
+              whiteSpace: 'nowrap',
             }}
           >
             + Seguir
           </div>
-          <svg width={110} height={60} viewBox="0 0 110 60" style={{ opacity: sBoton, transform: `translateX(${vaiven}px)` }}>
+          <svg width={84} height={54} viewBox="0 0 110 60" style={{ opacity: sBoton, transform: `translateX(${vaiven * 0.7}px)`, flex: '0 0 auto' }}>
             <path d="M104 30 H16 M38 8 L14 30 L38 52" fill="none" stroke={acento} strokeWidth="10" strokeLinecap="round" strokeLinejoin="round" />
           </svg>
         </div>
-        <div style={{ fontFamily: MONO, fontWeight: 500, fontSize: 40, color: TENUE, opacity: entra }}>
+        <div style={{ fontFamily: MONO, fontWeight: 500, fontSize: 38, color: TENUE, opacity: entra }}>
           <div style={{ color: TINTA }}>{handle}</div>
-          {ctaSecundario && <div style={{ fontSize: 32, marginTop: 10 }}>{ctaSecundario}</div>}
+          {ctaSecundario && <div style={{ fontSize: 28, lineHeight: 1.25, marginTop: 10 }}>{ctaSecundario}</div>}
         </div>
       </div>
     </>,
@@ -1046,15 +1155,59 @@ const BloqueVista: React.FC<{
   );
 };
 
-const Progreso: React.FC<{ color: string }> = ({ color }) => {
+/** Barra de progreso segmentada por bloques, con el color de acento y brillo en el tramo activo. */
+const Progreso: React.FC<{ frames: number[]; colores: string[] }> = ({ frames, colores }) => {
   const frame = useCurrentFrame();
-  const { durationInFrames } = useVideoConfig();
-  const p = interpolate(frame, [0, durationInFrames - 1], [0, 1]);
+  let acc = 0;
   return (
-    <div style={{ position: 'absolute', top: 120, left: 70, right: 70, height: 12, borderRadius: 6, background: 'rgba(244,241,255,0.12)' }}>
-      <div style={{ width: `${p * 100}%`, height: '100%', borderRadius: 6, background: color }} />
+    <div style={{ position: 'absolute', top: 118, left: 70, right: 70, height: 10, display: 'flex', gap: 10 }}>
+      {frames.map((dur, i) => {
+        const desde = acc;
+        acc += dur;
+        const p = fijar01((frame - desde) / Math.max(1, dur));
+        const activo = frame >= desde && frame < desde + dur;
+        const color = colores[i % colores.length];
+        return (
+          <div
+            key={i}
+            style={{
+              flex: dur,
+              height: '100%',
+              borderRadius: 999,
+              background: 'rgba(244, 241, 255, 0.12)',
+              overflow: 'hidden',
+              boxShadow: activo ? `0 0 14px ${color}44` : 'none',
+            }}
+          >
+            <div
+              style={{
+                width: `${p * 100}%`,
+                height: '100%',
+                borderRadius: 999,
+                background: activo ? `linear-gradient(90deg, ${color}CC, ${color})` : color,
+                opacity: activo ? 1 : 0.72,
+              }}
+            />
+          </div>
+        );
+      })}
     </div>
   );
+};
+
+/** Cama ambiental tech muy sutil: baja debajo de la voz (ducking) y respira ligeramente en los cortes. */
+const Ambiente: React.FC<{ frames: number[]; conVoz: boolean }> = ({ frames, conVoz }) => {
+  const { durationInFrames, fps } = useVideoConfig();
+  const cortes = frames.slice(0, -1).reduce<number[]>((acc, d) => [...acc, (acc[acc.length - 1] ?? 0) + d], []);
+  const volumenEn = (f: number) => {
+    const fadeIn = fijar01(f / (fps * 1.0));
+    const fadeOut = fijar01((durationInFrames - f) / (fps * 1.4));
+    // En la pausa breve alrededor de cada corte sube ligeramente el colchón ambiental
+    const enCorte = cortes.some((c) => Math.abs(f - c) < Math.round(fps * 0.35));
+    const base = conVoz ? (enCorte ? 0.1 : 0.055) : 0.08;
+    return base * fadeIn * fadeOut;
+  };
+  return <Audio src={staticFile('sfx/ambiente.wav')} loop volume={volumenEn} />;
 };
 
 export const CodigoVideo: React.FC<CodigoProps> = ({ guion, timing, marca }) => {
@@ -1071,8 +1224,9 @@ export const CodigoVideo: React.FC<CodigoProps> = ({ guion, timing, marca }) => 
 
   return (
     <AbsoluteFill>
+      {marca.sonidos && <Ambiente frames={frames} conVoz={timing.conAudio} />}
       <Fondo colores={marca.colores} />
-      {dinamico && <Acabado colores={marca.colores} />}
+      <Polvo colores={marca.colores} />
       {bloques.map((b, i) => {
         const desde = inicio;
         inicio += frames[i];
@@ -1098,7 +1252,9 @@ export const CodigoVideo: React.FC<CodigoProps> = ({ guion, timing, marca }) => 
           </Sequence>
         );
       })}
-      <Progreso color={marca.colores[0]} />
+      {/* Viñeta y grano encima de las escenas para cohesionar tarjetas, capturas y texto */}
+      <PostProceso />
+      <Progreso frames={frames} colores={marca.colores} />
       {/* En cada corte una pieza viaja de un bloque al siguiente; va al final para quedar encima de todo */}
       {bloques.slice(1).map((b, k) => {
         const i = k + 1;

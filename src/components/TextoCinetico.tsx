@@ -93,7 +93,7 @@ export const TextoCinetico: React.FC<{
                 borderRadius: fs * 0.14,
                 color: destacada ? FONDO : TINTA,
                 background: destacada ? acento : 'transparent',
-                boxShadow: destacada ? `0 0 ${40 * s}px ${acento}99, 8px 8px 0 ${TINTA}` : 'none',
+                boxShadow: destacada ? `0 0 ${46 * s}px ${acento}AA, 0 18px 44px rgba(0,0,0,0.6)` : 'none',
                 textShadow: destacada ? 'none' : `0 ${fs * 0.06}px 0 rgba(0,0,0,0.45), 0 0 30px rgba(0,0,0,0.5)`,
                 opacity: Math.min(1, s * 2.2),
                 transform: `scale(${1.9 - 0.9 * s}) rotate(${(1 - s) * 10 * lado + (destacada ? -2 : 0)}deg) translateY(${(1 - s) * -40}px)`,
