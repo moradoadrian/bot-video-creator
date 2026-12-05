@@ -1,4 +1,4 @@
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import tls from 'node:tls';
 import vm from 'node:vm';
@@ -7,7 +7,7 @@ import { MAX_COLUMNAS_CONSOLA, inicioDePasos, medidasDepurador, tiemposDePasos }
 import { MAX_COLUMNAS_CONSOLA_ANIMACION, MAX_SALIDA_VISIBLE, medidasEditor } from '../src/medidas';
 import { clavesDe, momentosClave, tiemposFrase, ventanaImpacto } from '../src/momentos';
 import { MAX_CIFRA, textoCifra } from '../src/cifras';
-import { Canal, EscenaCodigo, Guion, GuionCodigo, ICONOS, ICONOS_CODIGO, Marca, NIVELES_ALERTA, TIPOS_LINEA, VEREDICTOS, Timing, Visual } from '../src/types';
+import { Canal, ESCENARIOS_TERROR, EVENTOS_TERROR, EscenaCodigo, Guion, GuionCodigo, GuionTerror, ICONOS, ICONOS_CODIGO, LUCES_TERROR, Marca, NIVELES_ALERTA, TIPOS_LINEA, VEREDICTOS, Timing, Visual } from '../src/types';
 import { calcularAnimacion, verificarAnimacion } from './animaciones';
 import { trazar } from './traza';
 
@@ -298,8 +298,43 @@ export const GuionCodigoSchema = z.object({
   portada: z.object({ titulo: z.string().max(40).optional(), frase: z.string().max(40).optional() }).optional(),
 });
 
+const ImpactoSchema = z
+  .object({ frase: z.string().min(1).max(30), resaltar: z.string().min(1).optional() })
+  .refine((i) => i.frase.trim().split(/\s+/).length <= 5, 'impacto.frase: máximo 5 palabras')
+  .refine((i) => !i.resaltar || i.frase.split(/\s+/).includes(i.resaltar), 'impacto.resaltar debe ser una palabra exacta de impacto.frase');
+
+/** Escenarios que tienen una puerta dibujada: el evento "puerta" solo funciona en ellos. */
+export const ESCENARIOS_CON_PUERTA = ['casa', 'pasillo', 'cuarto'] as const;
+
+const EscenaTerrorBase = {
+  escenario: z.enum(ESCENARIOS_TERROR),
+  luz: z.enum(LUCES_TERROR).optional(),
+  eventos: z
+    .array(z.object({ tipo: z.enum(EVENTOS_TERROR), clave: z.string().min(1) }))
+    .max(3)
+    .optional(),
+};
+const puertaPosible = (e: { escenario: string; eventos?: { tipo: string }[] }) =>
+  !e.eventos?.some((x) => x.tipo === 'puerta') || (ESCENARIOS_CON_PUERTA as readonly string[]).includes(e.escenario);
+const MSG_PUERTA = `El evento "puerta" solo va en los escenarios ${ESCENARIOS_CON_PUERTA.join(', ')}`;
+
+export const GuionTerrorSchema = z.object({
+  ...Comun,
+  canal: z.literal('terror'),
+  gancho: Bloque(40).extend(EscenaTerrorBase).refine(puertaPosible, MSG_PUERTA),
+  escenas: z
+    .array(Bloque(36).extend({ ...EscenaTerrorBase, impacto: ImpactoSchema.optional() }).refine(puertaPosible, MSG_PUERTA))
+    .min(3)
+    .max(7),
+  etiqueta: z.string().max(30).optional(),
+});
+
 export const parsearGuion = (data: any): Guion =>
-  data?.canal === 'codigo' ? GuionCodigoSchema.parse(data) : GuionFiestasSchema.parse(data);
+  data?.canal === 'codigo'
+    ? GuionCodigoSchema.parse(data)
+    : data?.canal === 'terror'
+      ? GuionTerrorSchema.parse(data)
+      : GuionFiestasSchema.parse(data);
 
 export const slugify = (s: string) =>
   s
@@ -316,10 +351,41 @@ export const leerGuion = (slug: string): Guion => {
   return parsearGuion(JSON.parse(readFileSync(f, 'utf8')));
 };
 
-export const canalDe = (g: Guion): Canal => (g.canal === 'codigo' ? 'codigo' : 'fiestas');
+export const canalDe = (g: Guion): Canal => (g.canal === 'codigo' || g.canal === 'terror' ? g.canal : 'fiestas');
 
-export const leerMarca = (canal: Canal): Marca =>
-  JSON.parse(readFileSync(path.join(RAIZ, 'config', canal === 'codigo' ? 'marca-codigo.json' : 'marca.json'), 'utf8'));
+const ARCHIVO_MARCA: Record<Canal, string> = { fiestas: 'marca.json', codigo: 'marca-codigo.json', terror: 'marca-terror.json' };
+export const leerMarca = (canal: Canal): Marca => {
+  const marca: Marca = JSON.parse(readFileSync(path.join(RAIZ, 'config', ARCHIVO_MARCA[canal]), 'utf8'));
+  return canal === 'terror' ? { ...marca, efectos: efectosEleven() } : marca;
+};
+
+/** Efectos de ElevenLabs ya generados (public/sfx/eleven/<nombre>.wav), para que la plantilla los prefiera. */
+export const efectosEleven = (dir = path.join(RAIZ, 'public', 'sfx', 'eleven')): Record<string, string> =>
+  existsSync(dir)
+    ? Object.fromEntries(readdirSync(dir).filter((f) => f.endsWith('.wav')).map((f) => [f.slice(0, -4), `sfx/eleven/${f}`]))
+    : {};
+
+/** Composición de Remotion que dibuja cada canal. */
+export const COMPOSICION: Record<Canal, string> = { fiestas: 'FiestaVideo', codigo: 'CodigoVideo', terror: 'TerrorVideo' };
+
+/** Acepta el ID o la URL de la voz (https://elevenlabs.io/voices/<id>): se queda con el último tramo. */
+const idDeVoz = (v: string) => v.trim().replace(/[?#].*$/, '').replace(/\/+$/, '').split('/').pop()!;
+
+/**
+ * Voz de ElevenLabs por canal.
+ * - terror: siempre ELEVENLABS_VOICE_ID_TERROR. Sin ella se detiene: la voz misteriosa nunca se cambia por otra.
+ * - codigo (programación y noticias): ELEVENLABS_VOICE_ID_CODIGO si existe; si no, la general. Nunca la de terror.
+ * - fiestas: la general.
+ */
+export const vozDeCanal = (canal: Canal, env: Record<string, string | undefined> = process.env) => {
+  if (canal === 'terror') {
+    if (!env.ELEVENLABS_VOICE_ID_TERROR) throw new Error('Falta ELEVENLABS_VOICE_ID_TERROR en .env: los videos de terror solo usan esa voz.');
+    return idDeVoz(env.ELEVENLABS_VOICE_ID_TERROR);
+  }
+  const voz = (canal === 'codigo' && env.ELEVENLABS_VOICE_ID_CODIGO) || env.ELEVENLABS_VOICE_ID;
+  if (!voz) throw new Error('Falta la variable ELEVENLABS_VOICE_ID en .env');
+  return idDeVoz(voz);
+};
 
 export const escribirJson = (f: string, data: unknown) => {
   mkdirSync(path.dirname(f), { recursive: true });
@@ -524,5 +590,31 @@ export const problemaDeLargo = (g: Guion): string | undefined => {
     return `La narración suma ${n} palabras y debe sumar entre ${min} y ${max}. Recorta unas ${n - (max - 15)} palabras: acorta frases, quita detalles secundarios o une dos escenas. Conserva los hechos clave, el medio de la fuente y las claves de los visuales (si cambias una frase con clave, ajusta la clave).`;
   if (n < LARGO_NOTICIA.min)
     return `La narración suma ${n} palabras y debe sumar entre ${min} y ${max}. Agrega unas ${min + 15 - n} palabras con contexto o por qué importa, solo con hechos de la fuente.`;
+  return undefined;
+};
+
+/**
+ * Avisos de un guion de terror: cada clave de evento y cada golpe de texto deben decirse tal cual en su narración
+ * (si no, el susto llega en un tiempo estimado). Dos eventos en el mismo instante se pisan.
+ */
+export const verificarTerror = (g: GuionTerror): string[] => {
+  const bloques = [{ n: 'Gancho', ...g.gancho, impacto: undefined }, ...g.escenas.map((e, i) => ({ n: `Escena ${i + 1} (${e.titulo})`, ...e }))];
+  return bloques.flatMap(({ n, narracion, eventos = [], impacto }) => {
+    const claves = eventos.map((e) => e.clave);
+    const ms = momentosClave(claves, narracion, 10);
+    const avisos = ms.flatMap((m, i) => (m.ok ? [] : [`${n}: la clave "${claves[i]}" (${eventos[i].tipo}) no se dice en la narración (o no en ese orden).`]));
+    if (impacto && !tiemposFrase(impacto.frase, narracion, 10)) avisos.push(`${n}: impacto.frase "${impacto.frase}" no está tal cual en la narración.`);
+    return avisos;
+  });
+};
+
+/** Largo de una historia de terror: 190–260 palabras (75–100 s de voz pausada). */
+export const LARGO_TERROR = { objetivo: [190, 260] as const, min: 180, max: 275 };
+
+export const problemaDeLargoTerror = (g: Guion): string | undefined => {
+  const n = palabrasNarracion(g);
+  const [min, max] = LARGO_TERROR.objetivo;
+  if (n > LARGO_TERROR.max) return `La narración suma ${n} palabras y debe sumar entre ${min} y ${max}. Recorta unas ${n - (max - 15)} palabras sin perder el giro final; si cambias una frase con clave, ajusta la clave.`;
+  if (n < LARGO_TERROR.min) return `La narración suma ${n} palabras y debe sumar entre ${min} y ${max}. Agrega unas ${min + 15 - n} palabras de atmósfera o tensión antes del giro.`;
   return undefined;
 };

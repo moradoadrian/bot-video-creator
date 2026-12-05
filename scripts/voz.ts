@@ -9,13 +9,15 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { Alineacion, palabrasDeAlineacion } from '../src/subtitulos';
 import { Canal, Palabra } from '../src/types';
-import { canalDe, conReintentos, dirAudio, dirContenido, duracionAudio, escribirJson, leerGuion, narraciones, requiereEnv } from './lib';
+import { canalDe, conReintentos, dirAudio, dirContenido, duracionAudio, escribirJson, leerGuion, narraciones, requiereEnv, vozDeCanal } from './lib';
 
 const INSTRUCCIONES: Record<Canal, string> = {
   fiestas:
     'Habla en español de México, con tono cálido, alegre y cercano, como una mamá que comparte un tip con una amiga. Ritmo ágil pero claro.',
   codigo:
     'Habla en español de México, como un profesor joven y paciente que explica programación a alguien que empieza. Claro, con energía, sin prisa en los conceptos clave.',
+  terror:
+    'Habla en español de México, como un narrador de historias de terror a media noche. Voz grave, baja y pausada, casi un susurro en los momentos de tensión. Deja silencios antes de lo que da miedo.',
 };
 
 /**
@@ -45,20 +47,12 @@ class ErrorApi extends Error {
 // Sin estado es un fallo de red; 429 y 5xx son temporales. Nada de esto generó audio cobrable.
 const esTemporal = (e: any) => !(e instanceof ErrorApi) || e.estado === 429 || e.estado >= 500;
 
-/**
- * Voz por canal: ELEVENLABS_VOICE_ID_CODIGO si existe para el canal código; si no, la voz general.
- * Acepta el ID o la URL de la voz (https://elevenlabs.io/voices/<id>): se queda con el último tramo.
- */
-const vozElevenLabs = (canal: Canal) =>
-  ((canal === 'codigo' && process.env.ELEVENLABS_VOICE_ID_CODIGO) || requiereEnv('ELEVENLABS_VOICE_ID'))
-    .trim()
-    .replace(/[?#].*$/, '')
-    .replace(/\/+$/, '')
-    .split('/')
-    .pop()!;
+/** Voz por canal (ver vozDeCanal): terror siempre usa ELEVENLABS_VOICE_ID_TERROR y programación nunca la usa. */
+const vozElevenLabs = (canal: Canal) => vozDeCanal(canal);
 
 const modeloOpenAI = () => process.env.OPENAI_TTS_MODEL || 'gpt-4o-mini-tts';
-const vozOpenAI = () => process.env.OPENAI_TTS_VOICE || 'coral';
+/** Con OpenAI, terror puede tener su propia voz (OPENAI_TTS_VOICE_TERROR); por defecto "onyx", la más grave. */
+const vozOpenAI = (canal: Canal) => (canal === 'terror' ? process.env.OPENAI_TTS_VOICE_TERROR || 'onyx' : process.env.OPENAI_TTS_VOICE || 'coral');
 /** eleven_v4: el que el usuario usaba en sus primeros videos; expresivo y acepta contexto entre bloques. */
 const modeloElevenLabs = () => process.env.ELEVENLABS_MODEL || 'eleven_v4';
 
@@ -68,7 +62,7 @@ async function ttsOpenAI(texto: string, canal: Canal): Promise<Resultado> {
     headers: { Authorization: `Bearer ${requiereEnv('OPENAI_API_KEY')}`, 'Content-Type': 'application/json' },
     body: JSON.stringify({
       model: modeloOpenAI(),
-      voice: vozOpenAI(),
+      voice: vozOpenAI(canal),
       input: texto,
       instructions: INSTRUCCIONES[canal],
       response_format: 'mp3',
@@ -118,7 +112,8 @@ async function main() {
   const tts = esEleven ? ttsElevenLabs : ttsOpenAI;
   const firma = esEleven
     ? [proveedor, vozElevenLabs(canal), modeloElevenLabs(), AJUSTES_ELEVENLABS]
-    : [proveedor, vozOpenAI(), modeloOpenAI(), INSTRUCCIONES[canal]];
+    : [proveedor, vozOpenAI(canal), modeloOpenAI(), INSTRUCCIONES[canal]];
+  console.log(`  Canal ${canal} · voz ${firma[1]}`);
   const huellaDe = (texto: string) => createHash('sha256').update(JSON.stringify([...firma, texto])).digest('hex');
 
   const dir = dirAudio(slug);

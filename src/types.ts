@@ -1,7 +1,34 @@
 export const ICONOS = ['globo', 'pastel', 'regalo', 'estrella', 'gorro', 'pinata', 'vela', 'dulce'] as const;
 export type Icono = (typeof ICONOS)[number];
 
-export type Canal = 'fiestas' | 'codigo';
+export type Canal = 'fiestas' | 'codigo' | 'terror';
+
+/** Lugares que la plantilla de terror sabe dibujar (siluetas en capas, sin imágenes). */
+export const ESCENARIOS_TERROR = ['bosque', 'casa', 'pasillo', 'cuarto', 'carretera', 'cementerio'] as const;
+export type EscenarioTerror = (typeof ESCENARIOS_TERROR)[number];
+
+/** Cómo está iluminada la escena: luz de luna fría, una linterna que busca en la oscuridad o una vela cálida que tiembla. */
+export const LUCES_TERROR = ['luna', 'linterna', 'vela'] as const;
+export type LuzTerror = (typeof LUCES_TERROR)[number];
+
+/**
+ * Lo que pasa en la escena cuando la voz dice la clave:
+ * figura (una silueta de pie a lo lejos), ojos (dos ojos se abren en la oscuridad), apagon (todo se va a negro un momento),
+ * parpadeo (la luz falla), golpe (la imagen se sacude con un estruendo), sombra (algo cruza frente a la cámara),
+ * puerta (una puerta se entreabre y sale luz; solo en casa, pasillo o cuarto), mano (una huella de mano aparece en el vidrio).
+ */
+export const EVENTOS_TERROR = ['figura', 'ojos', 'apagon', 'parpadeo', 'golpe', 'sombra', 'puerta', 'mano'] as const;
+export type TipoEventoTerror = (typeof EVENTOS_TERROR)[number];
+export type EventoTerror = { tipo: TipoEventoTerror; clave: string };
+
+/** Escena de una historia de terror: lugar, luz y los sustos que ocurren cuando la voz dice su clave. */
+export type EscenaTerror = Bloque & {
+  escenario: EscenarioTerror;
+  luz?: LuzTerror;
+  eventos?: EventoTerror[];
+  /** La frase más fuerte cae en grande, palabra por palabra (máximo 5 palabras, copiada de la narración). */
+  impacto?: Impacto;
+};
 
 type Bloque = { titulo: string; narracion: string };
 
@@ -256,7 +283,14 @@ export type GuionCodigo = Comun & {
   /** Opcional: por defecto la portada usa el título del gancho. */
   portada?: { titulo?: string; frase?: string };
 };
-export type Guion = GuionFiestas | GuionCodigo;
+export type GuionTerror = Comun & {
+  canal: 'terror';
+  gancho: Bloque & { escenario: EscenarioTerror; luz?: LuzTerror; eventos?: EventoTerror[] };
+  escenas: EscenaTerror[];
+  /** Texto pequeño sobre el título del gancho. Por defecto: "Historia de terror". */
+  etiqueta?: string;
+};
+export type Guion = GuionFiestas | GuionCodigo | GuionTerror;
 
 /** Duración en segundos de cada bloque de audio, en orden: gancho, escenas..., cierre */
 export type Timing = {
@@ -286,6 +320,11 @@ export type Marca = {
   personaje?: ConfigPersonaje;
   /** Tecleo y sonido de resultado en el editor. */
   sonidos?: boolean;
+  /**
+   * Terror: efectos generados con ElevenLabs (npm run efectos:terror), nombre → ruta dentro de public/.
+   * No se escribe a mano: render.ts lo llena con los que existen en public/sfx/eleven/.
+   */
+  efectos?: Record<string, string>;
 };
 
 export type VideoProps = {
@@ -296,6 +335,12 @@ export type VideoProps = {
 
 export type CodigoProps = {
   guion: GuionCodigo;
+  timing: Timing;
+  marca: Marca;
+};
+
+export type TerrorProps = {
+  guion: GuionTerror;
   timing: Timing;
   marca: Marca;
 };

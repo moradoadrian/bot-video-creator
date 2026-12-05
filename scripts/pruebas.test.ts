@@ -28,7 +28,9 @@ import { duracionTecleo, iniciosDeLinea, lineaDelCursor, momentosDeTecla, visibl
 import { esClave, palabrasClave } from '../src/subtitulos';
 import { golpesDeCamara, SEPARACION_MIN, ZOOM_ENTRADA, ZOOM_GOLPE, ZOOM_LENTO, zoomCamara } from '../src/camara';
 import { CicloCalculado, EscenaCodigo, FuncionCalculada, GuionCodigo, PasoTraza, Traza } from '../src/types';
-import { agregarTrazas, choquesDeImpacto, conReintentos, ejecutar, leerGuion, parsearGuion, slugify, verificarCodigo, verificarVisuales } from './lib';
+import { efectosEleven } from './lib';
+import { EFECTOS_TERROR } from './efectos';
+import { agregarTrazas, canalDe, choquesDeImpacto, conReintentos, ejecutar, leerGuion, palabrasNarracion, parsearGuion, problemaDeLargoTerror, slugify, verificarCodigo, verificarTerror, verificarVisuales, vozDeCanal, COMPOSICION } from './lib';
 import { formatoValor, trazar } from './traza';
 import { camaraEn, geometria, llavesCamara, paqueteEn, planoCerrado, planoGeneral, tiemposRecorrido } from '../src/recorrido';
 
@@ -1019,3 +1021,49 @@ test('escenas nuevas de estudio y recursos pre-generados (grano + atmósferas)',
     assert.ok(existsSync(new URL(`../public/sfx/${a}`, import.meta.url)), `falta public/sfx/${a}`);
   }
 });
+
+test('voz por canal: terror solo usa su voz y programación nunca la usa', () => {
+  const env = { ELEVENLABS_VOICE_ID: 'general', ELEVENLABS_VOICE_ID_CODIGO: 'codigo', ELEVENLABS_VOICE_ID_TERROR: 'https://elevenlabs.io/voices/misteriosa?x=1' };
+  assert.equal(vozDeCanal('terror', env), 'misteriosa');
+  assert.equal(vozDeCanal('codigo', env), 'codigo');
+  assert.equal(vozDeCanal('fiestas', env), 'general');
+  // Sin voz de código, programación cae a la general, nunca a la de terror
+  assert.equal(vozDeCanal('codigo', { ELEVENLABS_VOICE_ID: 'general', ELEVENLABS_VOICE_ID_TERROR: 'misteriosa' }), 'general');
+  // Sin voz de terror, el canal de terror se detiene en lugar de usar otra
+  assert.throws(() => vozDeCanal('terror', { ELEVENLABS_VOICE_ID: 'general', ELEVENLABS_VOICE_ID_CODIGO: 'codigo' }), /ELEVENLABS_VOICE_ID_TERROR/);
+});
+
+test('guion de terror: el ejemplo es válido, de buen largo y sus claves se dicen', () => {
+  const g = leerGuion('demo-terror');
+  assert.equal(canalDe(g), 'terror');
+  assert.equal(COMPOSICION[canalDe(g)], 'TerrorVideo');
+  assert.equal(g.canal === 'terror' ? verificarTerror(g).length : -1, 0, g.canal === 'terror' ? verificarTerror(g).join('\n') : '');
+  assert.equal(problemaDeLargoTerror(g), undefined, `palabras: ${palabrasNarracion(g)}`);
+});
+
+test('guion de terror: rechaza la puerta fuera de interiores y avisa claves que no se dicen', async () => {
+  const { existsSync } = await import('node:fs');
+  const base = JSON.parse(JSON.stringify(leerGuion('demo-terror')));
+  base.escenas[0].eventos = [{ tipo: 'puerta', clave: 'carretera' }];
+  assert.throws(() => parsearGuion(base), /puerta/);
+  base.escenas[0].eventos = [{ tipo: 'golpe', clave: 'una frase que no está' }];
+  const g = parsearGuion(base);
+  assert.ok(g.canal === 'terror' && verificarTerror(g).some((a) => a.includes('una frase que no está')));
+  for (const a of ['terror-ambiente.wav', 'terror-golpe.wav', 'terror-susurro.wav', 'terror-chirrido.wav', 'terror-latido.wav', 'terror-zumbido.wav', 'terror-puerta.wav']) {
+    assert.ok(existsSync(new URL(`../public/sfx/${a}`, import.meta.url)), `falta public/sfx/${a} (npm run sonidos)`);
+  }
+});
+
+test('efectos de ElevenLabs: la plantilla solo recibe los que ya se generaron', async () => {
+  const { mkdtempSync, writeFileSync } = await import('node:fs');
+  const { tmpdir } = await import('node:os');
+  const path = await import('node:path');
+  const dir = mkdtempSync(path.join(tmpdir(), 'efectos-'));
+  assert.deepEqual(efectosEleven(path.join(dir, 'no-existe')), {});
+  writeFileSync(path.join(dir, 'puerta.wav'), '');
+  writeFileSync(path.join(dir, 'puerta.mp3'), '');
+  assert.deepEqual(efectosEleven(dir), { puerta: 'sfx/eleven/puerta.wav' });
+  // Cada efecto cabe en los límites de la API (0.5–30 s)
+  for (const [n, e] of Object.entries(EFECTOS_TERROR)) assert.ok(e.segundos >= 0.5 && e.segundos <= 30, n);
+});
+

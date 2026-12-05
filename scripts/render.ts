@@ -8,7 +8,7 @@ import { renderMedia, selectComposition } from '@remotion/renderer';
 import { mkdirSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { chromiumOptions } from './navegador';
-import { RAIZ, agregarTrazas, canalDe, leerGuion, leerMarca, leerTiming, timingEstimado, verificarCodigo, verificarVisuales, choquesDeImpacto } from './lib';
+import { COMPOSICION, RAIZ, agregarTrazas, canalDe, leerGuion, leerMarca, leerTiming, timingEstimado, verificarCodigo, verificarTerror, verificarVisuales, choquesDeImpacto } from './lib';
 
 async function main() {
   const slug = process.argv.slice(2).find((a) => !a.startsWith('--'));
@@ -23,6 +23,7 @@ async function main() {
     // duraciones trae primero el gancho; las escenas empiezan en el índice 1
     for (const a of [...verificarCodigo(guion.escenas, false, timing.duraciones.slice(1)), ...verificarVisuales(guion), ...choquesDeImpacto(guion)]) console.warn('⚠', a);
   }
+  if (guion.canal === 'terror') for (const a of verificarTerror(guion)) console.warn('⚠', a);
   const inputProps = {
     guion: guion.canal === 'codigo' ? agregarTrazas(guion) : guion,
     timing,
@@ -32,7 +33,7 @@ async function main() {
   console.log('  Empaquetando…');
   const serveUrl = await bundle({ entryPoint: path.join(RAIZ, 'src', 'index.ts'), publicDir: path.join(RAIZ, 'public') });
   const browserExecutable = process.env.CHROME_PATH || null;
-  const composition = await selectComposition({ serveUrl, id: canal === 'codigo' ? 'CodigoVideo' : 'FiestaVideo', inputProps, browserExecutable, chromiumOptions });
+  const composition = await selectComposition({ serveUrl, id: COMPOSICION[canal], inputProps, browserExecutable, chromiumOptions });
 
   const outDir = path.join(RAIZ, 'out');
   mkdirSync(outDir, { recursive: true });
@@ -74,6 +75,7 @@ async function main() {
     '[ ] Revisar que el video dure más de 1 minuto' + (seg < 61 ? `  ⚠ ahora dura ${seg.toFixed(1)} s` : ` (dura ${seg.toFixed(1)} s ✔)`),
     '[ ] Agregar música de la biblioteca comercial de TikTok a volumen bajo (opcional).',
     ...(canal === 'codigo' ? ['[ ] Revisar que el código y la salida se vean completos en pantalla.'] : []),
+    ...(canal === 'terror' ? ['[ ] Si la historia parece real, aclara en la descripción que es ficción.'] : []),
     '[ ] Fijar un comentario con una pregunta para generar conversación.',
   ].join('\n');
   writeFileSync(path.join(outDir, `${slug}.txt`), post + '\n');

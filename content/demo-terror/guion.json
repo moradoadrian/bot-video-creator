@@ -1,0 +1,67 @@
+{
+  "canal": "terror",
+  "slug": "demo-terror",
+  "tema": "Nunca apagues esa luz",
+  "gancho": {
+    "titulo": "Nunca apagues esa luz",
+    "narracion": "Mi abuela me pidió una sola cosa antes de morir: que nunca apagara la luz del cuarto del fondo. Esa noche la apagué.",
+    "escenario": "casa",
+    "luz": "luna",
+    "eventos": [{ "tipo": "parpadeo", "clave": "Esa noche la apagué" }]
+  },
+  "escenas": [
+    {
+      "titulo": "El camino",
+      "narracion": "Llegué al pueblo pasada la medianoche. La carretera estaba vacía y la neblina tapaba los faros. A lo lejos, en medio del camino, alguien estaba de pie. Frené. Cuando volví a mirar, ya no había nadie.",
+      "escenario": "carretera",
+      "luz": "luna",
+      "eventos": [
+        { "tipo": "figura", "clave": "alguien estaba de pie" },
+        { "tipo": "parpadeo", "clave": "Cuando volví a mirar" }
+      ]
+    },
+    {
+      "titulo": "La casa",
+      "narracion": "La casa olía a cera y a humedad. Busqué el interruptor con la linterna, pero no servía. En la ventana de arriba, dos ojos me miraban. Me dije que era un gato. Los gatos no parpadean tan despacio.",
+      "escenario": "casa",
+      "luz": "linterna",
+      "eventos": [{ "tipo": "ojos", "clave": "dos ojos me miraban" }]
+    },
+    {
+      "titulo": "El pasillo",
+      "narracion": "Encendí una vela y caminé por el pasillo. Al fondo estaba su cuarto, con la luz todavía encendida. Entonces la puerta se abrió sola, despacio, como si alguien me invitara a pasar.",
+      "escenario": "pasillo",
+      "luz": "vela",
+      "eventos": [{ "tipo": "puerta", "clave": "la puerta se abrió sola" }]
+    },
+    {
+      "titulo": "Su cuarto",
+      "narracion": "Adentro no había nadie. Solo la cama tendida y la ventana empañada. Apagué la luz. En el vidrio apareció una mano, por dentro. Y una voz, muy cerca de mi oído, dijo: te tardaste.",
+      "escenario": "cuarto",
+      "luz": "vela",
+      "eventos": [
+        { "tipo": "apagon", "clave": "Apagué la luz" },
+        { "tipo": "mano", "clave": "apareció una mano" },
+        { "tipo": "sombra", "clave": "muy cerca de mi oído" }
+      ],
+      "impacto": { "frase": "te tardaste.", "resaltar": "tardaste." }
+    },
+    {
+      "titulo": "El panteón",
+      "narracion": "Corrí hasta el panteón donde la enterramos. Entre las tumbas, alguien me esperaba. Su tumba estaba abierta. Y en la lápida, con su letra, decía: gracias por apagarla.",
+      "escenario": "cementerio",
+      "luz": "luna",
+      "eventos": [
+        { "tipo": "figura", "clave": "alguien me esperaba" },
+        { "tipo": "golpe", "clave": "Su tumba estaba abierta" }
+      ],
+      "impacto": { "frase": "gracias por apagarla.", "resaltar": "apagarla." }
+    }
+  ],
+  "cierre": {
+    "titulo": "¿Tú la habrías apagado?",
+    "narracion": "Desde esa noche duermo con todas las luces encendidas. Cuéntame en los comentarios si alguien te pidió algo así, y sígueme para la próxima historia."
+  },
+  "descripcion": "Mi abuela me pidió que nunca apagara esa luz. Historia de ficción.",
+  "hashtags": ["#historiasdeterror", "#terror", "#miedo", "#creepypasta", "#leyendas"]
+}

@@ -9,7 +9,7 @@ import { renderStill, selectComposition } from '@remotion/renderer';
 import { mkdirSync } from 'node:fs';
 import path from 'node:path';
 import { FPS, framesPorBloque } from '../src/bloques';
-import { RAIZ, agregarTrazas, canalDe, leerGuion, leerMarca, leerTiming, timingEstimado } from './lib';
+import { COMPOSICION, RAIZ, agregarTrazas, canalDe, leerGuion, leerMarca, leerTiming, timingEstimado } from './lib';
 import { chromiumOptions } from './navegador';
 
 async function main() {
@@ -37,7 +37,7 @@ async function main() {
 
   const serveUrl = await bundle({ entryPoint: path.join(RAIZ, 'src', 'index.ts'), publicDir: path.join(RAIZ, 'public') });
   const browserExecutable = process.env.CHROME_PATH || null;
-  const id = canal === 'codigo' ? 'CodigoVideo' : 'FiestaVideo';
+  const id = COMPOSICION[canal];
   const composition = await selectComposition({ serveUrl, id, inputProps, browserExecutable, chromiumOptions });
   const dir = path.join(RAIZ, 'out', 'fotos', slug);
   mkdirSync(dir, { recursive: true });

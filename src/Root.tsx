@@ -4,10 +4,13 @@ import { CodigoVideo } from './CodigoVideo';
 import { FiestaVideo, FPS, framesPorBloque } from './FiestaVideo';
 import { Portada } from './Portada';
 import { PersonajePoses } from './PersonajePoses';
-import { CodigoProps, GuionCodigo, GuionFiestas, Timing, VideoProps } from './types';
+import { TerrorVideo } from './TerrorVideo';
+import { CodigoProps, GuionCodigo, GuionFiestas, GuionTerror, TerrorProps, Timing, VideoProps } from './types';
 import guionCodigo from '../content/el-ciclo-for-en-javascript-explicado-facil/guion.json';
 import marca from '../config/marca.json';
 import marcaCodigo from '../config/marca-codigo.json';
+import guionTerror from '../content/demo-terror/guion.json';
+import marcaTerror from '../config/marca-terror.json';
 
 // Solo para abrir la plantilla en Studio; render.ts siempre pasa el guion real.
 const guionFiestas: GuionFiestas = {
@@ -53,6 +56,16 @@ export const RemotionRoot: React.FC = () => (
       durationInFrames={FPS * 60}
       defaultProps={{ guion: guionCodigo as GuionCodigo, timing: estimado(guionCodigo), marca: marcaCodigo }}
       calculateMetadata={calcular<CodigoProps>()}
+    />
+    <Composition
+      id="TerrorVideo"
+      component={TerrorVideo}
+      width={1080}
+      height={1920}
+      fps={FPS}
+      durationInFrames={FPS * 60}
+      defaultProps={{ guion: guionTerror as GuionTerror, timing: estimado(guionTerror), marca: marcaTerror }}
+      calculateMetadata={calcular<TerrorProps>()}
     />
     <Composition id="PersonajePoses" component={PersonajePoses} width={720} height={720} fps={FPS} durationInFrames={FPS * 11} />
     <Composition

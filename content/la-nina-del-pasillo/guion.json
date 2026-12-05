@@ -1,0 +1,103 @@
+{
+  "slug": "la-nina-del-pasillo",
+  "tema": "la niña del pasillo",
+  "gancho": {
+    "titulo": "No salgas a ver",
+    "narracion": "Si oyes pasos descalzos en tu pasillo de noche, no salgas a ver.",
+    "escenario": "pasillo",
+    "luz": "vela",
+    "eventos": [
+      {
+        "tipo": "sombra",
+        "clave": "pasos descalzos"
+      }
+    ]
+  },
+  "cierre": {
+    "titulo": "No la tararees",
+    "narracion": "Y si esta noche oyes una canción de cuna en tu pasillo, no la tararees. Cuéntame en comentarios si te ha pasado algo parecido y sigue el canal."
+  },
+  "descripcion": "Una casa vieja, unas huellas mojadas y una canción de cuna que no deberías aprender. Historia de ficción.",
+  "hashtags": [
+    "#terror",
+    "#historiasdeterror",
+    "#nináfantasma",
+    "#miedo",
+    "#creepypasta",
+    "#terrormexicano"
+  ],
+  "canal": "terror",
+  "escenas": [
+    {
+      "titulo": "La casa vieja",
+      "narracion": "Me mudé a una casa vieja, de techos altos y olor a humedad. Dormía con una vela, porque la luz se iba seguido. La primera noche, a las tres de la madrugada, escuché unas risitas de niña. Vivía sola.",
+      "escenario": "casa",
+      "luz": "vela",
+      "eventos": [
+        {
+          "tipo": "parpadeo",
+          "clave": "se iba seguido"
+        }
+      ]
+    },
+    {
+      "titulo": "Huellas mojadas",
+      "narracion": "Salí al pasillo con la vela. Hacía un frío raro, como de sótano. Al fondo, el suelo tenía huellas pequeñas, descalzas y mojadas. Seguían hasta una pared vacía. De ahí salía una canción de cuna, bajito.",
+      "escenario": "pasillo",
+      "luz": "vela",
+      "eventos": []
+    },
+    {
+      "titulo": "De espaldas",
+      "narracion": "Levanté la vela. Una niña con camisón blanco me daba la espalda, mirando la pared. Dejó de cantar. Parpadeé, y ya no había nadie. Solo quedó olor a flores marchitas y la llama temblando en mi mano.",
+      "escenario": "pasillo",
+      "luz": "vela",
+      "eventos": [
+        {
+          "tipo": "figura",
+          "clave": "Una niña con camisón blanco"
+        },
+        {
+          "tipo": "parpadeo",
+          "clave": "Parpadeé"
+        }
+      ]
+    },
+    {
+      "titulo": "A los pies",
+      "narracion": "Volví a mi cuarto y puse seguro. Me tapé hasta la barbilla. La cama se hundió despacio, como si alguien pequeño se sentara a mis pies. Sentí un frío húmedo en los tobillos. Y una vocecita susurró: ya no cantes, mamá.",
+      "escenario": "cuarto",
+      "luz": "vela",
+      "eventos": [
+        {
+          "tipo": "sombra",
+          "clave": "se hundió"
+        }
+      ],
+      "impacto": {
+        "frase": "ya no cantes, mamá",
+        "resaltar": "mamá"
+      }
+    },
+    {
+      "titulo": "La canción era mía",
+      "narracion": "Entonces lo supe. Esa canción no era suya. Yo la tarareaba desde que llegué, sin saber de dónde la conocía. Ahora me llama mamá, y por las noches la puerta de mi cuarto se entreabre.",
+      "escenario": "cuarto",
+      "luz": "vela",
+      "eventos": [
+        {
+          "tipo": "apagon",
+          "clave": "Entonces lo supe"
+        },
+        {
+          "tipo": "puerta",
+          "clave": "se entreabre"
+        }
+      ],
+      "impacto": {
+        "frase": "me llama mamá",
+        "resaltar": "mamá"
+      }
+    }
+  ]
+}

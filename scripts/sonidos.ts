@@ -3,7 +3,7 @@
  * Uso: npm run sonidos
  * Para usarlos: "sonidos": true en config/marca-codigo.json
  */
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { deflateSync } from 'node:zlib';
 import { RAIZ } from './lib';
@@ -235,4 +235,115 @@ mkdirSync(dirGrano, { recursive: true });
 for (let i = 0; i < 4; i++) {
   writeFileSync(path.join(dirGrano, `grain-${i}.png`), crearGranoPng(256, 101 + i * 7919));
 }
-console.log('✔ Sonidos en public/sfx. Actívalos con "sonidos": true en config/marca-codigo.json');
+// ── Canal terror. Generador de ruido propio: no altera la secuencia de los sonidos de arriba ──
+let semillaT = 666;
+const ruidoT = () => {
+  semillaT = (semillaT * 16807) % 2147483647;
+  return semillaT / 1073741823.5 - 1;
+};
+/** Filtro pasa-bajos de un polo sobre ruido: k chico = más grave y oscuro. */
+const ruidoGrave = () => {
+  let y = 0;
+  return (k: number) => (y += k * (ruidoT() - y));
+};
+
+// Cama de terror (16 s en bucle perfecto): dos graves desafinados que "laten" entre sí, un tritono lejano y viento.
+// Toda frecuencia completa ciclos enteros en 16 s; el viento se genera 1 s de más y se funde con el inicio.
+const DUR_TERROR = 16;
+const vientoLargo = (() => {
+  const f = ruidoGrave();
+  return generar(DUR_TERROR + 1, (t) => f(0.012) * (0.6 + 0.4 * Math.sin((2 * Math.PI * t) / 8)));
+})();
+const nT = DUR_TERROR * MUESTRAS;
+const ambienteTerror = generar(DUR_TERROR, (t) => {
+  const i = Math.round(t * MUESTRAS);
+  // Fundido del segundo sobrante sobre el primero: el bucle no da salto
+  const mezcla = i < MUESTRAS ? (i / MUESTRAS) * vientoLargo[i] + (1 - i / MUESTRAS) * vientoLargo[i + nT] : vientoLargo[i];
+  const drone = Math.sin(2 * Math.PI * 41.25 * t) * 0.3 + Math.sin(2 * Math.PI * 43.75 * t) * 0.26 + Math.sin(2 * Math.PI * 82.5 * t) * 0.08;
+  const lejano = Math.sin(2 * Math.PI * 233.3125 * t) * 0.035 * (0.5 + 0.5 * Math.sin((2 * Math.PI * t) / 16 - 1.2));
+  return Math.tanh((drone + lejano + mezcla * 2.4) * 1.1) * 0.6;
+});
+
+// Golpe: un estruendo grave que cae de 90 a 28 Hz, con un crujido de ruido al inicio
+const golpeTerror = (() => {
+  const f = ruidoGrave();
+  return generar(1.6, (t) => {
+    const fase = 2 * Math.PI * (28 * t + (62 / 5) * (1 - Math.exp(-5 * t)));
+    return Math.tanh((Math.sin(fase) * Math.exp(-t * 2.6) * 1.3 + f(0.2) * Math.exp(-t * 18) * 1.6) * 1.4) * 0.9;
+  });
+})();
+
+// Susurro: ruido oscuro que crece y se va, como algo que pasa muy cerca (sombra y cortes).
+// Suave a propósito (pico ≈ -10 dB): la primera versión pegaba en 0 dB y el barrido tapaba la voz.
+const susurro = (() => {
+  const f = ruidoGrave();
+  return generar(1.3, (t) => f(0.025 + 0.04 * Math.sin((Math.PI * t) / 1.3)) * Math.sin((Math.PI * t) / 1.3) ** 3 * 1.1);
+})();
+
+// Chirrido de puerta: un tono áspero que se atora y vuelve a correr
+const chirrido = generar(1.5, (t) => {
+  const tirones = 0.5 + 0.5 * Math.sin(2 * Math.PI * 7 * t + Math.sin(2 * Math.PI * 1.3 * t) * 3);
+  const f0 = 340 + 140 * Math.sin(Math.PI * (t / 1.5)) + 25 * Math.sin(2 * Math.PI * 11 * t);
+  const fase = 2 * Math.PI * f0 * t;
+  const aspero = Math.sin(fase) + 0.5 * Math.sin(2 * fase + 0.4) + 0.3 * Math.sin(3 * fase + 1.1);
+  const env = Math.min(1, t / 0.05) * Math.min(1, (1.5 - t) / 0.3);
+  return aspero * tirones ** 2 * env * 0.28;
+});
+
+// Latido: dos golpes sordos (para figura y ojos)
+const latido = generar(1.0, (t) => {
+  const golpe = (t0: number, a: number) => (t < t0 ? 0 : Math.sin(2 * Math.PI * 52 * (t - t0)) * Math.exp(-(t - t0) * 16) * a);
+  return Math.tanh((golpe(0, 1) + golpe(0.26, 0.75)) * 1.6) * 0.85;
+});
+
+// Zumbido eléctrico que se corta: para parpadeo y apagón
+const zumbido = generar(0.9, (t) => {
+  const corte = Math.sin(2 * Math.PI * 9 * t) > -0.2 || t > 0.6 ? 1 : 0;
+  const zz = Math.sign(Math.sin(2 * Math.PI * 120 * t)) * 0.35 + Math.sin(2 * Math.PI * 240 * t) * 0.2 + ruidoT() * 0.05;
+  return zz * corte * Math.min(1, t / 0.02) * Math.exp(-t * 2.2) * 0.45;
+});
+
+/** Muestras de un WAV PCM 16 bits mono (los de public/sfx/cc0), de -1 a 1. */
+const leerWav = (archivo: string) => {
+  const b = readFileSync(archivo);
+  for (let i = 12; i < b.length; ) {
+    const id = b.toString('ascii', i, i + 4);
+    const n = b.readUInt32LE(i + 4);
+    if (id === 'data') return Array.from({ length: n / 2 }, (_, k) => b.readInt16LE(i + 8 + 2 * k) / 32768);
+    i += 8 + n + (n % 2);
+  }
+  throw new Error(`${archivo}: no tiene datos de audio`);
+};
+/** Más lento y más grave a la vez (como bajar las revoluciones de una cinta): velocidad 0.75 = 25 % más lento. */
+const aVelocidad = (m: number[], velocidad: number) =>
+  Array.from({ length: Math.floor(m.length / velocidad) }, (_, i) => {
+    const x = i * velocidad;
+    const k = Math.floor(x);
+    return m[k] + (x - k) * ((m[k + 1] ?? 0) - m[k]);
+  });
+
+// Puerta de terror: una puerta de madera real (Kenney, CC0) al 75 % de velocidad, con un crujido al 65 % que entra a 0.25 s.
+// Reemplaza al chirrido sintetizado, que sonaba caricaturesco. Si faltan los originales, se queda el chirrido.
+const dirCc0 = path.join(dir, 'cc0');
+const fuentesPuerta = ['doorOpen_2.wav', 'creak2.wav'].map((f) => path.join(dirCc0, f));
+if (fuentesPuerta.every(existsSync)) {
+  const [puertaOriginal, crujidoOriginal] = fuentesPuerta.map(leerWav);
+  const puerta = aVelocidad(puertaOriginal, 0.75);
+  const crujido = aVelocidad(crujidoOriginal, 0.65);
+  const desfase = Math.round(0.25 * MUESTRAS);
+  const largo = Math.max(puerta.length, desfase + crujido.length);
+  const mezcla = Array.from({ length: largo }, (_, i) => (puerta[i] ?? 0) + 0.8 * (crujido[i - desfase] ?? 0));
+  const pico = Math.max(...mezcla.map(Math.abs));
+  const fundido = Math.round(0.4 * MUESTRAS);
+  // Pico a -3 dB y un fundido al final para que no corte en seco
+  writeFileSync(path.join(dir, 'terror-puerta.wav'), wav(mezcla.map((v, i) => (v / pico) * 0.7 * Math.min(1, (largo - i) / fundido))));
+}
+
+writeFileSync(path.join(dir, 'terror-ambiente.wav'), wav(ambienteTerror));
+writeFileSync(path.join(dir, 'terror-golpe.wav'), wav(golpeTerror));
+writeFileSync(path.join(dir, 'terror-susurro.wav'), wav(susurro));
+writeFileSync(path.join(dir, 'terror-chirrido.wav'), wav(chirrido));
+writeFileSync(path.join(dir, 'terror-latido.wav'), wav(latido));
+writeFileSync(path.join(dir, 'terror-zumbido.wav'), wav(zumbido));
+
+console.log('✔ Sonidos en public/sfx. Actívalos con "sonidos": true en config/marca-codigo.json (o marca-terror.json)');

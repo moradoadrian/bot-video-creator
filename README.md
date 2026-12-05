@@ -1,9 +1,10 @@
 # fiestas-bot
 
-Fábrica de videos verticales para TikTok con **dos canales**:
+Fábrica de videos verticales para TikTok con **tres canales**:
 
 - **fiestas**: ideas de fiestas infantiles para papás (plantilla con íconos y confeti).
 - **codigo**: programación desde cero en JavaScript (plantilla de editor con código, línea resaltada y consola).
+- **terror**: historias de terror narradas con una voz propia (escenarios animados con niebla, luz y sustos, sin imágenes).
 
 Claude escribe el guion → voz IA lo narra → Remotion arma el video 9:16 con subtítulos y animaciones.
 El canal sale del campo `canal` del guion; `voz` y `render` lo detectan solos.
@@ -52,6 +53,47 @@ npm run render -- diferencia-entre-while-y-do-while
 - `npm test` corre las pruebas de los validadores y los subtítulos, sin red ni créditos.
 - `npm run sonidos` crea los sonidos del canal código en `public/sfx` (tecleo, resultado, éxito, pop, whoosh y, para las animaciones: `vuelta` por cada vuelta de un ciclo, `rama` por cada decisión de un `if`, `caida` cuando un valor aterriza, `morph` en las transiciones y `brillo` con las partículas). Se activan con `"sonidos": true` en `config/marca-codigo.json`.
 - Temas listos: `temas.md` (fiestas) y `temas-codigo.md` (ruta de aprendizaje de programación).
+
+## Historias de terror
+
+```bash
+npm run guion:terror -- "la niña del pasillo"
+npm run voz -- la-nina-del-pasillo
+npm run render -- la-nina-del-pasillo
+```
+
+- **Voz propia y obligatoria:** pon `ELEVENLABS_VOICE_ID_TERROR` en `.env`. Ese canal usa solo esa voz y, si falta, `npm run voz` se detiene en lugar de usar otra. Programación y noticias siguen con `ELEVENLABS_VOICE_ID_CODIGO` (o la general) y nunca usan la de terror. Con OpenAI, la voz es `OPENAI_TTS_VOICE_TERROR` (por defecto `onyx`).
+- `npm run todo:terror -- "tema"` hace los tres pasos. Colores y frase final: `config/marca-terror.json`. El cierre dice "Sigue este canal", sin el @ de la cuenta.
+- **Sin imágenes:** cada escena es un escenario dibujado en SVG (`src/components/EscenariosTerror.tsx`) con niebla, cámara en mano, viñeta y grano. Plantilla: `src/TerrorVideo.tsx`. Ejemplo con todos los sustos: `content/demo-terror/guion.json` (`npm run preview -- demo-terror`).
+- Sonidos propios (cama oscura, golpe, susurro, chirrido, latido, zumbido) generados por `npm run sonidos` como `public/sfx/terror-*.wav`.
+- **Efectos de ElevenLabs (opcional):** `npm run efectos:terror` genera una sola vez ambiente, puerta, golpe, latido, zumbido, susurro y vidrio en `public/sfx/eleven/` (≈ 1,700 créditos en total, 40 por segundo). Cada render de terror usa esos archivos en lugar de los sintetizados; los que falten siguen sonando con los de `npm run sonidos`. Para regenerar uno: `npm run efectos:terror -- puerta`. Las descripciones y duraciones están en `EFECTOS_TERROR` de `scripts/efectos.ts`. Uso comercial solo con plan de pago de ElevenLabs.
+
+```json
+{
+  "canal": "terror",
+  "escenas": [
+    {
+      "titulo": "Su cuarto",
+      "narracion": "Apagué la luz. En el vidrio apareció una mano, por dentro.",
+      "escenario": "cuarto",
+      "luz": "vela",
+      "eventos": [{ "tipo": "apagon", "clave": "Apagué la luz" }, { "tipo": "mano", "clave": "apareció una mano" }],
+      "impacto": { "frase": "por dentro.", "resaltar": "dentro." }
+    }
+  ]
+}
+```
+
+| Campo | Valores |
+|---|---|
+| `escenario` | `bosque`, `casa`, `pasillo`, `cuarto`, `carretera`, `cementerio` |
+| `luz` (opcional) | `luna` (por defecto), `linterna` (un círculo de luz que busca y apunta a lo que aparece), `vela` (cálida y temblorosa) |
+| `eventos` (0–3, también en el gancho) | `figura`, `ojos`, `apagon`, `parpadeo`, `golpe`, `sombra`, `puerta` (solo casa, pasillo y cuarto), `mano` |
+| `impacto` (opcional) | Frase de hasta 5 palabras, copiada de la narración, que cae en grande |
+
+- Cada evento ocurre cuando la voz dice su `clave`; `guion` y `render` avisan si una clave no aparece en la narración.
+- Un `parpadeo` después de una `figura` la borra; un `apagon` después la trae más cerca.
+- El guion se pide de 190 a 260 palabras (75 a 100 s). Las historias son ficción: sin gore, sin personas ni crímenes reales.
 
 ## Noticias automáticas
 

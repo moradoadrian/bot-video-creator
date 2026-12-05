@@ -14,6 +14,8 @@ Se convirtieron a WAV mono 44.1 kHz; el contenido no se modificó.
 | `drop_*`, `confirmation_*`, `error_*`, `select_*` | [Interface Sounds](https://kenney.nl/assets/interface-sounds) | Kenney |
 | `phaserUp*` | [Digital Audio](https://kenney.nl/assets/digital-audio) | Kenney |
 | `jingles_HIT01.wav` | [Music Jingles](https://kenney.nl/assets/music-jingles) | Kenney |
-| `bookFlip3.wav` | [RPG Audio](https://kenney.nl/assets/rpg-audio) | Kenney |
+| `bookFlip3.wav`, `doorOpen_2.wav`, `creak2.wav` | [RPG Audio](https://kenney.nl/assets/rpg-audio) | Kenney |
 
-Qué suena en cada momento del video: `src/sonidosNoticia.ts`.
+`../terror-puerta.wav` es una mezcla de `doorOpen_2.wav` y `creak2.wav`, más lentos y graves; la arma `npm run sonidos`.
+
+Qué suena en cada momento del video: `src/sonidosNoticia.ts`. En terror: `SFX` en `src/TerrorVideo.tsx`.

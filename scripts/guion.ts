@@ -2,13 +2,14 @@
  * Genera el guion de un video a partir de un tema.
  * Fiestas: npm run guion -- "ideas de fiesta de dinosaurios"
  * Código:  npm run guion:codigo -- "diferencia entre while y do while"
+ * Terror:  npm run guion:terror -- "la niña del pasillo"
  * Noticia: npm run guion -- --noticia=content/<slug>/fuente.json "tema"   (lo usa npm run noticias)
  */
 import { existsSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import { MAX_COLUMNAS_CONSOLA } from '../src/depurador';
 import { MAX_COLUMNAS_CONSOLA_ANIMACION } from '../src/medidas';
-import { Canal, ICONOS, ICONOS_CODIGO } from '../src/types';
+import { Canal, ESCENARIOS_TERROR, EVENTOS_TERROR, ICONOS, ICONOS_CODIGO, LUCES_TERROR } from '../src/types';
 import {
   MAX_COLUMNAS,
   MAX_LINEAS,
@@ -25,6 +26,10 @@ import {
   LARGO_NOTICIA,
   palabrasNarracion,
   problemaDeLargo,
+  problemaDeLargoTerror,
+  verificarTerror,
+  ESCENARIOS_CON_PUERTA,
+  LARGO_TERROR,
 } from './lib';
 
 const FORMATO = `- Video vertical narrado por voz, de 65 a 85 segundos en total (unas 180 a 220 palabras de narración en total).
@@ -148,6 +153,31 @@ ${ESCENAS_NOTICIA}
 Responde SOLO con un objeto JSON válido, sin texto adicional:
 {"canal":"codigo","lenguaje":"javascript","slug":"...","tema":"...","etiqueta":"Noticia · ...","gancho":{"titulo":"...","narracion":"...","visual":{...}},"escenas":[{"titulo":"...","narracion":"...","visual":{...},"impacto":{"frase":"...","resaltar":"..."}}],"cierre":{"titulo":"...","narracion":"..."},"descripcion":"...","hashtags":["#..."],"portada":{"titulo":"...","frase":"..."}}`;
 
+const SISTEMA_TERROR = `Eres guionista de un canal de TikTok en español de México que cuenta historias de terror cortas, narradas por una voz grave y pausada.
+
+Reglas del formato:
+- Video vertical narrado, de 75 a 100 segundos: la narración completa suma entre ${LARGO_TERROR.objetivo[0]} y ${LARGO_TERROR.objetivo[1]} palabras.
+- Primera persona o narrador cercano, en pasado, con detalles sensoriales concretos (un olor, un ruido, la temperatura). Frases cortas. Tutea al espectador solo en el gancho y el cierre.
+- "gancho": la primera frase atrapa en 2 segundos (una afirmación inquietante, no una pregunta genérica). Título de máximo 6 palabras.
+- 4 a 6 "escenas" que construyen la tensión en orden; cada una con narración de 30 a 50 palabras y un título de máximo 4 palabras (máximo 36 caracteres). La última escena trae el giro.
+- "cierre": una frase final que deja el miedo en el aire, luego pide comentar si les ha pasado algo parecido y seguir este canal, sin decir el nombre ni el @ de ninguna cuenta. Máximo 35 palabras. Título de máximo 5 palabras.
+- La historia es original y ficticia. No la presentes como un caso real comprobado, no uses nombres de personas reales, crímenes reales ni lugares reales señalados como escena de un crimen.
+- Miedo por atmósfera y sugerencia, no por violencia explícita: nada de gore, autolesiones, abuso ni violencia contra niños o animales. Nada que incite a hacer rituales peligrosos.
+- Todo debe ser original: no copies historias de otros creadores ni uses personajes con derechos (puedes inspirarte en leyendas populares mexicanas de dominio público, contadas con tus palabras).
+- "descripcion": 1 o 2 frases para el post. "hashtags": 4 a 6, en español.
+
+Cómo se ve cada escena (la plantilla la anima, tú solo eliges):
+- "escenario": dónde pasa, uno de ${ESCENARIOS_TERROR.join(', ')}. Cambia de escenario cuando la historia cambia de lugar; no repitas el mismo en más de 3 bloques.
+- "luz" (opcional): ${LUCES_TERROR.join(', ')}. luna = noche al aire libre; linterna = alguien busca en la oscuridad; vela = interior viejo o sin electricidad.
+- "eventos" (0 a 3 por bloque, el gancho también puede llevar): sustos que ocurren cuando la voz dice su "clave". La clave es una palabra o frase corta copiada TAL CUAL de la narración de ESE bloque, y los eventos van en el orden en que se dicen sus claves.
+  Tipos (${EVENTOS_TERROR.join(', ')}): figura (una silueta de pie a lo lejos), ojos (dos ojos se abren en la oscuridad), apagon (todo se va a negro un instante), parpadeo (la luz falla), golpe (la imagen se sacude con un estruendo), sombra (algo cruza frente a la cámara), puerta (una puerta se entreabre; solo en ${ESCENARIOS_CON_PUERTA.join(', ')}), mano (una huella de mano aparece en el vidrio).
+  Combinaciones: un parpadeo después de una figura la hace desaparecer ("ya no había nadie"); un apagon después de una figura la trae mucho más cerca cuando vuelve la luz. Con luz linterna, la luz apunta sola a lo que aparece.
+  Úsalos con medida: el susto funciona porque no pasa todo el tiempo. Guarda golpe y apagon para los momentos fuertes.
+- "impacto" (opcional, en 1 o 2 escenas, nunca en el gancho): la frase más fuerte, de 2 a 5 palabras copiadas tal cual de la narración, cae en grande palabra por palabra. "resaltar" = una palabra exacta de esa frase. Que no se diga al mismo tiempo que una clave de evento.
+
+Responde SOLO con un objeto JSON válido, sin texto adicional:
+{"canal":"terror","slug":"...","tema":"...","gancho":{"titulo":"...","narracion":"...","escenario":"...","luz":"...","eventos":[{"tipo":"...","clave":"..."}]},"escenas":[{"titulo":"...","narracion":"...","escenario":"...","luz":"...","eventos":[{"tipo":"...","clave":"..."}],"impacto":{"frase":"...","resaltar":"..."}}],"cierre":{"titulo":"...","narracion":"..."},"descripcion":"...","hashtags":["#..."]}`;
+
 /**
  * Un guion de noticia bien hecho, como ejemplo del formato. Claude imita también su largo,
  * así que debe estar dentro del rango de palabras (el anterior tenía 477 y los guiones salían de 2 minutos).
@@ -163,15 +193,15 @@ type Fuente = { titulo: string; medio: string; link: string; fecha?: string; res
 async function main() {
   const args = process.argv.slice(2);
   const argNoticia = args.find((a) => a.startsWith('--noticia='))?.slice('--noticia='.length);
-  const canal: Canal = args.includes('--canal=codigo') || argNoticia ? 'codigo' : 'fiestas';
+  const canal: Canal = args.includes('--canal=codigo') || argNoticia ? 'codigo' : args.includes('--canal=terror') ? 'terror' : 'fiestas';
   const avanzado = args.includes('--nivel=avanzado');
   const tema = args.filter((a) => !a.startsWith('--')).join(' ').trim();
-  if (!tema) throw new Error('Uso: npm run guion -- "tema"   o   npm run guion:codigo -- "tema"   o   npm run guion:avanzado -- "tema"');
+  if (!tema) throw new Error('Uso: npm run guion -- "tema"   o   npm run guion:codigo -- "tema"   o   npm run guion:avanzado -- "tema"   o   npm run guion:terror -- "tema"');
   const apiKey = requiereEnv('ANTHROPIC_API_KEY');
   const modelo = process.env.CLAUDE_MODEL || 'claude-sonnet-5-5';
   const slug = slugify(tema);
 
-  let sistema = canal !== 'codigo' ? SISTEMA_FIESTAS : avanzado ? SISTEMA_AVANZADO : SISTEMA_CODIGO;
+  let sistema = canal === 'terror' ? SISTEMA_TERROR : canal !== 'codigo' ? SISTEMA_FIESTAS : avanzado ? SISTEMA_AVANZADO : SISTEMA_CODIGO;
   let pedido = `Tema: ${tema}\nUsa "${slug}" como slug.`;
   if (argNoticia) {
     const f: Fuente = JSON.parse(readFileSync(path.resolve(RAIZ, argNoticia), 'utf8'));
@@ -201,7 +231,7 @@ async function main() {
         model: modelo,
         max_tokens: 16000,
         // Sonnet 5.5 piensa antes de responder y eso cuenta como salida: medium basta para un guion y cuesta menos.
-        ...(argNoticia ? { output_config: { effort: "medium" } } : {}),
+        ...(argNoticia || canal === 'terror' ? { output_config: { effort: "medium" } } : {}),
         system: sistema,
         messages: mensajes,
       }),
@@ -218,6 +248,14 @@ async function main() {
       if (argNoticia && guion.canal === 'codigo') {
         const avisos = verificarVisuales(guion);
         const largo = problemaDeLargo(guion);
+        problema = [
+          ...(avisos.length ? [`Corrige estas claves (se copian tal cual de la narración de su bloque):\n${avisos.join('\n')}`] : []),
+          ...(largo ? [largo] : []),
+        ].join('\n\n') || undefined;
+      }
+      if (guion.canal === 'terror') {
+        const avisos = verificarTerror(guion);
+        const largo = problemaDeLargoTerror(guion);
         problema = [
           ...(avisos.length ? [`Corrige estas claves (se copian tal cual de la narración de su bloque):\n${avisos.join('\n')}`] : []),
           ...(largo ? [largo] : []),

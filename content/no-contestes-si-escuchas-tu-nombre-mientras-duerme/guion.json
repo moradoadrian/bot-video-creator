@@ -1,0 +1,95 @@
+{
+  "slug": "no-contestes-si-escuchas-tu-nombre-mientras-duerme",
+  "tema": "No contestes si escuchas tu nombre mientras duermes",
+  "gancho": {
+    "titulo": "No contestes jamás",
+    "narracion": "Si escuchas tu nombre mientras duermes, no contestes. Nunca.",
+    "escenario": "cuarto",
+    "luz": "vela",
+    "eventos": []
+  },
+  "cierre": {
+    "titulo": "Que no te llamen",
+    "narracion": "Y si esta noche oyes tu nombre en la oscuridad, no contestes. Comenta si te ha pasado algo parecido y sigue este canal para más historias."
+  },
+  "descripcion": "Una voz conocida te llama en mitad de la noche. Lo único que debes hacer es guardar silencio. Historia de terror original y ficticia.",
+  "hashtags": [
+    "#terror",
+    "#historiasdeterror",
+    "#miedo",
+    "#leyendasmexicanas",
+    "#creepypasta",
+    "#historiasdemiedo"
+  ],
+  "canal": "terror",
+  "escenas": [
+    {
+      "titulo": "La advertencia",
+      "narracion": "Mi abuela me lo advirtió de niña. Decía que a veces algo imita la voz de tu mamá, para que abras la boca. Yo me reía. Hasta que una noche, a las tres, olí a tierra mojada junto a mi almohada.",
+      "escenario": "cuarto",
+      "luz": "vela",
+      "eventos": [
+        {
+          "tipo": "parpadeo",
+          "clave": "a las tres"
+        }
+      ]
+    },
+    {
+      "titulo": "La voz de mamá",
+      "narracion": "Alguien susurró mi nombre desde el pasillo. Era la voz de mi mamá, pero mi mamá vivía en otra ciudad. El aire se volvió helado. Sentí el cuello erizado. Casi dije mamá. Me mordí la lengua. Y la voz se rió bajito.",
+      "escenario": "pasillo",
+      "luz": "vela",
+      "eventos": [
+        {
+          "tipo": "puerta",
+          "clave": "se volvió helado"
+        }
+      ]
+    },
+    {
+      "titulo": "Cada vez más cerca",
+      "narracion": "Pasaron los minutos. La voz cambió de lugar. Ahora venía de la cocina, luego de la sala, siempre más cerca. Escuché pasos descalzos sobre el piso frío. Cada paso dejaba un goteo, como de ropa empapada. Yo apretaba las sábanas y no respiraba.",
+      "escenario": "casa",
+      "luz": "vela",
+      "eventos": [
+        {
+          "tipo": "sombra",
+          "clave": "siempre más cerca"
+        }
+      ]
+    },
+    {
+      "titulo": "Junto a mi puerta",
+      "narracion": "Se detuvo junto a mi puerta. La madera crujió. Por la rendija vi una figura muy quieta, goteando. Dijo mi nombre otra vez, suave, casi con cariño. Y ahí lo entendí: solo esperaba que yo contestara. Mi voz sería su permiso.",
+      "escenario": "pasillo",
+      "luz": "vela",
+      "eventos": [
+        {
+          "tipo": "figura",
+          "clave": "una figura muy quieta"
+        }
+      ],
+      "impacto": {
+        "frase": "Mi voz sería su permiso",
+        "resaltar": "permiso"
+      }
+    },
+    {
+      "titulo": "Huellas mojadas",
+      "narracion": "Amaneció. Respiré. Mi celular sonó: era mi mamá. Hija, soñé que me llamabas toda la noche. Colgué temblando. Entonces miré el piso. Frente a mi cama había huellas mojadas. Venían de la puerta. Ninguna regresaba.",
+      "escenario": "cuarto",
+      "luz": "vela",
+      "eventos": [
+        {
+          "tipo": "apagon",
+          "clave": "miré el piso"
+        }
+      ],
+      "impacto": {
+        "frase": "Ninguna regresaba",
+        "resaltar": "regresaba"
+      }
+    }
+  ]
+}
