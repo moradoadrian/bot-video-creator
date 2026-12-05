@@ -1,0 +1,176 @@
+{
+  "slug": "chamberlain-se-da-licencia-para-usar-tus-datos-en-",
+  "tema": "Chamberlain se da licencia para usar tus datos en IA",
+  "gancho": {
+    "titulo": "¿Tu cochera te espía?",
+    "narracion": "Chamberlain, la marca detrás de muchos abridores de cochera en Estados Unidos, se daría derechos permanentes sobre tus datos y videos. Ojo con esto.",
+    "visual": {
+      "tipo": "tarjetas",
+      "items": [
+        {
+          "texto": "Chamberlain",
+          "detalle": "Abridores de cochera",
+          "icono": "engrane",
+          "clave": "Chamberlain"
+        },
+        {
+          "texto": "Tus datos y videos",
+          "detalle": "Derechos permanentes",
+          "icono": "candado",
+          "clave": "datos y videos"
+        }
+      ]
+    }
+  },
+  "cierre": {
+    "titulo": "¿Lo seguirías usando?",
+    "narracion": "Dime en los comentarios: ¿seguirías usando una cámara con derechos permanentes sobre tu video? Soy DevMorado, y aquí te explico la tecnología sin rollos. Síguenos para más."
+  },
+  "descripcion": "Según The Verge, Chamberlain cambiará sus Términos de Servicio el seis de enero de dos mil veintisiete y se daría una licencia permanente sobre los datos de MyQ, con posible uso para entrenar IA. Te explico qué dice el texto y qué falta por confirmar.",
+  "hashtags": [
+    "#chamberlain",
+    "#privacidad",
+    "#inteligenciaartificial",
+    "#smarthome",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué pasó?",
+      "narracion": "Según The Verge, el seis de enero de dos mil veintisiete Chamberlain renovará sus Términos de Servicio. El documento le daría acceso permanente a cualquier dato, incluido video, de sus dispositivos MyQ.",
+      "visual": {
+        "tipo": "titular",
+        "medio": "The Verge",
+        "titular": "Chamberlain se da licencia permanente sobre tus datos y podría usarlos para entrenar IA",
+        "clave": "The Verge",
+        "subrayar": "licencia permanente",
+        "claveSubrayar": "acceso permanente"
+      }
+    },
+    {
+      "titulo": "La licencia eterna",
+      "narracion": "El texto habla de una licencia perpetua, irrevocable y sublicenciable para modificar, reproducir y distribuir tu contenido, para cualquier propósito. Y eso incluye todo lo que capturen tus dispositivos MyQ.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          {
+            "texto": "Perpetua",
+            "detalle": "Sin fecha de fin",
+            "icono": "reloj",
+            "clave": "perpetua"
+          },
+          {
+            "texto": "Irrevocable",
+            "detalle": "No se puede retirar",
+            "icono": "candado",
+            "clave": "irrevocable"
+          },
+          {
+            "texto": "Sublicenciable",
+            "detalle": "Puede pasar a terceros",
+            "icono": "nube",
+            "clave": "sublicenciable"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "para cualquier propósito",
+        "resaltar": "cualquier"
+      }
+    },
+    {
+      "titulo": "IA con tu video",
+      "narracion": "El documento sugiere que Chamberlain usará tu video para entrenar IA. Habrá funciones nuevas: búsqueda de video, notificaciones descriptivas y detección de anomalías, que intenta reconocer cuándo llegas y sales.",
+      "visual": {
+        "tipo": "cascada",
+        "fichas": [
+          {
+            "texto": "Tu video",
+            "detalle": "Capturado por MyQ",
+            "icono": "imagen",
+            "clave": "tu video"
+          },
+          {
+            "texto": "Entrena IA",
+            "detalle": "Según los términos",
+            "icono": "engrane",
+            "clave": "entrenar IA"
+          },
+          {
+            "texto": "Búsqueda de video",
+            "detalle": "Función nueva",
+            "icono": "lista",
+            "clave": "búsqueda de video"
+          },
+          {
+            "texto": "Detección de anomalías",
+            "detalle": "Cuándo llegas y sales",
+            "icono": "alerta",
+            "clave": "detección de anomalías"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Apagarlo no basta",
+      "narracion": "Quizá te dejen elegir si tu video entrena IA, con las condiciones que ellos presenten. Y si desactivas las funciones de IA, los términos dicen que la licencia que ya diste no se revoca.",
+      "visual": {
+        "tipo": "versus",
+        "lados": [
+          {
+            "texto": "Desactivas la IA",
+            "detalle": "En la app MyQ",
+            "icono": "engrane",
+            "clave": "desactivas"
+          },
+          {
+            "texto": "La licencia sigue",
+            "detalle": "No se revoca",
+            "icono": "candado",
+            "clave": "no se revoca"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "no se revoca",
+        "resaltar": "revoca"
+      }
+    },
+    {
+      "titulo": "¿Qué sigue?",
+      "narracion": "Chamberlain todavía no responde a The Verge, y el autor aclara que no es abogado. Los términos también exigen arbitraje confidencial. Entran el seis de enero; si usas MyQ, revisa tus ajustes.",
+      "visual": {
+        "tipo": "recorrido",
+        "pasos": [
+          {
+            "texto": "Sin respuesta",
+            "detalle": "De Chamberlain",
+            "icono": "alerta",
+            "clave": "todavía no responde"
+          },
+          {
+            "texto": "Arbitraje confidencial",
+            "detalle": "Sin demandas colectivas",
+            "icono": "escudo",
+            "clave": "arbitraje"
+          },
+          {
+            "texto": "Entra en vigor",
+            "detalle": "6 ene 2027",
+            "icono": "reloj",
+            "clave": "seis de enero"
+          }
+        ]
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 4 dic 2026",
+  "portada": {
+    "titulo": "Chamberlain quiere tus datos",
+    "frase": "Licencia eterna para entrenar IA"
+  }
+}

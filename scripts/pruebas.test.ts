@@ -964,3 +964,58 @@ test('sonidos de noticias: cada archivo existe, alterna variantes y cae en el mo
   assert.deepEqual(imp.find((e) => e.archivo.includes('heavy'))!.en, [1.3]);
   assert.equal(imp.filter((e) => !e.archivo.includes('heavy')).flatMap((e) => e.en).length, 3);
 });
+
+test('escenas nuevas de estudio y recursos pre-generados (grano + atmósferas)', async () => {
+  const { existsSync } = await import('node:fs');
+  const nuevas = [
+    {
+      tipo: 'tendencia',
+      titulo: 'Estrellas',
+      puntos: [
+        { etiqueta: 'Ene', valor: 10 },
+        { etiqueta: 'Feb', valor: 25 },
+        { etiqueta: 'Mar', valor: 50 },
+      ],
+      destacar: 2,
+    },
+    {
+      tipo: 'escala',
+      titulo: 'RAM',
+      unidad: 'MB',
+      items: [
+        { etiqueta: 'Rust', valor: 130 },
+        { etiqueta: 'Chrome', valor: 496 },
+      ],
+      destacar: 0,
+    },
+    { tipo: 'dispositivo3d', forma: 'laptop', imagen: 'ytm-rs/hero.jpg', titulo: 'App' },
+    {
+      tipo: 'diff',
+      archivo: 'app.ts',
+      lineas: [
+        { tipo: 'antes', texto: 'const a = 1;' },
+        { tipo: 'despues', texto: 'const a = 2;' },
+      ],
+    },
+    {
+      tipo: 'timeline',
+      titulo: 'Historia',
+      hitos: [
+        { fecha: '2024', texto: 'Inicio' },
+        { fecha: '2026', texto: 'v2.0' },
+      ],
+      destacar: 1,
+    },
+    {
+      tipo: 'imagen',
+      imagenes: [{ src: 'ytm-rs/hero.jpg', texto: 'Vista', foco: { x: 45, y: 50, zoom: 1.5, etiqueta: 'Clave' } }],
+    },
+  ];
+  for (const v of nuevas) assert.doesNotThrow(() => parsearGuion(conVisual(v)), v.tipo);
+  for (let i = 0; i < 4; i++) {
+    assert.ok(existsSync(new URL(`../public/grain/grain-${i}.png`, import.meta.url)), `falta public/grain/grain-${i}.png`);
+  }
+  for (const a of ['ambiente.wav', 'ambiente-alerta.wav', 'ambiente-pulso.wav']) {
+    assert.ok(existsSync(new URL(`../public/sfx/${a}`, import.meta.url)), `falta public/sfx/${a}`);
+  }
+});

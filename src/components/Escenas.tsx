@@ -15,6 +15,7 @@ import { NivelAlerta, Visual } from '../types';
 import { AnotacionMano } from './AnotacionMano';
 import { Dispositivo3D } from './Dispositivo3D';
 import { Escala, Tendencia } from './EscenasDatos';
+import { DiffCodigo, Timeline } from './EscenasExtra';
 import { Particulas } from './Movimiento';
 import { Ctx, entrada, fijar, panelGlass, sacudida } from './visualComun';
 
@@ -872,7 +873,7 @@ export const Terminal: React.FC<Base & { v: Extract<Visual, { tipo: 'terminal' }
 };
 
 /** Tipos de visual que son escenas animadas. */
-export const TIPOS_ESCENA = ['celular', 'cifra', 'titular', 'grafica', 'alerta', 'terminal', 'tendencia', 'escala', 'dispositivo3d'] as const;
+export const TIPOS_ESCENA = ['celular', 'cifra', 'titular', 'grafica', 'alerta', 'terminal', 'tendencia', 'escala', 'dispositivo3d', 'diff', 'timeline'] as const;
 
 /** Elige la escena según el tipo. */
 export const EscenaVista: React.FC<Base & { v: Visual; ancho: number; alto: number }> = ({ v, ancho, alto, ...base }) => {
@@ -886,6 +887,8 @@ export const EscenaVista: React.FC<Base & { v: Visual; ancho: number; alto: numb
     : v.tipo === 'tendencia' ? <Tendencia v={v} {...base} />
     : v.tipo === 'escala' ? <Escala v={v} {...base} />
     : v.tipo === 'dispositivo3d' ? <Dispositivo3D v={v} acento={base.acento} paleta={base.paleta} />
+    : v.tipo === 'diff' ? <DiffCodigo v={v} {...base} />
+    : v.tipo === 'timeline' ? <Timeline v={v} {...base} />
     : null;
   return (
     <Ajuste ancho={ancho} alto={alto}>

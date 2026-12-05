@@ -1,0 +1,1073 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    9.09,
+    12.83,
+    13.95,
+    13.32,
+    11.47,
+    13.09,
+    10.03
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "Chamberlain,",
+        "inicio": 0,
+        "fin": 0.8
+      },
+      {
+        "texto": "la",
+        "inicio": 0.88,
+        "fin": 0.96
+      },
+      {
+        "texto": "marca",
+        "inicio": 1.04,
+        "fin": 1.28
+      },
+      {
+        "texto": "detrás",
+        "inicio": 1.36,
+        "fin": 1.6
+      },
+      {
+        "texto": "de",
+        "inicio": 1.68,
+        "fin": 1.84
+      },
+      {
+        "texto": "muchos",
+        "inicio": 1.96,
+        "fin": 2.16
+      },
+      {
+        "texto": "abridores",
+        "inicio": 2.24,
+        "fin": 2.64
+      },
+      {
+        "texto": "de",
+        "inicio": 2.68,
+        "fin": 2.72
+      },
+      {
+        "texto": "cochera",
+        "inicio": 2.8,
+        "fin": 3.12
+      },
+      {
+        "texto": "en",
+        "inicio": 3.16,
+        "fin": 3.2
+      },
+      {
+        "texto": "Estados",
+        "inicio": 3.28,
+        "fin": 3.6
+      },
+      {
+        "texto": "Unidos,",
+        "inicio": 3.68,
+        "fin": 4.16
+      },
+      {
+        "texto": "se",
+        "inicio": 4.32,
+        "fin": 4.4
+      },
+      {
+        "texto": "daría",
+        "inicio": 4.48,
+        "fin": 4.72
+      },
+      {
+        "texto": "derechos",
+        "inicio": 4.8,
+        "fin": 5.2
+      },
+      {
+        "texto": "permanentes",
+        "inicio": 5.32,
+        "fin": 6
+      },
+      {
+        "texto": "sobre",
+        "inicio": 6.08,
+        "fin": 6.24
+      },
+      {
+        "texto": "tus",
+        "inicio": 6.32,
+        "fin": 6.48
+      },
+      {
+        "texto": "datos",
+        "inicio": 6.68,
+        "fin": 6.88
+      },
+      {
+        "texto": "y",
+        "inicio": 6.96,
+        "fin": 7
+      },
+      {
+        "texto": "videos.",
+        "inicio": 7.04,
+        "fin": 8
+      },
+      {
+        "texto": "Ojo",
+        "inicio": 8.08,
+        "fin": 8.32
+      },
+      {
+        "texto": "con",
+        "inicio": 8.4,
+        "fin": 8.56
+      },
+      {
+        "texto": "esto.",
+        "inicio": 8.72,
+        "fin": 9.04
+      }
+    ],
+    [
+      {
+        "texto": "Según",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "The",
+        "inicio": 0.4,
+        "fin": 0.48
+      },
+      {
+        "texto": "Verge,",
+        "inicio": 0.52,
+        "fin": 1.12
+      },
+      {
+        "texto": "el",
+        "inicio": 1.24,
+        "fin": 1.36
+      },
+      {
+        "texto": "seis",
+        "inicio": 1.4,
+        "fin": 1.6
+      },
+      {
+        "texto": "de",
+        "inicio": 1.64,
+        "fin": 1.68
+      },
+      {
+        "texto": "enero",
+        "inicio": 1.8,
+        "fin": 2
+      },
+      {
+        "texto": "de",
+        "inicio": 2.04,
+        "fin": 2.08
+      },
+      {
+        "texto": "dos",
+        "inicio": 2.16,
+        "fin": 2.24
+      },
+      {
+        "texto": "mil",
+        "inicio": 2.32,
+        "fin": 2.4
+      },
+      {
+        "texto": "veintisiete",
+        "inicio": 2.48,
+        "fin": 3.04
+      },
+      {
+        "texto": "Chamberlain",
+        "inicio": 3.36,
+        "fin": 3.92
+      },
+      {
+        "texto": "renovará",
+        "inicio": 4,
+        "fin": 4.4
+      },
+      {
+        "texto": "sus",
+        "inicio": 4.52,
+        "fin": 4.64
+      },
+      {
+        "texto": "Términos",
+        "inicio": 4.68,
+        "fin": 5.04
+      },
+      {
+        "texto": "de",
+        "inicio": 5.08,
+        "fin": 5.12
+      },
+      {
+        "texto": "Servicio.",
+        "inicio": 5.2,
+        "fin": 6.2
+      },
+      {
+        "texto": "El",
+        "inicio": 6.24,
+        "fin": 6.32
+      },
+      {
+        "texto": "documento",
+        "inicio": 6.6,
+        "fin": 6.88
+      },
+      {
+        "texto": "le",
+        "inicio": 6.92,
+        "fin": 6.96
+      },
+      {
+        "texto": "daría",
+        "inicio": 7.04,
+        "fin": 7.2
+      },
+      {
+        "texto": "acceso",
+        "inicio": 7.28,
+        "fin": 7.6
+      },
+      {
+        "texto": "permanente",
+        "inicio": 7.72,
+        "fin": 8.4
+      },
+      {
+        "texto": "a",
+        "inicio": 8.48,
+        "fin": 8.56
+      },
+      {
+        "texto": "cualquier",
+        "inicio": 8.64,
+        "fin": 9.04
+      },
+      {
+        "texto": "dato,",
+        "inicio": 9.28,
+        "fin": 9.56
+      },
+      {
+        "texto": "incluido",
+        "inicio": 9.6,
+        "fin": 10
+      },
+      {
+        "texto": "video,",
+        "inicio": 10.32,
+        "fin": 10.667
+      },
+      {
+        "texto": "de",
+        "inicio": 10.693,
+        "fin": 10.72
+      },
+      {
+        "texto": "sus",
+        "inicio": 10.8,
+        "fin": 10.88
+      },
+      {
+        "texto": "dispositivos",
+        "inicio": 10.96,
+        "fin": 11.68
+      },
+      {
+        "texto": "MyQ.",
+        "inicio": 11.76,
+        "fin": 12.88
+      }
+    ],
+    [
+      {
+        "texto": "El",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "texto",
+        "inicio": 0.16,
+        "fin": 0.56
+      },
+      {
+        "texto": "habla",
+        "inicio": 0.64,
+        "fin": 0.8
+      },
+      {
+        "texto": "de",
+        "inicio": 0.84,
+        "fin": 0.88
+      },
+      {
+        "texto": "una",
+        "inicio": 0.96,
+        "fin": 1.12
+      },
+      {
+        "texto": "licencia",
+        "inicio": 1.24,
+        "fin": 1.6
+      },
+      {
+        "texto": "perpetua,",
+        "inicio": 1.68,
+        "fin": 2.52
+      },
+      {
+        "texto": "irrevocable",
+        "inicio": 2.56,
+        "fin": 3.36
+      },
+      {
+        "texto": "y",
+        "inicio": 3.44,
+        "fin": 3.52
+      },
+      {
+        "texto": "sublicenciable",
+        "inicio": 3.6,
+        "fin": 4.56
+      },
+      {
+        "texto": "para",
+        "inicio": 4.64,
+        "fin": 4.72
+      },
+      {
+        "texto": "modificar,",
+        "inicio": 4.8,
+        "fin": 5.64
+      },
+      {
+        "texto": "reproducir",
+        "inicio": 5.68,
+        "fin": 6.48
+      },
+      {
+        "texto": "y",
+        "inicio": 6.56,
+        "fin": 6.6
+      },
+      {
+        "texto": "distribuir",
+        "inicio": 6.64,
+        "fin": 7.28
+      },
+      {
+        "texto": "tu",
+        "inicio": 7.36,
+        "fin": 7.44
+      },
+      {
+        "texto": "contenido,",
+        "inicio": 7.88,
+        "fin": 8.4
+      },
+      {
+        "texto": "para",
+        "inicio": 8.48,
+        "fin": 8.56
+      },
+      {
+        "texto": "cualquier",
+        "inicio": 8.6,
+        "fin": 9.12
+      },
+      {
+        "texto": "propósito.",
+        "inicio": 9.24,
+        "fin": 10.36
+      },
+      {
+        "texto": "Y",
+        "inicio": 10.4,
+        "fin": 10.44
+      },
+      {
+        "texto": "eso",
+        "inicio": 10.48,
+        "fin": 10.56
+      },
+      {
+        "texto": "incluye",
+        "inicio": 10.64,
+        "fin": 11.12
+      },
+      {
+        "texto": "todo",
+        "inicio": 11.2,
+        "fin": 11.36
+      },
+      {
+        "texto": "lo",
+        "inicio": 11.4,
+        "fin": 11.44
+      },
+      {
+        "texto": "que",
+        "inicio": 11.52,
+        "fin": 11.6
+      },
+      {
+        "texto": "capturen",
+        "inicio": 11.76,
+        "fin": 12
+      },
+      {
+        "texto": "tus",
+        "inicio": 12.04,
+        "fin": 12.16
+      },
+      {
+        "texto": "dispositivos",
+        "inicio": 12.24,
+        "fin": 12.8
+      },
+      {
+        "texto": "MyQ.",
+        "inicio": 12.88,
+        "fin": 14
+      }
+    ],
+    [
+      {
+        "texto": "El",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "documento",
+        "inicio": 0.32,
+        "fin": 0.56
+      },
+      {
+        "texto": "sugiere",
+        "inicio": 0.6,
+        "fin": 0.96
+      },
+      {
+        "texto": "que",
+        "inicio": 1.04,
+        "fin": 1.2
+      },
+      {
+        "texto": "Chamberlain",
+        "inicio": 1.28,
+        "fin": 1.84
+      },
+      {
+        "texto": "usará",
+        "inicio": 1.92,
+        "fin": 2.24
+      },
+      {
+        "texto": "tu",
+        "inicio": 2.28,
+        "fin": 2.32
+      },
+      {
+        "texto": "video",
+        "inicio": 2.4,
+        "fin": 2.72
+      },
+      {
+        "texto": "para",
+        "inicio": 2.8,
+        "fin": 2.88
+      },
+      {
+        "texto": "entrenar",
+        "inicio": 2.96,
+        "fin": 3.44
+      },
+      {
+        "texto": "IA.",
+        "inicio": 3.6,
+        "fin": 4.52
+      },
+      {
+        "texto": "Habrá",
+        "inicio": 4.56,
+        "fin": 4.72
+      },
+      {
+        "texto": "funciones",
+        "inicio": 4.8,
+        "fin": 5.12
+      },
+      {
+        "texto": "nuevas:",
+        "inicio": 5.2,
+        "fin": 6.027
+      },
+      {
+        "texto": "búsqueda",
+        "inicio": 6.053,
+        "fin": 6.4
+      },
+      {
+        "texto": "de",
+        "inicio": 6.44,
+        "fin": 6.48
+      },
+      {
+        "texto": "video,",
+        "inicio": 6.8,
+        "fin": 7.173
+      },
+      {
+        "texto": "notificaciones",
+        "inicio": 7.227,
+        "fin": 7.84
+      },
+      {
+        "texto": "descriptivas",
+        "inicio": 7.92,
+        "fin": 8.72
+      },
+      {
+        "texto": "y",
+        "inicio": 8.76,
+        "fin": 8.8
+      },
+      {
+        "texto": "detección",
+        "inicio": 8.88,
+        "fin": 9.28
+      },
+      {
+        "texto": "de",
+        "inicio": 9.307,
+        "fin": 9.333
+      },
+      {
+        "texto": "anomalías,",
+        "inicio": 9.36,
+        "fin": 10.187
+      },
+      {
+        "texto": "que",
+        "inicio": 10.213,
+        "fin": 10.24
+      },
+      {
+        "texto": "intenta",
+        "inicio": 10.32,
+        "fin": 10.64
+      },
+      {
+        "texto": "reconocer",
+        "inicio": 10.72,
+        "fin": 11.28
+      },
+      {
+        "texto": "cuándo",
+        "inicio": 11.36,
+        "fin": 11.64
+      },
+      {
+        "texto": "llegas",
+        "inicio": 11.68,
+        "fin": 12.16
+      },
+      {
+        "texto": "y",
+        "inicio": 12.2,
+        "fin": 12.24
+      },
+      {
+        "texto": "sales.",
+        "inicio": 12.32,
+        "fin": 13.36
+      }
+    ],
+    [
+      {
+        "texto": "Quizá",
+        "inicio": 0,
+        "fin": 0.28
+      },
+      {
+        "texto": "te",
+        "inicio": 0.32,
+        "fin": 0.48
+      },
+      {
+        "texto": "dejen",
+        "inicio": 0.52,
+        "fin": 0.72
+      },
+      {
+        "texto": "elegir",
+        "inicio": 0.8,
+        "fin": 1.2
+      },
+      {
+        "texto": "si",
+        "inicio": 1.28,
+        "fin": 1.36
+      },
+      {
+        "texto": "tu",
+        "inicio": 1.4,
+        "fin": 1.44
+      },
+      {
+        "texto": "video",
+        "inicio": 1.6,
+        "fin": 1.76
+      },
+      {
+        "texto": "entrena",
+        "inicio": 1.88,
+        "fin": 2.24
+      },
+      {
+        "texto": "IA,",
+        "inicio": 2.4,
+        "fin": 2.933
+      },
+      {
+        "texto": "con",
+        "inicio": 2.987,
+        "fin": 3.04
+      },
+      {
+        "texto": "las",
+        "inicio": 3.12,
+        "fin": 3.2
+      },
+      {
+        "texto": "condiciones",
+        "inicio": 3.28,
+        "fin": 3.76
+      },
+      {
+        "texto": "que",
+        "inicio": 3.8,
+        "fin": 3.84
+      },
+      {
+        "texto": "ellos",
+        "inicio": 3.92,
+        "fin": 4.16
+      },
+      {
+        "texto": "presenten.",
+        "inicio": 4.36,
+        "fin": 5.147
+      },
+      {
+        "texto": "Y",
+        "inicio": 5.173,
+        "fin": 5.2
+      },
+      {
+        "texto": "si",
+        "inicio": 5.28,
+        "fin": 5.36
+      },
+      {
+        "texto": "desactivas",
+        "inicio": 5.48,
+        "fin": 5.92
+      },
+      {
+        "texto": "las",
+        "inicio": 6,
+        "fin": 6.08
+      },
+      {
+        "texto": "funciones",
+        "inicio": 6.2,
+        "fin": 6.56
+      },
+      {
+        "texto": "de",
+        "inicio": 6.64,
+        "fin": 6.72
+      },
+      {
+        "texto": "IA,",
+        "inicio": 6.8,
+        "fin": 7.4
+      },
+      {
+        "texto": "los",
+        "inicio": 7.44,
+        "fin": 7.6
+      },
+      {
+        "texto": "términos",
+        "inicio": 7.653,
+        "fin": 8
+      },
+      {
+        "texto": "dicen",
+        "inicio": 8.12,
+        "fin": 8.32
+      },
+      {
+        "texto": "que",
+        "inicio": 8.36,
+        "fin": 8.4
+      },
+      {
+        "texto": "la",
+        "inicio": 8.48,
+        "fin": 8.56
+      },
+      {
+        "texto": "licencia",
+        "inicio": 8.68,
+        "fin": 9.12
+      },
+      {
+        "texto": "que",
+        "inicio": 9.2,
+        "fin": 9.28
+      },
+      {
+        "texto": "ya",
+        "inicio": 9.36,
+        "fin": 9.44
+      },
+      {
+        "texto": "diste",
+        "inicio": 9.64,
+        "fin": 10.08
+      },
+      {
+        "texto": "no",
+        "inicio": 10.16,
+        "fin": 10.24
+      },
+      {
+        "texto": "se",
+        "inicio": 10.28,
+        "fin": 10.32
+      },
+      {
+        "texto": "revoca.",
+        "inicio": 10.4,
+        "fin": 11.52
+      }
+    ],
+    [
+      {
+        "texto": "Chamberlain",
+        "inicio": 0,
+        "fin": 0.56
+      },
+      {
+        "texto": "todavía",
+        "inicio": 0.64,
+        "fin": 1.12
+      },
+      {
+        "texto": "no",
+        "inicio": 1.2,
+        "fin": 1.28
+      },
+      {
+        "texto": "responde",
+        "inicio": 1.36,
+        "fin": 1.76
+      },
+      {
+        "texto": "a",
+        "inicio": 1.84,
+        "fin": 1.867
+      },
+      {
+        "texto": "The",
+        "inicio": 1.893,
+        "fin": 1.92
+      },
+      {
+        "texto": "Verge,",
+        "inicio": 2,
+        "fin": 2.64
+      },
+      {
+        "texto": "y",
+        "inicio": 2.68,
+        "fin": 2.72
+      },
+      {
+        "texto": "el",
+        "inicio": 2.76,
+        "fin": 2.8
+      },
+      {
+        "texto": "autor",
+        "inicio": 2.88,
+        "fin": 3.12
+      },
+      {
+        "texto": "aclara",
+        "inicio": 3.2,
+        "fin": 3.52
+      },
+      {
+        "texto": "que",
+        "inicio": 3.6,
+        "fin": 3.76
+      },
+      {
+        "texto": "no",
+        "inicio": 3.84,
+        "fin": 3.92
+      },
+      {
+        "texto": "es",
+        "inicio": 4,
+        "fin": 4.08
+      },
+      {
+        "texto": "abogado.",
+        "inicio": 4.16,
+        "fin": 5.12
+      },
+      {
+        "texto": "Los",
+        "inicio": 5.2,
+        "fin": 5.28
+      },
+      {
+        "texto": "términos",
+        "inicio": 5.32,
+        "fin": 5.76
+      },
+      {
+        "texto": "también",
+        "inicio": 5.8,
+        "fin": 6.16
+      },
+      {
+        "texto": "exigen",
+        "inicio": 6.24,
+        "fin": 6.64
+      },
+      {
+        "texto": "arbitraje",
+        "inicio": 6.68,
+        "fin": 7.12
+      },
+      {
+        "texto": "confidencial.",
+        "inicio": 7.2,
+        "fin": 8.52
+      },
+      {
+        "texto": "Entran",
+        "inicio": 8.56,
+        "fin": 8.88
+      },
+      {
+        "texto": "el",
+        "inicio": 8.96,
+        "fin": 9.04
+      },
+      {
+        "texto": "seis",
+        "inicio": 9.12,
+        "fin": 9.28
+      },
+      {
+        "texto": "de",
+        "inicio": 9.32,
+        "fin": 9.36
+      },
+      {
+        "texto": "enero;",
+        "inicio": 9.44,
+        "fin": 10.187
+      },
+      {
+        "texto": "si",
+        "inicio": 10.213,
+        "fin": 10.24
+      },
+      {
+        "texto": "usas",
+        "inicio": 10.32,
+        "fin": 10.56
+      },
+      {
+        "texto": "MyQ,",
+        "inicio": 10.68,
+        "fin": 11.24
+      },
+      {
+        "texto": "revisa",
+        "inicio": 11.28,
+        "fin": 11.68
+      },
+      {
+        "texto": "tus",
+        "inicio": 11.72,
+        "fin": 11.84
+      },
+      {
+        "texto": "ajustes.",
+        "inicio": 11.92,
+        "fin": 13.12
+      }
+    ],
+    [
+      {
+        "texto": "Dime",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "en",
+        "inicio": 0.28,
+        "fin": 0.32
+      },
+      {
+        "texto": "los",
+        "inicio": 0.4,
+        "fin": 0.48
+      },
+      {
+        "texto": "comentarios:",
+        "inicio": 0.52,
+        "fin": 1.44
+      },
+      {
+        "texto": "¿seguirías",
+        "inicio": 1.493,
+        "fin": 1.92
+      },
+      {
+        "texto": "usando",
+        "inicio": 2,
+        "fin": 2.24
+      },
+      {
+        "texto": "una",
+        "inicio": 2.32,
+        "fin": 2.48
+      },
+      {
+        "texto": "cámara",
+        "inicio": 2.52,
+        "fin": 2.88
+      },
+      {
+        "texto": "con",
+        "inicio": 2.92,
+        "fin": 2.96
+      },
+      {
+        "texto": "derechos",
+        "inicio": 3.04,
+        "fin": 3.44
+      },
+      {
+        "texto": "permanentes",
+        "inicio": 3.56,
+        "fin": 4.16
+      },
+      {
+        "texto": "sobre",
+        "inicio": 4.2,
+        "fin": 4.4
+      },
+      {
+        "texto": "tu",
+        "inicio": 4.44,
+        "fin": 4.48
+      },
+      {
+        "texto": "video?",
+        "inicio": 4.56,
+        "fin": 5.48
+      },
+      {
+        "texto": "Soy",
+        "inicio": 5.52,
+        "fin": 5.6
+      },
+      {
+        "texto": "DevMorado,",
+        "inicio": 5.68,
+        "fin": 6.44
+      },
+      {
+        "texto": "y",
+        "inicio": 6.48,
+        "fin": 6.52
+      },
+      {
+        "texto": "aquí",
+        "inicio": 6.56,
+        "fin": 6.72
+      },
+      {
+        "texto": "te",
+        "inicio": 6.747,
+        "fin": 6.773
+      },
+      {
+        "texto": "explico",
+        "inicio": 6.8,
+        "fin": 7.12
+      },
+      {
+        "texto": "la",
+        "inicio": 7.2,
+        "fin": 7.28
+      },
+      {
+        "texto": "tecnología",
+        "inicio": 7.32,
+        "fin": 8.08
+      },
+      {
+        "texto": "sin",
+        "inicio": 8.2,
+        "fin": 8.32
+      },
+      {
+        "texto": "rollos.",
+        "inicio": 8.4,
+        "fin": 9.08
+      },
+      {
+        "texto": "Síguenos",
+        "inicio": 9.12,
+        "fin": 9.44
+      },
+      {
+        "texto": "para",
+        "inicio": 9.52,
+        "fin": 9.6
+      },
+      {
+        "texto": "más.",
+        "inicio": 9.64,
+        "fin": 10.08
+      }
+    ]
+  ]
+}

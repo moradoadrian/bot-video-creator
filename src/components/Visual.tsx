@@ -4,6 +4,7 @@ import { clavesDe, momentosClave } from '../momentos';
 import { BORDE, EDITOR, FONDO, MONO, TENUE, TEXTO, TINTA, TITULO } from '../temaCodigo';
 import { ItemVisual, Palabra, Veredicto, Visual } from '../types';
 import { IconoCirculo, LogoMarca, buscarMarca } from './IconosCodigo';
+import { AnotacionMano } from './AnotacionMano';
 import { EscenaVista, TIPOS_ESCENA } from './Escenas';
 import { Ctx, Textos, entrada, fijar, panelGlass, pop, sacudida, siluetaGlass, tarjeta, ultimo } from './visualComun';
 import {
@@ -1257,11 +1258,15 @@ const Imagenes: React.FC<{ v: Extract<Visual, { tipo: 'imagen' }>; ms: number[];
             </div>
           );
         }
+        const f = im.foco;
+        const pFoco = f ? entrada(c, desde + 0.55, 110) : 0;
+        const zoomFoco = f ? 1 + ((f.zoom ?? 1.65) - 1) * pFoco : 1;
+        const origenFoco = f ? `${f.x}% ${f.y}%` : '50% 50%';
         return (
           <div key={i} style={{ position: 'absolute', inset: 0, clipPath: clip }}>
             <Img
               src={src}
-              style={{ position: 'absolute', inset: -60, width: ancho + 120, height: alto + 120, objectFit: 'cover', filter: 'blur(26px) brightness(0.5) saturate(1.3)', transform: `scale(${zoom + 0.05})` }}
+              style={{ position: 'absolute', inset: -60, width: ancho + 120, height: altoVista + 120, objectFit: 'cover', filter: 'blur(28px) brightness(0.45) saturate(1.3)', transform: `scale(${zoom + 0.05})` }}
             />
             <Img
               src={src}
@@ -1271,10 +1276,64 @@ const Imagenes: React.FC<{ v: Extract<Visual, { tipo: 'imagen' }>; ms: number[];
                 width: '100%',
                 height: '100%',
                 objectFit: 'contain',
-                transform: `translateX(${deriva}px) scale(${zoom * (1.12 - 0.12 * p)})`,
+                transformOrigin: origenFoco,
+                transform: f
+                  ? `scale(${(1.06 - 0.06 * p) * zoomFoco})`
+                  : `translateX(${deriva}px) scale(${zoom * (1.12 - 0.12 * p)})`,
                 filter: `drop-shadow(0 18px 40px rgba(0,0,0,0.55))`,
               }}
             />
+            {f && pFoco > 0.02 && (
+              <>
+                {/* Foco radial que oscurece el resto y resalta el detalle */}
+                <div
+                  style={{
+                    position: 'absolute',
+                    inset: 0,
+                    background: `radial-gradient(circle 190px at ${f.x}% ${f.y}%, transparent 45%, rgba(8,6,20,${0.62 * pFoco}) 100%)`,
+                    pointerEvents: 'none',
+                  }}
+                />
+                {/* Recuadro a mano alzada (roughjs) marcando la zona */}
+                <AnotacionMano
+                  forma="caja"
+                  ancho={250}
+                  alto={150}
+                  color={acento}
+                  progreso={(c.t - (desde + 0.72)) / 0.5}
+                  grosor={4}
+                  semilla={i + 41}
+                  style={{
+                    position: 'absolute',
+                    left: (f.x / 100) * ancho - 125,
+                    top: (f.y / 100) * altoVista - 75,
+                  }}
+                />
+                {f.etiqueta && (
+                  <div
+                    style={{
+                      position: 'absolute',
+                      left: Math.max(24, Math.min(ancho - 280, (f.x / 100) * ancho - 110)),
+                      top: Math.max(18, (f.y / 100) * altoVista - 128),
+                      background: 'rgba(14, 12, 30, 0.88)',
+                      border: `1.5px solid ${acento}88`,
+                      boxShadow: `0 10px 26px rgba(0,0,0,0.55), 0 0 22px ${acento}44`,
+                      borderRadius: 999,
+                      padding: '6px 18px',
+                      fontFamily: MONO,
+                      fontWeight: 700,
+                      fontSize: 22,
+                      color: acento,
+                      opacity: Math.min(1, pFoco * 1.6),
+                      transform: `translateY(${(1 - pFoco) * 14}px)`,
+                      whiteSpace: 'nowrap',
+                    }}
+                  >
+                    {f.etiqueta}
+                  </div>
+                )}
+              </>
+            )}
           </div>
         );
       })}

@@ -2,11 +2,15 @@
   "canal": "codigo",
   "lenguaje": "javascript",
   "slug": "demo-escenas-nuevas",
-  "tema": "Muestra de nuevas escenas 3D, D3 y trazos a mano",
+  "tema": "Muestra de nuevas escenas de estudio: 3D, D3, diff, timeline y foco",
   "etiqueta": "Demo visual",
+  "portada": {
+    "titulo": "Escenas de estudio Pro",
+    "frase": "3D, D3, Diff y Timeline"
+  },
   "gancho": {
     "titulo": "Nuevas escenas de estudio",
-    "narracion": "Mira estas tres escenas nuevas creadas con D3, RoughJS y Three.js para que tus videos luzcan aún más profesionales."
+    "narracion": "Mira estas escenas nuevas creadas para que tus videos de tecnología y programación luzcan a nivel de estudio."
   },
   "escenas": [
     {
@@ -39,7 +43,7 @@
     },
     {
       "titulo": "Escala real por área",
-      "narracion": "Y tercero, un comparador de esferas proporcionales: ytm-rs usa ciento treinta megas, Chrome casi quinientos y Pear Desktop más de seiscientos.",
+      "narracion": "Tercero, un comparador de esferas proporcionales: ytm-rs usa ciento treinta megas, Chrome casi quinientos y Pear Desktop más de seiscientos.",
       "visual": {
         "tipo": "escala",
         "titulo": "Consumo real de RAM",
@@ -51,12 +55,58 @@
         ],
         "destacar": 0
       }
+    },
+    {
+      "titulo": "Antes vs. Después",
+      "narracion": "Cuarto, un diff de código estilo GitHub para mostrar en segundos qué líneas se eliminan y qué refactor entra en su lugar.",
+      "visual": {
+        "tipo": "diff",
+        "archivo": "src/cache.ts",
+        "titulo": "Refactor de caché en vivo",
+        "clave": "diff",
+        "lineas": [
+          { "tipo": "contexto", "texto": "export async function getUser(id: string) {" },
+          { "tipo": "antes", "texto": "  const res = await fetch('/api/' + id);" },
+          { "tipo": "antes", "texto": "  return res.json();" },
+          { "tipo": "despues", "texto": "  return cache.get(id, () => api.user(id));" },
+          { "tipo": "contexto", "texto": "}" }
+        ]
+      }
+    },
+    {
+      "titulo": "Línea de tiempo",
+      "narracion": "Quinto, una línea de tiempo vertical: nace en dos mil veintitrés, crece con la comunidad en dos mil veinticuatro y llega la versión estable en dos mil veintiséis.",
+      "visual": {
+        "tipo": "timeline",
+        "titulo": "Evolución del proyecto",
+        "hitos": [
+          { "fecha": "2023", "texto": "Primer prototipo", "detalle": "Versión inicial en CLI", "clave": "veintitrés" },
+          { "fecha": "2024", "texto": "Explosión open source", "detalle": "Más de 2K estrellas", "clave": "veinticuatro" },
+          { "fecha": "2026", "texto": "Lanzamiento v2.0", "detalle": "Motor nativo ultra ligero", "clave": "veintiséis" }
+        ],
+        "destacar": 2
+      }
+    },
+    {
+      "titulo": "Zoom dirigido con foco",
+      "narracion": "Y sexto, zoom cinematográfico dirigido con recuadro a mano alzada sobre el reproductor nativo para guiar la mirada al detalle clave.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          {
+            "src": "ytm-rs/hero.jpg",
+            "texto": "Interfaz nativa Rust",
+            "detalle": "Zoom dirigido con foco neón",
+            "foco": { "x": 47, "y": 50, "zoom": 1.48, "etiqueta": "Reproductor nativo" }
+          }
+        ]
+      }
     }
   ],
   "cierre": {
     "titulo": "¿Cuál te gustó más?",
     "narracion": "Cuéntame en comentarios qué escena quieres usar en tu próximo video y sígueme en DevMorado."
   },
-  "descripcion": "Demo de nuevas escenas 3D, D3 y anotaciones a mano alzada.",
+  "descripcion": "Demo de nuevas escenas 3D, D3, Diff, Timeline y Zoom dirigido.",
   "hashtags": ["#devmorado", "#programacion", "#remotion"]
 }

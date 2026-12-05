@@ -59,6 +59,10 @@ export const clavesDe = (v: Visual): string[] => {
       return v.items.map((x) => x.clave ?? x.etiqueta);
     case 'dispositivo3d':
       return v.clave ? [v.clave] : v.titulo ? [v.titulo] : [];
+    case 'diff':
+      return v.clave ? [v.clave] : [];
+    case 'timeline':
+      return v.hitos.map((h) => h.clave ?? h.fecha);
   }
 };
 

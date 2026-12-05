@@ -94,6 +94,8 @@ export const sonidosDeVisual = (v: Visual, ms: number[], fps = 30): Efecto[] => 
       return efectos(BANCO.barra, ms, fps);
     case 'escala':
     case 'dispositivo3d':
+    case 'diff':
+    case 'timeline':
       return efectos(BANCO.aparece, ms, fps);
     default:
       return efectos(BANCO.aparece, ms, fps);

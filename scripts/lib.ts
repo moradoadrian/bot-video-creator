@@ -117,6 +117,14 @@ const VisualSchema = z.discriminatedUnion('tipo', [
           texto: z.string().max(22).optional(),
           detalle: z.string().max(28).optional(),
           clave: z.string().min(1).optional(),
+          foco: z
+            .object({
+              x: z.number().min(0).max(100),
+              y: z.number().min(0).max(100),
+              zoom: z.number().min(1.1).max(3).optional(),
+              etiqueta: z.string().max(24).optional(),
+            })
+            .optional(),
         }),
       )
       .min(1)
@@ -193,6 +201,19 @@ const VisualSchema = z.discriminatedUnion('tipo', [
     detalle: z.string().max(50).optional(),
     clave: z.string().min(1).optional(),
   }),
+  z.object({
+    tipo: z.literal('diff'),
+    archivo: z.string().max(30).optional(),
+    titulo: z.string().max(30).optional(),
+    clave: z.string().min(1).optional(),
+    lineas: z.array(z.object({ tipo: z.enum(['contexto', 'antes', 'despues']), texto: z.string().max(46) })).min(2).max(10),
+  }),
+  z.object({
+    tipo: z.literal('timeline'),
+    titulo: z.string().max(30).optional(),
+    hitos: z.array(z.object({ fecha: z.string().min(1).max(12), texto: z.string().min(1).max(32), detalle: z.string().max(52).optional(), clave: z.string().min(1).optional() })).min(2).max(5),
+    destacar: z.number().int().min(0).optional(),
+  }).refine((v) => v.destacar === undefined || v.destacar < v.hitos.length, '"destacar" es el índice (desde 0) de un hito que existe'),
 ]);
 
 const ClaveOpcional = z.string().min(1).optional();

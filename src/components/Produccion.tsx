@@ -5,7 +5,7 @@
  * Todo sale del frame actual y de random() con semilla.
  */
 import React from 'react';
-import { AbsoluteFill, interpolate, random, useCurrentFrame, useVideoConfig } from 'remotion';
+import { AbsoluteFill, interpolate, random, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 
 const fijar = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
 
@@ -20,21 +20,27 @@ const Vineta: React.FC = () => (
 );
 
 /**
- * Grano de película sutil: unifica los degradados oscuros (evita banding) y da textura orgánica.
+ * Grano de película real a 1:1 con 4 texturas PNG pre-generadas (public/grain/).
+ * Mucho más rápido que recalcular SVG feTurbulence y con textura más fina y orgánica.
  */
 const Grano: React.FC = () => {
   const frame = useCurrentFrame();
-  const semilla = Math.floor(frame / 2) % 12;
+  const paso = Math.floor(frame / 2);
+  const idx = paso % 4;
+  const ox = (paso * 53) % 256;
+  const oy = (paso * 97) % 256;
   return (
-    <AbsoluteFill style={{ pointerEvents: 'none', opacity: 0.045, mixBlendMode: 'overlay' }}>
-      <svg width={720} height={1280} style={{ width: '100%', height: '100%' }} preserveAspectRatio="none">
-        <filter id={`grano-${semilla}`}>
-          <feTurbulence type="fractalNoise" baseFrequency="1.15" numOctaves={2} seed={semilla} stitchTiles="stitch" />
-          <feColorMatrix type="saturate" values="0" />
-        </filter>
-        <rect width="100%" height="100%" filter={`url(#grano-${semilla})`} />
-      </svg>
-    </AbsoluteFill>
+    <AbsoluteFill
+      style={{
+        pointerEvents: 'none',
+        opacity: 0.055,
+        mixBlendMode: 'overlay',
+        backgroundImage: `url(${staticFile(`grain/grain-${idx}.png`)})`,
+        backgroundRepeat: 'repeat',
+        backgroundSize: '256px 256px',
+        backgroundPosition: `${ox}px ${oy}px`,
+      }}
+    />
   );
 };
 

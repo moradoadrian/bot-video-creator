@@ -5,6 +5,7 @@
  */
 import { mkdirSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
+import { deflateSync } from 'node:zlib';
 import { RAIZ } from './lib';
 
 const MUESTRAS = 44100;
@@ -136,6 +137,82 @@ const ambiente = generar(DUR_AMBIENTE, (t) => {
   return Math.tanh(suma * 1.15) * 0.65;
 });
 
+// Cama tensa/oscura (12 s en bucle perfecto) para noticias de seguridad, fallas o alertas
+const VOCES_ALERTA: { f: number; amp: number; lfo: number; fase: number }[] = [
+  { f: 45, amp: 0.32, lfo: 1 / 12, fase: 0 }, // sub grave oscuro
+  { f: 67.5, amp: 0.2, lfo: 2 / 12, fase: 1.4 }, // quinta grave
+  { f: 90, amp: 0.16, lfo: 3 / 12, fase: 2.1 },
+  { f: 107, amp: 0.1, lfo: 2 / 12, fase: 0.5 }, // tensión menor
+  { f: 135, amp: 0.08, lfo: 4 / 12, fase: 3.3 },
+];
+const ambienteAlerta = generar(DUR_AMBIENTE, (t) => {
+  let suma = 0;
+  for (const v of VOCES_ALERTA) {
+    const respira = 0.65 + 0.35 * Math.sin(2 * Math.PI * v.lfo * t + v.fase);
+    suma += Math.sin(2 * Math.PI * v.f * t) * v.amp * respira;
+  }
+  // Pulso grave sutil cada 1.5 s (8 ciclos exactos en 12 s)
+  const latido = Math.pow(0.5 + 0.5 * Math.sin(2 * Math.PI * (8 / DUR_AMBIENTE) * t), 4);
+  return Math.tanh((suma + Math.sin(2 * Math.PI * 55 * t) * 0.14 * latido) * 1.1) * 0.62;
+});
+
+// Cama tech con micro-pulso rítmico suave (12 s en bucle perfecto, 24 pulsos = 120 BPM exactos)
+const ambientePulso = generar(DUR_AMBIENTE, (t) => {
+  let suma = 0;
+  for (const v of VOCES_PAD) {
+    const respira = 0.78 + 0.22 * Math.sin(2 * Math.PI * v.lfo * t + v.fase);
+    suma += Math.sin(2 * Math.PI * v.f * t) * v.amp * respira;
+  }
+  // Pulso electrónico suave a 2 Hz (120 BPM) que da energía sin estorbar la voz
+  const ciclo = (t * 2) % 1;
+  const kick = Math.sin(2 * Math.PI * (64 * ciclo - 18 * ciclo * ciclo)) * Math.exp(-ciclo * 14) * 0.24;
+  return Math.tanh((suma * 0.85 + kick) * 1.1) * 0.64;
+});
+
+/** Genera un PNG 256×256 en escala de grises para grano de película real (mucho más rápido que SVG feTurbulence). */
+const crcTabla = Uint32Array.from({ length: 256 }, (_, n) => {
+  let c = n;
+  for (let k = 0; k < 8; k++) c = c & 1 ? 0xedb88320 ^ (c >>> 1) : c >>> 1;
+  return c >>> 0;
+});
+const crc32 = (buf: Buffer) => {
+  let c = 0xffffffff;
+  for (let i = 0; i < buf.length; i++) c = crcTabla[(c ^ buf[i]) & 0xff] ^ (c >>> 8);
+  return (c ^ 0xffffffff) >>> 0;
+};
+const chunkPng = (tipo: string, datos: Buffer) => {
+  const len = Buffer.alloc(4);
+  len.writeUInt32BE(datos.length, 0);
+  const tag = Buffer.from(tipo, 'ascii');
+  const crc = Buffer.alloc(4);
+  crc.writeUInt32BE(crc32(Buffer.concat([tag, datos])), 0);
+  return Buffer.concat([len, tag, datos, crc]);
+};
+const crearGranoPng = (tam: number, seedInicial: number) => {
+  let s = seedInicial;
+  const rnd = () => {
+    s = (s * 16807) % 2147483647;
+    return s / 2147483647;
+  };
+  const filas = Buffer.alloc((tam + 1) * tam);
+  for (let y = 0; y < tam; y++) {
+    const off = y * (tam + 1);
+    filas[off] = 0; // filtro None
+    for (let x = 0; x < tam; x++) {
+      // Distribución tipo gaussiana suave centrada en 128 para overlay limpio
+      const g = (rnd() + rnd() + rnd()) / 3;
+      filas[off + 1 + x] = Math.max(0, Math.min(255, Math.round(g * 255)));
+    }
+  }
+  const ihdr = Buffer.alloc(13);
+  ihdr.writeUInt32BE(tam, 0);
+  ihdr.writeUInt32BE(tam, 4);
+  ihdr[8] = 8; // 8-bit
+  ihdr[9] = 0; // grayscale
+  const firma = Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]);
+  return Buffer.concat([firma, chunkPng('IHDR', ihdr), chunkPng('IDAT', deflateSync(filas)), chunkPng('IEND', Buffer.alloc(0))]);
+};
+
 const dir = path.join(RAIZ, 'public', 'sfx');
 mkdirSync(dir, { recursive: true });
 writeFileSync(path.join(dir, 'tecla.wav'), wav(tecla));
@@ -150,4 +227,12 @@ writeFileSync(path.join(dir, 'morph.wav'), wav(morph));
 writeFileSync(path.join(dir, 'brillo.wav'), wav(brillo));
 writeFileSync(path.join(dir, 'impacto.wav'), wav(impacto));
 writeFileSync(path.join(dir, 'ambiente.wav'), wav(ambiente));
+writeFileSync(path.join(dir, 'ambiente-alerta.wav'), wav(ambienteAlerta));
+writeFileSync(path.join(dir, 'ambiente-pulso.wav'), wav(ambientePulso));
+
+const dirGrano = path.join(RAIZ, 'public', 'grain');
+mkdirSync(dirGrano, { recursive: true });
+for (let i = 0; i < 4; i++) {
+  writeFileSync(path.join(dirGrano, `grain-${i}.png`), crearGranoPng(256, 101 + i * 7919));
+}
 console.log('✔ Sonidos en public/sfx. Actívalos con "sonidos": true en config/marca-codigo.json');

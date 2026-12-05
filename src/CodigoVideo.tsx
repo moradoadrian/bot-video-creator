@@ -1217,8 +1217,28 @@ const Progreso: React.FC<{ frames: number[]; colores: string[] }> = ({ frames, c
   );
 };
 
+/** Elige la atmósfera musical según el tono del guion: tensa (alertas/fallas), con pulso (herramientas/datos) o neutra. */
+const archivoAmbiente = (escenas: EscenaCodigo[]) => {
+  const esAlerta = escenas.some(
+    (e) =>
+      (e.visual?.tipo === 'alerta' && e.visual.nivel === 'peligro') ||
+      (e.visual?.tipo === 'red' && !!e.visual.falla) ||
+      e.visual?.tipo === 'cascada',
+  );
+  if (esAlerta) return 'sfx/ambiente-alerta.wav';
+  const esTechDinamico = escenas.some(
+    (e) =>
+      e.visual?.tipo === 'terminal' ||
+      e.visual?.tipo === 'dispositivo3d' ||
+      e.visual?.tipo === 'tendencia' ||
+      e.visual?.tipo === 'escala' ||
+      e.visual?.tipo === 'diff',
+  );
+  return esTechDinamico ? 'sfx/ambiente-pulso.wav' : 'sfx/ambiente.wav';
+};
+
 /** Cama ambiental tech muy sutil: baja debajo de la voz (ducking) y respira ligeramente en los cortes. */
-const Ambiente: React.FC<{ frames: number[]; conVoz: boolean }> = ({ frames, conVoz }) => {
+const Ambiente: React.FC<{ frames: number[]; conVoz: boolean; archivo: string }> = ({ frames, conVoz, archivo }) => {
   const { durationInFrames, fps } = useVideoConfig();
   const cortes = frames.slice(0, -1).reduce<number[]>((acc, d) => [...acc, (acc[acc.length - 1] ?? 0) + d], []);
   const volumenEn = (f: number) => {
@@ -1229,7 +1249,7 @@ const Ambiente: React.FC<{ frames: number[]; conVoz: boolean }> = ({ frames, con
     const base = conVoz ? (enCorte ? 0.1 : 0.055) : 0.08;
     return base * fadeIn * fadeOut;
   };
-  return <Audio src={staticFile('sfx/ambiente.wav')} loop volume={volumenEn} />;
+  return <Audio src={staticFile(archivo)} loop volume={volumenEn} />;
 };
 
 export const CodigoVideo: React.FC<CodigoProps> = ({ guion, timing, marca }) => {
@@ -1247,7 +1267,7 @@ export const CodigoVideo: React.FC<CodigoProps> = ({ guion, timing, marca }) => 
 
   return (
     <AbsoluteFill>
-      {marca.sonidos && <Ambiente frames={frames} conVoz={timing.conAudio} />}
+      {marca.sonidos && <Ambiente frames={frames} conVoz={timing.conAudio} archivo={archivoAmbiente(guion.escenas)} />}
       <Fondo colores={marca.colores} />
       <Polvo colores={marca.colores} />
       {bloques.map((b, i) => {

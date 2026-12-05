@@ -214,18 +214,26 @@ export type Visual =
   /** Comparador visual por área proporcional real (d3 scaleSqrt) con relación automática. */
   | { tipo: 'escala'; titulo?: string; unidad?: string; items: { etiqueta: string; valor: number; detalle?: string; clave?: string }[]; destacar?: number }
   /** Dispositivo 3D real en WebGL (laptop, tablet o celular) mostrando una captura con reflejos de estudio. */
-  | { tipo: 'dispositivo3d'; forma?: 'laptop' | 'tablet' | 'celular'; imagen: string; titulo?: string; detalle?: string; clave?: string };
+  | { tipo: 'dispositivo3d'; forma?: 'laptop' | 'tablet' | 'celular'; imagen: string; titulo?: string; detalle?: string; clave?: string }
+  /** Comparador Antes vs. Después estilo GitHub diff con Prism y tachado animado. */
+  | { tipo: 'diff'; archivo?: string; titulo?: string; clave?: string; lineas: { tipo: 'contexto' | 'antes' | 'despues'; texto: string }[] }
+  /** Línea de tiempo vertical con columna luminosa dibujada en vivo y fecha destacada. */
+  | { tipo: 'timeline'; titulo?: string; hitos: { fecha: string; texto: string; detalle?: string; clave?: string }[]; destacar?: number };
 
 export const NIVELES_ALERTA = ['peligro', 'aviso', 'info'] as const;
 export type NivelAlerta = (typeof NIVELES_ALERTA)[number];
 export const TIPOS_LINEA = ['comando', 'salida', 'error', 'ok'] as const;
 export type LineaTerminal = { texto: string; tipo?: (typeof TIPOS_LINEA)[number] };
 
+/** Zona de zoom dirigido y foco luminoso sobre una captura (`x` e `y` en porcentaje 0–100). */
+export type FocoImagen = { x: number; y: number; zoom?: number; etiqueta?: string };
+
 /**
  * Foto de un visual `imagen`. `src` es la ruta dentro de public/ (por ejemplo "gta-vi/playa.webp").
  * Con `junto`, la toma se parte en diagonal: `src` a la izquierda y `junto` a la derecha.
+ * Con `foco`, la cámara hace zoom dirigido a esa zona y dibuja un recuadro a mano alzada.
  */
-export type ImagenVisual = { src: string; junto?: string; texto?: string; detalle?: string; clave?: string };
+export type ImagenVisual = { src: string; junto?: string; texto?: string; detalle?: string; clave?: string; foco?: FocoImagen };
 
 type Comun = {
   slug: string;
