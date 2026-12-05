@@ -1,0 +1,92 @@
+{
+  "b0-t0": {
+    "huella": "3aeb1428b15aa2cbc6e2808e76912e1330340e4baef6e9599495ff4827c66d77",
+    "archivo": "b0-t0.jpg",
+    "proveedor": "cloudflare",
+    "modo": "generacion"
+  },
+  "b1-t0": {
+    "huella": "20974c3819aaae42dd0498f11849825334bc8828e202bc14d7321e8d0d7ec406",
+    "archivo": "b1-t0.jpg",
+    "proveedor": "cloudflare",
+    "modo": "generacion"
+  },
+  "b1-t1": {
+    "huella": "ef1e71a957d3bcb41253e1fa8eefbf13d274ad362d9512ba13dce0e3b3c00056",
+    "archivo": "b1-t1.jpg",
+    "proveedor": "cloudflare",
+    "modo": "edicion"
+  },
+  "b2-t0": {
+    "huella": "8c38fdc9bd08cdb93e2d49225e7d4b8ab3bd58bd2aa8cf3d764f3e10a15f209b",
+    "archivo": "b2-t0.jpg",
+    "proveedor": "cloudflare",
+    "modo": "generacion"
+  },
+  "b2-t1": {
+    "huella": "78191c95189d7568313abc484930a6fab80c3ddf95b7e86c1e9bf57c2810b569",
+    "archivo": "b2-t1.jpg",
+    "proveedor": "cloudflare",
+    "modo": "edicion"
+  },
+  "b3-t0": {
+    "huella": "c9d44e89cc3672fe8c5e40a0329b5b0c1f7c61b17e69e5befeba44399f04c81a",
+    "archivo": "b3-t0.jpg",
+    "proveedor": "cloudflare",
+    "modo": "generacion"
+  },
+  "b3-t1": {
+    "huella": "d00f812073101e781bec143553a2ed10115f17261a24e42c4cc573b15a43032a",
+    "archivo": "b3-t1.jpg",
+    "proveedor": "cloudflare",
+    "modo": "generacion"
+  },
+  "b3-t2": {
+    "huella": "9d8eb46eefc79765faab9568f49ab0c7132286ffb228ca61f6df73d6916ecfbf",
+    "archivo": "b3-t2.jpg",
+    "proveedor": "cloudflare",
+    "modo": "generacion"
+  },
+  "b4-t0": {
+    "huella": "aa453204197abf77afcafaaa3966b8d1229dd7b42e1e47eb988bdd7be8f1a826",
+    "archivo": "b4-t0.jpg",
+    "proveedor": "cloudflare",
+    "modo": "generacion"
+  },
+  "b4-t1": {
+    "huella": "5e259907f957f9703dc5dacde0f5069f7bf13ac48a30ab933d2ddee7b9ea8f77",
+    "archivo": "b4-t1.jpg",
+    "proveedor": "cloudflare",
+    "modo": "edicion"
+  },
+  "b4-t2": {
+    "huella": "6a64e8b1ad20cea1b656f2b5709c9a1ba67399297ed380143da1b0995b568103",
+    "archivo": "b4-t2.jpg",
+    "proveedor": "cloudflare",
+    "modo": "edicion"
+  },
+  "b5-t0": {
+    "huella": "847087f2f5c1623f6019c76700184561479f855230573933ccc57dacfe92d22f",
+    "archivo": "b5-t0.jpg",
+    "proveedor": "cloudflare",
+    "modo": "generacion"
+  },
+  "b5-t1": {
+    "huella": "2ef74306a7b1b7ff8fdf252d1f8f97def2198199d519af3dbac4df7365804805",
+    "archivo": "b5-t1.jpg",
+    "proveedor": "cloudflare",
+    "modo": "generacion"
+  },
+  "b5-t2": {
+    "huella": "87a7fe269a60e60a27dab8534ff81979d8a5baf11e49f974516ff23ec2e3830a",
+    "archivo": "b5-t2.jpg",
+    "proveedor": "cloudflare",
+    "modo": "edicion"
+  },
+  "b2-t2": {
+    "huella": "55f038312ef179a4aaf083e1b11918c464c02229538c32abee240fa63622848b",
+    "archivo": "b2-t2.jpg",
+    "proveedor": "cloudflare",
+    "modo": "generacion"
+  }
+}

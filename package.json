@@ -14,6 +14,7 @@
     "portada": "tsx --env-file-if-exists=.env scripts/portada.ts",
     "sonidos": "tsx scripts/sonidos.ts",
     "efectos:terror": "tsx --env-file-if-exists=.env scripts/efectos.ts",
+    "visuales:terror": "tsx --env-file-if-exists=.env scripts/visuales-terror.ts",
     "todo": "tsx --env-file-if-exists=.env scripts/todo.ts",
     "todo:terror": "tsx --env-file-if-exists=.env scripts/todo.ts --canal=terror",
     "noticias": "tsx --env-file-if-exists=.env scripts/noticias.ts",

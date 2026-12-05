@@ -7,7 +7,7 @@ import { MAX_COLUMNAS_CONSOLA, inicioDePasos, medidasDepurador, tiemposDePasos }
 import { MAX_COLUMNAS_CONSOLA_ANIMACION, MAX_SALIDA_VISIBLE, medidasEditor } from '../src/medidas';
 import { clavesDe, momentosClave, tiemposFrase, ventanaImpacto } from '../src/momentos';
 import { MAX_CIFRA, textoCifra } from '../src/cifras';
-import { Canal, ESCENARIOS_TERROR, EVENTOS_TERROR, EscenaCodigo, Guion, GuionCodigo, GuionTerror, ICONOS, ICONOS_CODIGO, LUCES_TERROR, Marca, NIVELES_ALERTA, TIPOS_LINEA, VEREDICTOS, Timing, Visual } from '../src/types';
+import { CAMARAS_TERROR, Canal, ESCENARIOS_TERROR, ESTILOS_TERROR, EVENTOS_TERROR, EscenaCodigo, Guion, GuionCodigo, GuionTerror, ICONOS, ICONOS_CODIGO, LUCES_TERROR, Marca, NIVELES_ALERTA, TIPOS_LINEA, TRANSICIONES_TOMA_TERROR, VEREDICTOS, Timing, Visual } from '../src/types';
 import { calcularAnimacion, verificarAnimacion } from './animaciones';
 import { trazar } from './traza';
 
@@ -38,6 +38,7 @@ export const fetchConReintentos = async (url: string, init: RequestInit): Promis
 export const RAIZ = path.resolve(__dirname, '..');
 export const dirContenido = (slug: string) => path.join(RAIZ, 'content', slug);
 export const dirAudio = (slug: string) => path.join(RAIZ, 'public', 'audio', slug);
+export const dirTerrorVisuales = (slug: string) => path.join(RAIZ, 'public', 'terror', slug);
 
 /** Límites del editor en pantalla (fuente de 38 px en 1080 de ancho, sin invadir la zona de TikTok). */
 export const MAX_LINEAS = 10;
@@ -306,12 +307,37 @@ const ImpactoSchema = z
 /** Escenarios que tienen una puerta dibujada: el evento "puerta" solo funciona en ellos. */
 export const ESCENARIOS_CON_PUERTA = ['casa', 'pasillo', 'cuarto'] as const;
 
+export const TomaTerrorSchema = z.object({
+  prompt: z.string().min(10).max(600),
+  clave: z.string().min(1).optional(),
+  camara: z.enum(CAMARAS_TERROR).optional(),
+  transicion: z.enum(TRANSICIONES_TOMA_TERROR).optional(),
+  editarAnterior: z.boolean().optional(),
+  imagen: z
+    .string()
+    .regex(/^[^/\\].*\.(png|jpe?g|webp)$/i, 'Ruta relativa a public/ de una imagen png, jpg o webp')
+    .optional(),
+});
+
+export const EstiloVisualTerrorSchema = z.object({
+  estetica: z.enum(ESTILOS_TERROR),
+  biblia: z.string().min(15).max(700),
+  camaraEtiqueta: z.string().max(28).optional(),
+});
+
 const EscenaTerrorBase = {
   escenario: z.enum(ESCENARIOS_TERROR),
   luz: z.enum(LUCES_TERROR).optional(),
   eventos: z
     .array(z.object({ tipo: z.enum(EVENTOS_TERROR), clave: z.string().min(1) }))
     .max(3)
+    .optional(),
+  tomas: z
+    .array(TomaTerrorSchema)
+    .min(1)
+    .max(3)
+    .refine((ts) => ts.slice(1).every((t) => !!t.clave), 'Desde la segunda toma, cada una necesita "clave" para saber cuándo entra')
+    .refine((ts) => !ts[0]?.editarAnterior, 'La primera toma del bloque no puede llevar editarAnterior')
     .optional(),
 };
 const puertaPosible = (e: { escenario: string; eventos?: { tipo: string }[] }) =>
@@ -321,6 +347,7 @@ const MSG_PUERTA = `El evento "puerta" solo va en los escenarios ${ESCENARIOS_CO
 export const GuionTerrorSchema = z.object({
   ...Comun,
   canal: z.literal('terror'),
+  estiloVisual: EstiloVisualTerrorSchema.optional(),
   gancho: Bloque(40).extend(EscenaTerrorBase).refine(puertaPosible, MSG_PUERTA),
   escenas: z
     .array(Bloque(36).extend({ ...EscenaTerrorBase, impacto: ImpactoSchema.optional() }).refine(puertaPosible, MSG_PUERTA))
@@ -594,18 +621,36 @@ export const problemaDeLargo = (g: Guion): string | undefined => {
 };
 
 /**
- * Avisos de un guion de terror: cada clave de evento y cada golpe de texto deben decirse tal cual en su narración
- * (si no, el susto llega en un tiempo estimado). Dos eventos en el mismo instante se pisan.
+ * Avisos de un guion de terror: cada clave de evento, toma y golpe de texto debe decirse tal cual en su narración
+ * (si no, el susto o cambio de toma llega en un tiempo estimado).
  */
-export const verificarTerror = (g: GuionTerror): string[] => {
+export const verificarTerror = (g: GuionTerror, verificarArchivos = false): string[] => {
   const bloques = [{ n: 'Gancho', ...g.gancho, impacto: undefined }, ...g.escenas.map((e, i) => ({ n: `Escena ${i + 1} (${e.titulo})`, ...e }))];
-  return bloques.flatMap(({ n, narracion, eventos = [], impacto }) => {
+  const avisos = bloques.flatMap(({ n, narracion, eventos = [], tomas = [], impacto }) => {
     const claves = eventos.map((e) => e.clave);
     const ms = momentosClave(claves, narracion, 10);
-    const avisos = ms.flatMap((m, i) => (m.ok ? [] : [`${n}: la clave "${claves[i]}" (${eventos[i].tipo}) no se dice en la narración (o no en ese orden).`]));
-    if (impacto && !tiemposFrase(impacto.frase, narracion, 10)) avisos.push(`${n}: impacto.frase "${impacto.frase}" no está tal cual en la narración.`);
-    return avisos;
+    const deEventos = ms.flatMap((m, i) => (m.ok ? [] : [`${n}: la clave "${claves[i]}" (${eventos[i].tipo}) no se dice en la narración (o no en ese orden).`]));
+    const clavesTomas = tomas.slice(1).map((t) => t.clave ?? '');
+    const msTomas = momentosClave(clavesTomas, narracion, 10);
+    const deTomas = msTomas.flatMap((m, i) =>
+      m.ok ? [] : [`${n}: la clave "${clavesTomas[i]}" (toma ${i + 2}) no se dice en la narración (o no en ese orden).`],
+    );
+    const deArchivos = verificarArchivos
+      ? tomas.flatMap((t, i) =>
+          !t.imagen
+            ? [`${n}: la toma ${i + 1} todavía no tiene imagen generada. Corre: npm run visuales:terror -- ${g.slug}`]
+            : !existsSync(path.join(RAIZ, 'public', t.imagen))
+              ? [`${n}: no existe public/${t.imagen}. Corre: npm run visuales:terror -- ${g.slug}`]
+              : [],
+        )
+      : [];
+    const deImpacto =
+      impacto && !tiemposFrase(impacto.frase, narracion, 10)
+        ? [`${n}: impacto.frase "${impacto.frase}" no está tal cual en la narración.`]
+        : [];
+    return [...deEventos, ...deTomas, ...deArchivos, ...deImpacto];
   });
+  return avisos;
 };
 
 /** Largo de una historia de terror: 190–260 palabras (75–100 s de voz pausada). */
@@ -617,4 +662,68 @@ export const problemaDeLargoTerror = (g: Guion): string | undefined => {
   if (n > LARGO_TERROR.max) return `La narración suma ${n} palabras y debe sumar entre ${min} y ${max}. Recorta unas ${n - (max - 15)} palabras sin perder el giro final; si cambias una frase con clave, ajusta la clave.`;
   if (n < LARGO_TERROR.min) return `La narración suma ${n} palabras y debe sumar entre ${min} y ${max}. Agrega unas ${min + 15 - n} palabras de atmósfera o tensión antes del giro.`;
   return undefined;
+};
+
+/** Clichés repetitivos que se deben evitar en nuevos guiones de terror. */
+export const CLICHES_TERROR: { etiqueta: string; patron: RegExp }[] = [
+  { etiqueta: 'olor a tierra mojada', patron: /\b(oli[oa]|olor|huele|huelen)\b[^.?!]{0,25}\btierra\s+mojada\b/i },
+  { etiqueta: 'tierra mojada', patron: /\btierra\s+mojada\b/i },
+  { etiqueta: 'flores marchitas', patron: /\bflores\s+marchitas\b/i },
+  { etiqueta: 'frío en la nuca', patron: /\bfr[ií]o\s+en\s+la\s+nuca\b/i },
+  { etiqueta: 'tres de la madrugada', patron: /\b(a\s+las\s+)?(tres|3)\s+de\s+la\s+madrugada\b/i },
+  { etiqueta: 'parpadeé y ya no había nadie', patron: /\bparpade[eé][^.?!]{0,25}(ya\s+no\s+hab[ií]a\s+nadie|hab[ií]a\s+desaparecido)\b/i },
+  { etiqueta: 'no me atreví a voltear', patron: /\bno\s+me\s+atrev[ií]\s+a\s+voltear\b/i },
+];
+
+/**
+ * Revisa creatividad y factor sorpresa en guiones nuevos de terror:
+ * - Detecta clichés gastados (p. ej. "olor a tierra mojada", "frío en la nuca").
+ * - Exige al menos 1 evento "golpe" inesperado en el guion para romper la calma.
+ */
+export const problemasCreatividadTerror = (g: GuionTerror): string[] => {
+  const texto = narraciones(g).join(' ');
+  const encontrados = new Set<string>();
+  for (const c of CLICHES_TERROR) {
+    if (c.patron.test(texto)) encontrados.add(c.etiqueta);
+  }
+  // Si coincidió "olor a tierra mojada", no duplicar con "tierra mojada"
+  if (encontrados.has('olor a tierra mojada')) encontrados.delete('tierra mojada');
+
+  const avisos: string[] = [];
+  if (encontrados.size) {
+    avisos.push(
+      `Evita estos clichés repetidos en la narración: ${[...encontrados].map((x) => `"${x}"`).join(', ')}. Sustitúyelos por detalles sensoriales originales ligados a esta historia (y ajusta claves si cambias una frase con clave).`,
+    );
+  }
+
+  const totalGolpes = [g.gancho, ...g.escenas].reduce(
+    (acc, b) => acc + (b.eventos ?? []).filter((e) => e.tipo === 'golpe').length,
+    0,
+  );
+  if (totalGolpes < 1) {
+    avisos.push(
+      'Incluye al menos 1 evento de tipo "golpe" en un momento de falsa calma o revelación seca donde el espectador menos lo espere (sin anunciar "escuché un golpe" antes).',
+    );
+  }
+  return avisos;
+};
+
+/** Lee temas y estéticas de historias de terror ya guardadas para evitar repetir fórmulas. */
+export const resumenTerrorReciente = (dirContent = path.join(RAIZ, 'content'), max = 6): string[] => {
+  if (!existsSync(dirContent)) return [];
+  const items: string[] = [];
+  for (const entrada of readdirSync(dirContent)) {
+    if (entrada === 'demo-terror') continue;
+    const f = path.join(dirContent, entrada, 'guion.json');
+    if (!existsSync(f)) continue;
+    try {
+      const raw = JSON.parse(readFileSync(f, 'utf8'));
+      if (raw?.canal !== 'terror') continue;
+      const est = raw.estiloVisual?.estetica ? ` [${raw.estiloVisual.estetica}]` : '';
+      items.push(`- ${raw.tema ?? entrada}${est}`);
+    } catch {
+      // Ignora archivos corruptos o incompletos
+    }
+  }
+  return items.slice(-max);
 };

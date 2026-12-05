@@ -23,7 +23,7 @@ async function main() {
     // duraciones trae primero el gancho; las escenas empiezan en el índice 1
     for (const a of [...verificarCodigo(guion.escenas, false, timing.duraciones.slice(1)), ...verificarVisuales(guion), ...choquesDeImpacto(guion)]) console.warn('⚠', a);
   }
-  if (guion.canal === 'terror') for (const a of verificarTerror(guion)) console.warn('⚠', a);
+  if (guion.canal === 'terror') for (const a of verificarTerror(guion, true)) console.warn('⚠', a);
   const inputProps = {
     guion: guion.canal === 'codigo' ? agregarTrazas(guion) : guion,
     timing,

@@ -1067,3 +1067,100 @@ test('efectos de ElevenLabs: la plantilla solo recibe los que ya se generaron', 
   for (const [n, e] of Object.entries(EFECTOS_TERROR)) assert.ok(e.segundos >= 0.5 && e.segundos <= 30, n);
 });
 
+test('terror fotorrealista: valida estiloVisual/tomas, calcula tiempos y silencio antes de golpe', async () => {
+  const { tiemposTomas, volumenAmbienteTerror } = await import('../src/components/TerrorCine');
+  const { huellaToma, promptCompleto, promptEdicion } = await import('./visuales-terror');
+
+  const base = JSON.parse(JSON.stringify(leerGuion('demo-terror')));
+  base.estiloVisual = {
+    estetica: 'vhs',
+    biblia: 'Dark Mexican house at night, handheld camcorder grain, cool bluish shadows, worn plaster walls',
+    camaraEtiqueta: 'REC · 03:14',
+  };
+  // Toma 2 sin clave debe fallar
+  base.escenas[0].tomas = [
+    { prompt: 'Lonely foggy Mexican rural highway at night lit by dim car headlights' },
+    { prompt: 'Same highway with a dark motionless silhouette standing near a pole', editarAnterior: true },
+  ];
+  assert.throws(() => parsearGuion(base), /clave/);
+
+  // Toma 1 con editarAnterior debe fallar
+  base.escenas[0].tomas[0].editarAnterior = true;
+  base.escenas[0].tomas[1].clave = 'de pie';
+  assert.throws(() => parsearGuion(base), /editarAnterior/);
+
+  // Válido con claves reales
+  delete base.escenas[0].tomas[0].editarAnterior;
+  base.escenas[0].tomas[0].imagen = 'terror/demo-terror/b1-t0.webp';
+  base.escenas[0].tomas[1].imagen = 'terror/demo-terror/b1-t1.webp';
+  const valido = parsearGuion(base);
+  assert.equal(valido.canal, 'terror');
+  if (valido.canal === 'terror') {
+    assert.deepEqual(verificarTerror(valido, false), []);
+    // Con verificarArchivos = true avisa que faltan los archivos en public/
+    assert.ok(verificarTerror(valido, true).some((a) => a.includes('terror/demo-terror/b1-t0.webp')));
+  }
+
+  // tiemposTomas programa las tomas con imagen y respeta la anticipación sobre la clave
+  const programadas = tiemposTomas(
+    [
+      { prompt: 'Base shot in dark hallway', imagen: 'a.webp' },
+      { prompt: 'Reveal shot in dark hallway', clave: 'sombra', imagen: 'b.webp' },
+    ],
+    'Caminé despacio por el pasillo y vi una sombra al fondo',
+    10,
+  );
+  assert.equal(programadas.length, 2);
+  assert.equal(programadas[0].desde, 0);
+  assert.ok(programadas[1].desde > 2 && programadas[1].desde < 9);
+  assert.equal(programadas[0].hasta, programadas[1].desde);
+  assert.equal(programadas[1].hasta, 10);
+
+  // Silencio previo al golpe: baja antes del impacto y vuelve a subir después
+  const vNormal = volumenAmbienteTerror(2, [5], 0.2);
+  const vAntes = volumenAmbienteTerror(4.9, [5], 0.2);
+  const vDespues = volumenAmbienteTerror(6.2, [5], 0.2);
+  assert.equal(vNormal, 0.2);
+  assert.ok(vAntes < 0.03, `esperaba silencio previo (<0.03), salió ${vAntes}`);
+  assert.equal(vDespues, 0.2);
+
+  // Prompts, huella, selector de proveedor y detección de formato por bytes mágicos
+  const { formatoDeImagen, proveedorImagenes, usaMultipartCloudflare } = await import('./visuales-terror');
+  const p1 = promptCompleto({ prompt: 'Dark hallway lit by one candle' }, base.estiloVisual);
+  const pEdit = promptEdicion({ prompt: 'Add a faint silhouette standing at the far end' }, base.estiloVisual);
+  assert.match(p1, /found-footage/);
+  assert.match(pEdit, /Edit this exact photograph/);
+  assert.notEqual(huellaToma('gpt-image-2.6-flare', 'openai:medium', p1), huellaToma('gpt-image-2.6-flare', 'openai:high', p1));
+  assert.notEqual(huellaToma('flux-2-klein-4b', 'cloudflare:576x1024', pEdit, 'h1'), huellaToma('flux-2-klein-4b', 'cloudflare:576x1024', pEdit, 'h2'));
+
+  assert.equal(proveedorImagenes(undefined, { CLOUDFLARE_ACCOUNT_ID: 'acc', CLOUDFLARE_API_TOKEN: 'tok' }), 'cloudflare');
+  assert.equal(proveedorImagenes(undefined, { OPENAI_API_KEY: 'sk-1' }), 'openai');
+  assert.equal(proveedorImagenes('openai', { CLOUDFLARE_ACCOUNT_ID: 'acc', CLOUDFLARE_API_TOKEN: 'tok' }), 'openai');
+  assert.equal(usaMultipartCloudflare('@cf/black-forest-labs/flux-2-klein-4b'), true);
+  assert.equal(usaMultipartCloudflare('@cf/black-forest-labs/flux-1-schnell'), false);
+  assert.equal(formatoDeImagen(Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a])).ext, 'png');
+  assert.equal(formatoDeImagen(Buffer.from('RIFF\x00\x00\x00\x00WEBP', 'binary')).ext, 'webp');
+  assert.equal(formatoDeImagen(Buffer.from([0xff, 0xd8, 0xff, 0xe0])).ext, 'jpg');
+});
+
+test('creatividad de terror: bloquea clichés repetidos (tierra mojada, frío en la nuca) y exige al menos un golpe', async () => {
+  const { problemasCreatividadTerror } = await import('./lib');
+  const g = JSON.parse(JSON.stringify(leerGuion('demo-terror')));
+  g.escenas[0].narracion = 'La sala tenía olor a tierra mojada y sentí frío en la nuca.';
+  g.escenas.forEach((e: any) => {
+    e.eventos = [];
+  });
+  g.gancho.eventos = [];
+  const p = problemasCreatividadTerror(g);
+  assert.ok(p.some((m) => m.includes('olor a tierra mojada')), `faltó aviso de tierra mojada: ${p.join(' | ')}`);
+  assert.ok(p.some((m) => m.includes('frío en la nuca')), `faltó aviso de frío en la nuca: ${p.join(' | ')}`);
+  assert.ok(p.some((m) => m.includes('golpe')), `faltó aviso de golpe obligatorio: ${p.join(' | ')}`);
+
+  // Sin clichés y con al menos un golpe inesperado pasa limpio
+  g.escenas[0].narracion = 'El refrigerador dejó de zumbar de golpe y la pantalla marcó un audio nuevo.';
+  g.escenas[0].eventos = [{ tipo: 'golpe', clave: 'audio nuevo' }];
+  assert.deepEqual(problemasCreatividadTerror(g), []);
+});
+
+
+

@@ -1,11 +1,13 @@
 /**
- * Plantilla del canal de terror. Nada de imágenes: cada escena es un escenario dibujado en SVG
- * (bosque, casa, pasillo, cuarto, carretera, cementerio) con niebla, luz de luna, linterna o vela,
- * y sustos que ocurren cuando la voz dice su clave (figura, ojos, apagón, parpadeo, golpe, sombra, puerta, mano).
+ * Plantilla del canal de terror.
+ * - Con `tomas` generadas (`npm run visuales:terror`): planos fotorrealistas multi-toma sincronizados con la voz,
+ *   movimientos de cámara, atmósfera (polvo, bruma, lluvia) y estética cine 35mm / VHS / CCTV.
+ * - Sin `tomas`: respaldo en escenarios SVG (bosque, casa, pasillo, cuarto, carretera, cementerio).
  * Como todo lo demás del repo, cada cuadro sale del número de cuadro: mismo guion y voz, mismo video.
  */
 import '@fontsource/cormorant-garamond/600.css';
 import '@fontsource/cormorant-garamond/700.css';
+import '@fontsource/jetbrains-mono/600.css';
 import '@fontsource/nunito/800.css';
 import { noise2D } from '@remotion/noise';
 import React from 'react';
@@ -13,9 +15,10 @@ import { AbsoluteFill, Audio, Sequence, interpolate, random, staticFile, useCurr
 import { FPS, framesPorBloque } from './bloques';
 import { ANCLAS, Escenario, Figura } from './components/EscenariosTerror';
 import { PostProceso } from './components/Produccion';
+import { AtmosferaCine, CapaEstetica, TomasCine, tiemposTomas, volumenAmbienteTerror } from './components/TerrorCine';
 import { momentosClave, normalizar, tiemposFrase, ventanaImpacto } from './momentos';
 import { agruparPalabras, indiceActual } from './subtitulos';
-import { EscenarioTerror, EventoTerror, Impacto, LuzTerror, Palabra, TerrorProps, TipoEventoTerror } from './types';
+import { EscenarioTerror, EstiloVisualTerror, EventoTerror, Impacto, LuzTerror, Palabra, TerrorProps, TipoEventoTerror, TomaTerror } from './types';
 
 const SERIF = '"Cormorant Garamond", Georgia, serif';
 const TEXTO = 'Nunito, system-ui, sans-serif';
@@ -31,17 +34,26 @@ type BloqueT = {
   escenario: EscenarioTerror;
   luz: LuzTerror;
   eventos: EventoTerror[];
+  tomas?: TomaTerror[];
   impacto?: Impacto;
   numero?: number;
 };
 
 const bloquesDe = (g: TerrorProps['guion']): BloqueT[] => {
   const ultima = g.escenas[g.escenas.length - 1];
+  const ultimaToma = [...(ultima.tomas ?? [])].reverse().find((t) => !!t.imagen);
   return [
     { tipo: 'gancho', ...g.gancho, luz: g.gancho.luz ?? 'luna', eventos: g.gancho.eventos ?? [] },
     ...g.escenas.map((e, i) => ({ tipo: 'escena' as const, ...e, luz: e.luz ?? 'luna', eventos: e.eventos ?? [], numero: i + 1 })),
-    // El cierre se queda en el último lugar de la historia, más oscuro
-    { tipo: 'cierre', ...g.cierre, escenario: ultima.escenario, luz: ultima.luz ?? 'luna', eventos: [] },
+    // El cierre se queda en la última toma (o escenario) de la historia, más oscuro y alejándose
+    {
+      tipo: 'cierre',
+      ...g.cierre,
+      escenario: ultima.escenario,
+      luz: ultima.luz ?? 'luna',
+      eventos: [],
+      tomas: ultimaToma ? [{ ...ultimaToma, camara: 'alejar' }] : undefined,
+    },
   ];
 };
 
@@ -319,6 +331,7 @@ const Efectos: React.FC<{ eventos: { tipo: TipoEventoTerror; t: number }[]; efec
 
 const BloqueTerror: React.FC<{
   b: BloqueT;
+  indice: number;
   duracion: number;
   frames: number;
   palabras?: Palabra[];
@@ -327,38 +340,46 @@ const BloqueTerror: React.FC<{
   ctaSecundario: string;
   sonidos: boolean;
   efectos?: Record<string, string>;
+  estiloVisual?: EstiloVisualTerror;
   esPrimero: boolean;
-}> = ({ b, duracion, frames, palabras, acento, etiqueta, ctaSecundario, sonidos, efectos, esPrimero }) => {
+}> = ({ b, indice, duracion, frames, palabras, acento, etiqueta, ctaSecundario, sonidos, efectos, estiloVisual, esPrimero }) => {
   const frame = useCurrentFrame();
   const t = frame / FPS;
   const anclas = ANCLAS[b.escenario];
+  const estetica = estiloVisual?.estetica ?? 'cine';
 
   const ev = React.useMemo(() => {
     const ms = momentosClave(b.eventos.map((e) => e.clave), b.narracion, duracion, palabras);
     return b.eventos.map((e, i) => ({ tipo: e.tipo, t: ms[i].t }));
   }, [b.eventos, b.narracion, duracion, palabras]);
 
-  const luz = nivelLuz(ev, t, b.luz) * (b.tipo === 'cierre' ? 0.55 : 1);
+  const programadas = React.useMemo(
+    () => tiemposTomas(b.tomas, b.narracion, duracion, palabras),
+    [b.tomas, b.narracion, duracion, palabras],
+  );
+  const conFoto = programadas.length > 0;
 
-  // Cámara: se acerca despacio y flota como cámara en mano; cada golpe la sacude
+  const luz = nivelLuz(ev, t, b.luz) * (b.tipo === 'cierre' ? (conFoto ? 0.48 : 0.55) : 1);
+
+  // Sacudida de cámara en golpes (seca e inmediata, aplica tanto a foto como a SVG)
   let sx = 0;
   let sy = 0;
   ev.forEach((e, i) => {
     const d = t - e.t;
-    if (e.tipo !== 'golpe' || d < 0 || d > 0.7) return;
-    const amp = 30 * Math.exp(-d * 6);
-    sx += noise2D(`gx${i}`, d * 30, 0) * amp;
-    sy += noise2D(`gy${i}`, 0, d * 30) * amp;
+    if (e.tipo !== 'golpe' || d < 0 || d > 0.6) return;
+    const amp = 42 * Math.exp(-d * 8.5);
+    sx += noise2D(`gx${i}`, d * 38, 0) * amp;
+    sy += noise2D(`gy${i}`, 0, d * 38) * amp;
   });
   const zoom = 1.06 + 0.08 * c01(t / Math.max(1, duracion));
   const cx = noise2D('cam-x', t * 0.12, 0) * 22 + sx;
   const cy = noise2D('cam-y', 0, t * 0.12) * 16 + sy;
   const giro = noise2D('cam-r', t * 0.1, 5) * 0.6;
 
-  // Figura: aparece despacio; un parpadeo después la borra; un apagón después la trae más cerca
+  // Figura, ojos, puerta y mano SVG (solo para el respaldo cuando no hay tomas fotorrealistas)
   const tFig = primero(ev, 'figura');
   let figura: { op: number; esc: number } | null = null;
-  if (tFig !== null && t >= tFig) {
+  if (!conFoto && tFig !== null && t >= tFig) {
     const tParp = ev.find((e) => e.tipo === 'parpadeo' && e.t > tFig)?.t;
     const tApag = ev.find((e) => e.tipo === 'apagon' && e.t > tFig)?.t;
     const cerca = tApag !== undefined && t >= tApag + 0.95;
@@ -373,25 +394,26 @@ const BloqueTerror: React.FC<{
 
   const tOjos = primero(ev, 'ojos');
   const abiertos =
-    tOjos === null || t < tOjos
+    conFoto || tOjos === null || t < tOjos
       ? 0
       : Math.min(easeOut((t - tOjos) / 0.18), 1 - c01((t - tOjos - 3.4) / 0.2)) * (Math.abs(t - tOjos - 1.7) < 0.07 ? 0.1 : 1);
 
   const tPuerta = primero(ev, 'puerta');
-  const abre = tPuerta === null ? 0 : easeOut((t - tPuerta) / 1.7);
+  const abre = conFoto || tPuerta === null ? 0 : easeOut((t - tPuerta) / 1.7);
   const tMano = primero(ev, 'mano');
-  const mano = tMano === null ? 0 : c01((t - tMano) / 0.7);
+  const mano = conFoto || tMano === null ? 0 : c01((t - tMano) / 0.7);
 
   // Linterna: busca sola y, cuando algo aparece, lo apunta
-  let lx = 540 + noise2D('lin-x', t * 0.3, 0) * 280;
-  let ly = 920 + noise2D('lin-y', 0, t * 0.27) * 260;
+  let lx = 540 + noise2D('lin-x', t * 0.3, 0) * (conFoto ? 220 : 280);
+  let ly = 860 + noise2D('lin-y', 0, t * 0.27) * (conFoto ? 200 : 260);
   const objetivo = ev
     .filter((e) => e.t <= t && (e.tipo === 'figura' || e.tipo === 'ojos' || e.tipo === 'puerta' || e.tipo === 'mano'))
     .pop();
   if (objetivo) {
-    const w = easeOut((t - objetivo.t) / 0.5) * 0.9;
-    const destino =
-      objetivo.tipo === 'figura' && fig
+    const w = easeOut((t - objetivo.t) / 0.5) * (conFoto ? 0.65 : 0.9);
+    const destino = conFoto
+      ? { x: 540, y: 780 }
+      : objetivo.tipo === 'figura' && fig
         ? { x: fig.x, y: fig.y - fig.alto * 0.6 }
         : objetivo.tipo === 'ojos'
           ? anclas.ojos
@@ -405,7 +427,7 @@ const BloqueTerror: React.FC<{
   const tSombra = primero(ev, 'sombra');
   const pSombra = tSombra === null ? -1 : (t - tSombra) / 0.75;
   const tGolpe = ev.filter((e) => e.tipo === 'golpe' && e.t <= t).pop()?.t;
-  const flash = tGolpe === undefined ? 0 : interpolate(t - tGolpe, [0, 0.03, 0.2], [0, 0.4, 0], fijar);
+  const flash = tGolpe === undefined ? 0 : interpolate(t - tGolpe, [0, 0.03, 0.2], [0, conFoto ? 0.34 : 0.4, 0], fijar);
 
   const imp = React.useMemo(() => {
     if (!b.impacto) return null;
@@ -415,54 +437,103 @@ const BloqueTerror: React.FC<{
   const pesoImp = imp ? Math.min(interpolate(t, [imp.desde, imp.desde + 0.2], [0, 1], fijar), interpolate(t, [imp.hasta - 0.25, imp.hasta], [1, 0], fijar)) : 0;
 
   // Entrada y salida a negro; el gancho arranca ya iluminado para no perder el primer segundo
-  const negro = Math.max(esPrimero ? 0 : interpolate(frame, [0, 10], [1, 0], fijar), interpolate(frame, [frames - 9, frames - 1], [0, 1], fijar));
+  const negro = Math.max(esPrimero ? 0 : interpolate(frame, [0, 8], [1, 0], fijar), interpolate(frame, [frames - 8, frames - 1], [0, 1], fijar));
   const titulo = b.tipo === 'escena' ? Math.min(easeOut((t - 0.15) / 0.5), 1 - c01((t - 2.8) / 0.6)) : 1;
+  const topTitulo = conFoto && (estetica === 'vhs' || estetica === 'cctv') ? 245 : b.tipo === 'gancho' ? 210 : 200;
 
   return (
     <AbsoluteFill style={{ background: '#000', overflow: 'hidden' }}>
-      <AbsoluteFill style={{ transform: `translate(${cx}px, ${cy}px) scale(${zoom}) rotate(${giro}deg)` }}>
-        <Escenario tipo={b.escenario} t={t} luz={b.luz} />
-        {anclas.puerta && b.eventos.some((e) => e.tipo === 'puerta') && <Puerta p={anclas.puerta} abre={abre} />}
-        <Niebla t={t} densa={b.escenario === 'bosque' || b.escenario === 'cementerio' || b.escenario === 'carretera'} />
-        {fig && figura && <Figura x={fig.x} y={fig.y} alto={fig.alto} opacidad={figura.op} balanceo={Math.sin(t * 0.9) * 1.2} />}
-        {/* Oscuridad: la linterna abre un círculo; la vela ilumina desde abajo; la luna deja todo en penumbra */}
-        {b.luz === 'linterna' && (
-          <>
-            <AbsoluteFill style={{ background: `radial-gradient(circle 400px at ${lx}px ${ly}px, rgba(0,0,0,0) 0%, rgba(0,0,0,0.1) 50%, rgba(0,0,0,0.93) 100%)` }} />
-            {/* El haz aclara lo que toca, con un tono cálido de foco viejo */}
-            <AbsoluteFill style={{ mixBlendMode: 'screen', background: `radial-gradient(circle 300px at ${lx}px ${ly}px, rgba(255,236,190,${0.2 * luz}) 0%, rgba(255,236,190,${0.08 * luz}) 55%, rgba(255,236,190,0) 100%)` }} />
-          </>
-        )}
-        {b.luz === 'vela' && (
-          <AbsoluteFill style={{ background: 'radial-gradient(ellipse 900px 1100px at 30% 85%, rgba(255,150,60,0.12) 0%, rgba(0,0,0,0.12) 50%, rgba(0,0,0,0.6) 100%)' }} />
-        )}
-        <AbsoluteFill style={{ background: '#000', opacity: 1 - luz }} />
-        {/* Los ojos brillan aunque la luz se vaya */}
-        <Ojos x={anclas.ojos.x} y={anclas.ojos.y} tam={anclas.ojos.tam} abiertos={abiertos} />
-        <Mano x={anclas.mano.x} y={anclas.mano.y} tam={anclas.mano.tam} aparece={mano} />
-      </AbsoluteFill>
+      {conFoto ? (
+        <AbsoluteFill style={{ transform: sx || sy ? `translate(${sx.toFixed(1)}px, ${sy.toFixed(1)}px) scale(1.03)` : undefined }}>
+          <TomasCine
+            programadas={programadas}
+            t={t}
+            estetica={estetica}
+            eventos={ev}
+            esCierre={b.tipo === 'cierre'}
+            semillaBloque={indice}
+          />
+          <AtmosferaCine t={t} escenario={b.escenario} luz={b.luz} estetica={estetica} />
+          {/* Luz física sutil sobre la fotografía: no tapa la foto, la moldea */}
+          {b.luz === 'linterna' && estetica !== 'cctv' && (
+            <>
+              <AbsoluteFill
+                style={{
+                  background: `radial-gradient(circle 460px at ${lx}px ${ly}px, rgba(0,0,0,0) 0%, rgba(0,0,0,0.18) 55%, rgba(0,0,0,0.82) 100%)`,
+                }}
+              />
+              <AbsoluteFill
+                style={{
+                  mixBlendMode: 'soft-light',
+                  background: `radial-gradient(circle 360px at ${lx}px ${ly}px, rgba(255,240,205,${0.28 * luz}) 0%, rgba(255,240,205,0) 75%)`,
+                }}
+              />
+            </>
+          )}
+          {b.luz === 'vela' && estetica !== 'cctv' && (
+            <AbsoluteFill
+              style={{
+                mixBlendMode: 'soft-light',
+                background: `radial-gradient(ellipse 880px 1080px at 32% 84%, rgba(255,155,65,${0.22 * luz}) 0%, rgba(0,0,0,0.12) 55%, rgba(0,0,0,0.5) 100%)`,
+              }}
+            />
+          )}
+          <AbsoluteFill style={{ background: '#000', opacity: 1 - luz }} />
+        </AbsoluteFill>
+      ) : (
+        <AbsoluteFill style={{ transform: `translate(${cx}px, ${cy}px) scale(${zoom}) rotate(${giro}deg)` }}>
+          <Escenario tipo={b.escenario} t={t} luz={b.luz} />
+          {anclas.puerta && b.eventos.some((e) => e.tipo === 'puerta') && <Puerta p={anclas.puerta} abre={abre} />}
+          <Niebla t={t} densa={b.escenario === 'bosque' || b.escenario === 'cementerio' || b.escenario === 'carretera'} />
+          {fig && figura && <Figura x={fig.x} y={fig.y} alto={fig.alto} opacidad={figura.op} balanceo={Math.sin(t * 0.9) * 1.2} />}
+          {/* Oscuridad: la linterna abre un círculo; la vela ilumina desde abajo; la luna deja todo en penumbra */}
+          {b.luz === 'linterna' && (
+            <>
+              <AbsoluteFill style={{ background: `radial-gradient(circle 400px at ${lx}px ${ly}px, rgba(0,0,0,0) 0%, rgba(0,0,0,0.1) 50%, rgba(0,0,0,0.93) 100%)` }} />
+              {/* El haz aclara lo que toca, con un tono cálido de foco viejo */}
+              <AbsoluteFill style={{ mixBlendMode: 'screen', background: `radial-gradient(circle 300px at ${lx}px ${ly}px, rgba(255,236,190,${0.2 * luz}) 0%, rgba(255,236,190,${0.08 * luz}) 55%, rgba(255,236,190,0) 100%)` }} />
+            </>
+          )}
+          {b.luz === 'vela' && (
+            <AbsoluteFill style={{ background: 'radial-gradient(ellipse 900px 1100px at 30% 85%, rgba(255,150,60,0.12) 0%, rgba(0,0,0,0.12) 50%, rgba(0,0,0,0.6) 100%)' }} />
+          )}
+          <AbsoluteFill style={{ background: '#000', opacity: 1 - luz }} />
+          {/* Los ojos brillan aunque la luz se vaya */}
+          <Ojos x={anclas.ojos.x} y={anclas.ojos.y} tam={anclas.ojos.tam} abiertos={abiertos} />
+          <Mano x={anclas.mano.x} y={anclas.mano.y} tam={anclas.mano.tam} aparece={mano} />
+        </AbsoluteFill>
+      )}
 
       {pSombra >= 0 && pSombra <= 1 && (
         <div
           style={{
             position: 'absolute',
-            top: 100,
+            top: 80,
             left: interpolate(pSombra, [0, 1], [-900, 1300]),
             width: 760,
-            height: 1800,
+            height: 1840,
             borderRadius: '45%',
             background: '#000',
-            filter: 'blur(50px)',
-            opacity: Math.sin(Math.PI * pSombra) * 0.95,
+            filter: conFoto ? 'blur(68px)' : 'blur(50px)',
+            opacity: Math.sin(Math.PI * pSombra) * (conFoto ? 0.88 : 0.95),
           }}
         />
       )}
       <AbsoluteFill style={{ background: '#fff', opacity: flash, mixBlendMode: 'overlay' }} />
-      <AbsoluteFill style={{ pointerEvents: 'none', background: 'radial-gradient(ellipse 75% 62% at 50% 46%, transparent 45%, rgba(0,0,0,0.55) 80%, rgba(0,0,0,0.9) 100%)' }} />
+      <AbsoluteFill style={{ pointerEvents: 'none', background: 'radial-gradient(ellipse 75% 62% at 50% 46%, transparent 45%, rgba(0,0,0,0.52) 80%, rgba(0,0,0,0.88) 100%)' }} />
+      {/* Degradado inferior para legibilidad de subtítulos sobre cualquier fotografía */}
+      {conFoto && (
+        <AbsoluteFill
+          style={{
+            pointerEvents: 'none',
+            background: 'linear-gradient(180deg, rgba(0,0,0,0.42) 0%, transparent 24%, transparent 58%, rgba(0,0,0,0.72) 86%, rgba(0,0,0,0.92) 100%)',
+          }}
+        />
+      )}
 
       {/* Títulos */}
       {b.tipo === 'gancho' && (
-        <div style={{ position: 'absolute', top: 210, left: 80, right: 170, textAlign: 'center' }}>
+        <div style={{ position: 'absolute', top: topTitulo, left: 80, right: 170, textAlign: 'center' }}>
           <div style={{ fontFamily: TEXTO, fontWeight: 800, fontSize: 30, letterSpacing: '0.3em', color: acento, textTransform: 'uppercase', textShadow: '0 2px 10px #000' }}>{etiqueta}</div>
           <div
             style={{
@@ -482,7 +553,7 @@ const BloqueTerror: React.FC<{
         </div>
       )}
       {b.tipo === 'escena' && (
-        <div style={{ position: 'absolute', top: 200, left: 80, right: 170, textAlign: 'center', opacity: titulo }}>
+        <div style={{ position: 'absolute', top: topTitulo, left: 80, right: 170, textAlign: 'center', opacity: titulo }}>
           <div style={{ fontFamily: SERIF, fontWeight: 600, fontSize: 44, color: acento, letterSpacing: '0.2em', textShadow: '0 2px 12px #000' }}>{ROMANOS[(b.numero ?? 1) - 1]}</div>
           <div
             style={{
@@ -531,11 +602,36 @@ const BarraProgreso: React.FC<{ color: string }> = ({ color }) => {
 };
 
 export const TerrorVideo: React.FC<TerrorProps> = ({ guion, timing, marca }) => {
-  const bloques = bloquesDe(guion);
-  const frames = framesPorBloque(timing.duraciones);
+  const frameGlobal = useCurrentFrame();
+  const bloques = React.useMemo(() => bloquesDe(guion), [guion]);
+  const frames = React.useMemo(() => framesPorBloque(timing.duraciones), [timing.duraciones]);
   const acento = marca.colores[0] ?? '#C2262E';
   // El rojo de marca es oscuro para texto sobre negro: el subtítulo usa una versión más clara
   const acentoTexto = '#FF4D55';
+  const tieneFotos = React.useMemo(() => bloques.some((b) => b.tomas?.some((t) => !!t.imagen)), [bloques]);
+
+  // Momentos globales (en segundos) de cada golpe, para crear silencio previo en el ambiente y glitch en VHS
+  const golpesGlobales = React.useMemo(() => {
+    const out: number[] = [];
+    let accFrames = 0;
+    bloques.forEach((b, i) => {
+      const ms = momentosClave(b.eventos.map((e) => e.clave), b.narracion, timing.duraciones[i], timing.palabras?.[i]);
+      b.eventos.forEach((e, k) => {
+        if (e.tipo === 'golpe') out.push(accFrames / FPS + ms[k].t);
+      });
+      accFrames += frames[i];
+    });
+    return out;
+  }, [bloques, frames, timing]);
+
+  const tGlobal = frameGlobal / FPS;
+  const glitchActual = golpesGlobales.reduce((max, tg) => {
+    const d = tGlobal - tg;
+    if (d < 0 || d > 0.4) return max;
+    return Math.max(max, interpolate(d, [0, 0.05, 0.4], [1, 0.8, 0], fijar));
+  }, 0);
+  const volAmbienteBase = volumen(marca.efectos, 'ambiente', 0.16);
+
   let inicio = 0;
   return (
     <AbsoluteFill style={{ background: '#000' }}>
@@ -546,6 +642,7 @@ export const TerrorVideo: React.FC<TerrorProps> = ({ guion, timing, marca }) => 
           <Sequence key={i} from={desde} durationInFrames={frames[i]} name={`${i}-${b.tipo}-${b.escenario}`}>
             <BloqueTerror
               b={b}
+              indice={i}
               duracion={timing.duraciones[i]}
               frames={frames[i]}
               palabras={timing.palabras?.[i]}
@@ -554,6 +651,7 @@ export const TerrorVideo: React.FC<TerrorProps> = ({ guion, timing, marca }) => 
               ctaSecundario={marca.ctaSecundario}
               sonidos={!!marca.sonidos}
               efectos={marca.efectos}
+              estiloVisual={guion.estiloVisual}
               esPrimero={i === 0}
             />
             {timing.conAudio && <Audio src={staticFile(`audio/${guion.slug}/bloque-${i}.mp3`)} />}
@@ -562,8 +660,18 @@ export const TerrorVideo: React.FC<TerrorProps> = ({ guion, timing, marca }) => 
           </Sequence>
         );
       })}
-      {marca.sonidos && <Audio src={sonido(marca.efectos, 'ambiente', 'terror-ambiente.wav')} loop volume={volumen(marca.efectos, 'ambiente', 0.16)} />}
-      <PostProceso />
+      {marca.sonidos && (
+        <Audio
+          src={sonido(marca.efectos, 'ambiente', 'terror-ambiente.wav')}
+          loop
+          volume={(f) => volumenAmbienteTerror(f / FPS, golpesGlobales, volAmbienteBase)}
+        />
+      )}
+      {tieneFotos || guion.estiloVisual ? (
+        <CapaEstetica estilo={guion.estiloVisual} frameGlobal={frameGlobal} glitch={glitchActual} />
+      ) : (
+        <PostProceso />
+      )}
       <BarraProgreso color={acento} />
     </AbsoluteFill>
   );

@@ -58,19 +58,24 @@ npm run render -- diferencia-entre-while-y-do-while
 
 ```bash
 npm run guion:terror -- "la niña del pasillo"
+npm run visuales:terror -- la-nina-del-pasillo
 npm run voz -- la-nina-del-pasillo
 npm run render -- la-nina-del-pasillo
 ```
 
 - **Voz propia y obligatoria:** pon `ELEVENLABS_VOICE_ID_TERROR` en `.env`. Ese canal usa solo esa voz y, si falta, `npm run voz` se detiene en lugar de usar otra. Programación y noticias siguen con `ELEVENLABS_VOICE_ID_CODIGO` (o la general) y nunca usan la de terror. Con OpenAI, la voz es `OPENAI_TTS_VOICE_TERROR` (por defecto `onyx`).
-- `npm run todo:terror -- "tema"` hace los tres pasos. Colores y frase final: `config/marca-terror.json`. El cierre dice "Sigue este canal", sin el @ de la cuenta.
-- **Sin imágenes:** cada escena es un escenario dibujado en SVG (`src/components/EscenariosTerror.tsx`) con niebla, cámara en mano, viñeta y grano. Plantilla: `src/TerrorVideo.tsx`. Ejemplo con todos los sustos: `content/demo-terror/guion.json` (`npm run preview -- demo-terror`).
+- `npm run todo:terror -- "tema"` corre los cuatro pasos seguidos (`guion` → `visuales:terror` → `voz` → `render`). Colores y frase final: `config/marca-terror.json`. El cierre dice "Sigue este canal", sin el @ de la cuenta.
+- **Visuales fotorrealistas multi-toma (`npm run visuales:terror`):** soporta **Cloudflare Workers AI** (gratis con 10,000 Neurons diarios, usa `@cf/black-forest-labs/flux-2-klein-4b` en 9:16 con edición de toma previa; pon `CLOUDFLARE_ACCOUNT_ID` y `CLOUDFLARE_API_TOKEN` en `.env`) u **OpenAI** (`gpt-image-2.6-flare`). Guarda las tomas en `public/terror/<slug>/` con caché por huella (solo regenera las nuevas o editadas). Cuando una toma lleva `"editarAnterior": true`, edita la imagen previa para mantener el mismo cuarto/encuadre y agregar la aparición o revelación de forma natural.
+  - En guiones viejos sin `tomas`, `npm run visuales:terror -- <slug>` diseña automáticamente el plan visual con Claude **sin tocar las narraciones ni la voz ya generada**. Usa `--solo-plan` para revisar el plan antes de generar imágenes, `--bloque=N` para regenerar un bloque o `--calidad=low|medium|high`.
+  - Tres estéticas seleccionables por historia (`estiloVisual.estetica`): `cine` (película 35mm), `vhs` (found footage con timecode y tracking) y `cctv` (cámara de seguridad infrarroja). Plantilla: `src/TerrorVideo.tsx` y `src/components/TerrorCine.tsx`.
+  - **Respaldo sin imágenes:** si un guion no tiene `tomas` generadas, cae a los escenarios dibujados en SVG (`src/components/EscenariosTerror.tsx`). Ejemplo: `content/demo-terror/guion.json` (`npm run preview -- demo-terror`).
 - Sonidos propios (cama oscura, golpe, susurro, chirrido, latido, zumbido) generados por `npm run sonidos` como `public/sfx/terror-*.wav`.
 - **Efectos de ElevenLabs (opcional):** `npm run efectos:terror` genera una sola vez ambiente, puerta, golpe, latido, zumbido, susurro y vidrio en `public/sfx/eleven/` (≈ 1,700 créditos en total, 40 por segundo). Cada render de terror usa esos archivos en lugar de los sintetizados; los que falten siguen sonando con los de `npm run sonidos`. Para regenerar uno: `npm run efectos:terror -- puerta`. Las descripciones y duraciones están en `EFECTOS_TERROR` de `scripts/efectos.ts`. Uso comercial solo con plan de pago de ElevenLabs.
 
 ```json
 {
   "canal": "terror",
+  "estiloVisual": { "estetica": "cine", "biblia": "Dark old Mexican house at night, 35mm grain, warm candlelight" },
   "escenas": [
     {
       "titulo": "Su cuarto",
@@ -78,6 +83,10 @@ npm run render -- la-nina-del-pasillo
       "escenario": "cuarto",
       "luz": "vela",
       "eventos": [{ "tipo": "apagon", "clave": "Apagué la luz" }, { "tipo": "mano", "clave": "apareció una mano" }],
+      "tomas": [
+        { "prompt": "Dimly lit bedroom window at night with condensation on glass", "camara": "acercar" },
+        { "prompt": "A faint pale handprint pressed against the inside of the fogged window glass", "clave": "apareció una mano", "transicion": "apagon", "editarAnterior": true }
+      ],
       "impacto": { "frase": "por dentro.", "resaltar": "dentro." }
     }
   ]
@@ -86,13 +95,15 @@ npm run render -- la-nina-del-pasillo
 
 | Campo | Valores |
 |---|---|
+| `estiloVisual` (opcional) | `estetica`: `cine`, `vhs` o `cctv`; `biblia` (guía fija en inglés); `camaraEtiqueta` (opcional para `vhs`/`cctv`) |
+| `tomas` (1–3 por bloque) | `prompt` (en inglés), `clave` (desde la 2ª), `camara` (`acercar`, `alejar`, `paneo-izq`, `paneo-der`, `fija`), `transicion` (`corte`, `fundido`, `apagon`), `editarAnterior` (`true` edita la toma previa) |
 | `escenario` | `bosque`, `casa`, `pasillo`, `cuarto`, `carretera`, `cementerio` |
 | `luz` (opcional) | `luna` (por defecto), `linterna` (un círculo de luz que busca y apunta a lo que aparece), `vela` (cálida y temblorosa) |
 | `eventos` (0–3, también en el gancho) | `figura`, `ojos`, `apagon`, `parpadeo`, `golpe`, `sombra`, `puerta` (solo casa, pasillo y cuarto), `mano` |
 | `impacto` (opcional) | Frase de hasta 5 palabras, copiada de la narración, que cae en grande |
 
-- Cada evento ocurre cuando la voz dice su `clave`; `guion` y `render` avisan si una clave no aparece en la narración.
-- Un `parpadeo` después de una `figura` la borra; un `apagon` después la trae más cerca.
+- Cada evento y cada cambio de toma ocurre cuando la voz dice su `clave`; `guion` y `render` avisan si una clave no aparece en la narración.
+- En el modo fotorrealista, cada `golpe` provoca silencio previo en el ambiente, sacudida y aberración cromática.
 - El guion se pide de 190 a 260 palabras (75 a 100 s). Las historias son ficción: sin gore, sin personas ni crímenes reales.
 
 ## Noticias automáticas

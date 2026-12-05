@@ -1,0 +1,176 @@
+{
+  "slug": "algo-me-observa-desde-el-reflejo-del-televisor-apa",
+  "tema": "Algo me observa desde el reflejo del televisor apagado",
+  "gancho": {
+    "titulo": "El reflejo parpadeó primero",
+    "narracion": "Mi televisor está desconectado desde hace seis meses, pero anoche su reflejo parpadeó antes que yo.",
+    "escenario": "casa",
+    "eventos": [
+      {
+        "tipo": "parpadeo",
+        "clave": "parpadeó"
+      }
+    ],
+    "tomas": [
+      {
+        "prompt": "Vertical shot of an old heavy CRT television with a black dark screen in a dim living room, faint reflection of a worn sofa and a small lamp in the glass, unplugged cable on the floor, completely empty, no people",
+        "camara": "acercar",
+        "imagen": "terror/algo-me-observa-desde-el-reflejo-del-televisor-apa/b0-t0.jpg"
+      }
+    ]
+  },
+  "cierre": {
+    "titulo": "Si te devuelve la mirada",
+    "narracion": "Si tu pantalla apagada te devuelve la mirada medio segundo tarde, no la toques. Cuéntame en comentarios si te ha pasado algo parecido y sigue este canal."
+  },
+  "descripcion": "Una tele desconectada, un reflejo que llega tarde y una sala que ya no es la tuya. Historia de terror ficticia.",
+  "hashtags": [
+    "#terror",
+    "#historiasdeterror",
+    "#miedo",
+    "#creepypasta",
+    "#paranormal",
+    "#relatosdeterror"
+  ],
+  "canal": "terror",
+  "estiloVisual": {
+    "estetica": "cine",
+    "biblia": "Raw 35mm night interior photography, desaturated teal and dim amber shadows, fine film grain, shallow depth of field, single practical lamp glow, cold black glass reflections, moody realistic lighting"
+  },
+  "escenas": [
+    {
+      "titulo": "El cable cortado",
+      "narracion": "Heredé la tele de mi abuelo. De tubo, pesada, con olor a cable quemado. Yo mismo corté el cable con unas tijeras, después de un chispazo. Desde entonces es solo un vidrio negro frente al sillón, donde me tomo el café, ya frío.",
+      "escenario": "casa",
+      "eventos": [],
+      "tomas": [
+        {
+          "prompt": "Wide shot of a modest Mexican living room at night, old wooden CRT television facing a worn brown sofa, a mug of coffee on a side table, warm lamp light, completely empty, no people",
+          "camara": "paneo-der",
+          "imagen": "terror/algo-me-observa-desde-el-reflejo-del-televisor-apa/b1-t0.jpg"
+        },
+        {
+          "prompt": "Close-up of a severed black power cable with frayed copper ends and scorched plastic lying on a tile floor next to a pair of scissors, shallow depth of field, completely empty, no people",
+          "clave": "tijeras",
+          "camara": "fija",
+          "transicion": "corte",
+          "imagen": "terror/algo-me-observa-desde-el-reflejo-del-televisor-apa/b1-t1.jpg"
+        }
+      ]
+    },
+    {
+      "titulo": "Medio segundo tarde",
+      "narracion": "Esa noche lo noté. Levanté la taza y mi reflejo la levantó después. Medio segundo tarde. Me reí, culpé al cansancio. Lo repetí tres veces. Todo normal, todo en sincronía. Bajé la taza, respiré tranquilo. Y el reflejo seguía con la taza arriba.",
+      "escenario": "casa",
+      "eventos": [
+        {
+          "tipo": "golpe",
+          "clave": "taza arriba"
+        }
+      ],
+      "tomas": [
+        {
+          "prompt": "Over-the-shoulder view of a man seated on a sofa raising a coffee mug, facing a black CRT screen that shows his dim reflection, lamp glow behind, shallow depth of field, moody",
+          "camara": "acercar",
+          "imagen": "terror/algo-me-observa-desde-el-reflejo-del-televisor-apa/b2-t0.jpg"
+        },
+        {
+          "prompt": "Close view of the black CRT screen reflecting a dim silhouette of a man holding a mug raised high while the real man in the foreground has his mug lowered, eerie mismatch, cold glass reflections",
+          "clave": "taza arriba",
+          "camara": "fija",
+          "transicion": "corte",
+          "imagen": "terror/algo-me-observa-desde-el-reflejo-del-televisor-apa/b2-t1.jpg"
+        }
+      ]
+    },
+    {
+      "titulo": "Vidrio tibio",
+      "narracion": "Me acerqué y toqué la pantalla. Estaba tibia, como piel. Un zumbido agudo, de tubo encendiéndose, llenó el cuarto. En el reflejo, detrás de mí, había alguien de pie. Giré. Nada. Volví a la pantalla y el reflejo ya no miraba el sillón. Me miraba a mí.",
+      "escenario": "casa",
+      "eventos": [
+        {
+          "tipo": "mano",
+          "clave": "toqué la pantalla"
+        },
+        {
+          "tipo": "ojos",
+          "clave": "Me miraba a mí"
+        }
+      ],
+      "tomas": [
+        {
+          "prompt": "Close-up of a hand pressed against a black CRT television screen, faint warm glow under fingertips, dim living room reflected in the glass, shallow depth of field",
+          "camara": "acercar",
+          "imagen": "terror/algo-me-observa-desde-el-reflejo-del-televisor-apa/b3-t0.jpg"
+        },
+        {
+          "prompt": "Black CRT screen reflecting the living room, a tall dark human silhouette standing behind the sofa in the reflection only, faces indistinct, while the real room behind is empty, cold teal tones",
+          "clave": "alguien de pie",
+          "camara": "fija",
+          "transicion": "corte",
+          "imagen": "terror/algo-me-observa-desde-el-reflejo-del-televisor-apa/b3-t1.jpg"
+        }
+      ]
+    },
+    {
+      "titulo": "Grabación",
+      "narracion": "Grabé el reflejo con el celular. Al revisarlo, la pantalla negra mostraba el sillón con alguien sentado, tomando café. Yo estaba parado, grabando. Escuché una respiración lenta, ajena, que no seguía el ritmo de la mía.",
+      "escenario": "casa",
+      "eventos": [],
+      "tomas": [
+        {
+          "prompt": "Handheld shot of a black CRT screen in a dark living room, reflection of a sofa with a faint seated figure holding a mug, grainy low light, slight camera shake",
+          "camara": "paneo-izq",
+          "imagen": "terror/algo-me-observa-desde-el-reflejo-del-televisor-apa/b4-t0.jpg"
+        },
+        {
+          "prompt": "Extreme close-up of the dark screen glass reflecting a blurred face-less seated silhouette, breath-like fog faintly forming on the glass, cold teal light",
+          "clave": "respiración",
+          "camara": "acercar",
+          "transicion": "corte",
+          "imagen": "terror/algo-me-observa-desde-el-reflejo-del-televisor-apa/b4-t1.jpg"
+        }
+      ]
+    },
+    {
+      "titulo": "Del otro lado",
+      "narracion": "Me senté, temblando. Entonces el reflejo se levantó, y yo no. Dejó su taza. Caminó hacia el interruptor, del lado de allá. Y mi sala se quedó a oscuras. Ahora sé quién quedó adentro. Yo.",
+      "escenario": "casa",
+      "eventos": [
+        {
+          "tipo": "golpe",
+          "clave": "y yo no"
+        },
+        {
+          "tipo": "apagon",
+          "clave": "a oscuras"
+        }
+      ],
+      "tomas": [
+        {
+          "prompt": "Black CRT screen reflecting a sofa where a man sits tense, lamp lit living room, over-the-shoulder low angle, cold glass reflections",
+          "camara": "fija",
+          "imagen": "terror/algo-me-observa-desde-el-reflejo-del-televisor-apa/b5-t0.jpg"
+        },
+        {
+          "prompt": "Same black CRT screen and sofa framing, but the reflection now shows the man standing up and walking away toward a light switch on the far wall while the real sofa still holds the seated man",
+          "clave": "se levantó",
+          "transicion": "corte",
+          "editarAnterior": true,
+          "imagen": "terror/algo-me-observa-desde-el-reflejo-del-televisor-apa/b5-t1.jpg"
+        },
+        {
+          "prompt": "Same living room framing nearly completely dark, only the faint outline of the black CRT screen visible, empty sofa shape barely visible, no people",
+          "clave": "a oscuras",
+          "camara": "alejar",
+          "transicion": "apagon",
+          "imagen": "terror/algo-me-observa-desde-el-reflejo-del-televisor-apa/b5-t2.jpg"
+        }
+      ],
+      "impacto": {
+        "frase": "quién quedó adentro",
+        "resaltar": "adentro"
+      }
+    }
+  ]
+}

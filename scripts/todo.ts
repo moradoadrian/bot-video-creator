@@ -20,5 +20,6 @@ const correr = (script: string, ...args: string[]) =>
   execFileSync('npx', ['tsx', '--env-file-if-exists=.env', `scripts/${script}.ts`, ...args], { stdio: 'inherit', cwd: RAIZ, shell: process.platform === 'win32' });
 
 correr('guion', tema, ...canal);
+if (canal[0] === '--canal=terror') correr('visuales-terror', slug);
 correr('voz', slug);
 correr('render', slug);

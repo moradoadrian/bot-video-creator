@@ -1,0 +1,172 @@
+{
+  "slug": "el-ultimo-mensaje-de-una-nina-desaparecida",
+  "tema": "El último mensaje de una niña desaparecida",
+  "gancho": {
+    "titulo": "Un audio imposible",
+    "narracion": "Recibí un audio de una niña que lleva tres años desaparecida.",
+    "escenario": "cuarto",
+    "luz": "luna",
+    "eventos": [],
+    "tomas": [
+      {
+        "prompt": "Dark small bedroom at 3 AM, a smartphone glowing on a wooden nightstand beside an unmade bed, faint moonlight through a curtain, cold blue tones, completely empty, no people, shallow depth of field, realistic textures",
+        "camara": "acercar",
+        "imagen": "terror/el-ultimo-mensaje-de-una-nina-desaparecida/b0-t0.jpg"
+      }
+    ]
+  },
+  "cierre": {
+    "titulo": "Sigue grabando",
+    "narracion": "Nunca volteé. Todavía no sé qué había detrás de mí. Si alguna vez te ha pasado algo parecido, cuéntalo en los comentarios y sigue este canal."
+  },
+  "descripcion": "Un audio llegó a las 3:07 de la madrugada, y lo peor es de dónde venía. Historia de terror original y ficticia.",
+  "hashtags": [
+    "#terror",
+    "#historiasdeterror",
+    "#miedo",
+    "#creepypasta",
+    "#terrormexicano",
+    "#paranormal"
+  ],
+  "canal": "terror",
+  "estiloVisual": {
+    "estetica": "cine",
+    "biblia": "Raw 35mm night photography, desaturated teal and sodium-amber shadows, fine film grain, shallow depth of field, moody practical lighting, cold damp atmosphere"
+  },
+  "escenas": [
+    {
+      "titulo": "Tres con siete",
+      "narracion": "Una noche, a las tres con siete, mi celular vibró. Número desconocido. Un audio de once segundos. Hacía frío en mi cuarto y olía a tierra mojada, no sé por qué. Lo reproduje con el volumen al mínimo.",
+      "escenario": "cuarto",
+      "luz": "luna",
+      "eventos": [],
+      "tomas": [
+        {
+          "prompt": "Close view of a hand holding a smartphone in a dark bedroom, only the faint glow lighting fingers and a rumpled blanket, moonlight edge through curtains, cold air feeling, no face visible, film grain",
+          "camara": "fija",
+          "imagen": "terror/el-ultimo-mensaje-de-una-nina-desaparecida/b1-t0.jpg"
+        },
+        {
+          "prompt": "Dark bedroom window with a thin curtain stirring slightly, damp wall stains in the corner, cold moonlight, completely empty room, no people, cinematic shallow depth of field",
+          "clave": "Un audio",
+          "camara": "paneo-der",
+          "transicion": "corte",
+          "imagen": "terror/el-ultimo-mensaje-de-una-nina-desaparecida/b1-t1.jpg"
+        }
+      ]
+    },
+    {
+      "titulo": "La voz de Lucía",
+      "narracion": "Era la voz de una niña. Susurraba: «No hagas ruido, ya casi llega». Detrás se oía un goteo lento y una madera que crujía. La reconocí. Era Lucía, la del cartel de mi calle, desaparecida hace tres años.",
+      "escenario": "cuarto",
+      "luz": "luna",
+      "eventos": [],
+      "tomas": [
+        {
+          "prompt": "Smartphone lying on a bedsheet showing a sound waveform glow, dark bedroom, cold blue light, a drop of water on the nightstand, completely empty, no people, shallow depth of field",
+          "camara": "acercar",
+          "imagen": "terror/el-ultimo-mensaje-de-una-nina-desaparecida/b2-t0.jpg"
+        },
+        {
+          "prompt": "Faded missing-child poster with a blurred small girl's photo taped to a rusty lamppost on a quiet night street, wet pavement reflecting sodium-amber light, fog, completely empty, no people",
+          "clave": "Lucía",
+          "camara": "alejar",
+          "transicion": "fundido",
+          "imagen": "terror/el-ultimo-mensaje-de-una-nina-desaparecida/b2-t1.jpg"
+        }
+      ]
+    },
+    {
+      "titulo": "El reloj de mi sala",
+      "narracion": "Al día siguiente llegó otro audio. Nueve segundos. El goteo sonaba más fuerte y, al fondo, un reloj de pared marcaba cada segundo con un tic seco y torcido. Yo tengo ese reloj. Cuelga en mi sala, y siempre se atrasa.",
+      "escenario": "casa",
+      "luz": "vela",
+      "eventos": [],
+      "tomas": [
+        {
+          "prompt": "Old living room at night lit only by a candle on a side table, worn sofa, peeling wallpaper, long amber shadows, completely empty, no people, 35mm look",
+          "camara": "paneo-izq",
+          "imagen": "terror/el-ultimo-mensaje-de-una-nina-desaparecida/b3-t0.jpg"
+        },
+        {
+          "prompt": "Antique wooden wall clock with a cracked glass face hanging on a dim living room wall, candlelight flickering across it, hands slightly crooked, completely empty room, no people, shallow depth of field",
+          "clave": "reloj de pared",
+          "camara": "acercar",
+          "transicion": "corte",
+          "imagen": "terror/el-ultimo-mensaje-de-una-nina-desaparecida/b3-t1.jpg"
+        }
+      ],
+      "impacto": {
+        "frase": "Yo tengo ese reloj",
+        "resaltar": "reloj"
+      }
+    },
+    {
+      "titulo": "El cuarto de servicio",
+      "narracion": "La tercera noche llegó otro audio que seguía grabándose. Salí al pasillo con la linterna. El suelo estaba helado. El goteo venía del cuarto de servicio, ese que nunca abro. Pegué la oreja a la madera húmeda.",
+      "escenario": "pasillo",
+      "luz": "linterna",
+      "eventos": [
+        {
+          "tipo": "parpadeo",
+          "clave": "linterna"
+        },
+        {
+          "tipo": "puerta",
+          "clave": "madera húmeda"
+        }
+      ],
+      "tomas": [
+        {
+          "prompt": "Narrow old house hallway at night, flashlight beam cutting through darkness, bare cold tile floor, peeling paint, a closed wooden door at the far end, completely empty, no people, 35mm grain",
+          "camara": "acercar",
+          "imagen": "terror/el-ultimo-mensaje-de-una-nina-desaparecida/b4-t0.jpg"
+        },
+        {
+          "prompt": "Close view of a swollen damp wooden door with rusty handle and water stains, flashlight raking across the wood grain, a thin wet line on the floor beneath it, completely empty, no people",
+          "clave": "cuarto de servicio",
+          "camara": "fija",
+          "transicion": "corte",
+          "imagen": "terror/el-ultimo-mensaje-de-una-nina-desaparecida/b4-t1.jpg"
+        }
+      ]
+    },
+    {
+      "titulo": "No voltees",
+      "narracion": "Miré el celular. El audio seguía grabando. Se oía mi respiración, mis pasos en el pasillo, el goteo. Y de pronto, pegada a mi oído, su voz: «No voltees». Sentí un aliento helado en la nuca.",
+      "escenario": "pasillo",
+      "luz": "linterna",
+      "eventos": [
+        {
+          "tipo": "sombra",
+          "clave": "pegada a mi oído"
+        },
+        {
+          "tipo": "golpe",
+          "clave": "No voltees"
+        }
+      ],
+      "tomas": [
+        {
+          "prompt": "Over-the-shoulder view of a person's hand holding a smartphone with a recording waveform in a dark hallway, flashlight beam trembling on a wall, back of head slightly visible, cold tones, film grain",
+          "camara": "fija",
+          "imagen": "terror/el-ultimo-mensaje-de-una-nina-desaparecida/b5-t0.jpg"
+        },
+        {
+          "prompt": "Dark hallway seen from the end near a closed door, flashlight beam shaking, wet floor, dense shadows, completely empty, no people, cold breath-like mist in the air",
+          "clave": "su voz",
+          "camara": "acercar",
+          "transicion": "corte",
+          "imagen": "terror/el-ultimo-mensaje-de-una-nina-desaparecida/b5-t1.jpg"
+        },
+        {
+          "prompt": "Same dark hallway, a small pale girl in a long white nightgown with long dark hair covering her face standing very still in the shadows close behind, flashlight beam grazing her feet, wet floor, eerie, cold tones",
+          "clave": "aliento helado",
+          "transicion": "apagon",
+          "editarAnterior": true,
+          "imagen": "terror/el-ultimo-mensaje-de-una-nina-desaparecida/b5-t2.jpg"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "slug": "el-hombre-que-aparece-al-fondo-de-mis-fotografias",
+  "tema": "Un hombre de saco oscuro aparece al fondo de todas las fotos de un viajero, cada vez más cerca, hasta que una última foto revela quién es el que mira.",
+  "gancho": {
+    "titulo": "Alguien más sale en mis fotos",
+    "narracion": "Hay un hombre al fondo de todas mis fotografías, y tú también tienes uno parecido.",
+    "escenario": "cuarto",
+    "eventos": [],
+    "tomas": [
+      {
+        "prompt": "Small bedroom at night lit by cold moonlight through a curtained window, unmade bed, scattered printed photographs on a wooden desk, a tiny distant silhouette of a man in a dark suit jacket standing motionless in the far corner, shallow depth of field, grainy 35mm",
+        "camara": "acercar",
+        "imagen": "terror/el-hombre-que-aparece-al-fondo-de-mis-fotografias/b0-t0.jpg"
+      }
+    ]
+  },
+  "cierre": {
+    "titulo": "Mira bien el fondo",
+    "narracion": "Revisa tus fotos esta noche, y mira bien el fondo. Cuéntame en los comentarios si te ha pasado algo parecido, y sigue este canal para más historias."
+  },
+  "descripcion": "Un hombre de saco oscuro aparece en todas sus fotos, cada vez más cerca. Historia de terror original y ficticia.",
+  "hashtags": [
+    "#terror",
+    "#historiasdeterror",
+    "#miedo",
+    "#creepypasta",
+    "#fotografias",
+    "#parati"
+  ],
+  "canal": "terror",
+  "estiloVisual": {
+    "estetica": "cine",
+    "biblia": "Raw 35mm night photography, desaturated teal and sodium-amber shadows, fine film grain, shallow depth of field, moody practical lighting, cold moonlight, slightly underexposed, realistic textures",
+    "camaraEtiqueta": ""
+  },
+  "escenas": [
+    {
+      "titulo": "La primera foto",
+      "narracion": "Todo empezó en un viaje por la sierra. Tomé una foto del atardecer en la carretera. Esa noche, revisando el celular, vi una figura al fondo, junto a un poste. Un hombre de saco oscuro, inmóvil. Yo juro que ahí no había nadie.",
+      "escenario": "carretera",
+      "eventos": [
+        {
+          "tipo": "figura",
+          "clave": "un hombre de saco oscuro"
+        }
+      ],
+      "tomas": [
+        {
+          "prompt": "Empty mountain highway at dusk in the sierra, wooden utility pole at the roadside, pine forest, orange fading sky, wide shot, completely empty, no people, 35mm film grain, desaturated teal and amber",
+          "camara": "paneo-der",
+          "imagen": "terror/el-hombre-que-aparece-al-fondo-de-mis-fotografias/b1-t0.jpg"
+        },
+        {
+          "prompt": "Same mountain highway at dusk, same framing, a tiny distant silhouette of a man in a dark suit jacket standing motionless beside the utility pole far in the background, faint and ambiguous",
+          "clave": "un hombre de saco oscuro",
+          "transicion": "corte",
+          "editarAnterior": true,
+          "imagen": "terror/el-hombre-que-aparece-al-fondo-de-mis-fotografias/b1-t1.jpg"
+        }
+      ]
+    },
+    {
+      "titulo": "Otra vez él",
+      "narracion": "En casa abrí las fotos del cumpleaños de mi mamá. Ahí estaba otra vez. Detrás del pastel, entre los invitados, con el mismo saco oscuro. Nadie lo conocía. La sala olía a tierra mojada, aunque no había llovido, y sentí frío en la nuca.",
+      "escenario": "casa",
+      "eventos": [
+        {
+          "tipo": "parpadeo",
+          "clave": "sentí frío en la nuca"
+        }
+      ],
+      "tomas": [
+        {
+          "prompt": "Living room party aftermath, birthday cake with candles on a table, guests gathered around smiling, warm tungsten lamps, family birthday photo composition, slight film grain, everyone ordinary, no strange figures",
+          "camara": "fija",
+          "imagen": "terror/el-hombre-que-aparece-al-fondo-de-mis-fotografias/b2-t0.jpg"
+        },
+        {
+          "prompt": "Same birthday living room and framing, a man in a dark suit jacket standing behind the cake among the guests, expressionless pale face, slightly out of focus, noticeably unlike the others",
+          "clave": "Detrás del pastel",
+          "transicion": "corte",
+          "editarAnterior": true,
+          "imagen": "terror/el-hombre-que-aparece-al-fondo-de-mis-fotografias/b2-t1.jpg"
+        },
+        {
+          "prompt": "Dim living room at night, moonlight through window, damp earth stains on the floor near the door, cold bluish atmosphere, empty, no people, low angle, eerie stillness",
+          "clave": "sentí frío en la nuca",
+          "camara": "acercar",
+          "transicion": "fundido",
+          "imagen": "terror/el-hombre-que-aparece-al-fondo-de-mis-fotografias/b2-t2.jpg"
+        }
+      ]
+    },
+    {
+      "titulo": "Cada año más cerca",
+      "narracion": "Busqué fotos más viejas. Mi graduación. Una boda. Mi cumpleaños de diez años. Siempre él, al fondo. Y en cada una, un paso más cerca. Entonces escuché un golpe en la pared, justo detrás de mí. No me atreví a voltear.",
+      "escenario": "cuarto",
+      "eventos": [
+        {
+          "tipo": "golpe",
+          "clave": "un golpe en la pared"
+        }
+      ],
+      "tomas": [
+        {
+          "prompt": "Over-the-shoulder view of a person sitting on a bed at night looking at old printed photographs spread on a blanket, graduation and wedding pictures, moonlight from window, a dark suited man visible tiny at the back of one photo, shallow depth of field",
+          "camara": "acercar",
+          "imagen": "terror/el-hombre-que-aparece-al-fondo-de-mis-fotografias/b3-t0.jpg"
+        },
+        {
+          "prompt": "Close-up of an old childhood birthday photo of a ten-year-old with cake, a man in a dark suit jacket standing close behind the children, a few steps from them, grainy, held in a hand under moonlight",
+          "clave": "Mi cumpleaños de diez años",
+          "transicion": "corte",
+          "imagen": "terror/el-hombre-que-aparece-al-fondo-de-mis-fotografias/b3-t1.jpg"
+        },
+        {
+          "prompt": "Bedroom wall in moonlight seen from the bed, peeling paint, faint dust shaking loose around a spot as if struck from the other side, tense empty room, no people, deep shadows",
+          "clave": "un golpe en la pared",
+          "camara": "fija",
+          "transicion": "apagon",
+          "imagen": "terror/el-hombre-que-aparece-al-fondo-de-mis-fotografias/b3-t2.jpg"
+        }
+      ],
+      "impacto": {
+        "frase": "un paso más cerca",
+        "resaltar": "cerca"
+      }
+    },
+    {
+      "titulo": "Sin luz",
+      "narracion": "Esa noche se fue la luz. Salí al pasillo con la linterna, a revisar el interruptor. El aire olía a tierra. Al fondo vi la silueta del saco oscuro. Parpadeé, y ya no había nadie. Pero el piso crujía, despacio, hacia mí.",
+      "escenario": "pasillo",
+      "luz": "linterna",
+      "eventos": [
+        {
+          "tipo": "figura",
+          "clave": "la silueta"
+        },
+        {
+          "tipo": "parpadeo",
+          "clave": "Parpadeé"
+        }
+      ],
+      "tomas": [
+        {
+          "prompt": "Dark apartment hallway at night, flashlight beam cutting through the dark, wooden floor, doors on both sides, a fuse box on the wall, completely empty, no people, dusty air",
+          "camara": "acercar",
+          "imagen": "terror/el-hombre-que-aparece-al-fondo-de-mis-fotografias/b4-t0.jpg"
+        },
+        {
+          "prompt": "Same dark hallway lit by the flashlight beam, a tall silhouette of a man in a dark suit jacket standing at the far end of the corridor, motionless, faceless in the shadows",
+          "clave": "la silueta",
+          "transicion": "corte",
+          "editarAnterior": true,
+          "imagen": "terror/el-hombre-que-aparece-al-fondo-de-mis-fotografias/b4-t1.jpg"
+        },
+        {
+          "prompt": "Same dark hallway and framing, flashlight beam, completely empty again, no people, the far end now vacant, floorboards faintly visible",
+          "clave": "Parpadeé",
+          "transicion": "corte",
+          "editarAnterior": true,
+          "imagen": "terror/el-hombre-que-aparece-al-fondo-de-mis-fotografias/b4-t2.jpg"
+        }
+      ]
+    },
+    {
+      "titulo": "La última foto",
+      "narracion": "Volví al cuarto, helado, y tomé una foto al azar. En la pantalla, el hombre estaba al frente, sonriendo, con mi celular en la mano. Y detrás, al fondo, dormido en mi propia cama, estaba yo.",
+      "escenario": "cuarto",
+      "eventos": [
+        {
+          "tipo": "apagon",
+          "clave": "sonriendo"
+        }
+      ],
+      "tomas": [
+        {
+          "prompt": "Cold bedroom at night, moonlight through window, breath fog in the air, bed with rumpled blanket, view from the doorway, shallow depth of field, grainy film, tense stillness",
+          "camara": "acercar",
+          "imagen": "terror/el-hombre-que-aparece-al-fondo-de-mis-fotografias/b5-t0.jpg"
+        },
+        {
+          "prompt": "Photo composition of a man in a dark suit jacket in the foreground smiling unsettlingly, holding a smartphone toward the camera, pale skin, moonlit bedroom behind him, sharp focus on his face",
+          "clave": "sonriendo",
+          "transicion": "apagon",
+          "imagen": "terror/el-hombre-que-aparece-al-fondo-de-mis-fotografias/b5-t1.jpg"
+        },
+        {
+          "prompt": "Same moonlit bedroom behind the smiling man, in the far background a person asleep in the bed under the blanket, small and out of focus, cold teal light, creepy composition",
+          "clave": "dormido en mi propia cama",
+          "transicion": "corte",
+          "editarAnterior": true,
+          "imagen": "terror/el-hombre-que-aparece-al-fondo-de-mis-fotografias/b5-t2.jpg"
+        }
+      ],
+      "impacto": {
+        "frase": "estaba yo",
+        "resaltar": "yo"
+      }
+    }
+  ]
+}

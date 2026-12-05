@@ -9,7 +9,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import { MAX_COLUMNAS_CONSOLA } from '../src/depurador';
 import { MAX_COLUMNAS_CONSOLA_ANIMACION } from '../src/medidas';
-import { Canal, ESCENARIOS_TERROR, EVENTOS_TERROR, ICONOS, ICONOS_CODIGO, LUCES_TERROR } from '../src/types';
+import { CAMARAS_TERROR, Canal, ESCENARIOS_TERROR, ESTILOS_TERROR, EVENTOS_TERROR, ICONOS, ICONOS_CODIGO, LUCES_TERROR, TRANSICIONES_TOMA_TERROR } from '../src/types';
 import {
   MAX_COLUMNAS,
   MAX_LINEAS,
@@ -27,6 +27,8 @@ import {
   palabrasNarracion,
   problemaDeLargo,
   problemaDeLargoTerror,
+  problemasCreatividadTerror,
+  resumenTerrorReciente,
   verificarTerror,
   ESCENARIOS_CON_PUERTA,
   LARGO_TERROR,
@@ -153,30 +155,52 @@ ${ESCENAS_NOTICIA}
 Responde SOLO con un objeto JSON válido, sin texto adicional:
 {"canal":"codigo","lenguaje":"javascript","slug":"...","tema":"...","etiqueta":"Noticia · ...","gancho":{"titulo":"...","narracion":"...","visual":{...}},"escenas":[{"titulo":"...","narracion":"...","visual":{...},"impacto":{"frase":"...","resaltar":"..."}}],"cierre":{"titulo":"...","narracion":"..."},"descripcion":"...","hashtags":["#..."],"portada":{"titulo":"...","frase":"..."}}`;
 
+export const INSTRUCCIONES_VISUALES_TERROR = `- "estiloVisual" (obligatorio): guía fija para que todas las fotos del video parezcan de la misma película:
+  - "estetica": elige la que mejor encaje con la historia entre ${ESTILOS_TERROR.join(', ')}.
+    - "cine": película de terror 35mm fotorrealista (historias rurales, casas viejas, carreteras, leyendas).
+    - "vhs": cámara en mano / found footage de noche (fotos viejas, exploraciones, grabaciones caseras).
+    - "cctv": cámara de seguridad fija con visión nocturna (pasillos, puertas de casa, vigilancia nocturna).
+  - "biblia": en inglés, máx. 260 caracteres. Describe SOLO la cámara, lente, grano de película, paleta de color y tono de iluminación (ej. "Raw 35mm night photography, desaturated teal and sodium-amber shadows, fine film grain, moody practical lighting"). NUNCA incluyas lugares fijos ni personajes/entidades en "biblia" (si los pones ahí, se cuelan en escenas donde no deben aparecer).
+  - "camaraEtiqueta" (opcional, máx. 24 caracteres): etiqueta breve solo si usas "vhs" o "cctv" (ej. "CAM-02 · PASILLO" o "REC · 03:14").
+- "tomas" (en el gancho: 1 toma; en cada escena: 2 tomas, o 3 en el clímax): planos fotorrealistas verticales 9:16 generados por IA.
+  - Cada toma lleva:
+    - "prompt": en inglés, máx. 400 caracteres, concreto y cinematográfico (lugar exacto, encuadre, profundidad de campo, luz práctica, textura real).
+      - NUNCA escribas "phone photo", "screenshot", "phone screen UI", "dark lower third" ni "black space" (eso genera barras negras o iconos de celular falsos).
+      - Si una toma base es un lugar vacío ANTES de una aparición, deja claro que no hay nadie ("completely empty, no people").
+      - Si aparece una entidad/personaje en ESA toma específica, descríbelo con la misma apariencia coherente en todas las tomas donde sí salga, y especifica su distancia exacta (ej. "tiny distant silhouette far in the background" vs "standing closer in the dim doorway").
+    - "clave": obligatoria desde la segunda toma del bloque; palabra o frase corta copiada TAL CUAL de la narración de ESE bloque, en orden, que marca cuándo entra la toma. La primera toma no lleva clave.
+    - "camara" (opcional): ${CAMARAS_TERROR.join(', ')}. Varía entre escenas.
+    - "transicion" (opcional, desde la segunda toma): ${TRANSICIONES_TOMA_TERROR.join(', ')}. Usa "apagon" para revelaciones impactantes, "corte" para sustos o cambios de plano, "fundido" para recuerdos o paso del tiempo.
+    - "editarAnterior" (opcional, boolean, solo desde la segunda toma): pon true cuando la segunda toma ocurre en el MISMO lugar y encuadre exacto que la anterior pero con una revelación (ej. aparece una figura lejos al fondo, desaparece al parpadear, la puerta se entreabre). Describe con claridad qué se agrega o quita.`;
+
 const SISTEMA_TERROR = `Eres guionista de un canal de TikTok en español de México que cuenta historias de terror cortas, narradas por una voz grave y pausada.
 
-Reglas del formato:
+Reglas del formato y narrativa:
 - Video vertical narrado, de 75 a 100 segundos: la narración completa suma entre ${LARGO_TERROR.objetivo[0]} y ${LARGO_TERROR.objetivo[1]} palabras.
-- Primera persona o narrador cercano, en pasado, con detalles sensoriales concretos (un olor, un ruido, la temperatura). Frases cortas. Tutea al espectador solo en el gancho y el cierre.
-- "gancho": la primera frase atrapa en 2 segundos (una afirmación inquietante, no una pregunta genérica). Título de máximo 6 palabras.
-- 4 a 6 "escenas" que construyen la tensión en orden; cada una con narración de 30 a 50 palabras y un título de máximo 4 palabras (máximo 36 caracteres). La última escena trae el giro.
+- Sé MUY creativo, original y variado al contar cada historia: no repitas siempre la fórmula "llegué a una casa vieja → pasó algo a medianoche → parpadeé y desapareció". Varía el punto de vista (primera persona, testigo, alguien que revisa un audio/mensaje/grabación, un objeto cotidiano que no cuadra, un recuerdo que nadie más confirma) y el ritmo.
+- Detalles sensoriales frescos y específicos de ESTA historia (nunca genéricos): un zumbido de refrigerador que se corta de golpe, eco en una nota de voz, olor a cloro, cable quemado, metal tibio, café frío o perfume ajeno, un reflejo con medio segundo de retraso, una respiración que no coincide con la tuya, un dato técnico o fecha imposible.
+- PROHIBIDO usar clichés repetitivos: NO escribas "olor a tierra mojada", "tierra mojada", "flores marchitas", "frío en la nuca", "a las tres de la madrugada", "parpadeé y ya no había nadie" ni "no me atreví a voltear".
+- Frases cortas y con ritmo hablado natural. Tutea al espectador solo en el gancho y el cierre.
+- "gancho": la primera frase atrapa en 2 segundos (una afirmación inquietante o detalle concreto que descoloque, no una pregunta genérica). Título de máximo 6 palabras.
+- 4 a 6 "escenas" que construyen la tensión de forma impredecible; cada una con narración de 30 a 50 palabras y un título de máximo 4 palabras (máximo 36 caracteres). Usa al menos un momento de falsa calma antes de romper la escena. La última escena trae un giro memorable.
 - "cierre": una frase final que deja el miedo en el aire, luego pide comentar si les ha pasado algo parecido y seguir este canal, sin decir el nombre ni el @ de ninguna cuenta. Máximo 35 palabras. Título de máximo 5 palabras.
 - La historia es original y ficticia. No la presentes como un caso real comprobado, no uses nombres de personas reales, crímenes reales ni lugares reales señalados como escena de un crimen.
-- Miedo por atmósfera y sugerencia, no por violencia explícita: nada de gore, autolesiones, abuso ni violencia contra niños o animales. Nada que incite a hacer rituales peligrosos.
+- Miedo por atmósfera, detalle inquietante y sorpresa, no por violencia explícita: nada de gore, autolesiones, abuso ni violencia contra niños o animales. Nada que incite a hacer rituales peligrosos.
 - Todo debe ser original: no copies historias de otros creadores ni uses personajes con derechos (puedes inspirarte en leyendas populares mexicanas de dominio público, contadas con tus palabras).
 - "descripcion": 1 o 2 frases para el post. "hashtags": 4 a 6, en español.
 
-Cómo se ve cada escena (la plantilla la anima, tú solo eliges):
-- "escenario": dónde pasa, uno de ${ESCENARIOS_TERROR.join(', ')}. Cambia de escenario cuando la historia cambia de lugar; no repitas el mismo en más de 3 bloques.
+Cómo se ve y suena cada escena:
+- "escenario": lugar general, uno de ${ESCENARIOS_TERROR.join(', ')} (sirve para lluvia/atmósfera y respaldo).
 - "luz" (opcional): ${LUCES_TERROR.join(', ')}. luna = noche al aire libre; linterna = alguien busca en la oscuridad; vela = interior viejo o sin electricidad.
-- "eventos" (0 a 3 por bloque, el gancho también puede llevar): sustos que ocurren cuando la voz dice su "clave". La clave es una palabra o frase corta copiada TAL CUAL de la narración de ESE bloque, y los eventos van en el orden en que se dicen sus claves.
-  Tipos (${EVENTOS_TERROR.join(', ')}): figura (una silueta de pie a lo lejos), ojos (dos ojos se abren en la oscuridad), apagon (todo se va a negro un instante), parpadeo (la luz falla), golpe (la imagen se sacude con un estruendo), sombra (algo cruza frente a la cámara), puerta (una puerta se entreabre; solo en ${ESCENARIOS_CON_PUERTA.join(', ')}), mano (una huella de mano aparece en el vidrio).
-  Combinaciones: un parpadeo después de una figura la hace desaparecer ("ya no había nadie"); un apagon después de una figura la trae mucho más cerca cuando vuelve la luz. Con luz linterna, la luz apunta sola a lo que aparece.
-  Úsalos con medida: el susto funciona porque no pasa todo el tiempo. Guarda golpe y apagon para los momentos fuertes.
+- "eventos" (0 a 3 por bloque, el gancho también puede llevar): efectos ópticos y sonoros que ocurren cuando la voz dice su "clave". La clave es una palabra o frase corta copiada TAL CUAL de la narración de ESE bloque, y los eventos van en el orden en que se dicen sus claves.
+  Tipos (${EVENTOS_TERROR.join(', ')}): figura (latido + tensión de cámara), ojos (latido), apagon (todo se va a negro un instante), parpadeo (la luz falla con zumbido), golpe (silencio previo súbito + estruendo + sacudida violenta + aberración cromática), sombra (algo desenfocado cruza muy cerca del lente + susurro), puerta (crujido de puerta; solo en ${ESCENARIOS_CON_PUERTA.join(', ')}), mano (vidrio + tensión).
+  GOLPES INESPERADOS (MUY IMPORTANTE): incluye 1 o 2 eventos "golpe" en momentos donde el espectador MENOS se lo espere — por ejemplo, en medio de una falsa calma o justo en la palabra exacta de un detalle perturbador o quiebre brusco. NUNCA telegrafíes el susto escribiendo "entonces escuché un golpe fuerte"; haz que el "golpe" caiga en seco sobre la palabra que quiebra la calma, acompañado idealmente de un cambio de toma ("transicion": "corte" o "apagon").
+  Usa los demás eventos con medida: el susto funciona por contraste entre calma y quiebre.
+${INSTRUCCIONES_VISUALES_TERROR}
 - "impacto" (opcional, en 1 o 2 escenas, nunca en el gancho): la frase más fuerte, de 2 a 5 palabras copiadas tal cual de la narración, cae en grande palabra por palabra. "resaltar" = una palabra exacta de esa frase. Que no se diga al mismo tiempo que una clave de evento.
 
 Responde SOLO con un objeto JSON válido, sin texto adicional:
-{"canal":"terror","slug":"...","tema":"...","gancho":{"titulo":"...","narracion":"...","escenario":"...","luz":"...","eventos":[{"tipo":"...","clave":"..."}]},"escenas":[{"titulo":"...","narracion":"...","escenario":"...","luz":"...","eventos":[{"tipo":"...","clave":"..."}],"impacto":{"frase":"...","resaltar":"..."}}],"cierre":{"titulo":"...","narracion":"..."},"descripcion":"...","hashtags":["#..."]}`;
+{"canal":"terror","slug":"...","tema":"...","estiloVisual":{"estetica":"cine","biblia":"..."},"gancho":{"titulo":"...","narracion":"...","escenario":"...","luz":"...","eventos":[{"tipo":"...","clave":"..."}],"tomas":[{"prompt":"...","camara":"acercar"}]},"escenas":[{"titulo":"...","narracion":"...","escenario":"...","luz":"...","eventos":[{"tipo":"...","clave":"..."}],"tomas":[{"prompt":"...","camara":"acercar"},{"prompt":"...","clave":"...","transicion":"apagon","editarAnterior":true}],"impacto":{"frase":"...","resaltar":"..."}}],"cierre":{"titulo":"...","narracion":"..."},"descripcion":"...","hashtags":["#..."]}`;
 
 /**
  * Un guion de noticia bien hecho, como ejemplo del formato. Claude imita también su largo,
@@ -203,6 +227,12 @@ async function main() {
 
   let sistema = canal === 'terror' ? SISTEMA_TERROR : canal !== 'codigo' ? SISTEMA_FIESTAS : avanzado ? SISTEMA_AVANZADO : SISTEMA_CODIGO;
   let pedido = `Tema: ${tema}\nUsa "${slug}" como slug.`;
+  if (canal === 'terror') {
+    const recientes = resumenTerrorReciente();
+    if (recientes.length) {
+      pedido += `\n\nHistorias recientes del canal (NO repitas sus recursos sensoriales, giros ni estructura):\n${recientes.join('\n')}`;
+    }
+  }
   if (argNoticia) {
     const f: Fuente = JSON.parse(readFileSync(path.resolve(RAIZ, argNoticia), 'utf8'));
     sistema = SISTEMA_NOTICIA + ejemploNoticia();
@@ -255,9 +285,11 @@ async function main() {
       }
       if (guion.canal === 'terror') {
         const avisos = verificarTerror(guion);
+        const creatividad = problemasCreatividadTerror(guion);
         const largo = problemaDeLargoTerror(guion);
         problema = [
           ...(avisos.length ? [`Corrige estas claves (se copian tal cual de la narración de su bloque):\n${avisos.join('\n')}`] : []),
+          ...creatividad,
           ...(largo ? [largo] : []),
         ].join('\n\n') || undefined;
       }
@@ -293,10 +325,13 @@ async function main() {
   escribirJson(path.join(dirContenido(slug), 'guion.json'), guion);
   console.log(`✔ Guion (${argNoticia ? 'noticia' : canal}) guardado en content/${slug}/guion.json (${palabras} palabras, ${guion.escenas.length} escenas)`);
   console.log('  Revísalo y edítalo antes de generar la voz: ahí está tu toque original.');
-  console.log(`  Siguiente: npm run voz -- ${slug}`);
+  if (canal === 'terror') console.log(`  Siguiente: npm run visuales:terror -- ${slug}   (y luego npm run voz -- ${slug})`);
+  else console.log(`  Siguiente: npm run voz -- ${slug}`);
 }
 
-main().catch((e) => {
-  console.error('✖', e.message, e.cause ? `(${e.cause.code ?? ''} ${e.cause.message ?? e.cause})` : '');
-  process.exit(1);
-});
+if (require.main === module) {
+  main().catch((e) => {
+    console.error('✖', e.message, e.cause ? `(${e.cause.code ?? ''} ${e.cause.message ?? e.cause})` : '');
+    process.exit(1);
+  });
+}

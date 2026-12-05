@@ -21,11 +21,50 @@ export const EVENTOS_TERROR = ['figura', 'ojos', 'apagon', 'parpadeo', 'golpe', 
 export type TipoEventoTerror = (typeof EVENTOS_TERROR)[number];
 export type EventoTerror = { tipo: TipoEventoTerror; clave: string };
 
-/** Escena de una historia de terror: lugar, luz y los sustos que ocurren cuando la voz dice su clave. */
+/** Estética visual de una historia de terror: cine 35mm, cámara en mano VHS/found footage o cámara de seguridad nocturna. */
+export const ESTILOS_TERROR = ['cine', 'vhs', 'cctv'] as const;
+export type EstiloTerror = (typeof ESTILOS_TERROR)[number];
+
+/** Movimiento de cámara sobre una toma fotorrealista. */
+export const CAMARAS_TERROR = ['acercar', 'alejar', 'paneo-izq', 'paneo-der', 'fija'] as const;
+export type CamaraTerror = (typeof CAMARAS_TERROR)[number];
+
+/** Cómo entra una toma cuando reemplaza a la anterior dentro del mismo bloque. */
+export const TRANSICIONES_TOMA_TERROR = ['corte', 'fundido', 'apagon'] as const;
+export type TransicionTomaTerror = (typeof TRANSICIONES_TOMA_TERROR)[number];
+
+/**
+ * Una toma fotorrealista dentro de un bloque de terror.
+ * - `prompt`: descripción en inglés para generar la imagen vertical 9:16 (sin texto en pantalla, sin gore).
+ * - `clave`: palabra o frase copiada tal cual de la narración en la que entra esta toma (la primera entra al inicio).
+ * - `editarAnterior`: si es true, se genera editando la toma anterior (mismo encuadre y lugar, agregando la revelación).
+ * - `imagen`: ruta relativa dentro de public/ (la llena `npm run visuales:terror`, p. ej. "terror/<slug>/b1-t0.webp").
+ */
+export type TomaTerror = {
+  prompt: string;
+  clave?: string;
+  camara?: CamaraTerror;
+  transicion?: TransicionTomaTerror;
+  editarAnterior?: boolean;
+  imagen?: string;
+};
+
+/** Guía fija para que todas las tomas de una historia parezcan de la misma película. */
+export type EstiloVisualTerror = {
+  estetica: EstiloTerror;
+  /** Biblia visual constante en inglés: iluminación, paleta, lente, época y apariencia de lugares/entidad. */
+  biblia: string;
+  /** Etiqueta discreta del HUD en estética vhs o cctv (p. ej. "CAM-02 · PASILLO"). */
+  camaraEtiqueta?: string;
+};
+
+/** Escena de una historia de terror: lugar, luz, sustos y tomas fotorrealistas opcionales. */
 export type EscenaTerror = Bloque & {
   escenario: EscenarioTerror;
   luz?: LuzTerror;
   eventos?: EventoTerror[];
+  /** Tomas fotorrealistas generadas por IA; si faltan, la plantilla cae al escenario SVG. */
+  tomas?: TomaTerror[];
   /** La frase más fuerte cae en grande, palabra por palabra (máximo 5 palabras, copiada de la narración). */
   impacto?: Impacto;
 };
@@ -285,7 +324,9 @@ export type GuionCodigo = Comun & {
 };
 export type GuionTerror = Comun & {
   canal: 'terror';
-  gancho: Bloque & { escenario: EscenarioTerror; luz?: LuzTerror; eventos?: EventoTerror[] };
+  /** Guía visual para tomas fotorrealistas (estética cine/vhs/cctv y biblia visual fija). */
+  estiloVisual?: EstiloVisualTerror;
+  gancho: Bloque & { escenario: EscenarioTerror; luz?: LuzTerror; eventos?: EventoTerror[]; tomas?: TomaTerror[] };
   escenas: EscenaTerror[];
   /** Texto pequeño sobre el título del gancho. Por defecto: "Historia de terror". */
   etiqueta?: string;
