@@ -84,36 +84,29 @@
       "titulo": "Edita por capas",
       "narracion": "Además, puedes agregar capas mientras editas o pedir que una imagen plana se separe en capas. Así cambias o mueves una sola, y las demás quedan intactas. También puedes tocar un objeto y editar solo eso.",
       "visual": {
-        "tipo": "flujo",
-        "pasos": [
+        "tipo": "imagen",
+        "imagenes": [
           {
-            "texto": "Imagen plana",
-            "detalle": "Un solo archivo",
-            "icono": "imagen",
-            "clave": "imagen plana"
+            "src": "nanobanana.mp4",
+            "desdeSeg": 0.2,
+            "texto": "Separación en capas",
+            "detalle": "Demo oficial de Google"
           },
           {
-            "texto": "Se separa",
-            "detalle": "En capas",
-            "icono": "capas",
-            "clave": "separe en capas"
+            "src": "nanobanana.mp4",
+            "desdeSeg": 16.0,
+            "clave": "cambias o mueves",
+            "texto": "Edita sin romper nada",
+            "detalle": "Tipografía y color en vivo"
           },
           {
-            "texto": "Mueves una",
-            "detalle": "Las demás igual",
-            "icono": "cursor",
-            "clave": "mueves una sola"
+            "src": "nanobanana.mp4",
+            "desdeSeg": 25.5,
+            "clave": "tocar un objeto",
+            "texto": "Toca y edita un objeto",
+            "detalle": "Mueve y cambia materiales"
           }
-        ],
-        "final": {
-          "texto": "Edición precisa",
-          "icono": "check",
-          "clave": "intactas"
-        }
-      },
-      "impacto": {
-        "frase": "las demás quedan intactas",
-        "resaltar": "intactas"
+        ]
       }
     },
     {

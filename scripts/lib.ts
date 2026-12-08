@@ -69,10 +69,16 @@ const Item = z.object({
   clave: z.string().optional(),
 });
 
-/** Ruta de un archivo que existe dentro de public/ (las fotos no se inventan). */
+/** Ruta de un archivo de imagen que existe dentro de public/ (las fotos no se inventan). */
 const RutaPublica = z
   .string()
   .regex(/^[^/\\].*\.(png|jpe?g|webp)$/i, 'Ruta relativa a public/ de una imagen png, jpg o webp')
+  .refine((r) => existsSync(path.join(RAIZ, 'public', r)), { error: (iss) => `No existe public/${String(iss.input)}` });
+
+/** Ruta de una imagen o clip de video (.mp4/.webm) que existe dentro de public/. */
+const RutaMedioPublico = z
+  .string()
+  .regex(/^[^/\\].*\.(png|jpe?g|webp|mp4|webm|mov)$/i, 'Ruta relativa a public/ de una imagen o video (png, jpg, webp, mp4, webm)')
   .refine((r) => existsSync(path.join(RAIZ, 'public', r)), { error: (iss) => `No existe public/${String(iss.input)}` });
 
 const VisualSchema = z.discriminatedUnion('tipo', [
@@ -113,7 +119,7 @@ const VisualSchema = z.discriminatedUnion('tipo', [
     imagenes: z
       .array(
         z.object({
-          src: RutaPublica,
+          src: RutaMedioPublico,
           junto: RutaPublica.optional(),
           texto: z.string().max(22).optional(),
           detalle: z.string().max(28).optional(),
@@ -126,6 +132,8 @@ const VisualSchema = z.discriminatedUnion('tipo', [
               etiqueta: z.string().max(24).optional(),
             })
             .optional(),
+          desdeSeg: z.number().min(0).optional(),
+          velocidad: z.number().min(0.25).max(3).optional(),
         }),
       )
       .min(1)

@@ -16,11 +16,13 @@ import { EscenaCodigo, GuionCodigo, Marca } from './types';
 
 export type PortadaProps = { guion: GuionCodigo; marca: Marca };
 
+const ES_VIDEO = (src?: string) => !!src && /\.(mp4|webm|mov)(\?|$)/i.test(src);
+
 const IMAGEN_DE_ESCENA = (e: EscenaCodigo): string | undefined => {
   const v = e.visual;
   if (!v) return undefined;
-  if (v.tipo === 'imagen') return v.imagenes[0]?.src;
-  if (v.tipo === 'dispositivo3d') return v.imagen;
+  if (v.tipo === 'imagen') return v.imagenes.find((im) => !ES_VIDEO(im.src))?.src;
+  if (v.tipo === 'dispositivo3d' && !ES_VIDEO(v.imagen)) return v.imagen;
   return undefined;
 };
 

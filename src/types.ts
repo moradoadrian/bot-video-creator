@@ -343,7 +343,17 @@ export type FocoImagen = { x: number; y: number; zoom?: number; etiqueta?: strin
  * Con `junto`, la toma se parte en diagonal: `src` a la izquierda y `junto` a la derecha.
  * Con `foco`, la cámara hace zoom dirigido a esa zona y dibuja un recuadro a mano alzada.
  */
-export type ImagenVisual = { src: string; junto?: string; texto?: string; detalle?: string; clave?: string; foco?: FocoImagen };
+export type ImagenVisual = {
+  src: string;
+  junto?: string;
+  texto?: string;
+  detalle?: string;
+  clave?: string;
+  foco?: FocoImagen;
+  /** Solo para clips de video (.mp4/.webm): segundo de inicio del recorte y velocidad de reproducción. */
+  desdeSeg?: number;
+  velocidad?: number;
+};
 
 type Comun = {
   slug: string;

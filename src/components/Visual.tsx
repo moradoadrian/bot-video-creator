@@ -1,11 +1,12 @@
 import React from 'react';
-import { Img, interpolate, random, spring, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
+import { Img, OffthreadVideo, Sequence, interpolate, random, spring, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 import { clavesDe, momentosClave } from '../momentos';
 import { BORDE, EDITOR, FONDO, MONO, TENUE, TEXTO, TINTA, TITULO } from '../temaCodigo';
 import { ItemVisual, Palabra, Veredicto, Visual } from '../types';
 import { IconoCirculo, LogoMarca, buscarMarca } from './IconosCodigo';
 import { AnotacionMano } from './AnotacionMano';
 import { EscenaVista, TIPOS_ESCENA } from './Escenas';
+import { MicroLottie } from './MicroLottie';
 import { Ctx, Textos, entrada, fijar, panelGlass, pop, sacudida, siluetaGlass, tarjeta, ultimo } from './visualComun';
 import {
   Curva,
@@ -1262,6 +1263,55 @@ const Imagenes: React.FC<{ v: Extract<Visual, { tipo: 'imagen' }>; ms: number[];
         const pFoco = f ? entrada(c, desde + 0.55, 110) : 0;
         const zoomFoco = f ? 1 + ((f.zoom ?? 1.65) - 1) * pFoco : 1;
         const origenFoco = f ? `${f.x}% ${f.y}%` : '50% 50%';
+        const esVideo = /\.(mp4|webm|mov)(\?|$)/i.test(im.src);
+        if (esVideo) {
+          const inicioFrame = Math.max(0, Math.round(desde * c.fps));
+          const trimFrames = Math.max(0, Math.round((im.desdeSeg ?? 0) * c.fps));
+          return (
+            <div key={i} style={{ position: 'absolute', inset: 0, clipPath: clip, background: `radial-gradient(ellipse at 50% 45%, ${acento}22 0%, #0E0C1E 75%)` }}>
+              <Sequence from={inicioFrame} layout="none">
+                <OffthreadVideo
+                  src={src}
+                  startFrom={trimFrames}
+                  playbackRate={im.velocidad ?? 1}
+                  muted
+                  style={{
+                    position: 'absolute',
+                    inset: 0,
+                    width: '100%',
+                    height: '100%',
+                    objectFit: 'contain',
+                    transform: `scale(${(1.03 - 0.03 * p).toFixed(4)})`,
+                    filter: 'drop-shadow(0 20px 44px rgba(0,0,0,0.65))',
+                  }}
+                />
+              </Sequence>
+              {/* Insignia sutil de demo real */}
+              <div
+                style={{
+                  position: 'absolute',
+                  top: 18,
+                  left: 20,
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: 8,
+                  padding: '6px 14px 6px 10px',
+                  borderRadius: 999,
+                  background: 'rgba(14, 12, 30, 0.82)',
+                  border: `1.5px solid ${acento}66`,
+                  fontFamily: MONO,
+                  fontWeight: 700,
+                  fontSize: 19,
+                  letterSpacing: '0.06em',
+                  color: TINTA,
+                }}
+              >
+                <MicroLottie tipo="pulse" size={20} loop />
+                <span>DEMO REAL</span>
+              </div>
+            </div>
+          );
+        }
         return (
           <div key={i} style={{ position: 'absolute', inset: 0, clipPath: clip }}>
             <Img
