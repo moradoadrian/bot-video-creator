@@ -46,8 +46,38 @@ export type TomaTerror = {
   camara?: CamaraTerror;
   transicion?: TransicionTomaTerror;
   editarAnterior?: boolean;
+  /** Reutiliza la primera foto del mismo escenario como referencia arquitectónica (nuevo ángulo, mismo lugar). */
+  referenciaEscenario?: boolean;
   imagen?: string;
 };
+
+/** Overlays diegéticos opcionales para historias de terror (nota de voz, notificación de madrugada o expediente). */
+export const OVERLAYS_TERROR = ['nota-voz', 'notificacion', 'expediente'] as const;
+export type OverlayTerror =
+  | {
+      tipo: 'nota-voz';
+      remitente: string;
+      hora?: string;
+      duracion?: string;
+      grabando?: boolean;
+      clave?: string;
+    }
+  | {
+      tipo: 'notificacion';
+      app: string;
+      remitente: string;
+      mensaje: string;
+      hora?: string;
+      clave?: string;
+    }
+  | {
+      tipo: 'expediente';
+      titulo: string;
+      texto: string;
+      fecha?: string;
+      sello?: string;
+      clave?: string;
+    };
 
 /** Guía fija para que todas las tomas de una historia parezcan de la misma película. */
 export type EstiloVisualTerror = {
@@ -58,13 +88,15 @@ export type EstiloVisualTerror = {
   camaraEtiqueta?: string;
 };
 
-/** Escena de una historia de terror: lugar, luz, sustos y tomas fotorrealistas opcionales. */
+/** Escena de una historia de terror: lugar, luz, sustos, tomas fotorrealistas y overlay diegético opcional. */
 export type EscenaTerror = Bloque & {
   escenario: EscenarioTerror;
   luz?: LuzTerror;
   eventos?: EventoTerror[];
   /** Tomas fotorrealistas generadas por IA; si faltan, la plantilla cae al escenario SVG. */
   tomas?: TomaTerror[];
+  /** Elemento diegético sobre la foto (nota de voz, notificación o expediente/bitácora). */
+  overlay?: OverlayTerror;
   /** La frase más fuerte cae en grande, palabra por palabra (máximo 5 palabras, copiada de la narración). */
   impacto?: Impacto;
 };
@@ -330,6 +362,8 @@ export type GuionTerror = Comun & {
   escenas: EscenaTerror[];
   /** Texto pequeño sobre el título del gancho. Por defecto: "Historia de terror". */
   etiqueta?: string;
+  /** Opcional: por defecto la portada usa el título del gancho. */
+  portada?: { titulo?: string; frase?: string };
 };
 export type Guion = GuionFiestas | GuionCodigo | GuionTerror;
 

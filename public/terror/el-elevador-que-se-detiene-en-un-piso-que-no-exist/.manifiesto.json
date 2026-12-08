@@ -1,0 +1,74 @@
+{
+  "b0-t0": {
+    "huella": "d83482f6631497548c68bdad6a86de3f695e1894188b911404e542f48c1d40de",
+    "archivo": "b0-t0.jpg",
+    "proveedor": "cloudflare",
+    "modo": "generacion"
+  },
+  "b1-t0": {
+    "huella": "3e4075f37fd14372aa9d2827f75062c19acf375ba10ede704f31e1c0161fb850",
+    "archivo": "b1-t0.jpg",
+    "proveedor": "cloudflare",
+    "modo": "generacion"
+  },
+  "b1-t1": {
+    "huella": "ff2aa1dfed571800eb64803a081efc089eb75dddae73f29a2ff8bc705c3423d5",
+    "archivo": "b1-t1.jpg",
+    "proveedor": "cloudflare",
+    "modo": "generacion"
+  },
+  "b2-t0": {
+    "huella": "0daaabe68ea6e316f27cab341e451c8ca4df0502a6b9a9c259b4163974b6d7b9",
+    "archivo": "b2-t0.jpg",
+    "proveedor": "cloudflare",
+    "modo": "generacion"
+  },
+  "b2-t1": {
+    "huella": "5648b321534176c9df0574f0ba147e721810f1cb97257d749465643f004e3d18",
+    "archivo": "b2-t1.jpg",
+    "proveedor": "cloudflare",
+    "modo": "generacion"
+  },
+  "b3-t0": {
+    "huella": "a46a38daab964ec231e9376e0419f38f1e17049ca851bfa75c94d4a78c07c21f",
+    "archivo": "b3-t0.jpg",
+    "proveedor": "cloudflare",
+    "modo": "generacion"
+  },
+  "b3-t1": {
+    "huella": "d9145362ef070aa2036126d4067669ace0a0a683df56835113d31b9815b5d71c",
+    "archivo": "b3-t1.jpg",
+    "proveedor": "cloudflare",
+    "modo": "edicion"
+  },
+  "b4-t0": {
+    "huella": "4b55849af44139bf2ed43313f52aed814ffa6d820de032a09b20be197b285ad4",
+    "archivo": "b4-t0.jpg",
+    "proveedor": "cloudflare",
+    "modo": "generacion"
+  },
+  "b4-t1": {
+    "huella": "1599a38b13fa1d73a55d2a8a47157df75d745b70848eb9553c9b3e6738c46f92",
+    "archivo": "b4-t1.jpg",
+    "proveedor": "cloudflare",
+    "modo": "generacion"
+  },
+  "b5-t0": {
+    "huella": "6a500b1f23550a692752cae1860a7861159501fa122b7e4a7687198f3d7099dc",
+    "archivo": "b5-t0.jpg",
+    "proveedor": "cloudflare",
+    "modo": "generacion"
+  },
+  "b5-t1": {
+    "huella": "cc004a3715acb4388bdc6d0cfd55a68b3ae47e86b617fe7ed5f4ac482fa0f829",
+    "archivo": "b5-t1.jpg",
+    "proveedor": "cloudflare",
+    "modo": "generacion"
+  },
+  "b5-t2": {
+    "huella": "39ce54013cbecfee29ecbd756a498656b5918484b848bc76004c804e1d22dc04",
+    "archivo": "b5-t2.jpg",
+    "proveedor": "cloudflare",
+    "modo": "generacion"
+  }
+}

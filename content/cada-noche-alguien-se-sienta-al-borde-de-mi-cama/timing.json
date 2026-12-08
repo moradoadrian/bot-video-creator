@@ -1,0 +1,1278 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    5.96,
+    17.32,
+    19.33,
+    18.76,
+    22.2,
+    19.33,
+    11.73
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "Cada",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "noche,",
+        "inicio": 0.32,
+        "fin": 0.96
+      },
+      {
+        "texto": "el",
+        "inicio": 1.04,
+        "fin": 1.12
+      },
+      {
+        "texto": "colchón",
+        "inicio": 1.2,
+        "fin": 1.52
+      },
+      {
+        "texto": "se",
+        "inicio": 1.6,
+        "fin": 1.76
+      },
+      {
+        "texto": "hunde",
+        "inicio": 1.8,
+        "fin": 2.08
+      },
+      {
+        "texto": "del",
+        "inicio": 2.16,
+        "fin": 2.24
+      },
+      {
+        "texto": "lado",
+        "inicio": 2.28,
+        "fin": 2.48
+      },
+      {
+        "texto": "izquierdo,",
+        "inicio": 2.56,
+        "fin": 3.6
+      },
+      {
+        "texto": "justo",
+        "inicio": 3.68,
+        "fin": 4.08
+      },
+      {
+        "texto": "donde",
+        "inicio": 4.16,
+        "fin": 4.4
+      },
+      {
+        "texto": "yo",
+        "inicio": 4.56,
+        "fin": 4.72
+      },
+      {
+        "texto": "nunca",
+        "inicio": 4.88,
+        "fin": 5.2
+      },
+      {
+        "texto": "duermo.",
+        "inicio": 5.28,
+        "fin": 5.92
+      }
+    ],
+    [
+      {
+        "texto": "Me",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "dio",
+        "inicio": 0.16,
+        "fin": 0.32
+      },
+      {
+        "texto": "risa.",
+        "inicio": 0.4,
+        "fin": 1.2
+      },
+      {
+        "texto": "Pensé",
+        "inicio": 1.28,
+        "fin": 1.6
+      },
+      {
+        "texto": "que",
+        "inicio": 1.68,
+        "fin": 1.76
+      },
+      {
+        "texto": "era",
+        "inicio": 1.84,
+        "fin": 1.92
+      },
+      {
+        "texto": "el",
+        "inicio": 1.96,
+        "fin": 2
+      },
+      {
+        "texto": "colchón",
+        "inicio": 2.08,
+        "fin": 2.4
+      },
+      {
+        "texto": "viejo.",
+        "inicio": 2.48,
+        "fin": 3.44
+      },
+      {
+        "texto": "Pero",
+        "inicio": 3.48,
+        "fin": 3.76
+      },
+      {
+        "texto": "una",
+        "inicio": 3.84,
+        "fin": 4.08
+      },
+      {
+        "texto": "semana",
+        "inicio": 4.16,
+        "fin": 4.48
+      },
+      {
+        "texto": "seguida,",
+        "inicio": 4.56,
+        "fin": 5.32
+      },
+      {
+        "texto": "a",
+        "inicio": 5.36,
+        "fin": 5.4
+      },
+      {
+        "texto": "la",
+        "inicio": 5.44,
+        "fin": 5.6
+      },
+      {
+        "texto": "misma",
+        "inicio": 5.68,
+        "fin": 6
+      },
+      {
+        "texto": "hora,",
+        "inicio": 6.08,
+        "fin": 6.747
+      },
+      {
+        "texto": "me",
+        "inicio": 6.773,
+        "fin": 6.8
+      },
+      {
+        "texto": "despertaba",
+        "inicio": 6.92,
+        "fin": 7.52
+      },
+      {
+        "texto": "con",
+        "inicio": 7.64,
+        "fin": 7.76
+      },
+      {
+        "texto": "esa",
+        "inicio": 7.84,
+        "fin": 8
+      },
+      {
+        "texto": "inclinación.",
+        "inicio": 8.08,
+        "fin": 9.48
+      },
+      {
+        "texto": "Compré",
+        "inicio": 9.52,
+        "fin": 9.84
+      },
+      {
+        "texto": "una",
+        "inicio": 9.92,
+        "fin": 10.08
+      },
+      {
+        "texto": "cámara",
+        "inicio": 10.12,
+        "fin": 10.4
+      },
+      {
+        "texto": "barata,",
+        "inicio": 10.48,
+        "fin": 11.24
+      },
+      {
+        "texto": "de",
+        "inicio": 11.28,
+        "fin": 11.36
+      },
+      {
+        "texto": "esas",
+        "inicio": 11.44,
+        "fin": 11.68
+      },
+      {
+        "texto": "de",
+        "inicio": 11.72,
+        "fin": 11.76
+      },
+      {
+        "texto": "bebé,",
+        "inicio": 11.84,
+        "fin": 12.507
+      },
+      {
+        "texto": "y",
+        "inicio": 12.533,
+        "fin": 12.56
+      },
+      {
+        "texto": "la",
+        "inicio": 12.64,
+        "fin": 12.72
+      },
+      {
+        "texto": "clavé",
+        "inicio": 12.8,
+        "fin": 13.08
+      },
+      {
+        "texto": "en",
+        "inicio": 13.12,
+        "fin": 13.2
+      },
+      {
+        "texto": "la",
+        "inicio": 13.24,
+        "fin": 13.28
+      },
+      {
+        "texto": "esquina",
+        "inicio": 13.36,
+        "fin": 13.68
+      },
+      {
+        "texto": "del",
+        "inicio": 13.76,
+        "fin": 13.84
+      },
+      {
+        "texto": "techo.",
+        "inicio": 13.92,
+        "fin": 14.88
+      },
+      {
+        "texto": "Dejé",
+        "inicio": 14.96,
+        "fin": 15.16
+      },
+      {
+        "texto": "grabar",
+        "inicio": 15.2,
+        "fin": 15.76
+      },
+      {
+        "texto": "toda",
+        "inicio": 15.84,
+        "fin": 16.08
+      },
+      {
+        "texto": "la",
+        "inicio": 16.16,
+        "fin": 16.24
+      },
+      {
+        "texto": "noche.",
+        "inicio": 16.36,
+        "fin": 17.36
+      }
+    ],
+    [
+      {
+        "texto": "A",
+        "inicio": 0,
+        "fin": 0.04
+      },
+      {
+        "texto": "la",
+        "inicio": 0.08,
+        "fin": 0.16
+      },
+      {
+        "texto": "mañana",
+        "inicio": 0.24,
+        "fin": 0.64
+      },
+      {
+        "texto": "revisé",
+        "inicio": 0.72,
+        "fin": 1.12
+      },
+      {
+        "texto": "el",
+        "inicio": 1.16,
+        "fin": 1.2
+      },
+      {
+        "texto": "video.",
+        "inicio": 1.28,
+        "fin": 2.32
+      },
+      {
+        "texto": "Nada.",
+        "inicio": 2.48,
+        "fin": 3.44
+      },
+      {
+        "texto": "Doce",
+        "inicio": 3.52,
+        "fin": 3.84
+      },
+      {
+        "texto": "minutos",
+        "inicio": 3.92,
+        "fin": 4.4
+      },
+      {
+        "texto": "de",
+        "inicio": 4.48,
+        "fin": 4.56
+      },
+      {
+        "texto": "mí",
+        "inicio": 4.6,
+        "fin": 4.72
+      },
+      {
+        "texto": "roncando,",
+        "inicio": 4.8,
+        "fin": 5.8
+      },
+      {
+        "texto": "con",
+        "inicio": 5.84,
+        "fin": 5.92
+      },
+      {
+        "texto": "el",
+        "inicio": 6,
+        "fin": 6.08
+      },
+      {
+        "texto": "zumbido",
+        "inicio": 6.12,
+        "fin": 6.56
+      },
+      {
+        "texto": "del",
+        "inicio": 6.64,
+        "fin": 6.72
+      },
+      {
+        "texto": "ventilador",
+        "inicio": 6.8,
+        "fin": 7.36
+      },
+      {
+        "texto": "de",
+        "inicio": 7.44,
+        "fin": 7.52
+      },
+      {
+        "texto": "fondo.",
+        "inicio": 7.56,
+        "fin": 8.52
+      },
+      {
+        "texto": "Casi",
+        "inicio": 8.56,
+        "fin": 8.8
+      },
+      {
+        "texto": "me",
+        "inicio": 8.88,
+        "fin": 8.96
+      },
+      {
+        "texto": "sentí",
+        "inicio": 9.12,
+        "fin": 9.44
+      },
+      {
+        "texto": "tonto.",
+        "inicio": 9.48,
+        "fin": 10.52
+      },
+      {
+        "texto": "Adelanté",
+        "inicio": 10.56,
+        "fin": 11.04
+      },
+      {
+        "texto": "un",
+        "inicio": 11.12,
+        "fin": 11.2
+      },
+      {
+        "texto": "poco",
+        "inicio": 11.24,
+        "fin": 11.44
+      },
+      {
+        "texto": "más.",
+        "inicio": 11.52,
+        "fin": 12.36
+      },
+      {
+        "texto": "Seguía",
+        "inicio": 12.4,
+        "fin": 12.88
+      },
+      {
+        "texto": "igual,",
+        "inicio": 12.96,
+        "fin": 13.787
+      },
+      {
+        "texto": "tranquilo,",
+        "inicio": 13.893,
+        "fin": 14.76
+      },
+      {
+        "texto": "aburrido.",
+        "inicio": 14.8,
+        "fin": 15.96
+      },
+      {
+        "texto": "Y",
+        "inicio": 16,
+        "fin": 16.08
+      },
+      {
+        "texto": "entonces",
+        "inicio": 16.24,
+        "fin": 16.72
+      },
+      {
+        "texto": "el",
+        "inicio": 16.76,
+        "fin": 16.8
+      },
+      {
+        "texto": "ventilador",
+        "inicio": 16.88,
+        "fin": 17.6
+      },
+      {
+        "texto": "se",
+        "inicio": 17.68,
+        "fin": 17.76
+      },
+      {
+        "texto": "cortó",
+        "inicio": 17.8,
+        "fin": 18.16
+      },
+      {
+        "texto": "de",
+        "inicio": 18.24,
+        "fin": 18.32
+      },
+      {
+        "texto": "golpe.",
+        "inicio": 18.36,
+        "fin": 19.36
+      }
+    ],
+    [
+      {
+        "texto": "En",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "pantalla,",
+        "inicio": 0.24,
+        "fin": 0.96
+      },
+      {
+        "texto": "la",
+        "inicio": 1.04,
+        "fin": 1.12
+      },
+      {
+        "texto": "sábana",
+        "inicio": 1.2,
+        "fin": 1.6
+      },
+      {
+        "texto": "se",
+        "inicio": 1.68,
+        "fin": 1.76
+      },
+      {
+        "texto": "tensó.",
+        "inicio": 1.8,
+        "fin": 2.8
+      },
+      {
+        "texto": "El",
+        "inicio": 2.88,
+        "fin": 2.96
+      },
+      {
+        "texto": "colchón",
+        "inicio": 3.04,
+        "fin": 3.52
+      },
+      {
+        "texto": "se",
+        "inicio": 3.6,
+        "fin": 3.68
+      },
+      {
+        "texto": "hundió",
+        "inicio": 3.76,
+        "fin": 4.08
+      },
+      {
+        "texto": "despacio,",
+        "inicio": 4.24,
+        "fin": 5.24
+      },
+      {
+        "texto": "como",
+        "inicio": 5.28,
+        "fin": 5.44
+      },
+      {
+        "texto": "si",
+        "inicio": 5.52,
+        "fin": 5.6
+      },
+      {
+        "texto": "alguien",
+        "inicio": 5.68,
+        "fin": 6.16
+      },
+      {
+        "texto": "muy",
+        "inicio": 6.2,
+        "fin": 6.48
+      },
+      {
+        "texto": "cuidadoso",
+        "inicio": 6.52,
+        "fin": 7.16
+      },
+      {
+        "texto": "se",
+        "inicio": 7.2,
+        "fin": 7.28
+      },
+      {
+        "texto": "sentara.",
+        "inicio": 7.36,
+        "fin": 8.64
+      },
+      {
+        "texto": "No",
+        "inicio": 8.72,
+        "fin": 8.88
+      },
+      {
+        "texto": "había",
+        "inicio": 8.96,
+        "fin": 9.36
+      },
+      {
+        "texto": "nadie.",
+        "inicio": 9.52,
+        "fin": 10.44
+      },
+      {
+        "texto": "Solo",
+        "inicio": 10.48,
+        "fin": 10.8
+      },
+      {
+        "texto": "la",
+        "inicio": 10.88,
+        "fin": 10.96
+      },
+      {
+        "texto": "marca.",
+        "inicio": 11.52,
+        "fin": 12.107
+      },
+      {
+        "texto": "Y",
+        "inicio": 12.133,
+        "fin": 12.16
+      },
+      {
+        "texto": "mi",
+        "inicio": 12.24,
+        "fin": 12.32
+      },
+      {
+        "texto": "cuerpo",
+        "inicio": 12.4,
+        "fin": 12.72
+      },
+      {
+        "texto": "en",
+        "inicio": 12.76,
+        "fin": 12.8
+      },
+      {
+        "texto": "el",
+        "inicio": 12.88,
+        "fin": 12.96
+      },
+      {
+        "texto": "video",
+        "inicio": 13.2,
+        "fin": 13.44
+      },
+      {
+        "texto": "se",
+        "inicio": 13.52,
+        "fin": 13.6
+      },
+      {
+        "texto": "giró",
+        "inicio": 13.64,
+        "fin": 13.92
+      },
+      {
+        "texto": "hacia",
+        "inicio": 13.96,
+        "fin": 14.24
+      },
+      {
+        "texto": "ese",
+        "inicio": 14.32,
+        "fin": 14.48
+      },
+      {
+        "texto": "lado,",
+        "inicio": 14.56,
+        "fin": 15.32
+      },
+      {
+        "texto": "dormido,",
+        "inicio": 15.36,
+        "fin": 16.4
+      },
+      {
+        "texto": "como",
+        "inicio": 16.48,
+        "fin": 16.56
+      },
+      {
+        "texto": "si",
+        "inicio": 16.64,
+        "fin": 16.72
+      },
+      {
+        "texto": "quisiera",
+        "inicio": 16.84,
+        "fin": 17.2
+      },
+      {
+        "texto": "abrazarlo.",
+        "inicio": 17.28,
+        "fin": 18.8
+      }
+    ],
+    [
+      {
+        "texto": "Esa",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "noche",
+        "inicio": 0.32,
+        "fin": 0.72
+      },
+      {
+        "texto": "no",
+        "inicio": 0.8,
+        "fin": 0.88
+      },
+      {
+        "texto": "dormí.",
+        "inicio": 0.96,
+        "fin": 2.08
+      },
+      {
+        "texto": "Me",
+        "inicio": 2.16,
+        "fin": 2.24
+      },
+      {
+        "texto": "quedé",
+        "inicio": 2.28,
+        "fin": 2.48
+      },
+      {
+        "texto": "sentado",
+        "inicio": 2.64,
+        "fin": 3.04
+      },
+      {
+        "texto": "contra",
+        "inicio": 3.16,
+        "fin": 3.28
+      },
+      {
+        "texto": "la",
+        "inicio": 3.36,
+        "fin": 3.44
+      },
+      {
+        "texto": "pared,",
+        "inicio": 3.52,
+        "fin": 4.12
+      },
+      {
+        "texto": "mirando",
+        "inicio": 4.16,
+        "fin": 4.56
+      },
+      {
+        "texto": "el",
+        "inicio": 4.64,
+        "fin": 4.72
+      },
+      {
+        "texto": "lado",
+        "inicio": 4.76,
+        "fin": 4.96
+      },
+      {
+        "texto": "izquierdo.",
+        "inicio": 5.04,
+        "fin": 6.293
+      },
+      {
+        "texto": "Todo",
+        "inicio": 6.427,
+        "fin": 6.56
+      },
+      {
+        "texto": "quieto.",
+        "inicio": 6.72,
+        "fin": 7.72
+      },
+      {
+        "texto": "Hasta",
+        "inicio": 7.76,
+        "fin": 8
+      },
+      {
+        "texto": "olí",
+        "inicio": 8.08,
+        "fin": 8.32
+      },
+      {
+        "texto": "un",
+        "inicio": 8.4,
+        "fin": 8.48
+      },
+      {
+        "texto": "perfume",
+        "inicio": 8.64,
+        "fin": 9.04
+      },
+      {
+        "texto": "dulce,",
+        "inicio": 9.08,
+        "fin": 9.88
+      },
+      {
+        "texto": "ajeno,",
+        "inicio": 9.92,
+        "fin": 10.693
+      },
+      {
+        "texto": "que",
+        "inicio": 10.747,
+        "fin": 10.8
+      },
+      {
+        "texto": "no",
+        "inicio": 10.88,
+        "fin": 10.96
+      },
+      {
+        "texto": "era",
+        "inicio": 11.04,
+        "fin": 11.2
+      },
+      {
+        "texto": "mío.",
+        "inicio": 11.28,
+        "fin": 12.32
+      },
+      {
+        "texto": "Respiré",
+        "inicio": 12.4,
+        "fin": 12.72
+      },
+      {
+        "texto": "hondo,",
+        "inicio": 12.8,
+        "fin": 13.48
+      },
+      {
+        "texto": "aliviado.",
+        "inicio": 13.52,
+        "fin": 14.8
+      },
+      {
+        "texto": "Nada",
+        "inicio": 14.88,
+        "fin": 15.2
+      },
+      {
+        "texto": "se",
+        "inicio": 15.28,
+        "fin": 15.36
+      },
+      {
+        "texto": "movía.",
+        "inicio": 15.52,
+        "fin": 16.52
+      },
+      {
+        "texto": "Y",
+        "inicio": 16.56,
+        "fin": 16.6
+      },
+      {
+        "texto": "entonces",
+        "inicio": 16.64,
+        "fin": 17.68
+      },
+      {
+        "texto": "escuché",
+        "inicio": 17.76,
+        "fin": 18.24
+      },
+      {
+        "texto": "la",
+        "inicio": 18.32,
+        "fin": 18.4
+      },
+      {
+        "texto": "respiración.",
+        "inicio": 18.52,
+        "fin": 19.92
+      },
+      {
+        "texto": "Salía",
+        "inicio": 20,
+        "fin": 20.48
+      },
+      {
+        "texto": "de",
+        "inicio": 20.52,
+        "fin": 20.56
+      },
+      {
+        "texto": "atrás",
+        "inicio": 20.64,
+        "fin": 21.04
+      },
+      {
+        "texto": "de",
+        "inicio": 21.12,
+        "fin": 21.2
+      },
+      {
+        "texto": "mí.",
+        "inicio": 21.28,
+        "fin": 22.24
+      }
+    ],
+    [
+      {
+        "texto": "Volví",
+        "inicio": 0,
+        "fin": 0.4
+      },
+      {
+        "texto": "a",
+        "inicio": 0.44,
+        "fin": 0.48
+      },
+      {
+        "texto": "ver",
+        "inicio": 0.56,
+        "fin": 0.64
+      },
+      {
+        "texto": "el",
+        "inicio": 0.72,
+        "fin": 0.8
+      },
+      {
+        "texto": "video,",
+        "inicio": 1.04,
+        "fin": 1.68
+      },
+      {
+        "texto": "ahora",
+        "inicio": 1.76,
+        "fin": 2.08
+      },
+      {
+        "texto": "con",
+        "inicio": 2.16,
+        "fin": 2.32
+      },
+      {
+        "texto": "calma.",
+        "inicio": 2.4,
+        "fin": 3.36
+      },
+      {
+        "texto": "En",
+        "inicio": 3.44,
+        "fin": 3.52
+      },
+      {
+        "texto": "ninguna",
+        "inicio": 3.6,
+        "fin": 4.08
+      },
+      {
+        "texto": "parte",
+        "inicio": 4.24,
+        "fin": 4.44
+      },
+      {
+        "texto": "aparecía",
+        "inicio": 4.48,
+        "fin": 5.04
+      },
+      {
+        "texto": "yo",
+        "inicio": 5.12,
+        "fin": 5.28
+      },
+      {
+        "texto": "sentado",
+        "inicio": 5.36,
+        "fin": 5.76
+      },
+      {
+        "texto": "en",
+        "inicio": 5.8,
+        "fin": 5.84
+      },
+      {
+        "texto": "la",
+        "inicio": 5.92,
+        "fin": 6
+      },
+      {
+        "texto": "pared.",
+        "inicio": 6.48,
+        "fin": 7
+      },
+      {
+        "texto": "Esa",
+        "inicio": 7.04,
+        "fin": 7.28
+      },
+      {
+        "texto": "noche",
+        "inicio": 7.4,
+        "fin": 7.92
+      },
+      {
+        "texto": "la",
+        "inicio": 8,
+        "fin": 8.16
+      },
+      {
+        "texto": "cámara",
+        "inicio": 8.24,
+        "fin": 8.56
+      },
+      {
+        "texto": "me",
+        "inicio": 8.6,
+        "fin": 8.64
+      },
+      {
+        "texto": "mostraba",
+        "inicio": 8.72,
+        "fin": 9.2
+      },
+      {
+        "texto": "dormido,",
+        "inicio": 9.24,
+        "fin": 10.12
+      },
+      {
+        "texto": "en",
+        "inicio": 10.16,
+        "fin": 10.24
+      },
+      {
+        "texto": "la",
+        "inicio": 10.32,
+        "fin": 10.4
+      },
+      {
+        "texto": "cama,",
+        "inicio": 10.48,
+        "fin": 11.24
+      },
+      {
+        "texto": "hasta",
+        "inicio": 11.28,
+        "fin": 11.52
+      },
+      {
+        "texto": "el",
+        "inicio": 11.6,
+        "fin": 11.68
+      },
+      {
+        "texto": "amanecer.",
+        "inicio": 11.8,
+        "fin": 12.987
+      },
+      {
+        "texto": "Y",
+        "inicio": 13.013,
+        "fin": 13.04
+      },
+      {
+        "texto": "la",
+        "inicio": 13.12,
+        "fin": 13.2
+      },
+      {
+        "texto": "hendidura",
+        "inicio": 13.333,
+        "fin": 14.08
+      },
+      {
+        "texto": "seguía",
+        "inicio": 14.16,
+        "fin": 14.72
+      },
+      {
+        "texto": "ahí.",
+        "inicio": 14.8,
+        "fin": 15.72
+      },
+      {
+        "texto": "Lo",
+        "inicio": 15.76,
+        "fin": 15.84
+      },
+      {
+        "texto": "que",
+        "inicio": 15.92,
+        "fin": 16
+      },
+      {
+        "texto": "me",
+        "inicio": 16.04,
+        "fin": 16.08
+      },
+      {
+        "texto": "abrazaba",
+        "inicio": 16.16,
+        "fin": 16.72
+      },
+      {
+        "texto": "durmiendo,",
+        "inicio": 16.84,
+        "fin": 18.04
+      },
+      {
+        "texto": "era",
+        "inicio": 18.08,
+        "fin": 18.32
+      },
+      {
+        "texto": "yo.",
+        "inicio": 18.4,
+        "fin": 19.36
+      }
+    ],
+    [
+      {
+        "texto": "Fíjate",
+        "inicio": 0,
+        "fin": 0.48
+      },
+      {
+        "texto": "bien",
+        "inicio": 0.52,
+        "fin": 0.8
+      },
+      {
+        "texto": "en",
+        "inicio": 0.84,
+        "fin": 0.88
+      },
+      {
+        "texto": "el",
+        "inicio": 0.96,
+        "fin": 1.04
+      },
+      {
+        "texto": "lado",
+        "inicio": 1.12,
+        "fin": 1.36
+      },
+      {
+        "texto": "de",
+        "inicio": 1.44,
+        "fin": 1.52
+      },
+      {
+        "texto": "tu",
+        "inicio": 1.6,
+        "fin": 1.68
+      },
+      {
+        "texto": "cama",
+        "inicio": 1.72,
+        "fin": 2
+      },
+      {
+        "texto": "que",
+        "inicio": 2.08,
+        "fin": 2.24
+      },
+      {
+        "texto": "nunca",
+        "inicio": 2.32,
+        "fin": 2.64
+      },
+      {
+        "texto": "usas.",
+        "inicio": 2.8,
+        "fin": 3.84
+      },
+      {
+        "texto": "Quizá",
+        "inicio": 4,
+        "fin": 4.56
+      },
+      {
+        "texto": "ya",
+        "inicio": 4.72,
+        "fin": 4.88
+      },
+      {
+        "texto": "no",
+        "inicio": 4.92,
+        "fin": 4.96
+      },
+      {
+        "texto": "está",
+        "inicio": 5.04,
+        "fin": 5.32
+      },
+      {
+        "texto": "vacío.",
+        "inicio": 5.36,
+        "fin": 6.44
+      },
+      {
+        "texto": "Cuéntame",
+        "inicio": 6.48,
+        "fin": 6.8
+      },
+      {
+        "texto": "en",
+        "inicio": 6.84,
+        "fin": 6.88
+      },
+      {
+        "texto": "los",
+        "inicio": 6.96,
+        "fin": 7.04
+      },
+      {
+        "texto": "comentarios",
+        "inicio": 7.12,
+        "fin": 7.76
+      },
+      {
+        "texto": "si",
+        "inicio": 7.84,
+        "fin": 7.92
+      },
+      {
+        "texto": "te",
+        "inicio": 7.96,
+        "fin": 8
+      },
+      {
+        "texto": "ha",
+        "inicio": 8.08,
+        "fin": 8.16
+      },
+      {
+        "texto": "pasado",
+        "inicio": 8.28,
+        "fin": 8.64
+      },
+      {
+        "texto": "algo",
+        "inicio": 8.72,
+        "fin": 8.96
+      },
+      {
+        "texto": "parecido",
+        "inicio": 9.04,
+        "fin": 9.92
+      },
+      {
+        "texto": "y",
+        "inicio": 10,
+        "fin": 10.16
+      },
+      {
+        "texto": "sigue",
+        "inicio": 10.28,
+        "fin": 10.56
+      },
+      {
+        "texto": "este",
+        "inicio": 10.64,
+        "fin": 10.88
+      },
+      {
+        "texto": "canal.",
+        "inicio": 11,
+        "fin": 11.76
+      }
+    ]
+  ]
+}

@@ -1,28 +1,55 @@
 /**
  * Plantilla del canal de terror.
  * - Con `tomas` generadas (`npm run visuales:terror`): planos fotorrealistas multi-toma sincronizados con la voz,
- *   movimientos de cámara, atmósfera (polvo, bruma, lluvia) y estética cine 35mm / VHS / CCTV.
+ *   movimientos de cámara, atmósfera (polvo, bruma, lluvia, relámpagos), visión de túnel al latido,
+ *   transiciones temáticas por estética (`cine` 35mm / `vhs` / `cctv`) y grading separado de la UI.
  * - Sin `tomas`: respaldo en escenarios SVG (bosque, casa, pasillo, cuarto, carretera, cementerio).
  * Como todo lo demás del repo, cada cuadro sale del número de cuadro: mismo guion y voz, mismo video.
  */
 import '@fontsource/cormorant-garamond/600.css';
 import '@fontsource/cormorant-garamond/700.css';
 import '@fontsource/jetbrains-mono/600.css';
-import '@fontsource/nunito/800.css';
+import '@fontsource/plus-jakarta-sans/700.css';
+import '@fontsource/plus-jakarta-sans/800.css';
+import { useAudioData, visualizeAudio } from '@remotion/media-utils';
 import { noise2D } from '@remotion/noise';
 import React from 'react';
-import { AbsoluteFill, Audio, Sequence, interpolate, random, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
+import { AbsoluteFill, Audio, Sequence, interpolate, random, staticFile, useCurrentFrame } from 'remotion';
 import { FPS, framesPorBloque } from './bloques';
 import { ANCLAS, Escenario, Figura } from './components/EscenariosTerror';
+import { OverlayTerrorVista } from './components/OverlaysTerror';
 import { PostProceso } from './components/Produccion';
-import { AtmosferaCine, CapaEstetica, TomasCine, tiemposTomas, volumenAmbienteTerror } from './components/TerrorCine';
+import {
+  AtmosferaCine,
+  CapaGrading,
+  CapaHudEstetica,
+  SombraProyectada,
+  TensionTunel,
+  TomasCine,
+  TransicionBloqueTerror,
+  tiemposTomas,
+  volumenAmbienteTerror,
+} from './components/TerrorCine';
 import { momentosClave, normalizar, tiemposFrase, ventanaImpacto } from './momentos';
 import { agruparPalabras, indiceActual } from './subtitulos';
-import { EscenarioTerror, EstiloVisualTerror, EventoTerror, Impacto, LuzTerror, Palabra, TerrorProps, TipoEventoTerror, TomaTerror } from './types';
+import {
+  EscenarioTerror,
+  EstiloTerror,
+  EstiloVisualTerror,
+  EventoTerror,
+  Impacto,
+  LuzTerror,
+  OverlayTerror,
+  Palabra,
+  TerrorProps,
+  TipoEventoTerror,
+  TomaTerror,
+} from './types';
 
 const SERIF = '"Cormorant Garamond", Georgia, serif';
-const TEXTO = 'Nunito, system-ui, sans-serif';
-const HUESO = '#E8D9B5';
+const TEXTO = '"Plus Jakarta Sans", system-ui, sans-serif';
+const MONO = '"JetBrains Mono", monospace';
+const HUESO = '#EDE0C4';
 const fijar = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
 const c01 = (x: number) => Math.min(1, Math.max(0, x));
 const easeOut = (x: number) => 1 - (1 - c01(x)) ** 3;
@@ -35,6 +62,7 @@ type BloqueT = {
   luz: LuzTerror;
   eventos: EventoTerror[];
   tomas?: TomaTerror[];
+  overlay?: OverlayTerror;
   impacto?: Impacto;
   numero?: number;
 };
@@ -79,18 +107,18 @@ const SFX: Record<TipoEventoTerror, { archivo: string; volumen: number; eleven: 
 const primero = (ev: { tipo: TipoEventoTerror; t: number }[], tipo: TipoEventoTerror) => ev.find((e) => e.tipo === tipo)?.t ?? null;
 
 /** Nivel de luz 0–1: el parpadeo falla a saltos, el apagón va a negro y vuelve despacio. */
-const nivelLuz = (ev: { tipo: TipoEventoTerror; t: number }[], t: number, luz: LuzTerror) => {
+const nivelLuz = (ev: { tipo: TipoEventoTerror; t: number }[], t: number, luz: LuzTerror, energiaVoz = 0) => {
   let n = 1;
   ev.forEach((e, i) => {
     const d = t - e.t;
     if (e.tipo === 'parpadeo' && d >= 0 && d < 1.3) n = Math.min(n, random(`parpadeo-${i}-${Math.floor(d * 14)}`) > 0.5 ? 1 : 0.1);
     if (e.tipo === 'apagon' && d >= 0) n = Math.min(n, interpolate(d, [0, 0.95, 1.6], [0, 0, 1], fijar));
   });
-  if (luz === 'vela') n *= 0.9 + 0.1 * noise2D('vela', t * 2.5, 0);
-  return n;
+  if (luz === 'vela') n *= 0.88 + 0.1 * noise2D('vela', t * 2.5, 0) + energiaVoz * 0.04;
+  return Math.min(1, n);
 };
 
-/** Niebla: manchas grandes y tenues que se arrastran a distinta velocidad. */
+/** Niebla para el modo respaldo SVG. */
 const Niebla: React.FC<{ t: number; densa: boolean }> = ({ t, densa }) => (
   <AbsoluteFill style={{ pointerEvents: 'none', mixBlendMode: 'screen' }}>
     {Array.from({ length: 7 }, (_, i) => {
@@ -143,7 +171,7 @@ const Ojos: React.FC<{ x: number; y: number; tam: number; abiertos: number }> = 
   );
 };
 
-/** Puerta que se entreabre: el panel gira sobre su bisagra izquierda y deja salir luz. */
+/** Puerta que se entreabre (respaldo SVG). */
 const Puerta: React.FC<{ p: { x: number; y: number; ancho: number; alto: number }; abre: number }> = ({ p, abre }) => (
   <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: 'absolute', inset: 0 }}>
     <defs>
@@ -153,7 +181,6 @@ const Puerta: React.FC<{ p: { x: number; y: number; ancho: number; alto: number 
       </linearGradient>
     </defs>
     <rect x={p.x} y={p.y} width={p.ancho} height={p.alto} fill="url(#luz-puerta)" opacity={abre * 0.75} />
-    {/* Haz de luz que cae al piso */}
     <path
       d={`M${p.x + p.ancho * (1 - abre * 0.6)} ${p.y + p.alto} L${p.x + p.ancho} ${p.y + p.alto} L${p.x + p.ancho + p.ancho * 1.2} ${p.y + p.alto * 1.5} L${p.x - p.ancho * 0.2} ${p.y + p.alto * 1.5} Z`}
       fill="#ffcf8a"
@@ -163,10 +190,9 @@ const Puerta: React.FC<{ p: { x: number; y: number; ancho: number; alto: number 
   </svg>
 );
 
-/** Huella de una mano en el vidrio: palma y cinco dedos, con un escurrido. */
+/** Huella de una mano en el vidrio (respaldo SVG). */
 const Mano: React.FC<{ x: number; y: number; tam: number; aparece: number }> = ({ x, y, tam, aparece }) => {
   if (aparece <= 0) return null;
-  // [x, y, giro, largo] de cada dedo: índice a meñique y el pulgar abierto hacia un lado
   const dedos = [
     [-30, -96, -10, 42],
     [-8, -108, -2, 47],
@@ -188,8 +214,19 @@ const Mano: React.FC<{ x: number; y: number; tam: number; aparece: number }> = (
   );
 };
 
-/** Subtítulo: frases cortas en blanco, la palabra que se dice en rojo. Sin tiempos reales, se reparte por longitud. */
-const Subtitulo: React.FC<{ narracion: string; duracion: number; palabras?: Palabra[]; ocultar: number; acento: string }> = ({ narracion, duracion, palabras, ocultar, acento }) => {
+/**
+ * Subtítulo cinematográfico (Plus Jakarta Sans 800):
+ * - Vive ENCIMA del color grading (el rojo carmesí jamás se desatura en CCTV).
+ * - Sombra suave multicapa de cine y micro-pulso en la palabra hablada.
+ */
+const Subtitulo: React.FC<{
+  narracion: string;
+  duracion: number;
+  palabras?: Palabra[];
+  ocultar: number;
+  acento: string;
+  energiaVoz?: number;
+}> = ({ narracion, duracion, palabras, ocultar, acento, energiaVoz = 0 }) => {
   const frame = useCurrentFrame();
   const t = frame / FPS;
   const dichas = React.useMemo(() => {
@@ -206,36 +243,46 @@ const Subtitulo: React.FC<{ narracion: string; duracion: number; palabras?: Pala
   const grupos = agruparPalabras(dichas, 4);
   const grupo = grupos[indiceActual(grupos, (g) => g[0].inicio, t)];
   const activa = indiceActual(grupo, (p) => p.inicio, t);
-  const entra = easeOut((t - grupo[0].inicio) / 0.25);
+  const entra = easeOut((t - grupo[0].inicio) / 0.22);
+
   return (
     <div
       style={{
         position: 'absolute',
-        top: 1330,
-        left: 70,
-        right: 170,
+        top: 1320,
+        left: 72,
+        right: 148,
         display: 'flex',
         flexWrap: 'wrap',
         justifyContent: 'center',
+        alignItems: 'baseline',
         columnGap: 16,
-        rowGap: 4,
+        rowGap: 6,
         fontFamily: TEXTO,
         fontWeight: 800,
-        fontSize: 58,
-        lineHeight: 1.15,
+        fontSize: 56,
+        lineHeight: 1.18,
+        letterSpacing: '-0.015em',
         textAlign: 'center',
         opacity: (1 - ocultar) * entra,
-        transform: `translateY(${(1 - entra) * 10}px)`,
+        transform: `translateY(${(1 - entra) * 12}px)`,
       }}
     >
       {grupo.map((p, i) => {
         const on = i === activa && t >= p.inicio;
+        const pasado = i < activa;
+        const pop = on ? easeOut((t - p.inicio) / 0.14) : 0;
+        const brillo = 20 + energiaVoz * 14;
         return (
           <span
             key={i}
             style={{
-              color: on ? acento : i < activa ? '#F4EFE6' : 'rgba(244,239,230,0.6)',
-              textShadow: on ? `0 0 22px ${acento}AA, 0 4px 0 #000, 0 0 18px #000` : '0 4px 0 #000, 0 0 18px #000, 0 0 36px #000',
+              display: 'inline-block',
+              color: on ? acento : pasado ? '#F6F1E8' : 'rgba(246,241,232,0.58)',
+              transform: on ? `scale(${(1 + pop * 0.045).toFixed(3)}) translateY(${(-pop * 2).toFixed(1)}px)` : undefined,
+              textShadow: on
+                ? `0 0 ${brillo.toFixed(0)}px ${acento}B8, 0 4px 16px rgba(0,0,0,0.96), 0 1px 3px rgba(0,0,0,0.98)`
+                : '0 4px 18px rgba(0,0,0,0.96), 0 1px 4px rgba(0,0,0,0.98), 0 0 34px rgba(0,0,0,0.85)',
             }}
           >
             {p.texto}
@@ -247,7 +294,14 @@ const Subtitulo: React.FC<{ narracion: string; duracion: number; palabras?: Pala
 };
 
 /** La frase más fuerte cae en grande, palabra por palabra, y tiembla. */
-const ImpactoTerror: React.FC<{ frase: string; tiempos: number[]; desde: number; hasta: number; resaltar?: string; acento: string }> = ({ frase, tiempos, desde, hasta, resaltar, acento }) => {
+const ImpactoTerror: React.FC<{ frase: string; tiempos: number[]; desde: number; hasta: number; resaltar?: string; acento: string }> = ({
+  frase,
+  tiempos,
+  desde,
+  hasta,
+  resaltar,
+  acento,
+}) => {
   const frame = useCurrentFrame();
   const t = frame / FPS;
   if (t < desde || t > hasta) return null;
@@ -259,7 +313,7 @@ const ImpactoTerror: React.FC<{ frase: string; tiempos: number[]; desde: number;
   const fs = Math.round(Math.min(160, 860 / (larga * 0.72), (860 * 3) / (palabras.join(' ').length * 0.72)));
   return (
     <AbsoluteFill style={{ pointerEvents: 'none' }}>
-      <AbsoluteFill style={{ background: `rgba(0,0,0,${0.62 * peso})` }} />
+      <AbsoluteFill style={{ background: `radial-gradient(ellipse 85% 65% at 50% 45%, rgba(0,0,0,${(0.76 * peso).toFixed(3)}) 0%, rgba(0,0,0,${(0.55 * peso).toFixed(3)}) 100%)` }} />
       <div
         style={{
           position: 'absolute',
@@ -279,9 +333,8 @@ const ImpactoTerror: React.FC<{ frase: string; tiempos: number[]; desde: number;
           const d = t - (tiempos[i] - 0.04);
           const s = easeOut(d / 0.22);
           const destacada = clave !== null && normalizar(p) === clave;
-          // Temblor nervioso: unos píxeles al azar cada dos cuadros
-          const jx = (random(`imp-${i}-${Math.floor(frame / 2)}`) - 0.5) * (destacada ? 10 : 4);
-          const jy = (random(`imp-y-${i}-${Math.floor(frame / 2)}`) - 0.5) * (destacada ? 8 : 3);
+          const jx = (random(`imp-${i}-${Math.floor(frame / 2)}`) - 0.5) * (destacada ? 9 : 3.5);
+          const jy = (random(`imp-y-${i}-${Math.floor(frame / 2)}`) - 0.5) * (destacada ? 7 : 2.5);
           return (
             <span
               key={i}
@@ -292,11 +345,11 @@ const ImpactoTerror: React.FC<{ frase: string; tiempos: number[]; desde: number;
                 lineHeight: 1,
                 textTransform: 'uppercase',
                 color: destacada ? acento : HUESO,
-                textShadow: destacada ? `0 0 40px ${acento}, 0 6px 0 #000` : '0 6px 0 #000, 0 0 30px #000',
+                textShadow: destacada ? `0 0 42px ${acento}CC, 0 8px 28px rgba(0,0,0,0.98)` : '0 8px 26px rgba(0,0,0,0.96), 0 0 32px rgba(0,0,0,0.9)',
                 opacity: d < 0 ? 0 : s,
                 visibility: d < 0 ? 'hidden' : 'visible',
-                transform: `translate(${jx}px, ${jy}px) scale(${1.5 - 0.5 * s})`,
-                filter: s < 0.9 ? `blur(${(1 - s) * 12}px)` : undefined,
+                transform: `translate(${jx}px, ${jy}px) scale(${1.45 - 0.45 * s})`,
+                filter: s < 0.9 ? `blur(${(1 - s) * 10}px)` : undefined,
               }}
             >
               {p}
@@ -329,9 +382,10 @@ const Efectos: React.FC<{ eventos: { tipo: TipoEventoTerror; t: number }[]; efec
   </>
 );
 
-const BloqueTerror: React.FC<{
+type BloqueProps = {
   b: BloqueT;
   indice: number;
+  desdeGlobal: number;
   duracion: number;
   frames: number;
   palabras?: Palabra[];
@@ -342,11 +396,50 @@ const BloqueTerror: React.FC<{
   efectos?: Record<string, string>;
   estiloVisual?: EstiloVisualTerror;
   esPrimero: boolean;
-}> = ({ b, indice, duracion, frames, palabras, acento, etiqueta, ctaSecundario, sonidos, efectos, estiloVisual, esPrimero }) => {
+  esClimax: boolean;
+  glitchGlobal: number;
+  energiaVoz?: number;
+  bandasVoz?: number[];
+};
+
+/** Calcula energía instantánea (0–1) y espectro de la voz real del bloque para modular luz y overlays. */
+const BloqueTerrorConAudio: React.FC<Omit<BloqueProps, 'energiaVoz' | 'bandasVoz'> & { audioSrc: string }> = ({ audioSrc, ...props }) => {
   const frame = useCurrentFrame();
+  const data = useAudioData(audioSrc);
+  const { energiaVoz, bandasVoz } = React.useMemo(() => {
+    if (!data) return { energiaVoz: 0, bandasVoz: undefined };
+    const bandas = visualizeAudio({ fps: FPS, frame, audioData: data, numberOfSamples: 16 });
+    const avg = bandas.slice(0, 6).reduce((a, v) => a + v, 0) / 6;
+    return { energiaVoz: Math.min(1, avg * 3.8), bandasVoz: bandas };
+  }, [data, frame]);
+  return <BloqueTerror {...props} energiaVoz={energiaVoz} bandasVoz={bandasVoz} />;
+};
+
+const BloqueTerror: React.FC<BloqueProps> = ({
+  b,
+  indice,
+  desdeGlobal,
+  duracion,
+  frames,
+  palabras,
+  acento,
+  etiqueta,
+  ctaSecundario,
+  sonidos,
+  efectos,
+  estiloVisual,
+  esPrimero,
+  esClimax,
+  glitchGlobal,
+  energiaVoz = 0,
+  bandasVoz,
+}) => {
+  const frame = useCurrentFrame();
+  const frameGlobal = desdeGlobal + frame;
   const t = frame / FPS;
   const anclas = ANCLAS[b.escenario];
-  const estetica = estiloVisual?.estetica ?? 'cine';
+  const estetica: EstiloTerror = estiloVisual?.estetica ?? 'cine';
+  const esArchivo = estetica === 'cctv' || estetica === 'vhs';
 
   const ev = React.useMemo(() => {
     const ms = momentosClave(b.eventos.map((e) => e.clave), b.narracion, duracion, palabras);
@@ -358,8 +451,9 @@ const BloqueTerror: React.FC<{
     [b.tomas, b.narracion, duracion, palabras],
   );
   const conFoto = programadas.length > 0;
+  const usarGrading = conFoto || !!estiloVisual;
 
-  const luz = nivelLuz(ev, t, b.luz) * (b.tipo === 'cierre' ? (conFoto ? 0.48 : 0.55) : 1);
+  const luz = nivelLuz(ev, t, b.luz, energiaVoz) * (b.tipo === 'cierre' ? (conFoto ? 0.42 : 0.48) : 1);
 
   // Sacudida de cámara en golpes (seca e inmediata, aplica tanto a foto como a SVG)
   let sx = 0;
@@ -436,13 +530,15 @@ const BloqueTerror: React.FC<{
   }, [b.impacto, b.narracion, duracion, palabras]);
   const pesoImp = imp ? Math.min(interpolate(t, [imp.desde, imp.desde + 0.2], [0, 1], fijar), interpolate(t, [imp.hasta - 0.25, imp.hasta], [1, 0], fijar)) : 0;
 
-  // Entrada y salida a negro; el gancho arranca ya iluminado para no perder el primer segundo
-  const negro = Math.max(esPrimero ? 0 : interpolate(frame, [0, 8], [1, 0], fijar), interpolate(frame, [frames - 8, frames - 1], [0, 1], fijar));
-  const titulo = b.tipo === 'escena' ? Math.min(easeOut((t - 0.15) / 0.5), 1 - c01((t - 2.8) / 0.6)) : 1;
-  const topTitulo = conFoto && (estetica === 'vhs' || estetica === 'cctv') ? 245 : b.tipo === 'gancho' ? 210 : 200;
+  // Animación editorial de títulos (A24 / expediente)
+  const entraTitulo = easeOut((t - 0.12) / 0.48);
+  const saleTitulo = b.tipo === 'escena' ? 1 - c01((t - 2.85) / 0.55) : 1;
+  const opTitulo = b.tipo === 'escena' ? Math.min(entraTitulo, saleTitulo) : easeOut(t / 0.45);
+  const topTitulo = conFoto && esArchivo ? 236 : b.tipo === 'gancho' ? 200 : 196;
 
   return (
     <AbsoluteFill style={{ background: '#000', overflow: 'hidden' }}>
+      {/* 1. Imagen / Escenario + Atmósfera + Iluminación */}
       {conFoto ? (
         <AbsoluteFill style={{ transform: sx || sy ? `translate(${sx.toFixed(1)}px, ${sy.toFixed(1)}px) scale(1.03)` : undefined }}>
           <TomasCine
@@ -453,8 +549,7 @@ const BloqueTerror: React.FC<{
             esCierre={b.tipo === 'cierre'}
             semillaBloque={indice}
           />
-          <AtmosferaCine t={t} escenario={b.escenario} luz={b.luz} estetica={estetica} />
-          {/* Luz física sutil sobre la fotografía: no tapa la foto, la moldea */}
+          <AtmosferaCine t={t} escenario={b.escenario} luz={b.luz} estetica={estetica} semilla={indice} />
           {b.luz === 'linterna' && estetica !== 'cctv' && (
             <>
               <AbsoluteFill
@@ -465,7 +560,7 @@ const BloqueTerror: React.FC<{
               <AbsoluteFill
                 style={{
                   mixBlendMode: 'soft-light',
-                  background: `radial-gradient(circle 360px at ${lx}px ${ly}px, rgba(255,240,205,${0.28 * luz}) 0%, rgba(255,240,205,0) 75%)`,
+                  background: `radial-gradient(circle 360px at ${lx}px ${ly}px, rgba(255,240,205,${(0.28 + energiaVoz * 0.08) * luz}) 0%, rgba(255,240,205,0) 75%)`,
                 }}
               />
             </>
@@ -474,7 +569,7 @@ const BloqueTerror: React.FC<{
             <AbsoluteFill
               style={{
                 mixBlendMode: 'soft-light',
-                background: `radial-gradient(ellipse 880px 1080px at 32% 84%, rgba(255,155,65,${0.22 * luz}) 0%, rgba(0,0,0,0.12) 55%, rgba(0,0,0,0.5) 100%)`,
+                background: `radial-gradient(ellipse 880px 1080px at 32% 84%, rgba(255,155,65,${(0.22 + energiaVoz * 0.08) * luz}) 0%, rgba(0,0,0,0.12) 55%, rgba(0,0,0,0.5) 100%)`,
               }}
             />
           )}
@@ -486,11 +581,9 @@ const BloqueTerror: React.FC<{
           {anclas.puerta && b.eventos.some((e) => e.tipo === 'puerta') && <Puerta p={anclas.puerta} abre={abre} />}
           <Niebla t={t} densa={b.escenario === 'bosque' || b.escenario === 'cementerio' || b.escenario === 'carretera'} />
           {fig && figura && <Figura x={fig.x} y={fig.y} alto={fig.alto} opacidad={figura.op} balanceo={Math.sin(t * 0.9) * 1.2} />}
-          {/* Oscuridad: la linterna abre un círculo; la vela ilumina desde abajo; la luna deja todo en penumbra */}
           {b.luz === 'linterna' && (
             <>
               <AbsoluteFill style={{ background: `radial-gradient(circle 400px at ${lx}px ${ly}px, rgba(0,0,0,0) 0%, rgba(0,0,0,0.1) 50%, rgba(0,0,0,0.93) 100%)` }} />
-              {/* El haz aclara lo que toca, con un tono cálido de foco viejo */}
               <AbsoluteFill style={{ mixBlendMode: 'screen', background: `radial-gradient(circle 300px at ${lx}px ${ly}px, rgba(255,236,190,${0.2 * luz}) 0%, rgba(255,236,190,${0.08 * luz}) 55%, rgba(255,236,190,0) 100%)` }} />
             </>
           )}
@@ -498,105 +591,371 @@ const BloqueTerror: React.FC<{
             <AbsoluteFill style={{ background: 'radial-gradient(ellipse 900px 1100px at 30% 85%, rgba(255,150,60,0.12) 0%, rgba(0,0,0,0.12) 50%, rgba(0,0,0,0.6) 100%)' }} />
           )}
           <AbsoluteFill style={{ background: '#000', opacity: 1 - luz }} />
-          {/* Los ojos brillan aunque la luz se vaya */}
           <Ojos x={anclas.ojos.x} y={anclas.ojos.y} tam={anclas.ojos.tam} abiertos={abiertos} />
           <Mano x={anclas.mano.x} y={anclas.mano.y} tam={anclas.mano.tam} aparece={mano} />
         </AbsoluteFill>
       )}
 
-      {pSombra >= 0 && pSombra <= 1 && (
-        <div
-          style={{
-            position: 'absolute',
-            top: 80,
-            left: interpolate(pSombra, [0, 1], [-900, 1300]),
-            width: 760,
-            height: 1840,
-            borderRadius: '45%',
-            background: '#000',
-            filter: conFoto ? 'blur(68px)' : 'blur(50px)',
-            opacity: Math.sin(Math.PI * pSombra) * (conFoto ? 0.88 : 0.95),
-          }}
-        />
-      )}
-      <AbsoluteFill style={{ background: '#fff', opacity: flash, mixBlendMode: 'overlay' }} />
-      <AbsoluteFill style={{ pointerEvents: 'none', background: 'radial-gradient(ellipse 75% 62% at 50% 46%, transparent 45%, rgba(0,0,0,0.52) 80%, rgba(0,0,0,0.88) 100%)' }} />
-      {/* Degradado inferior para legibilidad de subtítulos sobre cualquier fotografía */}
+      {/* 2. Sombra humana proyectada, flash de golpe, visión de túnel y color grading DEBAJO de la UI */}
+      <SombraProyectada progreso={pSombra} conFoto={conFoto} />
+      <AbsoluteFill style={{ background: '#fff', opacity: flash, mixBlendMode: 'overlay', pointerEvents: 'none' }} />
+      {usarGrading && <CapaGrading estetica={estetica} frameGlobal={frameGlobal} glitch={glitchGlobal} />}
+      <TensionTunel t={t} eventos={ev} esClimax={esClimax} energiaVoz={energiaVoz} />
+
+      {/* Viñeta cinematográfica + scrims de legibilidad arriba (títulos) y abajo (subtítulos) */}
+      <AbsoluteFill
+        style={{
+          pointerEvents: 'none',
+          background: 'radial-gradient(ellipse 76% 62% at 50% 46%, transparent 45%, rgba(0,0,0,0.54) 80%, rgba(0,0,0,0.9) 100%)',
+        }}
+      />
       {conFoto && (
         <AbsoluteFill
           style={{
             pointerEvents: 'none',
-            background: 'linear-gradient(180deg, rgba(0,0,0,0.42) 0%, transparent 24%, transparent 58%, rgba(0,0,0,0.72) 86%, rgba(0,0,0,0.92) 100%)',
+            background:
+              'linear-gradient(180deg, rgba(0,0,0,0.66) 0%, rgba(0,0,0,0.28) 20%, transparent 36%, transparent 58%, rgba(0,0,0,0.78) 84%, rgba(0,0,0,0.94) 100%)',
           }}
         />
       )}
 
-      {/* Títulos */}
+      {/* 3. Títulos editoriales (ENCIMA del color grading: rojo siempre nítido incluso en CCTV) */}
       {b.tipo === 'gancho' && (
-        <div style={{ position: 'absolute', top: topTitulo, left: 80, right: 170, textAlign: 'center' }}>
-          <div style={{ fontFamily: TEXTO, fontWeight: 800, fontSize: 30, letterSpacing: '0.3em', color: acento, textTransform: 'uppercase', textShadow: '0 2px 10px #000' }}>{etiqueta}</div>
+        <div
+          style={{
+            position: 'absolute',
+            top: topTitulo,
+            left: 72,
+            right: 148,
+            display: 'flex',
+            flexDirection: 'column',
+            alignItems: 'center',
+            textAlign: 'center',
+            opacity: opTitulo,
+          }}
+        >
+          {esArchivo ? (
+            <div
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: 10,
+                padding: '7px 18px',
+                borderRadius: 6,
+                background: 'rgba(6, 10, 8, 0.72)',
+                border: `1px solid ${acento}88`,
+                fontFamily: MONO,
+                fontWeight: 600,
+                fontSize: 22,
+                letterSpacing: '0.18em',
+                color: acento,
+                textTransform: 'uppercase',
+                boxShadow: '0 8px 24px rgba(0,0,0,0.65)',
+              }}
+            >
+              <span style={{ width: 8, height: 8, borderRadius: '50%', background: acento, boxShadow: `0 0 10px ${acento}` }} />
+              {etiqueta}
+            </div>
+          ) : (
+            <div style={{ display: 'flex', alignItems: 'center', gap: 18 }}>
+              <div
+                style={{
+                  width: 56 * opTitulo,
+                  height: 1.5,
+                  background: `linear-gradient(90deg, transparent, ${acento})`,
+                }}
+              />
+              <div
+                style={{
+                  fontFamily: TEXTO,
+                  fontWeight: 800,
+                  fontSize: 24,
+                  letterSpacing: '0.32em',
+                  color: acento,
+                  textTransform: 'uppercase',
+                  textShadow: `0 0 18px ${acento}66, 0 2px 12px rgba(0,0,0,0.95)`,
+                }}
+              >
+                {etiqueta}
+              </div>
+              <div
+                style={{
+                  width: 56 * opTitulo,
+                  height: 1.5,
+                  background: `linear-gradient(90deg, ${acento}, transparent)`,
+                }}
+              />
+            </div>
+          )}
+
           <div
             style={{
               marginTop: 18,
               fontFamily: SERIF,
               fontWeight: 700,
-              fontSize: 104,
+              fontSize: b.titulo.length > 26 ? 90 : 104,
               lineHeight: 0.98,
+              letterSpacing: `${interpolate(opTitulo, [0, 1], [0.06, 0.005], fijar).toFixed(3)}em`,
               color: HUESO,
               textWrap: 'balance',
-              textShadow: '0 6px 0 #000, 0 0 40px #000',
-              opacity: 0.82 + 0.18 * (random(`titulo-${Math.floor(frame / 3)}`) > 0.08 ? 1 : 0),
+              textShadow: '0 6px 26px rgba(0,0,0,0.96), 0 2px 6px rgba(0,0,0,0.98), 0 0 44px rgba(0,0,0,0.85)',
+              transform: `translateY(${(1 - opTitulo) * 16}px)`,
             }}
           >
             {b.titulo}
           </div>
-        </div>
-      )}
-      {b.tipo === 'escena' && (
-        <div style={{ position: 'absolute', top: topTitulo, left: 80, right: 170, textAlign: 'center', opacity: titulo }}>
-          <div style={{ fontFamily: SERIF, fontWeight: 600, fontSize: 44, color: acento, letterSpacing: '0.2em', textShadow: '0 2px 12px #000' }}>{ROMANOS[(b.numero ?? 1) - 1]}</div>
-          <div
-            style={{
-              fontFamily: SERIF,
-              fontWeight: 700,
-              fontSize: 76,
-              lineHeight: 1,
-              color: HUESO,
-              letterSpacing: '0.04em',
-              textTransform: 'uppercase',
-              textShadow: '0 5px 0 #000, 0 0 34px #000',
-              filter: titulo < 0.95 ? `blur(${(1 - titulo) * 8}px)` : undefined,
-            }}
-          >
-            {b.titulo}
-          </div>
-        </div>
-      )}
-      {b.tipo === 'cierre' && (
-        <div style={{ position: 'absolute', top: 420, left: 80, right: 170, textAlign: 'center' }}>
-          <div style={{ fontFamily: SERIF, fontWeight: 700, fontSize: 96, lineHeight: 1, color: HUESO, textWrap: 'balance', textShadow: '0 6px 0 #000, 0 0 40px #000' }}>{b.titulo}</div>
-          <div style={{ marginTop: 60, fontFamily: TEXTO, fontWeight: 800, fontSize: 46, color: '#F4EFE6', textShadow: '0 3px 0 #000' }}>
-            {/* Sin nombre de cuenta: las historias no mencionan ningún @ */}
-            Sigue este canal
-          </div>
-          {ctaSecundario && <div style={{ marginTop: 12, fontFamily: SERIF, fontWeight: 600, fontSize: 44, fontStyle: 'italic', color: 'rgba(232,217,181,0.8)' }}>{ctaSecundario}</div>}
         </div>
       )}
 
+      {b.tipo === 'escena' && opTitulo > 0.01 && (
+        <div
+          style={{
+            position: 'absolute',
+            top: topTitulo,
+            left: 72,
+            right: 148,
+            display: 'flex',
+            flexDirection: 'column',
+            alignItems: 'center',
+            textAlign: 'center',
+            opacity: opTitulo,
+          }}
+        >
+          {esArchivo ? (
+            <div
+              style={{
+                padding: '10px 26px 14px',
+                borderRadius: 10,
+                background: 'linear-gradient(180deg, rgba(4, 8, 6, 0.78) 0%, rgba(4, 8, 6, 0.45) 100%)',
+                borderTop: `2px solid ${acento}99`,
+                boxShadow: '0 14px 36px rgba(0,0,0,0.6)',
+                transform: `translateY(${(1 - entraTitulo) * 14}px)`,
+              }}
+            >
+              <div
+                style={{
+                  fontFamily: MONO,
+                  fontWeight: 600,
+                  fontSize: 22,
+                  letterSpacing: '0.2em',
+                  color: acento,
+                  textShadow: `0 0 12px ${acento}88`,
+                }}
+              >
+                {`ARCHIVO ${String(b.numero ?? 1).padStart(2, '0')} // ${ROMANOS[(b.numero ?? 1) - 1]}`}
+              </div>
+              <div
+                style={{
+                  marginTop: 6,
+                  fontFamily: SERIF,
+                  fontWeight: 700,
+                  fontSize: 64,
+                  lineHeight: 1.02,
+                  color: HUESO,
+                  letterSpacing: `${interpolate(entraTitulo, [0, 1], [0.12, 0.04], fijar).toFixed(3)}em`,
+                  textTransform: 'uppercase',
+                  textShadow: '0 4px 18px rgba(0,0,0,0.96)',
+                }}
+              >
+                {b.titulo}
+              </div>
+            </div>
+          ) : (
+            <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', transform: `translateY(${(1 - entraTitulo) * 14}px)` }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: 18 }}>
+                <div style={{ width: 64 * entraTitulo, height: 1.5, background: `linear-gradient(90deg, transparent, ${acento})` }} />
+                <div
+                  style={{
+                    fontFamily: SERIF,
+                    fontWeight: 600,
+                    fontSize: 40,
+                    color: acento,
+                    letterSpacing: '0.22em',
+                    textShadow: `0 0 18px ${acento}88, 0 2px 10px rgba(0,0,0,0.95)`,
+                  }}
+                >
+                  {ROMANOS[(b.numero ?? 1) - 1]}
+                </div>
+                <div style={{ width: 64 * entraTitulo, height: 1.5, background: `linear-gradient(90deg, ${acento}, transparent)` }} />
+              </div>
+              <div
+                style={{
+                  marginTop: 4,
+                  fontFamily: SERIF,
+                  fontWeight: 700,
+                  fontSize: 72,
+                  lineHeight: 1.02,
+                  color: HUESO,
+                  letterSpacing: `${interpolate(entraTitulo, [0, 1], [0.14, 0.045], fijar).toFixed(3)}em`,
+                  textTransform: 'uppercase',
+                  textShadow: '0 6px 24px rgba(0,0,0,0.96), 0 0 36px rgba(0,0,0,0.85)',
+                }}
+              >
+                {b.titulo}
+              </div>
+            </div>
+          )}
+        </div>
+      )}
+
+      {/* Cierre estilo post-créditos (sin @handle, respetando la identidad del canal) */}
+      {b.tipo === 'cierre' && (
+        <div
+          style={{
+            position: 'absolute',
+            top: 390,
+            left: 72,
+            right: 148,
+            display: 'flex',
+            flexDirection: 'column',
+            alignItems: 'center',
+            textAlign: 'center',
+          }}
+        >
+          <div
+            style={{
+              fontFamily: MONO,
+              fontWeight: 600,
+              fontSize: 22,
+              letterSpacing: '0.26em',
+              color: acento,
+              textTransform: 'uppercase',
+              opacity: easeOut(t / 0.4),
+              textShadow: `0 0 14px ${acento}88`,
+            }}
+          >
+            {esArchivo ? '// EXPEDIENTE CERRADO' : '— FIN —'}
+          </div>
+          <div
+            style={{
+              marginTop: 22,
+              fontFamily: SERIF,
+              fontWeight: 700,
+              fontSize: 94,
+              lineHeight: 0.98,
+              color: HUESO,
+              textWrap: 'balance',
+              textShadow: '0 8px 32px rgba(0,0,0,0.98), 0 0 44px rgba(0,0,0,0.85)',
+              opacity: easeOut((t - 0.1) / 0.5),
+              transform: `translateY(${(1 - easeOut((t - 0.1) / 0.5)) * 18}px)`,
+            }}
+          >
+            {b.titulo}
+          </div>
+          <div
+            style={{
+              marginTop: 30,
+              width: 160 * easeOut((t - 0.25) / 0.45),
+              height: 2,
+              background: `linear-gradient(90deg, transparent, ${acento}, transparent)`,
+              boxShadow: `0 0 14px ${acento}88`,
+            }}
+          />
+          <div
+            style={{
+              marginTop: 44,
+              padding: '18px 42px',
+              borderRadius: 999,
+              background: 'linear-gradient(160deg, rgba(28, 12, 16, 0.86) 0%, rgba(10, 6, 8, 0.94) 100%)',
+              border: `1.5px solid ${acento}99`,
+              boxShadow: `inset 0 1px 0 rgba(255,240,235,0.18), 0 16px 40px rgba(0,0,0,0.75), 0 0 28px ${acento}44`,
+              fontFamily: TEXTO,
+              fontWeight: 800,
+              fontSize: 40,
+              letterSpacing: '-0.01em',
+              color: '#F6F1E8',
+              opacity: easeOut((t - 0.45) / 0.45),
+              transform: `scale(${0.94 + 0.06 * easeOut((t - 0.45) / 0.45) + Math.sin(t * 2.8) * 0.012})`,
+            }}
+          >
+            Sigue este canal
+          </div>
+          {ctaSecundario && (
+            <div
+              style={{
+                marginTop: 22,
+                fontFamily: SERIF,
+                fontWeight: 600,
+                fontSize: 42,
+                fontStyle: 'italic',
+                color: 'rgba(237,224,196,0.82)',
+                textShadow: '0 4px 16px rgba(0,0,0,0.95)',
+                opacity: easeOut((t - 0.65) / 0.45),
+              }}
+            >
+              {ctaSecundario}
+            </div>
+          )}
+        </div>
+      )}
+
+      {b.overlay && (
+        <OverlayTerrorVista
+          overlay={b.overlay}
+          narracion={b.narracion}
+          duracion={duracion}
+          palabras={palabras}
+          estetica={estetica}
+          ocultar={pesoImp}
+          bandasVoz={bandasVoz}
+          sonidos={sonidos}
+        />
+      )}
       {imp && b.impacto && <ImpactoTerror frase={b.impacto.frase} tiempos={imp.ts} desde={imp.desde} hasta={imp.hasta} resaltar={b.impacto.resaltar} acento={acento} />}
-      <Subtitulo narracion={b.narracion} duracion={duracion} palabras={palabras} ocultar={pesoImp} acento={acento} />
-      <AbsoluteFill style={{ background: '#000', opacity: negro }} />
+      <Subtitulo narracion={b.narracion} duracion={duracion} palabras={palabras} ocultar={pesoImp} acento={acento} energiaVoz={energiaVoz} />
+
+      {/* 4. Transición temática entre bloques (cine film-burn / VHS tracking / CCTV no-signal) */}
+      <TransicionBloqueTerror
+        frame={frame}
+        frames={frames}
+        estetica={estetica}
+        esPrimero={esPrimero}
+        esUltimo={b.tipo === 'cierre'}
+        etiquetaCamara={estiloVisual?.camaraEtiqueta}
+      />
       {sonidos && <Efectos eventos={ev} efectos={efectos} />}
     </AbsoluteFill>
   );
 };
 
-const BarraProgreso: React.FC<{ color: string }> = ({ color }) => {
+/** Barra de progreso segmentada por actos/capítulos, adaptada a la estética de la historia. */
+const BarraProgresoTerror: React.FC<{ frames: number[]; color: string; estetica: EstiloTerror }> = ({ frames, color, estetica }) => {
   const frame = useCurrentFrame();
-  const { durationInFrames } = useVideoConfig();
+  const colorBase = estetica === 'cctv' ? 'rgba(180,240,195,0.16)' : 'rgba(237,224,196,0.14)';
+  const colorActivo = estetica === 'cctv' ? '#7ef29a' : color;
+  let acc = 0;
+
   return (
-    <div style={{ position: 'absolute', top: 110, left: 80, right: 80, height: 6, borderRadius: 3, background: 'rgba(232,217,181,0.12)' }}>
-      <div style={{ width: `${(frame / Math.max(1, durationInFrames - 1)) * 100}%`, height: '100%', borderRadius: 3, background: color, boxShadow: `0 0 12px ${color}` }} />
+    <div style={{ position: 'absolute', top: 108, left: 80, right: 80, display: 'flex', gap: 8, height: 5 }}>
+      {frames.map((dur, i) => {
+        const inicio = acc;
+        acc += dur;
+        const p = c01((frame - inicio) / Math.max(1, dur));
+        const actual = frame >= inicio && frame < inicio + dur;
+        return (
+          <div
+            key={i}
+            style={{
+              flex: dur,
+              height: '100%',
+              borderRadius: 3,
+              background: colorBase,
+              overflow: 'hidden',
+            }}
+          >
+            <div
+              style={{
+                width: `${(p * 100).toFixed(2)}%`,
+                height: '100%',
+                borderRadius: 3,
+                background: colorActivo,
+                boxShadow: actual ? `0 0 12px ${colorActivo}` : undefined,
+                opacity: actual ? 1 : 0.72,
+              }}
+            />
+          </div>
+        );
+      })}
     </div>
   );
 };
@@ -606,8 +965,9 @@ export const TerrorVideo: React.FC<TerrorProps> = ({ guion, timing, marca }) => 
   const bloques = React.useMemo(() => bloquesDe(guion), [guion]);
   const frames = React.useMemo(() => framesPorBloque(timing.duraciones), [timing.duraciones]);
   const acento = marca.colores[0] ?? '#C2262E';
-  // El rojo de marca es oscuro para texto sobre negro: el subtítulo usa una versión más clara
+  // El rojo de marca es oscuro para texto sobre negro: el subtítulo usa una versión más viva
   const acentoTexto = '#FF4D55';
+  const estetica: EstiloTerror = guion.estiloVisual?.estetica ?? 'cine';
   const tieneFotos = React.useMemo(() => bloques.some((b) => b.tomas?.some((t) => !!t.imagen)), [bloques]);
 
   // Momentos globales (en segundos) de cada golpe, para crear silencio previo en el ambiente y glitch en VHS
@@ -631,6 +991,7 @@ export const TerrorVideo: React.FC<TerrorProps> = ({ guion, timing, marca }) => 
     return Math.max(max, interpolate(d, [0, 0.05, 0.4], [1, 0.8, 0], fijar));
   }, 0);
   const volAmbienteBase = volumen(marca.efectos, 'ambiente', 0.16);
+  const idxClimax = bloques.length - 2; // última escena antes del cierre
 
   let inicio = 0;
   return (
@@ -638,24 +999,28 @@ export const TerrorVideo: React.FC<TerrorProps> = ({ guion, timing, marca }) => 
       {bloques.map((b, i) => {
         const desde = inicio;
         inicio += frames[i];
+        const audioSrc = staticFile(`audio/${guion.slug}/bloque-${i}.mp3`);
+        const propsBloque: Omit<BloqueProps, 'energiaVoz' | 'bandasVoz'> = {
+          b,
+          indice: i,
+          desdeGlobal: desde,
+          duracion: timing.duraciones[i],
+          frames: frames[i],
+          palabras: timing.palabras?.[i],
+          acento: acentoTexto,
+          etiqueta: guion.etiqueta ?? 'Historia de terror',
+          ctaSecundario: marca.ctaSecundario,
+          sonidos: !!marca.sonidos,
+          efectos: marca.efectos,
+          estiloVisual: guion.estiloVisual,
+          esPrimero: i === 0,
+          esClimax: i >= idxClimax,
+          glitchGlobal: glitchActual,
+        };
         return (
           <Sequence key={i} from={desde} durationInFrames={frames[i]} name={`${i}-${b.tipo}-${b.escenario}`}>
-            <BloqueTerror
-              b={b}
-              indice={i}
-              duracion={timing.duraciones[i]}
-              frames={frames[i]}
-              palabras={timing.palabras?.[i]}
-              acento={acentoTexto}
-              etiqueta={guion.etiqueta ?? 'Historia de terror'}
-              ctaSecundario={marca.ctaSecundario}
-              sonidos={!!marca.sonidos}
-              efectos={marca.efectos}
-              estiloVisual={guion.estiloVisual}
-              esPrimero={i === 0}
-            />
-            {timing.conAudio && <Audio src={staticFile(`audio/${guion.slug}/bloque-${i}.mp3`)} />}
-            {/* Corte entre escenas: el susurro apenas se insinúa bajo la voz (antes 0.25 y se oía de más) */}
+            {timing.conAudio ? <BloqueTerrorConAudio {...propsBloque} audioSrc={audioSrc} /> : <BloqueTerror {...propsBloque} />}
+            {timing.conAudio && <Audio src={audioSrc} />}
             {marca.sonidos && i > 0 && <Audio src={sonido(marca.efectos, 'susurro', 'terror-susurro.wav')} volume={0.06} />}
           </Sequence>
         );
@@ -668,11 +1033,11 @@ export const TerrorVideo: React.FC<TerrorProps> = ({ guion, timing, marca }) => 
         />
       )}
       {tieneFotos || guion.estiloVisual ? (
-        <CapaEstetica estilo={guion.estiloVisual} frameGlobal={frameGlobal} glitch={glitchActual} />
+        <CapaHudEstetica estilo={guion.estiloVisual} frameGlobal={frameGlobal} glitch={glitchActual} />
       ) : (
         <PostProceso />
       )}
-      <BarraProgreso color={acento} />
+      <BarraProgresoTerror frames={frames} color={acentoTexto} estetica={estetica} />
     </AbsoluteFill>
   );
 };

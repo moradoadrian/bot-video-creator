@@ -313,11 +313,39 @@ export const TomaTerrorSchema = z.object({
   camara: z.enum(CAMARAS_TERROR).optional(),
   transicion: z.enum(TRANSICIONES_TOMA_TERROR).optional(),
   editarAnterior: z.boolean().optional(),
+  referenciaEscenario: z.boolean().optional(),
   imagen: z
     .string()
     .regex(/^[^/\\].*\.(png|jpe?g|webp)$/i, 'Ruta relativa a public/ de una imagen png, jpg o webp')
     .optional(),
 });
+
+export const OverlayTerrorSchema = z.discriminatedUnion('tipo', [
+  z.object({
+    tipo: z.literal('nota-voz'),
+    remitente: z.string().min(1).max(32),
+    hora: z.string().max(16).optional(),
+    duracion: z.string().max(12).optional(),
+    grabando: z.boolean().optional(),
+    clave: z.string().min(1).optional(),
+  }),
+  z.object({
+    tipo: z.literal('notificacion'),
+    app: z.string().min(1).max(20),
+    remitente: z.string().min(1).max(32),
+    mensaje: z.string().min(1).max(90),
+    hora: z.string().max(16).optional(),
+    clave: z.string().min(1).optional(),
+  }),
+  z.object({
+    tipo: z.literal('expediente'),
+    titulo: z.string().min(1).max(34),
+    texto: z.string().min(1).max(110),
+    fecha: z.string().max(24).optional(),
+    sello: z.string().max(20).optional(),
+    clave: z.string().min(1).optional(),
+  }),
+]);
 
 export const EstiloVisualTerrorSchema = z.object({
   estetica: z.enum(ESTILOS_TERROR),
@@ -350,10 +378,20 @@ export const GuionTerrorSchema = z.object({
   estiloVisual: EstiloVisualTerrorSchema.optional(),
   gancho: Bloque(40).extend(EscenaTerrorBase).refine(puertaPosible, MSG_PUERTA),
   escenas: z
-    .array(Bloque(36).extend({ ...EscenaTerrorBase, impacto: ImpactoSchema.optional() }).refine(puertaPosible, MSG_PUERTA))
+    .array(
+      Bloque(36)
+        .extend({ ...EscenaTerrorBase, overlay: OverlayTerrorSchema.optional(), impacto: ImpactoSchema.optional() })
+        .refine(puertaPosible, MSG_PUERTA),
+    )
     .min(3)
     .max(7),
   etiqueta: z.string().max(30).optional(),
+  portada: z
+    .object({
+      titulo: z.string().min(1).max(40).optional(),
+      frase: z.string().min(1).max(60).optional(),
+    })
+    .optional(),
 });
 
 export const parsearGuion = (data: any): Guion =>
@@ -625,8 +663,8 @@ export const problemaDeLargo = (g: Guion): string | undefined => {
  * (si no, el susto o cambio de toma llega en un tiempo estimado).
  */
 export const verificarTerror = (g: GuionTerror, verificarArchivos = false): string[] => {
-  const bloques = [{ n: 'Gancho', ...g.gancho, impacto: undefined }, ...g.escenas.map((e, i) => ({ n: `Escena ${i + 1} (${e.titulo})`, ...e }))];
-  const avisos = bloques.flatMap(({ n, narracion, eventos = [], tomas = [], impacto }) => {
+  const bloques = [{ n: 'Gancho', ...g.gancho, impacto: undefined, overlay: undefined }, ...g.escenas.map((e, i) => ({ n: `Escena ${i + 1} (${e.titulo})`, ...e }))];
+  const avisos = bloques.flatMap(({ n, narracion, eventos = [], tomas = [], impacto, overlay }) => {
     const claves = eventos.map((e) => e.clave);
     const ms = momentosClave(claves, narracion, 10);
     const deEventos = ms.flatMap((m, i) => (m.ok ? [] : [`${n}: la clave "${claves[i]}" (${eventos[i].tipo}) no se dice en la narración (o no en ese orden).`]));
@@ -635,6 +673,10 @@ export const verificarTerror = (g: GuionTerror, verificarArchivos = false): stri
     const deTomas = msTomas.flatMap((m, i) =>
       m.ok ? [] : [`${n}: la clave "${clavesTomas[i]}" (toma ${i + 2}) no se dice en la narración (o no en ese orden).`],
     );
+    const deOverlay =
+      overlay?.clave && !momentosClave([overlay.clave], narracion, 10)[0]?.ok
+        ? [`${n}: overlay.clave "${overlay.clave}" (${overlay.tipo}) no se dice en la narración.`]
+        : [];
     const deArchivos = verificarArchivos
       ? tomas.flatMap((t, i) =>
           !t.imagen
@@ -648,7 +690,7 @@ export const verificarTerror = (g: GuionTerror, verificarArchivos = false): stri
       impacto && !tiemposFrase(impacto.frase, narracion, 10)
         ? [`${n}: impacto.frase "${impacto.frase}" no está tal cual en la narración.`]
         : [];
-    return [...deEventos, ...deTomas, ...deArchivos, ...deImpacto];
+    return [...deEventos, ...deTomas, ...deOverlay, ...deArchivos, ...deImpacto];
   });
   return avisos;
 };

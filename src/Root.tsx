@@ -3,6 +3,7 @@ import { CalculateMetadataFunction, Composition } from 'remotion';
 import { CodigoVideo } from './CodigoVideo';
 import { FiestaVideo, FPS, framesPorBloque } from './FiestaVideo';
 import { Portada } from './Portada';
+import { PortadaTerror } from './PortadaTerror';
 import { PersonajePoses } from './PersonajePoses';
 import { TerrorVideo } from './TerrorVideo';
 import { CodigoProps, GuionCodigo, GuionFiestas, GuionTerror, TerrorProps, Timing, VideoProps } from './types';
@@ -76,6 +77,15 @@ export const RemotionRoot: React.FC = () => (
       fps={FPS}
       durationInFrames={1}
       defaultProps={{ guion: guionCodigo as GuionCodigo, marca: marcaCodigo }}
+    />
+    <Composition
+      id="PortadaTerror"
+      component={PortadaTerror}
+      width={1080}
+      height={1920}
+      fps={FPS}
+      durationInFrames={1}
+      defaultProps={{ guion: guionTerror as GuionTerror, marca: marcaTerror }}
     />
   </>
 );

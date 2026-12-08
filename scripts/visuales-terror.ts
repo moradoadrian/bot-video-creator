@@ -13,6 +13,8 @@
  *   npm run visuales:terror -- <slug> --planificar   (rediseña estiloVisual y tomas aunque ya existan, sin tocar narración ni voz)
  *   npm run visuales:terror -- <slug> --bloque=2     (solo bloque N: 0 = gancho, 1.. = escenas)
  *   npm run visuales:terror -- <slug> --proveedor=cloudflare|openai
+ *   npm run visuales:terror -- <slug> --resolucion=rapida|hd|full (Cloudflare FLUX.2: 576x1024, 768x1344 [defecto], 1088x1920)
+ *   npm run visuales:terror -- <slug> --continuidad  (mantiene continuidad arquitectónica automática entre escenas del mismo escenario)
  *   npm run visuales:terror -- <slug> --calidad=low|medium|high  (solo OpenAI; por defecto medium)
  *   npm run visuales:terror -- <slug> --forzar       (regenera todas las imágenes ignorando caché)
  *
@@ -23,7 +25,7 @@ import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { z } from 'zod';
-import { EstiloTerror, EstiloVisualTerror, GuionTerror, TomaTerror } from '../src/types';
+import { EscenarioTerror, EstiloTerror, EstiloVisualTerror, GuionTerror, TomaTerror } from '../src/types';
 import { INSTRUCCIONES_VISUALES_TERROR } from './guion';
 import {
   EstiloVisualTerrorSchema,
@@ -40,10 +42,26 @@ import {
 } from './lib';
 
 const TAMANO_OPENAI = '1024x1536';
-const ANCHO_CF = 576;
-const ALTO_CF = 1024;
+/** Resoluciones 9:16 múltiplos de 16 para Cloudflare FLUX.2 Klein 4B (`hd` = 768x1344 por defecto). */
+export const RESOLUCIONES_CF = {
+  rapida: { ancho: 576, alto: 1024 },
+  hd: { ancho: 768, alto: 1344 },
+  full: { ancho: 1088, alto: 1920 },
+} as const;
+export type ResolucionCF = keyof typeof RESOLUCIONES_CF;
 const CALIDADES = ['low', 'medium', 'high'] as const;
 type Calidad = (typeof CALIDADES)[number];
+
+export const resolucionCloudflare = (
+  arg?: string,
+  env: Record<string, string | undefined> = process.env,
+): { nombre: ResolucionCF; ancho: number; alto: number } => {
+  const elegido = (arg || env.CLOUDFLARE_IMAGE_SIZE || 'hd').toLowerCase().trim();
+  if (elegido === 'rapida' || elegido === 'hd' || elegido === 'full') {
+    return { nombre: elegido, ...RESOLUCIONES_CF[elegido] };
+  }
+  throw new Error(`Resolución Cloudflare no válida: "${elegido}". Usa: ${Object.keys(RESOLUCIONES_CF).join(', ')}`);
+};
 
 export const PROVEEDORES_IMAGEN = ['cloudflare', 'openai'] as const;
 export type ProveedorImagen = (typeof PROVEEDORES_IMAGEN)[number];
@@ -94,6 +112,23 @@ export const promptEdicion = (toma: TomaTerror, estilo?: EstiloVisualTerror): st
     'Edit this exact photograph while strictly preserving the same camera angle, room architecture, furniture, framing, and lighting style.',
     `Apply only this exact change naturally integrated into the shadows and depth of the scene: ${toma.prompt}.`,
     `Style: ${ESTILO_PROMPT_PREFIJO[estetica]}.`,
+    REGLAS_SEGURIDAD_IMAGEN,
+  ]
+    .filter(Boolean)
+    .join(' ');
+};
+
+/**
+ * Prompt de continuidad arquitectónica: conserva paredes, materiales, iluminación y atmósfera
+ * de una toma previa del mismo escenario, pero permite un ángulo o encuadre nuevo.
+ */
+export const promptContinuidad = (toma: TomaTerror, estilo?: EstiloVisualTerror): string => {
+  const estetica = estilo?.estetica ?? 'cine';
+  return [
+    'Using this reference photograph strictly for location continuity (keep the same architectural materials, wall textures, color temperature, and atmosphere), generate a new vertical photograph with the following framing and subject:',
+    `${toma.prompt}.`,
+    `Style: ${ESTILO_PROMPT_PREFIJO[estetica]}.`,
+    estilo?.biblia,
     REGLAS_SEGURIDAD_IMAGEN,
   ]
     .filter(Boolean)
@@ -192,7 +227,13 @@ async function leerBufferCloudflare(res: Response): Promise<Buffer> {
   throw new Error(`Cloudflare Workers AI no devolvió imagen: ${JSON.stringify(data).slice(0, 220)}`);
 }
 
-async function generarCloudflare(prompt: string, modelo: string, imagenBase?: Buffer): Promise<Buffer> {
+async function generarCloudflare(
+  prompt: string,
+  modelo: string,
+  imagenBase?: Buffer,
+  ancho: number = RESOLUCIONES_CF.hd.ancho,
+  alto: number = RESOLUCIONES_CF.hd.alto,
+): Promise<Buffer> {
   const accountId = requiereEnv('CLOUDFLARE_ACCOUNT_ID').trim();
   const apiToken = requiereEnv('CLOUDFLARE_API_TOKEN').trim();
   const url = `https://api.cloudflare.com/client/v4/accounts/${accountId}/ai/run/${modelo}`;
@@ -200,8 +241,8 @@ async function generarCloudflare(prompt: string, modelo: string, imagenBase?: Bu
   if (usaMultipartCloudflare(modelo)) {
     const form = new FormData();
     form.append('prompt', prompt);
-    form.append('width', String(ANCHO_CF));
-    form.append('height', String(ALTO_CF));
+    form.append('width', String(ancho));
+    form.append('height', String(alto));
     if (imagenBase) {
       const { ext, mime } = formatoDeImagen(imagenBase);
       form.append('input_image_0', new Blob([new Uint8Array(imagenBase)], { type: mime }), `base.${ext}`);
@@ -347,7 +388,7 @@ Responde SOLO con un objeto JSON válido, sin texto adicional:
   }
 }
 
-type EntradaManifiesto = { huella: string; archivo: string; proveedor: ProveedorImagen; modo: 'generacion' | 'edicion' };
+type EntradaManifiesto = { huella: string; archivo: string; proveedor: ProveedorImagen; modo: 'generacion' | 'edicion' | 'continuidad' };
 type Manifiesto = Record<string, EntradaManifiesto>;
 
 async function main() {
@@ -355,16 +396,19 @@ async function main() {
   const slug = args.find((a) => !a.startsWith('--'));
   if (!slug) {
     throw new Error(
-      'Uso: npm run visuales:terror -- <slug> [--proveedor=cloudflare|openai] [--solo-plan] [--planificar] [--bloque=N] [--calidad=low|medium|high] [--forzar]',
+      'Uso: npm run visuales:terror -- <slug> [--proveedor=cloudflare|openai] [--resolucion=rapida|hd|full] [--continuidad] [--solo-plan] [--planificar] [--bloque=N] [--calidad=low|medium|high] [--forzar]',
     );
   }
   const forzar = args.includes('--forzar');
   const soloPlan = args.includes('--solo-plan');
   const replanificar = args.includes('--planificar');
+  const continuidadAuto = args.includes('--continuidad');
   const bloqueFiltroArg = args.find((a) => a.startsWith('--bloque='))?.split('=')[1];
   const bloqueFiltro = bloqueFiltroArg !== undefined ? Number(bloqueFiltroArg) : undefined;
   const provArg = args.find((a) => a.startsWith('--proveedor='))?.split('=')[1];
   const proveedor = proveedorImagenes(provArg);
+  const resArg = args.find((a) => a.startsWith('--resolucion='))?.split('=')[1];
+  const resCF = resolucionCloudflare(resArg);
 
   const calidadArg = (args.find((a) => a.startsWith('--calidad='))?.split('=')[1] || process.env.OPENAI_IMAGE_QUALITY || 'medium').toLowerCase();
   if (!(CALIDADES as readonly string[]).includes(calidadArg)) {
@@ -375,7 +419,7 @@ async function main() {
     proveedor === 'cloudflare'
       ? process.env.CLOUDFLARE_IMAGE_MODEL || '@cf/black-forest-labs/flux-2-klein-4b'
       : process.env.OPENAI_IMAGE_MODEL || 'gpt-image-2.6-flare';
-  const perfil = proveedor === 'cloudflare' ? `${proveedor}:${ANCHO_CF}x${ALTO_CF}` : `${proveedor}:${calidad}:${TAMANO_OPENAI}`;
+  const perfil = proveedor === 'cloudflare' ? `${proveedor}:${resCF.ancho}x${resCF.alto}` : `${proveedor}:${calidad}:${TAMANO_OPENAI}`;
   const soportaEdicion = proveedor === 'openai' || usaMultipartCloudflare(modelo);
 
   const g = leerGuion(slug);
@@ -403,29 +447,55 @@ async function main() {
   const manifiesto: Manifiesto = existsSync(rutaManifiesto) ? JSON.parse(readFileSync(rutaManifiesto, 'utf8')) : {};
 
   const bloques = [
-    { indice: 0, nombre: 'Gancho', tomas: guion.gancho.tomas ?? [] },
-    ...guion.escenas.map((e, i) => ({ indice: i + 1, nombre: `Escena ${i + 1} (${e.titulo})`, tomas: e.tomas ?? [] })),
+    { indice: 0, nombre: 'Gancho', escenario: guion.gancho.escenario, tomas: guion.gancho.tomas ?? [] },
+    ...guion.escenas.map((e, i) => ({ indice: i + 1, nombre: `Escena ${i + 1} (${e.titulo})`, escenario: e.escenario, tomas: e.tomas ?? [] })),
   ];
 
-  console.log(`  Proveedor: ${proveedor} · modelo: ${modelo} · estética: ${guion.estiloVisual?.estetica ?? 'cine'}`);
+  console.log(
+    `  Proveedor: ${proveedor} · modelo: ${modelo} · ${proveedor === 'cloudflare' ? `${resCF.ancho}x${resCF.alto} (${resCF.nombre})` : calidad} · estética: ${guion.estiloVisual?.estetica ?? 'cine'}`,
+  );
   let generadas = 0;
   let reutilizadas = 0;
+  /** Primera foto de cada escenario en la historia para continuidad arquitectónica entre escenas. */
+  const refPorEscenario: Partial<Record<EscenarioTerror, { archivo: string; huella: string }>> = {};
 
   for (const bloque of bloques) {
-    if (bloqueFiltro !== undefined && bloque.indice !== bloqueFiltro) continue;
     let archivoAnterior: string | undefined;
     let huellaAnterior: string | undefined;
 
     for (let j = 0; j < bloque.tomas.length; j++) {
       const toma = bloque.tomas[j];
       const claveSlot = `b${bloque.indice}-t${j}`;
+
+      // Si filtramos por --bloque=N, igual registramos referencias ya existentes en bloques previos
+      if (bloqueFiltro !== undefined && bloque.indice !== bloqueFiltro) {
+        const prev = manifiesto[claveSlot];
+        const prevAbs = prev?.archivo ? path.join(dir, prev.archivo) : undefined;
+        if (j === 0 && prevAbs && existsSync(prevAbs) && !refPorEscenario[bloque.escenario]) {
+          refPorEscenario[bloque.escenario] = { archivo: prevAbs, huella: prev.huella };
+        }
+        continue;
+      }
+
       const usaEdicion = !!toma.editarAnterior && soportaEdicion && !!archivoAnterior && existsSync(archivoAnterior);
+      const refEsc = refPorEscenario[bloque.escenario];
+      const usaContinuidad =
+        !usaEdicion &&
+        soportaEdicion &&
+        !!refEsc &&
+        existsSync(refEsc.archivo) &&
+        (!!toma.referenciaEscenario || (continuidadAuto && j === 0 && bloque.indice > 0));
+
+      const archivoBase = usaEdicion ? archivoAnterior : usaContinuidad ? refEsc?.archivo : undefined;
+      const huellaBase = usaEdicion ? huellaAnterior : usaContinuidad ? refEsc?.huella : undefined;
       const prompt = usaEdicion
         ? promptEdicion(toma, guion.estiloVisual)
-        : toma.editarAnterior && j > 0
-          ? promptCompleto({ ...toma, prompt: `${bloque.tomas[j - 1].prompt}. Now: ${toma.prompt}` }, guion.estiloVisual)
-          : promptCompleto(toma, guion.estiloVisual);
-      const huella = huellaToma(modelo, perfil, prompt, usaEdicion ? huellaAnterior : undefined);
+        : usaContinuidad
+          ? promptContinuidad(toma, guion.estiloVisual)
+          : toma.editarAnterior && j > 0
+            ? promptCompleto({ ...toma, prompt: `${bloque.tomas[j - 1].prompt}. Now: ${toma.prompt}` }, guion.estiloVisual)
+            : promptCompleto(toma, guion.estiloVisual);
+      const huella = huellaToma(modelo, perfil, prompt, huellaBase);
 
       const enCache = manifiesto[claveSlot];
       const rutaCacheAbs = enCache?.archivo ? path.join(dir, enCache.archivo) : undefined;
@@ -433,37 +503,50 @@ async function main() {
         toma.imagen = `terror/${slug}/${enCache.archivo}`;
         archivoAnterior = rutaCacheAbs;
         huellaAnterior = huella;
+        if (j === 0 && !refPorEscenario[bloque.escenario]) {
+          refPorEscenario[bloque.escenario] = { archivo: rutaCacheAbs, huella };
+        }
         reutilizadas++;
         console.log(`  [${bloque.indice}.${j}] ${enCache.archivo} · en caché`);
         continue;
       }
 
-      process.stdout.write(`  [${bloque.indice}.${j}] ${bloque.nombre} → ${claveSlot} (${usaEdicion ? 'edición' : 'nueva'})… `);
+      const etiquetaModo = usaEdicion ? 'edición' : usaContinuidad ? 'continuidad' : 'nueva';
+      process.stdout.write(`  [${bloque.indice}.${j}] ${bloque.nombre} → ${claveSlot} (${etiquetaModo})… `);
       let buf: Buffer;
-      let modoReal: 'generacion' | 'edicion' = usaEdicion ? 'edicion' : 'generacion';
+      let modoReal: 'generacion' | 'edicion' | 'continuidad' = usaEdicion ? 'edicion' : usaContinuidad ? 'continuidad' : 'generacion';
 
-      if (usaEdicion && archivoAnterior) {
+      if (archivoBase) {
         try {
-          const baseBuf = readFileSync(archivoAnterior);
+          const baseBuf = readFileSync(archivoBase);
           buf = await conReintentos(
-            () => (proveedor === 'cloudflare' ? generarCloudflare(prompt, modelo, baseBuf) : editarOpenAI(baseBuf, prompt, modelo, calidad)),
+            () =>
+              proveedor === 'cloudflare'
+                ? generarCloudflare(prompt, modelo, baseBuf, resCF.ancho, resCF.alto)
+                : editarOpenAI(baseBuf, prompt, modelo, calidad),
             esTemporal,
           );
         } catch (e: any) {
-          console.warn(`\n    ⚠ Edición falló (${e.message.slice(0, 140)}); generando toma completa…`);
+          console.warn(`\n    ⚠ ${usaEdicion ? 'Edición' : 'Continuidad'} falló (${e.message.slice(0, 140)}); generando toma completa…`);
           modoReal = 'generacion';
-          const fallbackPrompt = promptCompleto(
-            { ...toma, prompt: `${bloque.tomas[j - 1].prompt}. Now: ${toma.prompt}` },
-            guion.estiloVisual,
-          );
+          const fallbackPrompt =
+            usaEdicion && j > 0
+              ? promptCompleto({ ...toma, prompt: `${bloque.tomas[j - 1].prompt}. Now: ${toma.prompt}` }, guion.estiloVisual)
+              : promptCompleto(toma, guion.estiloVisual);
           buf = await conReintentos(
-            () => (proveedor === 'cloudflare' ? generarCloudflare(fallbackPrompt, modelo) : generarOpenAI(fallbackPrompt, modelo, calidad)),
+            () =>
+              proveedor === 'cloudflare'
+                ? generarCloudflare(fallbackPrompt, modelo, undefined, resCF.ancho, resCF.alto)
+                : generarOpenAI(fallbackPrompt, modelo, calidad),
             esTemporal,
           );
         }
       } else {
         buf = await conReintentos(
-          () => (proveedor === 'cloudflare' ? generarCloudflare(prompt, modelo) : generarOpenAI(prompt, modelo, calidad)),
+          () =>
+            proveedor === 'cloudflare'
+              ? generarCloudflare(prompt, modelo, undefined, resCF.ancho, resCF.alto)
+              : generarOpenAI(prompt, modelo, calidad),
           esTemporal,
         );
       }
@@ -478,6 +561,9 @@ async function main() {
       escribirJson(rutaGuion, guion);
       archivoAnterior = rutaAbs;
       huellaAnterior = huella;
+      if (j === 0 && !refPorEscenario[bloque.escenario]) {
+        refPorEscenario[bloque.escenario] = { archivo: rutaAbs, huella };
+      }
       generadas++;
       console.log(`listo → ${nombreArchivo} (${Math.round(buf.length / 1024)} KB)`);
     }

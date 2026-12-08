@@ -2,8 +2,12 @@
  * Capas cinematográficas para las historias de terror fotorrealistas:
  * - TomasCine: multi-toma sincronizada con las palabras de la voz, movimientos de cámara,
  *   rack focus, transiciones (corte, fundido, apagón) y aberración cromática en golpes.
- * - AtmosferaCine: polvo flotante con profundidad, bruma sutil y lluvia en exteriores.
- * - CapaEstetica: presets de cámara real (cine 35mm, found footage VHS y cámara de seguridad CCTV).
+ * - AtmosferaCine: polvo flotante con profundidad, bruma sutil, lluvia + gotas en lente y relámpagos en exteriores.
+ * - TensionTunel: visión de túnel reactiva al latido durante apariciones y clímax.
+ * - SombraProyectada: silueta humana alargada proyectada sobre la escena (en lugar de un óvalo negro).
+ * - CapaGrading (debajo de textos) + CapaHudEstetica (encima): separa el tinte IR/grading de los subtítulos
+ *   para que el rojo carmesí conserve su contraste en CCTV y VHS.
+ * - TransicionBloqueTerror: transiciones temáticas entre escenas (`cine` film burn, `vhs` tracking tear, `cctv` pérdida de señal).
  * Todo se deriva deterministamente del cuadro actual (mismo guion y voz → mismo video).
  */
 import { noise2D } from '@remotion/noise';
@@ -69,9 +73,31 @@ export const volumenAmbienteTerror = (tGlobal: number, golpesGlobales: number[],
 
 /** Filtro base de color grading según la estética elegida para la historia. */
 export const filtroEstetica = (estetica: EstiloTerror): string => {
-  if (estetica === 'vhs') return 'contrast(1.16) saturate(0.7) brightness(0.92) sepia(0.08) hue-rotate(-6deg)';
-  if (estetica === 'cctv') return 'saturate(0.14) contrast(1.28) brightness(0.94)';
-  return 'contrast(1.1) saturate(0.78) brightness(0.93)';
+  if (estetica === 'vhs') return 'contrast(1.16) saturate(0.72) brightness(0.93) sepia(0.08) hue-rotate(-6deg)';
+  if (estetica === 'cctv') return 'saturate(0.14) contrast(1.28) brightness(0.95)';
+  return 'contrast(1.11) saturate(0.8) brightness(0.94)';
+};
+
+/**
+ * Intensidad de relámpago distante (0–1) con doble destello natural cada ~9–12 s.
+ * Determinista por bloque para que el mismo video siempre genere el mismo destello.
+ */
+export const relampagoEn = (t: number, semilla: number): number => {
+  const periodo = 10.5 + (semilla % 3) * 1.4;
+  const fase = (t + 4.2 + semilla * 2.3) % periodo;
+  // Doble pulso rápido: pico principal (0.04s) + réplica más tenue (0.19s)
+  if (fase < 0.08) return interpolate(fase, [0, 0.025, 0.08], [0, 0.9, 0.12], fijar);
+  if (fase < 0.26) return interpolate(fase, [0.08, 0.14, 0.18, 0.26], [0.12, 0.58, 0.22, 0], fijar);
+  return 0;
+};
+
+/** Pulso doble de latido cardiaco (lub-dub) en rango 0–1. */
+export const pulsoLatido = (t: number, bpm = 68): number => {
+  const ciclo = 60 / bpm;
+  const p = (t % ciclo) / ciclo;
+  const lub = Math.exp(-(((p - 0.12) / 0.045) ** 2));
+  const dub = 0.62 * Math.exp(-(((p - 0.27) / 0.055) ** 2));
+  return Math.min(1, lub + dub);
 };
 
 const transformCamara = (
@@ -225,21 +251,35 @@ export const TomasCine: React.FC<{
 };
 
 const EXTERIORES: ReadonlySet<EscenarioTerror> = new Set(['bosque', 'carretera', 'cementerio', 'casa']);
+const EXTERIORES_TORMENTA: ReadonlySet<EscenarioTerror> = new Set(['bosque', 'carretera', 'cementerio']);
 
-/** Partículas de polvo en suspensión, bruma orgánica y lluvia sutil en exteriores. */
+/** Partículas de polvo en suspensión, bruma orgánica, lluvia + gotas en lente y relámpagos en exteriores. */
 export const AtmosferaCine: React.FC<{
   t: number;
   escenario: EscenarioTerror;
   luz: LuzTerror;
   estetica: EstiloTerror;
-}> = ({ t, escenario, luz, estetica }) => {
+  semilla?: number;
+}> = ({ t, escenario, luz, estetica, semilla = 0 }) => {
   const llueve = EXTERIORES.has(escenario) && estetica !== 'cctv';
+  const tormenta = EXTERIORES_TORMENTA.has(escenario) && estetica !== 'cctv' && luz !== 'vela';
+  const rayo = tormenta ? relampagoEn(t, semilla) : 0;
   const colorPolvo = estetica === 'cctv' ? 'rgba(185,235,195,0.65)' : luz === 'vela' ? 'rgba(255,212,155,0.65)' : 'rgba(215,228,242,0.55)';
   const opBruma = EXTERIORES.has(escenario) ? 0.2 : 0.11;
 
   return (
     <AbsoluteFill style={{ pointerEvents: 'none', overflow: 'hidden' }}>
-      {/* Bruma baja muy sutil, integrada con soft-light/screen */}
+      {/* Destello frío de relámpago lejano en exteriores */}
+      {rayo > 0.02 && (
+        <AbsoluteFill
+          style={{
+            mixBlendMode: 'screen',
+            background: `radial-gradient(ellipse 115% 65% at ${30 + (semilla % 3) * 20}% 8%, rgba(196,222,255,${(rayo * 0.42).toFixed(3)}) 0%, rgba(145,180,225,${(rayo * 0.15).toFixed(3)}) 48%, transparent 82%)`,
+          }}
+        />
+      )}
+
+      {/* Bruma baja muy sutil, integrada con screen */}
       <AbsoluteFill style={{ mixBlendMode: 'screen', opacity: opBruma }}>
         {Array.from({ length: 5 }, (_, i) => {
           const r = (k: string) => random(`bruma-${i}-${k}`);
@@ -296,29 +336,261 @@ export const AtmosferaCine: React.FC<{
         })}
       </AbsoluteFill>
 
-      {/* Lluvia nocturna sutil en exteriores */}
+      {/* Lluvia nocturna sutil + condensación desenfocada en bordes del lente */}
       {llueve && (
-        <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: 'absolute', inset: 0, opacity: 0.22 }}>
-          {Array.from({ length: 42 }, (_, i) => {
-            const r = (k: string) => random(`lluvia-${i}-${k}`);
-            const vel = 1450 + r('v') * 950;
-            const largo = 55 + r('l') * 75;
-            const y = ((r('y') * 2200 + t * vel) % 2200) - 200;
-            const x = ((r('x') * 1260 - y * 0.14 + 1400) % 1260) - 90;
-            return (
-              <line
-                key={i}
-                x1={x}
-                y1={y}
-                x2={x - largo * 0.14}
-                y2={y + largo}
-                stroke="#b8cbe0"
-                strokeWidth={0.9 + r('w') * 0.9}
-                strokeOpacity={0.28 + r('o') * 0.45}
-              />
-            );
-          })}
-        </svg>
+        <>
+          <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: 'absolute', inset: 0, opacity: 0.22 + rayo * 0.2 }}>
+            {Array.from({ length: 42 }, (_, i) => {
+              const r = (k: string) => random(`lluvia-${i}-${k}`);
+              const vel = 1450 + r('v') * 950;
+              const largo = 55 + r('l') * 75;
+              const y = ((r('y') * 2200 + t * vel) % 2200) - 200;
+              const x = ((r('x') * 1260 - y * 0.14 + 1400) % 1260) - 90;
+              return (
+                <line
+                  key={i}
+                  x1={x}
+                  y1={y}
+                  x2={x - largo * 0.14}
+                  y2={y + largo}
+                  stroke="#b8cbe0"
+                  strokeWidth={0.9 + r('w') * 0.9}
+                  strokeOpacity={0.28 + r('o') * 0.45}
+                />
+              );
+            })}
+          </svg>
+          {/* Gotas bokeh desenfocadas cerca de las esquinas del lente */}
+          <AbsoluteFill style={{ mixBlendMode: 'screen' }}>
+            {Array.from({ length: 7 }, (_, i) => {
+              const r = (k: string) => random(`gota-${semilla}-${i}-${k}`);
+              const lado = i % 2 === 0 ? 40 + r('x') * 180 : 860 + r('x') * 170;
+              const top = 260 + r('y') * 1200 + t * (4 + r('v') * 6);
+              const tam = 14 + r('t') * 22;
+              return (
+                <div
+                  key={i}
+                  style={{
+                    position: 'absolute',
+                    left: lado,
+                    top: top % 1800,
+                    width: tam,
+                    height: tam * 1.15,
+                    borderRadius: '50%',
+                    background: 'radial-gradient(circle at 35% 30%, rgba(220,235,255,0.45) 0%, rgba(160,188,220,0.14) 55%, transparent 75%)',
+                    filter: 'blur(3.5px)',
+                    opacity: 0.16 + rayo * 0.25,
+                  }}
+                />
+              );
+            })}
+          </AbsoluteFill>
+        </>
+      )}
+    </AbsoluteFill>
+  );
+};
+
+/**
+ * Silueta humana proyectada que cruza el encuadre como si alguien pasara frente a una fuente de luz.
+ * Reemplaza el óvalo negro borroso con una forma corporal reconocible y perspectiva alargada.
+ */
+export const SombraProyectada: React.FC<{ progreso: number; conFoto: boolean }> = ({ progreso, conFoto }) => {
+  if (progreso < 0 || progreso > 1) return null;
+  const x = interpolate(progreso, [0, 1], [-820, 1340]);
+  const inclinacion = interpolate(progreso, [0, 0.5, 1], [-10, -2, 8]);
+  const op = Math.sin(Math.PI * progreso) * (conFoto ? 0.84 : 0.92);
+
+  return (
+    <div
+      style={{
+        position: 'absolute',
+        top: 140,
+        left: x,
+        width: 680,
+        height: 1780,
+        pointerEvents: 'none',
+        mixBlendMode: 'multiply',
+        opacity: op,
+        transform: `skewX(${inclinacion.toFixed(1)}deg)`,
+        filter: conFoto ? 'blur(26px)' : 'blur(20px)',
+      }}
+    >
+      <svg width={680} height={1780} viewBox="0 0 680 1780" style={{ width: '100%', height: '100%' }}>
+        <path
+          d="M340 90 C408 90 452 152 446 226 C442 276 418 320 392 346 C474 378 564 432 590 564 L636 1050 C642 1110 582 1126 558 1068 L516 740 L534 1780 L146 1780 L166 740 L122 1068 C98 1126 38 1110 44 1050 L90 564 C116 432 206 378 288 346 C262 320 238 276 234 226 C228 152 272 90 340 90 Z"
+          fill="#020306"
+        />
+      </svg>
+    </div>
+  );
+};
+
+/**
+ * Visión de túnel reactiva al latido durante apariciones (`figura`, `ojos`, `golpe`) o clímax.
+ * Cierra ligeramente la periferia con un tinte carmesí oscuro sin ensuciar el centro de la foto.
+ */
+export const TensionTunel: React.FC<{
+  t: number;
+  eventos: { tipo: TipoEventoTerror; t: number }[];
+  esClimax: boolean;
+  energiaVoz?: number;
+}> = ({ t, eventos, esClimax, energiaVoz = 0 }) => {
+  let intensidad = esClimax ? 0.34 : 0;
+  for (const e of eventos) {
+    const d = t - e.t;
+    if (d < 0) continue;
+    if ((e.tipo === 'figura' || e.tipo === 'ojos') && d < 4.5) {
+      intensidad = Math.max(intensidad, interpolate(d, [0, 0.35, 3.2, 4.5], [0, 0.72, 0.55, 0], fijar));
+    } else if (e.tipo === 'golpe' && d < 2.2) {
+      intensidad = Math.max(intensidad, interpolate(d, [0, 0.08, 2.2], [0, 0.9, 0], fijar));
+    }
+  }
+  if (intensidad <= 0.02) return null;
+
+  const latido = pulsoLatido(t, esClimax ? 76 : 64);
+  const fuerza = Math.min(1, intensidad * (0.62 + 0.38 * latido) + energiaVoz * 0.08);
+  const radioInterior = 42 - fuerza * 11;
+
+  return (
+    <AbsoluteFill
+      style={{
+        pointerEvents: 'none',
+        background: `radial-gradient(ellipse ${radioInterior + 24}% ${radioInterior + 14}% at 50% 45%, transparent ${radioInterior}%, rgba(90, 10, 18, ${(fuerza * 0.34).toFixed(3)}) 78%, rgba(8, 2, 4, ${(fuerza * 0.72).toFixed(3)}) 100%)`,
+      }}
+    />
+  );
+};
+
+/**
+ * Transiciones temáticas entre bloques (reemplazan el fade a negro genérico):
+ * - `cctv`: pérdida de señal breve con estática y `NO SIGNAL · RECONNECTING`.
+ * - `vhs`: salto de cinta analógica con bandas horizontales de tracking.
+ * - `cine`: obturador 35mm con sutil *film burn* ámbar-carmesí en el borde.
+ */
+export const TransicionBloqueTerror: React.FC<{
+  frame: number;
+  frames: number;
+  estetica: EstiloTerror;
+  esPrimero: boolean;
+  esUltimo: boolean;
+  etiquetaCamara?: string;
+}> = ({ frame, frames, estetica, esPrimero, esUltimo, etiquetaCamara }) => {
+  const durEnt = esPrimero ? 0 : estetica === 'cine' ? 9 : 7;
+  const durSal = esUltimo ? 12 : estetica === 'cine' ? 9 : 6;
+  const pEnt = durEnt > 0 && frame < durEnt ? 1 - frame / durEnt : 0;
+  const pSal = frame >= frames - durSal ? (frame - (frames - durSal)) / Math.max(1, durSal - 1) : 0;
+  const p = Math.max(pEnt, c01(pSal));
+  if (p <= 0.005) return null;
+
+  const idxGrano = Math.abs(frame) % 4;
+
+  if (estetica === 'cctv') {
+    const enCorte = p > 0.38;
+    return (
+      <AbsoluteFill style={{ pointerEvents: 'none' }}>
+        <AbsoluteFill style={{ background: '#030805', opacity: Math.min(1, p * 1.15) }} />
+        <AbsoluteFill
+          style={{
+            opacity: p * 0.65,
+            backgroundImage: `url(${staticFile(`grain/grain-${idxGrano}.png`)})`,
+            backgroundRepeat: 'repeat',
+            backgroundSize: '220px 220px',
+            backgroundPosition: `${(frame * 71) % 220}px ${(frame * 113) % 220}px`,
+            mixBlendMode: 'screen',
+          }}
+        />
+        {/* Desgarro horizontal de sincronía */}
+        <div
+          style={{
+            position: 'absolute',
+            left: 0,
+            right: 0,
+            top: `${25 + ((frame * 37) % 52)}%`,
+            height: 22 + p * 46,
+            background: 'linear-gradient(180deg, transparent, rgba(140,245,175,0.28) 50%, transparent)',
+            opacity: p * 0.85,
+          }}
+        />
+        {enCorte && !esUltimo && (
+          <div
+            style={{
+              position: 'absolute',
+              inset: 0,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+            }}
+          >
+            <div
+              style={{
+                padding: '12px 26px',
+                border: '1.5px solid rgba(126,242,154,0.45)',
+                background: 'rgba(2,10,5,0.86)',
+                fontFamily: MONO,
+                fontWeight: 600,
+                fontSize: 26,
+                letterSpacing: '0.16em',
+                color: 'rgba(180,248,198,0.88)',
+                textShadow: '0 0 12px rgba(126,242,154,0.6)',
+              }}
+            >
+              {pEnt > pSal ? `SIGNAL LOCK · ${etiquetaCamara || 'CAM-01'}` : 'NO SIGNAL · RECONNECTING'}
+            </div>
+          </div>
+        )}
+      </AbsoluteFill>
+    );
+  }
+
+  if (estetica === 'vhs') {
+    const bandas = [0.22, 0.54, 0.78];
+    return (
+      <AbsoluteFill style={{ pointerEvents: 'none' }}>
+        <AbsoluteFill style={{ background: '#050408', opacity: Math.min(1, p * 1.1) }} />
+        <AbsoluteFill
+          style={{
+            opacity: p * 0.52,
+            backgroundImage: `url(${staticFile(`grain/grain-${idxGrano}.png`)})`,
+            backgroundRepeat: 'repeat',
+            backgroundSize: '256px 256px',
+            backgroundPosition: `${(frame * 89) % 256}px ${(frame * 41) % 256}px`,
+            mixBlendMode: 'screen',
+          }}
+        />
+        {bandas.map((b, i) => (
+          <div
+            key={i}
+            style={{
+              position: 'absolute',
+              left: 0,
+              right: 0,
+              top: `${((b * 100 + frame * (11 + i * 5)) % 88) + 6}%`,
+              height: 16 + p * 34,
+              background:
+                i === 1
+                  ? 'linear-gradient(180deg, transparent, rgba(255,80,95,0.38) 40%, rgba(110,210,255,0.34) 65%, transparent)'
+                  : 'linear-gradient(180deg, transparent, rgba(245,240,232,0.35) 50%, transparent)',
+              opacity: p * 0.9,
+            }}
+          />
+        ))}
+      </AbsoluteFill>
+    );
+  }
+
+  // cine 35mm: dip a negro aterciopelado + sutil film burn rojizo-ámbar en el borde
+  const burn = Math.sin(Math.PI * p) * (esUltimo ? 0.18 : 0.48);
+  return (
+    <AbsoluteFill style={{ pointerEvents: 'none' }}>
+      <AbsoluteFill style={{ background: '#030205', opacity: Math.pow(p, 0.85) }} />
+      {burn > 0.02 && (
+        <AbsoluteFill
+          style={{
+            mixBlendMode: 'screen',
+            background: `radial-gradient(ellipse 65% 55% at ${pEnt > pSal ? '16% 28%' : '84% 72%'}, rgba(215, 62, 38, ${(burn * 0.55).toFixed(3)}) 0%, rgba(165, 32, 24, ${(burn * 0.25).toFixed(3)}) 45%, transparent 78%)`,
+          }}
+        />
       )}
     </AbsoluteFill>
   );
@@ -327,46 +599,40 @@ export const AtmosferaCine: React.FC<{
 const pad2 = (n: number) => String(Math.floor(n)).padStart(2, '0');
 
 /**
- * Capa global de estética (cine 35mm, found footage VHS o CCTV visión nocturna):
- * unifica todas las tomas bajo la misma textura de lente, grano y HUD cuando aplica.
+ * Capa de color grading y óptica (DEBAJO de títulos y subtítulos):
+ * tiñe la imagen en CCTV/VHS/Cine sin alterar ni apagar el rojo de los subtítulos.
  */
-export const CapaEstetica: React.FC<{
-  estilo?: EstiloVisualTerror;
+export const CapaGrading: React.FC<{
+  estetica: EstiloTerror;
   frameGlobal: number;
   glitch?: number;
-}> = ({ estilo, frameGlobal, glitch = 0 }) => {
-  const estetica: EstiloTerror = estilo?.estetica ?? 'cine';
-  const pasoGrano = Math.floor(frameGlobal / 2);
-  const idxGrano = pasoGrano % 4;
-  const ox = (pasoGrano * 53) % 256;
-  const oy = (pasoGrano * 97) % 256;
-
-  const segTotal = 3 * 3600 + 14 * 60 + 18 + frameGlobal / FPS; // 03:14:18 AM
-  const hh = pad2((segTotal / 3600) % 24);
-  const mm = pad2((segTotal % 3600) / 60);
-  const ss = pad2(segTotal % 60);
-  const ff = pad2(frameGlobal % FPS);
-  const parpadeoRec = Math.floor(frameGlobal / (FPS * 0.6)) % 2 === 0;
-
-  const opGrano = estetica === 'cctv' ? 0.17 : estetica === 'vhs' ? 0.14 : 0.1;
-  const bandaGlitchY = (random(`vhs-y-${Math.floor(frameGlobal / 3)}`) * 1500) + 180;
+}> = ({ estetica, frameGlobal, glitch = 0 }) => {
+  const bandaGlitchY = random(`vhs-y-${Math.floor(frameGlobal / 3)}`) * 1500 + 180;
   const mostrarGlitch = estetica === 'vhs' && (glitch > 0.25 || random(`vhs-on-${Math.floor(frameGlobal / 4)}`) > 0.955);
 
   return (
     <AbsoluteFill style={{ pointerEvents: 'none', overflow: 'hidden' }}>
-      {/* Tinte de color grading por estética */}
       {estetica === 'cine' && (
-        <AbsoluteFill
-          style={{
-            background: 'linear-gradient(180deg, rgba(16,32,48,0.16) 0%, transparent 45%, rgba(28,16,12,0.18) 100%)',
-            mixBlendMode: 'soft-light',
-          }}
-        />
+        <>
+          <AbsoluteFill
+            style={{
+              background: 'linear-gradient(180deg, rgba(14,32,48,0.18) 0%, transparent 45%, rgba(30,14,12,0.22) 100%)',
+              mixBlendMode: 'soft-light',
+            }}
+          />
+          {/* Halation rojizo 35mm sutil en bordes superiores */}
+          <AbsoluteFill
+            style={{
+              background: 'radial-gradient(ellipse 90% 42% at 50% 10%, rgba(194,38,46,0.11) 0%, transparent 72%)',
+              mixBlendMode: 'screen',
+            }}
+          />
+        </>
       )}
 
       {estetica === 'cctv' && (
         <>
-          <AbsoluteFill style={{ background: 'rgba(28, 84, 52, 0.26)', mixBlendMode: 'color' }} />
+          <AbsoluteFill style={{ background: 'rgba(28, 84, 52, 0.28)', mixBlendMode: 'color' }} />
           <AbsoluteFill style={{ background: 'rgba(20, 60, 36, 0.18)', mixBlendMode: 'soft-light' }} />
           {/* Caída típica de LED infrarrojo: centro expuesto, esquinas muy cerradas */}
           <AbsoluteFill
@@ -396,12 +662,41 @@ export const CapaEstetica: React.FC<{
             right: 0,
             top: bandaGlitchY,
             height: 14 + glitch * 28,
-            background: 'linear-gradient(180deg, transparent, rgba(220,235,255,0.22) 45%, rgba(0,0,0,0.5) 55%, transparent)',
+            background: 'linear-gradient(180deg, transparent, rgba(220,235,255,0.24) 45%, rgba(0,0,0,0.5) 55%, transparent)',
             opacity: Math.max(0.4, glitch),
           }}
         />
       )}
+    </AbsoluteFill>
+  );
+};
 
+/**
+ * Capa global de textura (grano PNG) y HUD de cámara (VHS / CCTV), encima de los bloques.
+ * No aplica `mixBlendMode: 'color'`, así que respeta 100% los colores de subtítulos y títulos.
+ */
+export const CapaHudEstetica: React.FC<{
+  estilo?: EstiloVisualTerror;
+  frameGlobal: number;
+  glitch?: number;
+}> = ({ estilo, frameGlobal, glitch = 0 }) => {
+  const estetica: EstiloTerror = estilo?.estetica ?? 'cine';
+  const pasoGrano = Math.floor(frameGlobal / 2);
+  const idxGrano = pasoGrano % 4;
+  const ox = (pasoGrano * 53) % 256;
+  const oy = (pasoGrano * 97) % 256;
+
+  const segTotal = 3 * 3600 + 14 * 60 + 18 + frameGlobal / FPS; // 03:14:18 AM
+  const hh = pad2((segTotal / 3600) % 24);
+  const mm = pad2((segTotal % 3600) / 60);
+  const ss = pad2(segTotal % 60);
+  const ff = pad2(frameGlobal % FPS);
+  const parpadeoRec = Math.floor(frameGlobal / (FPS * 0.6)) % 2 === 0;
+
+  const opGrano = (estetica === 'cctv' ? 0.16 : estetica === 'vhs' ? 0.14 : 0.095) + glitch * 0.08;
+
+  return (
+    <AbsoluteFill style={{ pointerEvents: 'none', overflow: 'hidden' }}>
       {/* Grano fílmico / sensor ISO alto */}
       <AbsoluteFill
         style={{
@@ -414,12 +709,12 @@ export const CapaEstetica: React.FC<{
         }}
       />
 
-      {/* HUD discreto de VHS (debajo de la barra de progreso y lejos de iconos de TikTok) */}
+      {/* HUD discreto de VHS */}
       {estetica === 'vhs' && (
         <div
           style={{
             position: 'absolute',
-            top: 136,
+            top: 138,
             left: 80,
             right: 80,
             display: 'flex',
@@ -429,8 +724,8 @@ export const CapaEstetica: React.FC<{
             fontWeight: 600,
             fontSize: 22,
             letterSpacing: '0.1em',
-            color: 'rgba(240,238,230,0.72)',
-            textShadow: '0 2px 6px rgba(0,0,0,0.9)',
+            color: 'rgba(240,238,230,0.78)',
+            textShadow: '0 2px 8px rgba(0,0,0,0.95)',
           }}
         >
           <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
@@ -446,7 +741,7 @@ export const CapaEstetica: React.FC<{
             />
             <span>{estilo?.camaraEtiqueta || 'REC · PLAY'}</span>
           </div>
-          <span>{`${hh}:${mm}:${ss}:${ff}`}</span>
+          <span>{`SP · ${hh}:${mm}:${ss}:${ff}`}</span>
         </div>
       )}
 
@@ -456,7 +751,7 @@ export const CapaEstetica: React.FC<{
           <div
             style={{
               position: 'absolute',
-              top: 136,
+              top: 138,
               left: 80,
               right: 80,
               display: 'flex',
@@ -466,8 +761,8 @@ export const CapaEstetica: React.FC<{
               fontWeight: 600,
               fontSize: 22,
               letterSpacing: '0.09em',
-              color: 'rgba(195,245,205,0.76)',
-              textShadow: '0 2px 6px rgba(0,0,0,0.95)',
+              color: 'rgba(195,245,205,0.82)',
+              textShadow: '0 2px 8px rgba(0,0,0,0.95)',
             }}
           >
             <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
@@ -477,7 +772,7 @@ export const CapaEstetica: React.FC<{
                   height: 10,
                   borderRadius: '50%',
                   background: '#7ef29a',
-                  boxShadow: '0 0 8px #7ef29a',
+                  boxShadow: '0 0 10px #7ef29a',
                   opacity: parpadeoRec ? 1 : 0.25,
                 }}
               />
@@ -487,10 +782,10 @@ export const CapaEstetica: React.FC<{
           </div>
           {/* Esquinas finas de visor CCTV */}
           {[
-            { top: 180, left: 60, borderTop: '2px solid rgba(180,240,195,0.28)', borderLeft: '2px solid rgba(180,240,195,0.28)' },
-            { top: 180, right: 60, borderTop: '2px solid rgba(180,240,195,0.28)', borderRight: '2px solid rgba(180,240,195,0.28)' },
-            { bottom: 200, left: 60, borderBottom: '2px solid rgba(180,240,195,0.28)', borderLeft: '2px solid rgba(180,240,195,0.28)' },
-            { bottom: 200, right: 60, borderBottom: '2px solid rgba(180,240,195,0.28)', borderRight: '2px solid rgba(180,240,195,0.28)' },
+            { top: 182, left: 60, borderTop: '2px solid rgba(180,240,195,0.3)', borderLeft: '2px solid rgba(180,240,195,0.3)' },
+            { top: 182, right: 60, borderTop: '2px solid rgba(180,240,195,0.3)', borderRight: '2px solid rgba(180,240,195,0.3)' },
+            { bottom: 200, left: 60, borderBottom: '2px solid rgba(180,240,195,0.3)', borderLeft: '2px solid rgba(180,240,195,0.3)' },
+            { bottom: 200, right: 60, borderBottom: '2px solid rgba(180,240,195,0.3)', borderRight: '2px solid rgba(180,240,195,0.3)' },
           ].map((st, idx) => (
             <div key={idx} style={{ position: 'absolute', width: 34, height: 34, ...st }} />
           ))}
@@ -499,3 +794,15 @@ export const CapaEstetica: React.FC<{
     </AbsoluteFill>
   );
 };
+
+/** Compatibilidad: aplica grading + grano/HUD juntos. */
+export const CapaEstetica: React.FC<{
+  estilo?: EstiloVisualTerror;
+  frameGlobal: number;
+  glitch?: number;
+}> = ({ estilo, frameGlobal, glitch = 0 }) => (
+  <>
+    <CapaGrading estetica={estilo?.estetica ?? 'cine'} frameGlobal={frameGlobal} glitch={glitch} />
+    <CapaHudEstetica estilo={estilo} frameGlobal={frameGlobal} glitch={glitch} />
+  </>
+);

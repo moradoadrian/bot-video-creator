@@ -171,7 +171,8 @@ export const INSTRUCCIONES_VISUALES_TERROR = `- "estiloVisual" (obligatorio): gu
     - "clave": obligatoria desde la segunda toma del bloque; palabra o frase corta copiada TAL CUAL de la narración de ESE bloque, en orden, que marca cuándo entra la toma. La primera toma no lleva clave.
     - "camara" (opcional): ${CAMARAS_TERROR.join(', ')}. Varía entre escenas.
     - "transicion" (opcional, desde la segunda toma): ${TRANSICIONES_TOMA_TERROR.join(', ')}. Usa "apagon" para revelaciones impactantes, "corte" para sustos o cambios de plano, "fundido" para recuerdos o paso del tiempo.
-    - "editarAnterior" (opcional, boolean, solo desde la segunda toma): pon true cuando la segunda toma ocurre en el MISMO lugar y encuadre exacto que la anterior pero con una revelación (ej. aparece una figura lejos al fondo, desaparece al parpadear, la puerta se entreabre). Describe con claridad qué se agrega o quita.`;
+    - "editarAnterior" (opcional, boolean, solo desde la segunda toma): pon true cuando la segunda toma ocurre en el MISMO lugar y encuadre exacto que la anterior pero con una revelación (ej. aparece una figura lejos al fondo, desaparece al parpadear, la puerta se entreabre). Describe con claridad qué se agrega o quita.
+    - "referenciaEscenario" (opcional, boolean, útil en la primera toma de escenas posteriores): pon true cuando una escena regresa al MISMO cuarto, pasillo o lugar ya visto antes en la historia, pero desde otro ángulo o momento, para conservar paredes, texturas e iluminación coherentes.`;
 
 const SISTEMA_TERROR = `Eres guionista de un canal de TikTok en español de México que cuenta historias de terror cortas, narradas por una voz grave y pausada.
 
@@ -197,6 +198,10 @@ Cómo se ve y suena cada escena:
   GOLPES INESPERADOS (MUY IMPORTANTE): incluye 1 o 2 eventos "golpe" en momentos donde el espectador MENOS se lo espere — por ejemplo, en medio de una falsa calma o justo en la palabra exacta de un detalle perturbador o quiebre brusco. NUNCA telegrafíes el susto escribiendo "entonces escuché un golpe fuerte"; haz que el "golpe" caiga en seco sobre la palabra que quiebra la calma, acompañado idealmente de un cambio de toma ("transicion": "corte" o "apagon").
   Usa los demás eventos con medida: el susto funciona por contraste entre calma y quiebre.
 ${INSTRUCCIONES_VISUALES_TERROR}
+- "overlay" (opcional, en 0 a 2 escenas cuando la historia involucre un objeto en pantalla; nunca en el gancho):
+  - "nota-voz": {"tipo":"nota-voz","remitente":"máx 32","hora":"03:07 AM","duracion":"0:11","grabando":false,"clave":"frase exacta de la narración"} reproductor de nota de voz con onda reactiva al audio real (usa "grabando":true si el audio sigue grabándose en vivo).
+  - "notificacion": {"tipo":"notificacion","app":"WhatsApp|Mensajes|Sistema","remitente":"máx 32","mensaje":"máx 90","hora":"03:07 AM","clave":"..."} notificación nocturna de pantalla bloqueada que vibra al llegar.
+  - "expediente": {"tipo":"expediente","titulo":"máx 34","texto":"máx 110","fecha":"ej. 02:47 AM","sello":"ej. SIN REGISTRO","clave":"..."} recorte de bitácora, registro o archivo con texto mecanografiado y sello carmesí.
 - "impacto" (opcional, en 1 o 2 escenas, nunca en el gancho): la frase más fuerte, de 2 a 5 palabras copiadas tal cual de la narración, cae en grande palabra por palabra. "resaltar" = una palabra exacta de esa frase. Que no se diga al mismo tiempo que una clave de evento.
 
 Responde SOLO con un objeto JSON válido, sin texto adicional:

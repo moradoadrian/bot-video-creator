@@ -40,6 +40,14 @@
       "escenario": "cuarto",
       "luz": "luna",
       "eventos": [],
+      "overlay": {
+        "tipo": "notificacion",
+        "app": "Mensajes",
+        "remitente": "Número desconocido",
+        "mensaje": "Nota de voz recibida · 0:11",
+        "hora": "03:07 AM",
+        "clave": "celular vibró"
+      },
       "tomas": [
         {
           "prompt": "Close view of a hand holding a smartphone in a dark bedroom, only the faint glow lighting fingers and a rumpled blanket, moonlight edge through curtains, cold air feeling, no face visible, film grain",
@@ -146,6 +154,14 @@
           "clave": "No voltees"
         }
       ],
+      "overlay": {
+        "tipo": "nota-voz",
+        "remitente": "Número desconocido",
+        "hora": "03:09 AM",
+        "duracion": "0:14",
+        "grabando": true,
+        "clave": "seguía grabando"
+      },
       "tomas": [
         {
           "prompt": "Over-the-shoulder view of a person's hand holding a smartphone with a recording waveform in a dark hallway, flashlight beam trembling on a wall, back of head slightly visible, cold tones, film grain",

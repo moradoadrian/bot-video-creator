@@ -1,5 +1,5 @@
 /**
- * Genera la portada de un video del canal código.
+ * Genera la portada de un video del canal código o terror.
  * Uso: npm run portada -- <slug>
  * Título y frase opcionales en el guion: "portada": { "titulo": "...", "frase": "..." }
  */
@@ -13,12 +13,15 @@ async function main() {
   const slug = process.argv[2];
   if (!slug) throw new Error('Uso: npm run portada -- <slug>');
   const guion = leerGuion(slug);
-  if (guion.canal !== 'codigo') throw new Error('La portada automática solo existe para el canal código.');
-  const inputProps = { guion, marca: leerMarca('codigo') } as Record<string, unknown>;
+  if (guion.canal !== 'codigo' && guion.canal !== 'terror') {
+    throw new Error('La portada automática existe para los canales código y terror.');
+  }
+  const id = guion.canal === 'terror' ? 'PortadaTerror' : 'Portada';
+  const inputProps = { guion, marca: leerMarca(guion.canal) } as Record<string, unknown>;
 
   const serveUrl = await bundle({ entryPoint: path.join(RAIZ, 'src', 'index.ts'), publicDir: path.join(RAIZ, 'public') });
   const browserExecutable = process.env.CHROME_PATH || null;
-  const composition = await selectComposition({ serveUrl, id: 'Portada', inputProps, browserExecutable });
+  const composition = await selectComposition({ serveUrl, id, inputProps, browserExecutable });
 
   mkdirSync(path.join(RAIZ, 'out'), { recursive: true });
   await renderStill({

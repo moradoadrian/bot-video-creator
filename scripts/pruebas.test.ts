@@ -1162,5 +1162,44 @@ test('creatividad de terror: bloquea clichés repetidos (tierra mojada, frío en
   assert.deepEqual(problemasCreatividadTerror(g), []);
 });
 
+test('terror cine avanzado: relámpago y pulso son acotados, y GuionTerror acepta portada opcional', async () => {
+  const { pulsoLatido, relampagoEn } = await import('../src/components/TerrorCine');
+  const muestrasRayo = Array.from({ length: 600 }, (_, i) => relampagoEn(i / 30, 1));
+  assert.ok(muestrasRayo.every((v) => v >= 0 && v <= 1));
+  assert.ok(muestrasRayo.some((v) => v > 0.5), 'debe disparar al menos un destello');
+  const muestrasLatido = Array.from({ length: 90 }, (_, i) => pulsoLatido(i / 30, 72));
+  assert.ok(muestrasLatido.every((v) => v >= 0 && v <= 1));
+  assert.ok(muestrasLatido.some((v) => v > 0.8), 'debe alcanzar un pico de latido');
+
+  const g = JSON.parse(JSON.stringify(leerGuion('demo-terror')));
+  g.portada = { titulo: 'Nadie tocó la puerta', frase: 'Pero alguien abrió desde adentro.' };
+  const parsed = parsearGuion(g);
+  assert.equal(parsed.canal, 'terror');
+  if (parsed.canal === 'terror') assert.equal(parsed.portada?.titulo, 'Nadie tocó la puerta');
+});
+
+test('terror bloque 5: overlays diegéticos, resolución HD Cloudflare y continuidad de escenario', async () => {
+  const { promptContinuidad, resolucionCloudflare } = await import('./visuales-terror');
+  assert.deepEqual(resolucionCloudflare(undefined, {}), { nombre: 'hd', ancho: 768, alto: 1344 });
+  assert.deepEqual(resolucionCloudflare('rapida', {}), { nombre: 'rapida', ancho: 576, alto: 1024 });
+  assert.deepEqual(resolucionCloudflare('full', {}), { nombre: 'full', ancho: 1088, alto: 1920 });
+  assert.throws(() => resolucionCloudflare('4k', {}));
+
+  const pc = promptContinuidad({ prompt: 'Close view of the hallway door', referenciaEscenario: true }, { estetica: 'cine', biblia: '35mm dark mood' });
+  assert.match(pc, /location continuity/i);
+  assert.match(pc, /Close view of the hallway door/);
+
+  const g = JSON.parse(JSON.stringify(leerGuion('demo-terror')));
+  g.escenas[0].overlay = { tipo: 'nota-voz', remitente: 'Desconocido', hora: '03:07 AM', duracion: '0:11', grabando: true };
+  g.escenas[1].overlay = { tipo: 'notificacion', app: 'Mensajes', remitente: 'Lucía', mensaje: 'No voltees', hora: '03:08 AM' };
+  g.escenas[2].overlay = { tipo: 'expediente', titulo: 'BITÁCORA', texto: '02:47 AM — Parada piso 13', sello: 'PISO 13', clave: 'frase inexistente' };
+  const parsed = parsearGuion(g);
+  assert.equal(parsed.canal, 'terror');
+  if (parsed.canal === 'terror') {
+    const avisos = verificarTerror(parsed, false);
+    assert.ok(avisos.some((a) => a.includes('overlay.clave')));
+  }
+});
+
 
 

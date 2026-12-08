@@ -1,0 +1,175 @@
+{
+  "slug": "cada-noche-alguien-se-sienta-al-borde-de-mi-cama",
+  "tema": "Cada noche alguien se sienta al borde de mi cama",
+  "gancho": {
+    "titulo": "Alguien más pesa en mi cama",
+    "narracion": "Cada noche, el colchón se hunde del lado izquierdo, justo donde yo nunca duermo.",
+    "escenario": "cuarto",
+    "eventos": [],
+    "tomas": [
+      {
+        "prompt": "High-angle security camera view of a small bedroom at night, single bed with rumpled gray sheets, one person asleep on the right side, left side of mattress empty and smooth, infrared night vision, grainy, no one else in the room",
+        "camara": "fija",
+        "imagen": "terror/cada-noche-alguien-se-sienta-al-borde-de-mi-cama/b0-t0.jpg"
+      }
+    ]
+  },
+  "cierre": {
+    "titulo": "Mira tu lado vacío",
+    "narracion": "Fíjate bien en el lado de tu cama que nunca usas. Quizá ya no está vacío. Cuéntame en los comentarios si te ha pasado algo parecido y sigue este canal."
+  },
+  "descripcion": "Una cámara instalada en el techo revela quién se sienta cada noche en la cama. Historia de terror original y ficticia.",
+  "hashtags": [
+    "#terror",
+    "#historiasdeterror",
+    "#miedo",
+    "#creepypasta",
+    "#paranormal",
+    "#terrormexicano"
+  ],
+  "canal": "terror",
+  "estiloVisual": {
+    "estetica": "cctv",
+    "biblia": "Fixed wide-angle security camera, high-angle corner view, grainy infrared night vision, washed-out green-gray monochrome, slight fisheye distortion, interlaced noise, harsh IR glare on surfaces",
+    "camaraEtiqueta": "CAM-01 · CUARTO"
+  },
+  "escenas": [
+    {
+      "titulo": "La grabación",
+      "narracion": "Me dio risa. Pensé que era el colchón viejo. Pero una semana seguida, a la misma hora, me despertaba con esa inclinación. Compré una cámara barata, de esas de bebé, y la clavé en la esquina del techo. Dejé grabar toda la noche.",
+      "escenario": "cuarto",
+      "eventos": [],
+      "tomas": [
+        {
+          "prompt": "Small cheap white baby monitor camera mounted in the upper corner of a bedroom ceiling, small red LED glowing, bedroom blurred below, dim ambient light, realistic texture, shallow depth of field",
+          "camara": "acercar",
+          "imagen": "terror/cada-noche-alguien-se-sienta-al-borde-de-mi-cama/b1-t0.jpg"
+        },
+        {
+          "prompt": "High-angle infrared night view of a bedroom, bed with person sleeping on the right side, left side empty, grainy green-gray tones, completely empty otherwise, no other people",
+          "clave": "Dejé grabar",
+          "camara": "fija",
+          "transicion": "fundido",
+          "imagen": "terror/cada-noche-alguien-se-sienta-al-borde-de-mi-cama/b1-t1.jpg"
+        }
+      ]
+    },
+    {
+      "titulo": "Doce minutos de nada",
+      "narracion": "A la mañana revisé el video. Nada. Doce minutos de mí roncando, con el zumbido del ventilador de fondo. Casi me sentí tonto. Adelanté un poco más. Seguía igual, tranquilo, aburrido. Y entonces el ventilador se cortó de golpe.",
+      "escenario": "cuarto",
+      "eventos": [
+        {
+          "tipo": "golpe",
+          "clave": "se cortó de golpe"
+        }
+      ],
+      "tomas": [
+        {
+          "prompt": "Infrared night camera view of a bedroom, man sleeping on his side on the right half of a single bed, small desk fan on a nightstand spinning, left side of bed empty, grainy, no other people",
+          "camara": "fija",
+          "referenciaEscenario": true,
+          "imagen": "terror/cada-noche-alguien-se-sienta-al-borde-de-mi-cama/b2-t0.jpg"
+        },
+        {
+          "prompt": "Same infrared bedroom view, desk fan now stopped, blades still, man sleeping, the left side of the mattress faintly pressed down as if weighted, sheets tightened in a dent, nobody visible",
+          "clave": "se cortó",
+          "transicion": "corte",
+          "editarAnterior": true,
+          "imagen": "terror/cada-noche-alguien-se-sienta-al-borde-de-mi-cama/b2-t1.jpg"
+        }
+      ],
+      "overlay": {
+        "tipo": "expediente",
+        "titulo": "REGISTRO DE CÁMARA",
+        "texto": "Ventilador detenido. Peso detectado en colchón: sin fuente visible.",
+        "fecha": "02:47 AM",
+        "sello": "SIN IMAGEN",
+        "clave": "el ventilador"
+      }
+    },
+    {
+      "titulo": "La hendidura",
+      "narracion": "En pantalla, la sábana se tensó. El colchón se hundió despacio, como si alguien muy cuidadoso se sentara. No había nadie. Solo la marca. Y mi cuerpo en el video se giró hacia ese lado, dormido, como si quisiera abrazarlo.",
+      "escenario": "cuarto",
+      "eventos": [
+        {
+          "tipo": "ojos",
+          "clave": "No había nadie"
+        }
+      ],
+      "tomas": [
+        {
+          "prompt": "Infrared close view from above of a bed, left side mattress slowly sinking with fabric folds forming, empty space, grainy night vision, no person visible on left side",
+          "camara": "acercar",
+          "imagen": "terror/cada-noche-alguien-se-sienta-al-borde-de-mi-cama/b3-t0.jpg"
+        },
+        {
+          "prompt": "Infrared view of man asleep turning his body toward the empty left side of the bed, arm reaching out toward the dent in the mattress, grainy green-gray, nobody else visible",
+          "clave": "mi cuerpo en el video",
+          "transicion": "corte",
+          "imagen": "terror/cada-noche-alguien-se-sienta-al-borde-de-mi-cama/b3-t1.jpg"
+        }
+      ],
+      "impacto": {
+        "frase": "Solo la marca",
+        "resaltar": "marca"
+      }
+    },
+    {
+      "titulo": "Olor a perfume",
+      "narracion": "Esa noche no dormí. Me quedé sentado contra la pared, mirando el lado izquierdo. Todo quieto. Hasta olí un perfume dulce, ajeno, que no era mío. Respiré hondo, aliviado. Nada se movía. Y entonces escuché la respiración. Salía de atrás de mí.",
+      "escenario": "cuarto",
+      "eventos": [
+        {
+          "tipo": "golpe",
+          "clave": "Salía de atrás de mí"
+        }
+      ],
+      "tomas": [
+        {
+          "prompt": "Dim bedroom at night, empty bed with rumpled gray sheets seen from a man's perspective sitting on the floor against the wall, only a thin light from a window, completely empty, no people, grain",
+          "camara": "fija",
+          "imagen": "terror/cada-noche-alguien-se-sienta-al-borde-de-mi-cama/b4-t0.jpg"
+        },
+        {
+          "prompt": "Infrared security camera view from high corner of a bedroom, man sitting on the floor with his back against the wall, left side of bed behind him now empty, grainy green-gray",
+          "clave": "la respiración",
+          "transicion": "corte",
+          "imagen": "terror/cada-noche-alguien-se-sienta-al-borde-de-mi-cama/b4-t1.jpg"
+        },
+        {
+          "prompt": "Infrared high-angle view of the same bedroom, a pale blurred figure sitting on the edge of the bed with its back to camera, just behind the man on the floor, grainy, distorted by noise",
+          "clave": "Salía de atrás",
+          "transicion": "apagon",
+          "editarAnterior": true,
+          "imagen": "terror/cada-noche-alguien-se-sienta-al-borde-de-mi-cama/b4-t2.jpg"
+        }
+      ]
+    },
+    {
+      "titulo": "Quién grababa",
+      "narracion": "Volví a ver el video, ahora con calma. En ninguna parte aparecía yo sentado en la pared. Esa noche la cámara me mostraba dormido, en la cama, hasta el amanecer. Y la hendidura seguía ahí. Lo que me abrazaba durmiendo, era yo.",
+      "escenario": "cuarto",
+      "eventos": [],
+      "tomas": [
+        {
+          "prompt": "Close view of a laptop screen in a dim bedroom showing grainy infrared video of a man sleeping on a bed, the desk lamp off, blue screen glow on the wall, realistic",
+          "camara": "acercar",
+          "imagen": "terror/cada-noche-alguien-se-sienta-al-borde-de-mi-cama/b5-t0.jpg"
+        },
+        {
+          "prompt": "Infrared night view of a bed at dawn, one man sleeping with his arm curled around the empty left side, sheets folded as if embracing someone, grainy green-gray, no other people",
+          "clave": "Lo que me abrazaba",
+          "camara": "fija",
+          "transicion": "fundido",
+          "imagen": "terror/cada-noche-alguien-se-sienta-al-borde-de-mi-cama/b5-t1.jpg"
+        }
+      ],
+      "impacto": {
+        "frase": "era yo",
+        "resaltar": "yo"
+      }
+    }
+  ]
+}

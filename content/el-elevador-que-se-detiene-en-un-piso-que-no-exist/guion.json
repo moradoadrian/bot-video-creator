@@ -1,0 +1,182 @@
+{
+  "slug": "el-elevador-que-se-detiene-en-un-piso-que-no-exist",
+  "tema": "el elevador que se detiene en un piso que no existe",
+  "gancho": {
+    "titulo": "El piso que no existe",
+    "narracion": "Mi edificio tiene doce pisos. El elevador acaba de parar en el trece.",
+    "escenario": "pasillo",
+    "eventos": [],
+    "tomas": [
+      {
+        "prompt": "Security camera view from the top corner of an office elevator cabin, brushed steel walls, illuminated floor display reading 13 in red digits, completely empty, no people, grainy night-vision look, vertical framing",
+        "camara": "acercar",
+        "imagen": "terror/el-elevador-que-se-detiene-en-un-piso-que-no-exist/b0-t0.jpg"
+      }
+    ]
+  },
+  "cierre": {
+    "titulo": "Alguien ocupa mi lugar",
+    "narracion": "El piso trece no existe, pero alguien ya ocupa mi lugar. Si te ha pasado algo parecido, cuéntalo en comentarios y sigue este canal."
+  },
+  "descripcion": "Un guardia nocturno revisa la bitácora del elevador y descubre una parada en un piso que no existe. Historia de terror ficticia.",
+  "hashtags": [
+    "#terror",
+    "#historiasdeterror",
+    "#elevador",
+    "#miedo",
+    "#creepypasta",
+    "#terrormexicano"
+  ],
+  "canal": "terror",
+  "estiloVisual": {
+    "estetica": "cctv",
+    "biblia": "Fixed high-angle security camera footage, night-vision green-gray tint, heavy video noise, low resolution compression artifacts, fluorescent flicker, harsh overexposed highlights, deep crushed shadows, timestamp-free clean frame",
+    "camaraEtiqueta": "CAM-04 · ELEVADOR"
+  },
+  "escenas": [
+    {
+      "titulo": "Bitácora imposible",
+      "narracion": "Soy guardia nocturno en una torre de oficinas. Reviso la bitácora del elevador cada madrugada. Esa noche, una línea nueva: dos cuarenta y siete, parada, piso trece. Pero el edificio llega al doce. Yo mismo pegué la cinta sobre el último botón.",
+      "escenario": "cuarto",
+      "eventos": [],
+      "overlay": {
+        "tipo": "expediente",
+        "titulo": "BITÁCORA · ELEVADOR",
+        "texto": "02:47 AM — Parada registrada: Piso 13. Puertas abiertas sin pasajeros.",
+        "fecha": "TURNO NOCTURNO",
+        "sello": "PISO 13",
+        "clave": "una línea nueva"
+      },
+      "tomas": [
+        {
+          "prompt": "Small security guard booth at night, cluttered desk with a bank of grainy CCTV monitors glowing, a paper logbook open, a mug of coffee, completely empty, no people, fluorescent light, shallow depth of field",
+          "camara": "paneo-der",
+          "imagen": "terror/el-elevador-que-se-detiene-en-un-piso-que-no-exist/b1-t0.jpg"
+        },
+        {
+          "prompt": "Extreme close-up of an elevator button panel, the top button covered with a strip of yellowed masking tape marked in ballpoint pen with 12, brushed metal, harsh overhead light, fine dust, no people",
+          "clave": "último botón",
+          "camara": "acercar",
+          "transicion": "corte",
+          "imagen": "terror/el-elevador-que-se-detiene-en-un-piso-que-no-exist/b1-t1.jpg"
+        }
+      ]
+    },
+    {
+      "titulo": "Video sin pasajeros",
+      "narracion": "Abrí la grabación. Vacío. Las puertas se cierran solas y sube. El tablero marca un trece rojo. Suena el timbre, pero grave, como una nota arrastrada. Las puertas abren a un pasillo de alfombra azul.",
+      "escenario": "pasillo",
+      "eventos": [
+        {
+          "tipo": "parpadeo",
+          "clave": "timbre"
+        }
+      ],
+      "tomas": [
+        {
+          "prompt": "Interior of an empty elevator cabin with closed steel doors, seen from a ceiling corner camera, buzzing fluorescent panel, scuffed floor, red digital display, completely empty, no people, night-vision grain",
+          "camara": "fija",
+          "imagen": "terror/el-elevador-que-se-detiene-en-un-piso-que-no-exist/b2-t0.jpg"
+        },
+        {
+          "prompt": "Elevator doors open onto a long office corridor with dark blue carpet and dim ceiling lights, row of closed frosted glass doors, completely empty, no people, eerie stillness",
+          "clave": "pasillo de alfombra azul",
+          "camara": "acercar",
+          "transicion": "corte",
+          "imagen": "terror/el-elevador-que-se-detiene-en-un-piso-que-no-exist/b2-t1.jpg"
+        }
+      ]
+    },
+    {
+      "titulo": "Falsa calma",
+      "narracion": "Me convencí de que era una falla. El técnico revisó el sistema por teléfono: limpio. Me serví café y me senté. El refrigerador de la caseta zumbaba normal. Revisé otras noches, todas en orden. Respiré hondo. Entonces el zumbido se cortó de golpe.",
+      "escenario": "cuarto",
+      "eventos": [
+        {
+          "tipo": "golpe",
+          "clave": "se cortó"
+        }
+      ],
+      "tomas": [
+        {
+          "prompt": "Security guard booth, a steaming paper cup on a metal desk next to a small humming mini fridge, CCTV monitors showing quiet empty hallways, warm desk lamp, calm atmosphere, completely empty, no people",
+          "camara": "paneo-izq",
+          "imagen": "terror/el-elevador-que-se-detiene-en-un-piso-que-no-exist/b3-t0.jpg"
+        },
+        {
+          "prompt": "Same security booth plunged into near darkness, monitors dead gray static, mini fridge silent, only a faint green glow from one screen, cup abandoned on the desk, completely empty, no people",
+          "clave": "se cortó",
+          "camara": "fija",
+          "transicion": "apagon",
+          "editarAnterior": true,
+          "imagen": "terror/el-elevador-que-se-detiene-en-un-piso-que-no-exist/b3-t1.jpg"
+        }
+      ]
+    },
+    {
+      "titulo": "El escritorio",
+      "narracion": "En la pantalla, el elevador marcaba trece otra vez, en vivo. Las puertas se abrieron en mi monitor. Al fondo del pasillo había un escritorio y un hombre sentado de espaldas. Uniforme gris. Mi uniforme. Una taza de café frío a su lado.",
+      "escenario": "pasillo",
+      "eventos": [
+        {
+          "tipo": "figura",
+          "clave": "sentado de espaldas"
+        }
+      ],
+      "tomas": [
+        {
+          "prompt": "Grainy CCTV monitor image of an elevator cabin with open doors revealing a long dim corridor with blue carpet, digital display showing 13 in red, completely empty, no people, night-vision noise",
+          "camara": "acercar",
+          "imagen": "terror/el-elevador-que-se-detiene-en-un-piso-que-no-exist/b4-t0.jpg"
+        },
+        {
+          "prompt": "Far end of a dim blue-carpeted corridor, a small metal desk with a lamp, a man in a gray security guard uniform sitting with his back to the camera, tiny distant silhouette, a cup of coffee beside him, night-vision grain",
+          "clave": "Al fondo",
+          "camara": "acercar",
+          "transicion": "corte",
+          "imagen": "terror/el-elevador-que-se-detiene-en-un-piso-que-no-exist/b4-t1.jpg"
+        }
+      ],
+      "impacto": {
+        "frase": "Mi uniforme",
+        "resaltar": "Mi"
+      }
+    },
+    {
+      "titulo": "Medio segundo",
+      "narracion": "Quise apagar el monitor y no pude. El hombre levantó la mano despacio. Yo levanté la mía para comprobarlo. Él ya la tenía arriba. Entonces entendí: el retraso era mío. En la pantalla, se giró y sonrió. Detrás de mí, el elevador hizo ding. Grave.",
+      "escenario": "cuarto",
+      "eventos": [
+        {
+          "tipo": "golpe",
+          "clave": "ding"
+        }
+      ],
+      "tomas": [
+        {
+          "prompt": "CCTV monitor close-up showing a man in a gray guard uniform seated at a desk seen from behind, one arm raised, long blue-carpeted corridor, grainy green night-vision, slight screen glow on a desk edge",
+          "camara": "acercar",
+          "imagen": "terror/el-elevador-que-se-detiene-en-un-piso-que-no-exist/b5-t0.jpg"
+        },
+        {
+          "prompt": "Same CCTV monitor image, the man in gray guard uniform has turned toward the camera, face pale and slightly blurred by video noise, a calm smile, standing closer at the desk in the dim corridor, night-vision grain",
+          "clave": "se giró y sonrió",
+          "camara": "acercar",
+          "transicion": "corte",
+          "imagen": "terror/el-elevador-que-se-detiene-en-un-piso-que-no-exist/b5-t1.jpg"
+        },
+        {
+          "prompt": "Security booth doorway looking out into a dim lobby, elevator steel doors sliding open by themselves in the background, bright cold light spilling out, completely empty lobby, no people, harsh contrast",
+          "clave": "el elevador hizo ding",
+          "camara": "fija",
+          "transicion": "apagon",
+          "imagen": "terror/el-elevador-que-se-detiene-en-un-piso-que-no-exist/b5-t2.jpg"
+        }
+      ],
+      "impacto": {
+        "frase": "el retraso era mío",
+        "resaltar": "mío"
+      }
+    }
+  ]
+}
