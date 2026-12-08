@@ -5,6 +5,7 @@
  *   npm run noticias -- --prueba     solo lee los feeds y muestra qué noticia elegiría Claude (no gasta voz ni render)
  *   npm run noticias -- --feeds      solo lee los feeds (sin llaves, sin costo)
  *   npm run noticias -- --sin-render hace guion y voz, sin render
+ *   npm run noticias -- --sin-voz    corre flujo completo sin gastar ElevenLabs (genera preview.mp4 + portada)
  *   npm run noticias -- --forzar     ignora el límite diario
  *
  * Estado: content/.noticias.json guarda las noticias ya usadas para no repetirlas.
@@ -24,6 +25,7 @@ const args = process.argv.slice(2);
 const PRUEBA = args.includes('--prueba');
 const SOLO_FEEDS = args.includes('--feeds');
 const SIN_RENDER = args.includes('--sin-render');
+const SIN_VOZ = args.includes('--sin-voz');
 const FORZAR = args.includes('--forzar');
 
 const CONFIG: Config = JSON.parse(readFileSync(path.join(RAIZ, 'config', 'noticias.json'), 'utf8'));
@@ -89,21 +91,223 @@ const leerFeeds = async (): Promise<Noticia[]> => {
   return res.flat();
 };
 
-/** Texto principal de un artículo (sus párrafos), para que el guion no invente. */
-export const leerArticulo = async (url: string): Promise<string | undefined> => {
+export type InfoRepoGithub = {
+  nombre: string;
+  descripcion: string;
+  lenguaje?: string;
+  estrellas: number;
+  tags?: string[];
+};
+
+const URL_IMAGEN_BASURA =
+  /(\.svg(\?|$)|\.gif(\?|$)|^data:|\/(logos?|icons?|avatars?|gravatar|badges?|emojis?|spinner|placeholder|pixel|tracking|share|banners?|ads?|doubleclick)[._/-]|1x1|blank\.)/i;
+
+const resolverUrl = (raw: string, baseUrl: string): string | null => {
+  const limpia = decodificar(raw).trim();
+  if (!limpia || limpia.startsWith('data:')) return null;
   try {
-    const r = await fetch(url, { headers: { 'user-agent': AGENTE }, signal: AbortSignal.timeout(20_000) });
+    const u = new URL(limpia, baseUrl);
+    return u.protocol === 'http:' || u.protocol === 'https:' ? u.href : null;
+  } catch {
+    return null;
+  }
+};
+
+const claveImagen = (u: string) =>
+  u
+    .replace(/[?#].*$/, '')
+    .replace(/[-_](?:\d{2,4}x\d{2,4}|scaled|thumb|small|medium|large)(?=\.[a-z0-9]+$)/i, '')
+    .toLowerCase();
+
+/**
+ * Extrae imágenes editoriales candidatas de un HTML:
+ * 1) og:image / twitter:image (casi siempre la foto principal limpia del artículo)
+ * 2) imágenes dentro de <article>, descartando iconos, logos, avatars, pixeles y duplicados redimensionados.
+ */
+export const extraerImagenesHtml = (html: string, baseUrl: string): string[] => {
+  const candidatas: string[] = [];
+  const vistas = new Set<string>();
+  const agregar = (raw?: string) => {
+    if (!raw) return;
+    const u = resolverUrl(raw, baseUrl);
+    if (!u || URL_IMAGEN_BASURA.test(u)) return;
+    const clave = claveImagen(u);
+    if (vistas.has(clave)) return;
+    vistas.add(clave);
+    candidatas.push(u);
+  };
+
+  // 1) Meta tags OpenGraph / Twitter Card (en cualquier orden de atributos)
+  for (const m of html.matchAll(/<meta\s+[^>]*>/gi)) {
+    const tag = m[0];
+    if (!/(?:property|name)\s*=\s*["'](?:og:image(?::secure_url)?|twitter:image(?::src)?)["']/i.test(tag)) continue;
+    const c = tag.match(/content\s*=\s*["']([^"']+)["']/i)?.[1];
+    agregar(c);
+  }
+
+  // 2) Imágenes dentro de <article> (prioriza data-src / src de tamaño editorial)
+  const cuerpo = html.match(/<article[\s\S]*<\/article>/i)?.[0] ?? '';
+  for (const m of cuerpo.matchAll(/<img\s+[^>]*>/gi)) {
+    const tag = m[0];
+    const wAttr = Number(tag.match(/\bwidth\s*=\s*["']?(\d+)/i)?.[1] ?? 0);
+    if (wAttr > 0 && wAttr < 360) continue;
+    const src =
+      tag.match(/\bdata-(?:lazy-)?src\s*=\s*["']([^"']+)["']/i)?.[1] ??
+      tag.match(/\bsrc\s*=\s*["']([^"']+)["']/i)?.[1];
+    agregar(src);
+    if (candidatas.length >= 6) break;
+  }
+
+  return candidatas.slice(0, 6);
+};
+
+const RUTAS_NO_REPO = new Set([
+  'topics', 'explore', 'trending', 'sponsors', 'orgs', 'marketplace', 'features', 'pricing', 'about',
+  'login', 'signup', 'settings', 'notifications', 'pulls', 'issues', 'site', 'security', 'blog',
+  'docs', 'enterprise', 'team', 'customer-stories', 'collections', 'events', 'readme', 'search',
+]);
+
+/** Detecta un repositorio `owner/repo` en la URL de la noticia o en enlaces del artículo. */
+export const extraerRepoGithub = (url: string, html?: string): string | undefined => {
+  const buscar = (texto: string) => {
+    for (const m of texto.matchAll(/https?:\/\/(?:www\.)?github\.com\/([a-z0-9_.-]+)\/([a-z0-9_.-]+)(?:[/?#"'\s<]|$)/gi)) {
+      const owner = m[1];
+      const repo = m[2].replace(/\.git$/i, '');
+      if (RUTAS_NO_REPO.has(owner.toLowerCase()) || !repo || repo.startsWith('.')) continue;
+      return `${owner}/${repo}`;
+    }
+    return undefined;
+  };
+  return buscar(url) ?? (html ? buscar(html.match(/<article[\s\S]*<\/article>/i)?.[0] ?? html) : undefined);
+};
+
+/** Lee formato y dimensiones reales (px) directamente de un buffer PNG, JPEG o WebP sin dependencias. */
+export const medidasImagen = (buf: Buffer): { ext: 'png' | 'jpg' | 'webp'; ancho: number; alto: number } | null => {
+  if (buf.length < 24) return null;
+
+  // PNG: firma 8 bytes + IHDR width/height en bytes 16..23
+  if (buf[0] === 0x89 && buf[1] === 0x50 && buf[2] === 0x4e && buf[3] === 0x47) {
+    const ancho = buf.readUInt32BE(16);
+    const alto = buf.readUInt32BE(20);
+    return ancho > 0 && alto > 0 ? { ext: 'png', ancho, alto } : null;
+  }
+
+  // WebP: RIFF....WEBP + chunk VP8 / VP8L / VP8X
+  if (buf.toString('ascii', 0, 4) === 'RIFF' && buf.toString('ascii', 8, 12) === 'WEBP' && buf.length >= 30) {
+    const chunk = buf.toString('ascii', 12, 16);
+    if (chunk === 'VP8X') {
+      const ancho = 1 + buf.readUIntLE(24, 3);
+      const alto = 1 + buf.readUIntLE(27, 3);
+      return ancho > 0 && alto > 0 ? { ext: 'webp', ancho, alto } : null;
+    }
+    if (chunk === 'VP8 ' && buf[23] === 0x9d && buf[24] === 0x01 && buf[25] === 0x2a) {
+      const ancho = buf.readUInt16LE(26) & 0x3fff;
+      const alto = buf.readUInt16LE(28) & 0x3fff;
+      return ancho > 0 && alto > 0 ? { ext: 'webp', ancho, alto } : null;
+    }
+    if (chunk === 'VP8L' && buf[20] === 0x2f) {
+      const bits = buf.readUInt32LE(21);
+      const ancho = (bits & 0x3fff) + 1;
+      const alto = ((bits >> 14) & 0x3fff) + 1;
+      return ancho > 0 && alto > 0 ? { ext: 'webp', ancho, alto } : null;
+    }
+    return null;
+  }
+
+  // JPEG: 0xFF 0xD8 + búsqueda de marcador SOF0/SOF1/SOF2
+  if (buf[0] === 0xff && buf[1] === 0xd8) {
+    let i = 2;
+    while (i + 9 < buf.length) {
+      if (buf[i] !== 0xff) {
+        i++;
+        continue;
+      }
+      const marker = buf[i + 1];
+      if (marker === 0xd9 || marker === 0xda) break;
+      if (marker === 0xc0 || marker === 0xc1 || marker === 0xc2) {
+        const alto = buf.readUInt16BE(i + 5);
+        const ancho = buf.readUInt16BE(i + 7);
+        return ancho > 0 && alto > 0 ? { ext: 'jpg', ancho, alto } : null;
+      }
+      if (i + 3 >= buf.length) break;
+      const len = buf.readUInt16BE(i + 2);
+      if (len < 2) break;
+      i += 2 + len;
+    }
+  }
+  return null;
+};
+
+const leerRepoGithub = async (ownerRepo: string): Promise<InfoRepoGithub | undefined> => {
+  try {
+    const headers: Record<string, string> = { 'user-agent': AGENTE, accept: 'application/vnd.github+json' };
+    if (process.env.GITHUB_TOKEN) headers.authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
+    const r = await fetch(`https://api.github.com/repos/${ownerRepo}`, { headers, signal: AbortSignal.timeout(12_000) });
     if (!r.ok) return undefined;
-    let html = await r.text();
-    html = html.replace(/<(script|style|noscript|svg|nav|footer|aside|form)[\s\S]*?<\/\1>/gi, ' ');
-    const cuerpo = html.match(/<article[\s\S]*<\/article>/i)?.[0] ?? html;
-    const parrafos = (cuerpo.match(/<p[\s>][\s\S]*?<\/p>/gi) ?? []).map(sinEtiquetas).filter((p, i, xs) => p.length > 60 && xs.indexOf(p) === i);
-    const texto = parrafos.join('\n\n').slice(0, 9000);
-    return texto.length > 300 ? texto : undefined;
+    const d: any = await r.json();
+    if (!d?.full_name || typeof d.stargazers_count !== 'number') return undefined;
+    return {
+      nombre: String(d.full_name).slice(0, 38),
+      descripcion: String(d.description || 'Proyecto open source en GitHub').slice(0, 120),
+      lenguaje: d.language ? String(d.language).slice(0, 20) : undefined,
+      estrellas: d.stargazers_count,
+      tags: Array.isArray(d.topics) ? d.topics.map((t: unknown) => String(t).slice(0, 18)).filter(Boolean).slice(0, 4) : undefined,
+    };
   } catch {
     return undefined;
   }
 };
+
+/** Descarga hasta `max` fotos reales válidas en `public/noticias/<slug>/` y devuelve rutas relativas a `public/`. */
+export const descargarImagenesNoticia = async (urls: string[], slug: string, max = 2): Promise<string[]> => {
+  if (!urls.length) return [];
+  const dir = path.join(RAIZ, 'public', 'noticias', slug);
+  const guardadas: string[] = [];
+
+  for (const u of urls) {
+    if (guardadas.length >= max) break;
+    try {
+      const r = await fetch(u, { headers: { 'user-agent': AGENTE, accept: 'image/webp,image/png,image/jpeg,*/*;q=0.8' }, signal: AbortSignal.timeout(15_000) });
+      if (!r.ok) continue;
+      const buf = Buffer.from(await r.arrayBuffer());
+      if (buf.length < 10_000 || buf.length > 10_000_000) continue;
+      const meta = medidasImagen(buf);
+      if (!meta) continue;
+      const ratio = meta.ancho / meta.alto;
+      if (meta.ancho < 480 || meta.alto < 250 || ratio > 2.8 || ratio < 0.45) continue;
+      mkdirSync(dir, { recursive: true });
+      const nombre = `foto-${guardadas.length + 1}.${meta.ext}`;
+      writeFileSync(path.join(dir, nombre), buf);
+      guardadas.push(`noticias/${slug}/${nombre}`);
+    } catch {
+      // Imagen inaccesible o bloqueada por hotlink: simplemente probamos la siguiente
+    }
+  }
+  return guardadas;
+};
+
+/** Lee texto, imágenes editoriales candidatas y posible repo GitHub en una sola petición HTTP. */
+export const leerArticuloConMedios = async (
+  url: string,
+): Promise<{ texto?: string; imagenesUrl: string[]; repoGithub?: string }> => {
+  try {
+    const r = await fetch(url, { headers: { 'user-agent': AGENTE }, signal: AbortSignal.timeout(20_000) });
+    if (!r.ok) return { imagenesUrl: [], repoGithub: extraerRepoGithub(url) };
+    const htmlCrudo = await r.text();
+    const imagenesUrl = extraerImagenesHtml(htmlCrudo, url);
+    const repoGithub = extraerRepoGithub(url, htmlCrudo);
+    const html = htmlCrudo.replace(/<(script|style|noscript|svg|nav|footer|aside|form)[\s\S]*?<\/\1>/gi, ' ');
+    const cuerpo = html.match(/<article[\s\S]*<\/article>/i)?.[0] ?? html;
+    const parrafos = (cuerpo.match(/<p[\s>][\s\S]*?<\/p>/gi) ?? []).map(sinEtiquetas).filter((p, i, xs) => p.length > 60 && xs.indexOf(p) === i);
+    const texto = parrafos.join('\n\n').slice(0, 9000);
+    return { texto: texto.length > 300 ? texto : undefined, imagenesUrl, repoGithub };
+  } catch {
+    return { imagenesUrl: [], repoGithub: extraerRepoGithub(url) };
+  }
+};
+
+/** Texto principal de un artículo (sus párrafos), para que el guion no invente. */
+export const leerArticulo = async (url: string): Promise<string | undefined> => (await leerArticuloConMedios(url)).texto;
 
 // ───────────── Estado ─────────────
 
@@ -242,8 +446,13 @@ async function main() {
     const registro: Usada = { link: noticia.link, titulo: noticia.titulo, tema, slug, fecha: new Date().toLocaleString('sv-SE'), estado: 'ok' };
     try {
       if (existsSync(path.join(dirContenido(slug), 'guion.json'))) throw new Error(`Ya existe content/${slug}: se omite para no sobrescribirlo`);
-      const texto = await leerArticulo(noticia.link);
+      const { texto, imagenesUrl, repoGithub } = await leerArticuloConMedios(noticia.link);
       log(texto ? `  Artículo leído (${texto.length} caracteres).` : '  ⚠ No se pudo leer el artículo: el guion usará solo el titular y el resumen.');
+      const imagenes = await descargarImagenesNoticia(imagenesUrl, slug, 2);
+      if (imagenes.length) log(`  Imágenes reales guardadas (${imagenes.length}): ${imagenes.join(', ')}`);
+      const github = repoGithub ? await leerRepoGithub(repoGithub) : undefined;
+      if (github) log(`  Repo GitHub detectado: ${github.nombre} (★ ${github.estrellas})`);
+
       const fuente = {
         titulo: noticia.titulo,
         medio: noticia.medio,
@@ -251,15 +460,25 @@ async function main() {
         fecha: noticia.fecha?.toLocaleDateString('es-MX', { dateStyle: 'long' }),
         resumen: noticia.resumen,
         texto,
+        ...(imagenes.length ? { imagenes } : {}),
+        ...(github ? { github } : {}),
       };
       const fFuente = path.join(dirContenido(slug), 'fuente.json');
       escribirJson(fFuente, fuente);
 
       correr('guion', `--noticia=${path.relative(RAIZ, fFuente)}`, tema);
-      correr('voz', slug);
-      if (!SIN_RENDER) correr('render', slug);
-      log(`✔ Listo: ${SIN_RENDER ? `content/${slug}` : `out/${slug}.mp4`}`);
-      await avisar(`🎬 Video nuevo listo para revisar: ${tema}\n${SIN_RENDER ? `content/${slug}` : `out/${slug}.mp4`}\nFuente: ${noticia.link}`);
+      if (!SIN_VOZ) correr('voz', slug);
+      if (!SIN_RENDER) {
+        correr('render', ...(SIN_VOZ ? [slug, '--sin-voz'] : [slug]));
+        try {
+          correr('portada', slug);
+        } catch (e: any) {
+          log(`  ⚠ No se pudo generar la portada automática (${e.message})`);
+        }
+      }
+      const destino = SIN_RENDER ? `content/${slug}` : SIN_VOZ ? `out/${slug}-preview.mp4` : `out/${slug}.mp4`;
+      log(`✔ Listo: ${destino}`);
+      if (!SIN_VOZ) await avisar(`🎬 Video nuevo listo para revisar: ${tema}\n${destino}\nFuente: ${noticia.link}`);
     } catch (e: any) {
       registro.estado = 'error';
       registro.error = String(e.message).slice(0, 300);

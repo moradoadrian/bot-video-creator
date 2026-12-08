@@ -47,21 +47,26 @@ export const Portada: React.FC<PortadaProps> = ({ guion, marca }) => {
   const frase = guion.portada?.frase;
 
   const primeraCodigo = guion.escenas.find((e) => e.codigo);
-  const lineasCodigo = primeraCodigo?.codigo
-    ? primeraCodigo.codigo
+  const primeraMorph = !primeraCodigo
+    ? guion.escenas.find((e) => e.visual?.tipo === 'morph')?.visual
+    : undefined;
+  const fuenteCodigo = primeraCodigo?.codigo ?? (primeraMorph?.tipo === 'morph' ? primeraMorph.pasos[primeraMorph.pasos.length - 1]?.codigo : undefined);
+  const archivoCodigo = primeraCodigo?.archivo ?? (primeraMorph?.tipo === 'morph' ? primeraMorph.archivo : undefined);
+  const lineasCodigo = fuenteCodigo
+    ? fuenteCodigo
         .split('\n')
         .filter((l) => l.trim().length > 0)
         .slice(0, 3)
     : [];
-  const lenguaje = lenguajeDeArchivo(primeraCodigo?.archivo ?? guion.lenguaje);
+  const lenguaje = lenguajeDeArchivo(archivoCodigo ?? (primeraMorph?.tipo === 'morph' ? primeraMorph.lenguaje : undefined) ?? guion.lenguaje);
 
   const primeraImagen = !lineasCodigo.length
     ? guion.escenas.map(IMAGEN_DE_ESCENA).find((x): x is string => Boolean(x))
     : undefined;
 
-  const marcaTech = buscarMarca(
-    [titulo, guion.tema, guion.etiqueta, primeraCodigo?.archivo, guion.lenguaje].filter(Boolean).join(' '),
-  );
+  const marcaTech =
+    buscarMarca([titulo, guion.tema, guion.etiqueta].filter(Boolean).join(' ')) ??
+    (fuenteCodigo ? buscarMarca([archivoCodigo, primeraMorph?.tipo === 'morph' ? primeraMorph.lenguaje : undefined, guion.lenguaje].filter(Boolean).join(' ')) : null);
 
   const palabras = titulo.trim().split(/\s+/);
   const idxDest = elegirPalabraDestacada(palabras);

@@ -76,7 +76,7 @@ ${FORMATO}
 - "resaltar": números de línea (desde 1) que la narración está explicando en esa escena.
 - La narración se lee en voz alta: NO incluyas símbolos ni código literal en la narración. Di "i aumenta en uno" en vez de "i++", "menor o igual" en vez de "<=", "igual igual igual" se dice "comparación estricta".
 ${ANIMACIONES}
-- Incluye al menos una escena con un error común de principiante y cómo evitarlo.
+- Incluye al menos una escena con un error común de principiante y cómo evitarlo (si comparas código "antes vs después" o un refactor en 2-3 pasos, puedes usar "visual":{"tipo":"morph","archivo":"app.js","pasos":[{"titulo":"Antes","codigo":"..."},{"titulo":"Mejor","codigo":"...","clave":"..."}],"salida":"..."} en lugar de "codigo").
 - Termina el cierre sugiriendo el siguiente tema relacionado como pregunta.
 
 Responde SOLO con un objeto JSON válido, sin texto adicional:
@@ -123,6 +123,13 @@ const ESCENAS_NOTICIA = `- Escenas animadas (objetos que actúan; úsalas en al 
   - "escala": {"tipo":"escala","titulo":"máx 30","unidad":"máx 10","items":[2 a 3 {"etiqueta":"máx 14","valor":número positivo,"detalle":"máx 24, opcional","clave":"..."}],"destacar":índice desde 0, opcional} esferas a escala real por área (con múltiplo automático tipo "4.9× menos"): ideal para contrastar tamaños, memoria, precios o audiencias muy dispares.
   - "timeline": {"tipo":"timeline","titulo":"máx 30","hitos":[2 a 5 {"fecha":"máx 12","texto":"máx 32","detalle":"máx 52, opcional","clave":"..."}],"destacar":índice desde 0, opcional} línea de tiempo vertical dibujada en vivo: ideal para cronologías, historial de versiones, demandas o evolución de un caso.
   - "diff": {"tipo":"diff","archivo":"ej. app.js","clave":"...","lineas":[2 a 10 {"tipo":"contexto"|"antes"|"despues","texto":"máx 46"}]} comparador Antes vs. Después estilo GitHub PR: ideal para novedades de lenguajes o mejoras de código.
+  - "morph": {"tipo":"morph","archivo":"ej. filtro.ts","lenguaje":"typescript","pasos":[2 a 4 {"titulo":"ej. Antes","codigo":"código corto (máx 8 líneas)","resaltar":[2],"clave":"..."}],"salida":"ej. ▶ 3x más rápido"} transformación mágica de código token-por-token donde los tokens vuelan a su nueva posición al ritmo de la voz: ideal para mostrar refactors, nueva sintaxis de un lenguaje o "antes vs mejor vs pro".
+  - "mapa3d": {"tipo":"mapa3d","titulo":"máx 34","puntos":[1 a 4 {"nombre":"ej. California","lat":37.7,"lon":-122.4,"detalle":"máx 48","clave":"..."}],"destacar":índice opcional} globo 3D WebGL que gira a cada país/ciudad con arcos luminosos: ideal para noticias globales, leyes por país, caídas regionales o expansión de satélites/servicios.
+  - "chat-ia": {"tipo":"chat-ia","modelo":"ej. Claude / ChatGPT","prompt":"máx 110","respuesta":"máx 170","destacar":"frase clave opcional","clavePrompt":"...","claveRespuesta":"..."} prompt y respuesta de IA escribiéndose en vivo: ideal para noticias de modelos, agentes o funciones de IA (usa solo hechos de la fuente).
+  - "repo": {"tipo":"repo","nombre":"ej. org/proyecto","descripcion":"máx 120","lenguaje":"ej. Rust","estrellas":2800,"tags":["open-source"],"clave":"..."} tarjeta de repositorio GitHub con estrellas contando y cursor haciendo Star: ideal para proyectos y herramientas open source.
+  - "cita": {"tipo":"cita","autor":"máx 32","cargo":"máx 42","texto":"máx 150","resaltar":"frase clave opcional","fuente":"ej. Financial Times","clave":"..."} declaración real atribuida a una empresa, organismo o CEO mencionada en la fuente.
+  - "dispositivo3d": {"tipo":"dispositivo3d","forma":"laptop"|"tablet"|"celular","imagen":"ruta exacta de IMÁGENES REALES","titulo":"máx 34","detalle":"máx 50","clave":"..."} dispositivo 3D real en WebGL mostrando una foto real de la noticia. Úsalo SOLO cuando el mensaje incluya "IMÁGENES REALES DISPONIBLES".
+  - "imagen": {"tipo":"imagen","imagenes":[{"src":"ruta exacta de IMÁGENES REALES","texto":"máx 22","detalle":"máx 28","foco":{"x":50,"y":45,"zoom":1.35,"etiqueta":"máx 22"}}]} foto real en ventana macOS con zoom dirigido opcional. Úsalo SOLO con rutas exactas de "IMÁGENES REALES DISPONIBLES"; nunca inventes rutas.
   - "celular": {"tipo":"celular","app":"máx 18","notificaciones":[1 a 3 {"titulo":"máx 26","texto":"máx 70","clave":"..."}]} un teléfono que vibra con notificaciones: para cambios que llegan a la gente (una función nueva, un aviso, una app que se va). Las notificaciones describen hechos de la fuente; no inventes mensajes ni citas de empresas. No en el gancho.
   - "alerta": {"tipo":"alerta","nivel":"peligro"|"aviso"|"info","titulo":"máx 30","texto":"máx 90","boton":"máx 16, opcional","clave":"..."} un aviso del sistema que salta: fallas, vulnerabilidades, caídas, cambios obligatorios.
   - "terminal": {"tipo":"terminal","clave":"...","lineas":[2 a 6 {"texto":"máx 34","tipo":"comando"|"salida"|"error"|"ok"}]} solo para noticias de herramientas de programación; comandos reales y conocidos, nada inventado. No en el gancho.
@@ -217,7 +224,16 @@ const ejemploNoticia = () => {
 };
 
 /** Lo que escribe npm run noticias en content/<slug>/fuente.json. */
-type Fuente = { titulo: string; medio: string; link: string; fecha?: string; resumen?: string; texto?: string };
+type Fuente = {
+  titulo: string;
+  medio: string;
+  link: string;
+  fecha?: string;
+  resumen?: string;
+  texto?: string;
+  imagenes?: string[];
+  github?: { nombre: string; descripcion: string; lenguaje?: string; estrellas: number; tags?: string[] };
+};
 
 async function main() {
   const args = process.argv.slice(2);
@@ -241,12 +257,20 @@ async function main() {
   if (argNoticia) {
     const f: Fuente = JSON.parse(readFileSync(path.resolve(RAIZ, argNoticia), 'utf8'));
     sistema = SISTEMA_NOTICIA + ejemploNoticia();
+    const bloqueImagenes = f.imagenes?.length
+      ? `\n\nIMÁGENES REALES DISPONIBLES EN public/ (úsalas en al menos 1 bloque con "dispositivo3d" o "imagen" — copia la ruta EXACTA y no inventes otras):\n${f.imagenes.map((im) => `- "${im}"`).join('\n')}`
+      : '';
+    const bloqueGithub = f.github
+      ? `\n\nREPOSITORIO GITHUB DETECTADO (datos reales de la API de GitHub — ideal para una escena "repo"):\n${JSON.stringify(f.github)}`
+      : '';
     pedido =
       `Hoy es ${new Date().toLocaleDateString('es-MX', { dateStyle: 'full' })}.\n` +
       `Tema: ${tema}\nUsa "${slug}" como slug.\n\n` +
       `FUENTE (${f.medio}${f.fecha ? `, publicada ${f.fecha}` : ''}): ${f.titulo}\n${f.link}\n\n` +
       (f.resumen ? `Resumen: ${f.resumen}\n\n` : '') +
-      (f.texto ? `Texto del artículo:\n${f.texto}` : '(No se pudo leer el artículo completo: usa solo el título y el resumen.)');
+      (f.texto ? `Texto del artículo:\n${f.texto}` : '(No se pudo leer el artículo completo: usa solo el título y el resumen.)') +
+      bloqueImagenes +
+      bloqueGithub;
   }
 
   // Si el JSON no pasa la validación, se le regresa el error a Claude para que lo corrija (necesario en modo automático).

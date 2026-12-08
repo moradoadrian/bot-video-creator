@@ -1,0 +1,180 @@
+{
+  "slug": "google-lanza-nano-banana-3-imagenes-con-capas",
+  "tema": "Google lanza Nano Banana 3: imágenes con capas y fondo transparente",
+  "gancho": {
+    "titulo": "¡Google trae imágenes con capas!",
+    "narracion": "Google acaba de lanzar Nano Banana 3, y por fin su IA puede hacer imágenes con fondo transparente y hasta con capas, como en Photoshop.",
+    "visual": {
+      "tipo": "titular",
+      "medio": "Ars Technica",
+      "titular": "Google presenta Nano Banana 3, un modelo de imágenes con transparencia y capas",
+      "resumen": "El nuevo modelo llega hoy al ecosistema Gemini de Google.",
+      "clave": "Google",
+      "subrayar": "transparencia y capas",
+      "claveSubrayar": "fondo transparente"
+    }
+  },
+  "cierre": {
+    "titulo": "¿Lo vas a probar?",
+    "narracion": "¿Tú ya probarías esto para tus diseños? Cuéntame en los comentarios. Soy DevMorado y te explico la tecnología sin rollos. Síguenos para no perderte lo próximo."
+  },
+  "descripcion": "Según Ars Technica, Google lanzó Nano Banana 3, su nuevo modelo de imágenes con soporte para transparencia y capas. Te cuento qué cambia y dónde puedes usarlo.",
+  "hashtags": [
+    "#google",
+    "#nanobanana3",
+    "#gemini",
+    "#inteligenciaartificial",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué es nuevo?",
+      "narracion": "Según Ars Technica, Nano Banana 3 promete más precisión gracias al conocimiento del mundo real de Gemini, mejor edición en varios pasos y, por primera vez, soporte para transparencia y capas.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          {
+            "texto": "Más precisión",
+            "detalle": "Conocimiento de Gemini",
+            "icono": "check",
+            "clave": "más precisión"
+          },
+          {
+            "texto": "Mejor edición",
+            "detalle": "Varios pasos",
+            "icono": "engrane",
+            "clave": "edición en varios pasos"
+          },
+          {
+            "texto": "Transparencia",
+            "detalle": "Archivos PNG",
+            "icono": "imagen",
+            "clave": "transparencia"
+          },
+          {
+            "texto": "Capas",
+            "detalle": "Por primera vez",
+            "icono": "capas",
+            "clave": "capas"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Fondo transparente",
+      "narracion": "Hasta ahora las imágenes de Google siempre salían con fondo. Ahora le pides transparencia y te da un PNG. Sirve para stickers, logos o para sacar a una persona del fondo de una foto.",
+      "visual": {
+        "tipo": "dispositivo3d",
+        "forma": "laptop",
+        "imagen": "noticias/google-lanza-nano-banana-3-imagenes-con-capas/foto-1.png",
+        "titulo": "Imágenes en PNG",
+        "detalle": "Stickers, logos y recortes",
+        "clave": "PNG"
+      },
+      "impacto": {
+        "frase": "sacar a una persona",
+        "resaltar": "sacar"
+      }
+    },
+    {
+      "titulo": "Edita por capas",
+      "narracion": "Además, puedes agregar capas mientras editas o pedir que una imagen plana se separe en capas. Así cambias o mueves una sola, y las demás quedan intactas. También puedes tocar un objeto y editar solo eso.",
+      "visual": {
+        "tipo": "flujo",
+        "pasos": [
+          {
+            "texto": "Imagen plana",
+            "detalle": "Un solo archivo",
+            "icono": "imagen",
+            "clave": "imagen plana"
+          },
+          {
+            "texto": "Se separa",
+            "detalle": "En capas",
+            "icono": "capas",
+            "clave": "separe en capas"
+          },
+          {
+            "texto": "Mueves una",
+            "detalle": "Las demás igual",
+            "icono": "cursor",
+            "clave": "mueves una sola"
+          }
+        ],
+        "final": {
+          "texto": "Edición precisa",
+          "icono": "check",
+          "clave": "intactas"
+        }
+      },
+      "impacto": {
+        "frase": "las demás quedan intactas",
+        "resaltar": "intactas"
+      }
+    },
+    {
+      "titulo": "Cuánto puedes generar",
+      "narracion": "En la app de Gemini, usuarios gratis y Plus pueden obtener hasta cuatro imágenes por prompt. Pro y Ultra, hasta diez. Eso sí, según Ars Technica, gasta más de tu cuota de cómputo.",
+      "visual": {
+        "tipo": "grafica",
+        "titulo": "Imágenes por prompt",
+        "unidad": "imágenes",
+        "barras": [
+          {
+            "etiqueta": "Gratis/Plus",
+            "valor": 4,
+            "clave": "cuatro imágenes"
+          },
+          {
+            "etiqueta": "Pro y Ultra",
+            "valor": 10,
+            "clave": "diez"
+          }
+        ],
+        "destacar": 1
+      }
+    },
+    {
+      "titulo": "Dónde y cuánto cuesta",
+      "narracion": "Llega hoy a la app de Gemini, Búsqueda de Google, AI Studio y la API. Para desarrolladores, Google mantiene el precio de la API igual, y Figma y Adobe lo integrarán pronto.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          {
+            "texto": "App de Gemini",
+            "detalle": "Para todos",
+            "icono": "usuario",
+            "clave": "app de Gemini"
+          },
+          {
+            "texto": "Búsqueda",
+            "detalle": "Google Search",
+            "icono": "nube",
+            "clave": "Búsqueda de Google"
+          },
+          {
+            "texto": "API y AI Studio",
+            "detalle": "Desarrolladores",
+            "icono": "api",
+            "clave": "API"
+          },
+          {
+            "texto": "Figma y Adobe",
+            "detalle": "Pronto",
+            "icono": "reloj",
+            "clave": "Figma y Adobe"
+          }
+        ]
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 8 dic 2026",
+  "portada": {
+    "titulo": "Nano Banana 3 ya llegó",
+    "frase": "Imágenes con capas y transparencia"
+  }
+}

@@ -225,7 +225,26 @@ writeFileSync(path.join(dir, 'rama.wav'), wav(rama));
 writeFileSync(path.join(dir, 'caida.wav'), wav(caida));
 writeFileSync(path.join(dir, 'morph.wav'), wav(morph));
 writeFileSync(path.join(dir, 'brillo.wav'), wav(brillo));
+// Riser corto cinematográfico (0.65 s): barrido ascendente suave antes de un impacto o revelación
+const riser = generar(0.65, (t) => {
+  const p = t / 0.65;
+  const f = 180 + p * p * 1120;
+  const tono = Math.sin(2 * Math.PI * f * t) * 0.28 + Math.sin(2 * Math.PI * f * 1.5 * t) * 0.12;
+  const aire = ruido() * 0.14 * p;
+  const env = p ** 1.8 * Math.min(1, (0.65 - t) / 0.04);
+  return Math.tanh((tono + aire) * env * 1.6) * 0.42;
+});
+
+// Sub-drop limpio (0.55 s): golpe grave cinematográfico (115 → 42 Hz) para el frame 0 del gancho
+const subdrop = generar(0.55, (t) => {
+  const fase = 2 * Math.PI * (42 * t + (73 / 7.5) * (1 - Math.exp(-7.5 * t)));
+  const env = Math.min(1, t / 0.008) * Math.exp(-t * 5.2);
+  return Math.tanh(Math.sin(fase) * env * 1.6) * 0.62;
+});
+
 writeFileSync(path.join(dir, 'impacto.wav'), wav(impacto));
+writeFileSync(path.join(dir, 'riser.wav'), wav(riser));
+writeFileSync(path.join(dir, 'subdrop.wav'), wav(subdrop));
 writeFileSync(path.join(dir, 'ambiente.wav'), wav(ambiente));
 writeFileSync(path.join(dir, 'ambiente-alerta.wav'), wav(ambienteAlerta));
 writeFileSync(path.join(dir, 'ambiente-pulso.wav'), wav(ambientePulso));

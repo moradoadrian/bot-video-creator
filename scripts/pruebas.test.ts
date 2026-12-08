@@ -1201,5 +1201,127 @@ test('terror bloque 5: overlays diegéticos, resolución HD Cloudflare y continu
   }
 });
 
+test('escenas tech pro (Bloque 1 + 4): mapa3d, chat-ia, repo, cita, Power-Words y riser/subdrop', async () => {
+  const { existsSync } = await import('node:fs');
+  const { esPalabraFuerte } = await import('../src/subtitulos');
+  const { coordAAngulos } = await import('../src/components/EscenasTech');
+
+  assert.equal(esPalabraFuerte('70%'), true);
+  assert.equal(esPalabraFuerte('$299'), true);
+  assert.equal(esPalabraFuerte('millones'), true);
+  assert.equal(esPalabraFuerte('gratis!'), true);
+  assert.equal(esPalabraFuerte('porque'), false);
+
+  const [phi, theta] = coordAAngulos(19.43, -99.13);
+  assert.ok(Number.isFinite(phi) && Number.isFinite(theta));
+
+  const demo = leerGuion('demo-tech-pro');
+  assert.equal(demo.canal, 'codigo');
+  assert.deepEqual(verificarVisuales(demo as any), []);
+  for (const a of ['riser.wav', 'subdrop.wav']) {
+    assert.ok(existsSync(new URL(`../public/sfx/${a}`, import.meta.url)), `falta public/sfx/${a}`);
+  }
+});
+
+test('noticias bloque 2: extrae og:image limpias, detecta repos GitHub y lee dimensiones reales de PNG/JPG', async () => {
+  const { readFileSync } = await import('node:fs');
+  const { extraerImagenesHtml, extraerRepoGithub, medidasImagen } = await import('./noticias');
+
+  const html = `
+    <html><head>
+      <meta property="og:image" content="/img/hero-noticia.jpg" />
+      <meta name="twitter:image" content="https://cdn.example.com/logo.svg" />
+    </head><body><article>
+      <img src="/avatars/autor.png" />
+      <img src="/img/hero-noticia-640x360.jpg?w=640" width="640" />
+      <img src="/img/tiny.jpg" width="120" />
+      <img data-src="https://cdn.example.com/captura-app.webp" width="1200" />
+      <a href="https://github.com/topics/rust">Rust</a>
+      <a href="https://github.com/shuding/cobe">Cobe</a>
+    </article></body></html>`;
+
+  assert.deepEqual(extraerImagenesHtml(html, 'https://tech.example.com/nota/1'), [
+    'https://tech.example.com/img/hero-noticia.jpg',
+    'https://cdn.example.com/captura-app.webp',
+  ]);
+  assert.equal(extraerRepoGithub('https://tech.example.com/nota/1', html), 'shuding/cobe');
+  assert.equal(extraerRepoGithub('https://github.com/remotion-dev/remotion/releases'), 'remotion-dev/remotion');
+
+  const png = medidasImagen(readFileSync(new URL('../public/grain/grain-0.png', import.meta.url)));
+  assert.deepEqual(png, { ext: 'png', ancho: 256, alto: 256 });
+  const jpg = medidasImagen(readFileSync(new URL('../public/ytm-rs/hero.jpg', import.meta.url)));
+  assert.ok(jpg && jpg.ext === 'jpg' && jpg.ancho > 400 && jpg.alto > 200);
+  assert.equal(medidasImagen(Buffer.from('<html>404</html>')), null);
+});
+
+test('code morphing (Bloque 3): tokeniza con Prism, empareja LCS + reordenados y calcula tiempos/medidas', async () => {
+  const { medidasMorph, planearMorph, tiemposMorph, tokenizarCodigo } = await import('../src/morphCodigo');
+  const { clavesDe } = await import('../src/momentos');
+  const { sonidosDeVisual } = await import('../src/sonidosNoticia');
+
+  const toks = tokenizarCodigo('const total = precio * 2;\nconsole.log(total);', 'javascript');
+  assert.ok(toks.some((t) => t.texto === 'const' && t.linea === 0 && t.col === 0));
+  assert.ok(toks.some((t) => t.texto === 'console' && t.linea === 1 && t.col === 0));
+  assert.ok(toks.every((t) => t.texto.trim().length > 0));
+
+  const plan = planearMorph(
+    'const a = 1;\nconst total = a + 2;',
+    'const total = a + 2;\nconst a = 10;',
+    'javascript',
+  );
+  // "total" cambió de línea 1 a línea 0 y debe viajar como 'mover' (no desaparecer y reaparecer)
+  const totalMov = plan.transiciones.find((t) => t.tipo === 'mover' && t.texto === 'total');
+  assert.ok(totalMov && totalMov.tipo === 'mover' && totalMov.desde.linea === 1 && totalMov.hasta.linea === 0);
+  assert.ok(plan.transiciones.some((t) => t.tipo === 'salir' && t.texto === '1'));
+  assert.ok(plan.transiciones.some((t) => t.tipo === 'entrar' && t.texto === '10'));
+  assert.ok(plan.lineasCambiadas.includes(1) && plan.lineasCambiadas.includes(2));
+
+  const med = medidasMorph(
+    [{ codigo: 'const x = 1;' }, { codigo: 'const resultado: string[] = items.filter((p) => p.precio > 100);' }],
+    885,
+    540,
+  );
+  assert.ok(med.tamFuente >= 21 && med.tamFuente <= 36 && med.altoLinea > med.tamFuente);
+
+  const ts = tiemposMorph([{ codigo: 'a' }, { codigo: 'b', clave: 'b' }, { codigo: 'c' }] as any, [3.2], 12);
+  assert.equal(ts.length, 2);
+  assert.ok(ts[0] >= 0.6 && ts[1] >= ts[0] + 1.35);
+
+  const visualMorph = {
+    tipo: 'morph' as const,
+    archivo: 'precios.ts',
+    pasos: [
+      { titulo: 'Antes', codigo: 'let x = 1;' },
+      { titulo: 'Mejor', codigo: 'const x = 2;', clave: 'mejor' },
+    ],
+    salida: 'ok',
+  };
+  assert.deepEqual(clavesDe(visualMorph), ['mejor']);
+  assert.ok(sonidosDeVisual(visualMorph, [2.5]).length >= 2);
+});
+
+test('transiciones cine + light leaks + Lottie (Bloque 5): conserva frames exactos y assets Lottie válidos', async () => {
+  const { readFileSync } = await import('node:fs');
+  const { MITAD_TRANS, TRANS_CINE_FRAMES, duracionSecuenciaTransicion, tipoCorteCine, totalFramesConTransiciones } = await import('../src/transicionesCine');
+
+  assert.equal(MITAD_TRANS * 2, TRANS_CINE_FRAMES);
+  for (const bloques of [[90], [90, 120], [180, 240, 210, 300, 150], [120, 150, 180, 140, 160, 190, 130]]) {
+    const suma = bloques.reduce((a, b) => a + b, 0);
+    assert.equal(totalFramesConTransiciones(bloques), suma);
+  }
+  assert.equal(duracionSecuenciaTransicion(100, 0, 3), 100 + MITAD_TRANS);
+  assert.equal(duracionSecuenciaTransicion(100, 1, 3), 100 + TRANS_CINE_FRAMES);
+  assert.equal(duracionSecuenciaTransicion(100, 2, 3), 100 + MITAD_TRANS);
+  assert.equal(tipoCorteCine(0, 5), 'zoom');
+  assert.equal(tipoCorteCine(4, 5), 'zoom');
+  assert.equal(tipoCorteCine(1, 5), 'slide-right');
+  assert.equal(tipoCorteCine(2, 5), 'wipe-diag');
+
+  for (const archivo of ['spark-burst.json', 'pulse-live.json', 'check-morph.json']) {
+    const data = JSON.parse(readFileSync(new URL(`../src/lottie/${archivo}`, import.meta.url), 'utf8'));
+    assert.ok(data.v && Array.isArray(data.layers) && data.layers.length > 0, `Lottie inválido: ${archivo}`);
+  }
+});
+
 
 

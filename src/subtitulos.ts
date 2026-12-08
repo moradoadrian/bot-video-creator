@@ -76,3 +76,21 @@ export const esClave = (palabra: string, claves: Set<string>) => {
   const w = normalizar(palabra);
   return w.length > 0 && (claves.has(w) || (w.endsWith('s') && claves.has(w.slice(0, -1))));
 };
+
+/**
+ * Detecta "Power Words" de alto impacto en los subtítulos (números, dinero, porcentajes y palabras
+ * de alerta/novedad) para darles un pop de escala y color coral/ámbar estilo Fireship/Vox.
+ */
+const PALABRAS_FUERTES = new Set([
+  'gratis', 'gratuito', 'millones', 'billones', 'prohibido', 'prohibe', 'falla', 'fallas', 'ataque',
+  'peligro', 'nunca', 'error', 'errores', 'secreto', 'secretos', 'filtra', 'filtraron', 'alerta',
+  'hack', 'hackeo', 'record', 'critico', 'elimina', 'elimino', 'destruye', 'demanda', 'demando',
+  'caida', 'exactamente', 'imposible', 'cuidado', 'riesgo', 'rompe', 'oficial', 'falso', 'viral',
+  'masivo', 'masiva', 'nuevo', 'nueva', 'cambia', 'cambio', 'nativo', 'nativa',
+]);
+
+export const esPalabraFuerte = (texto: string): boolean => {
+  if (/[\d$€%]/.test(texto)) return true;
+  const limpia = normalizar(texto).replace(/\s+/g, '');
+  return limpia.length >= 4 && PALABRAS_FUERTES.has(limpia);
+};

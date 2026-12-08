@@ -63,6 +63,19 @@ export const clavesDe = (v: Visual): string[] => {
       return v.clave ? [v.clave] : [];
     case 'timeline':
       return v.hitos.map((h) => h.clave ?? h.fecha);
+    case 'mapa3d':
+      return v.puntos.map((p) => p.clave ?? p.nombre);
+    case 'chat-ia':
+      return [...(v.clavePrompt ? [v.clavePrompt] : []), ...(v.claveRespuesta ? [v.claveRespuesta] : [])];
+    case 'repo':
+      return v.clave ? [v.clave] : [];
+    case 'cita':
+      return v.clave ? [v.clave] : [];
+    case 'morph':
+      return v.pasos
+        .slice(1)
+        .map((p) => p.clave)
+        .filter((x): x is string => Boolean(x));
   }
 };
 

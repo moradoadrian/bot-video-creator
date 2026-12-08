@@ -1,0 +1,114 @@
+{
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "slug": "demo-tech-pro",
+  "tema": "Demo de escenas tech virales: Globo 3D, Chat IA, Repo GitHub y Cita editorial",
+  "etiqueta": "Tech · Demo Pro",
+  "portada": {
+    "titulo": "4 escenas tech virales",
+    "frase": "Globo 3D, Chat IA, GitHub y Cita"
+  },
+  "gancho": {
+    "titulo": "OpenAI vs Anthropic en 2026",
+    "narracion": "Mira estas 4 escenas nuevas gratis con Power Words: millones de usuarios, globo tres D y chat de inteligencia artificial en vivo.",
+    "visual": {
+      "tipo": "versus",
+      "lados": [
+        { "texto": "OpenAI", "detalle": "Modelos y agentes", "icono": "rayo", "clave": "millones" },
+        { "texto": "Anthropic", "detalle": "Claude y seguridad", "icono": "escudo", "clave": "inteligencia artificial" }
+      ]
+    }
+  },
+  "escenas": [
+    {
+      "titulo": "Globo 3D WebGL",
+      "narracion": "Primero, un globo en tres dimensiones con arcos de luz: arranca en California, conecta con Ciudad de México y cruza el océano hasta Tokio.",
+      "visual": {
+        "tipo": "mapa3d",
+        "titulo": "Red satelital global",
+        "puntos": [
+          { "nombre": "California", "lat": 37.77, "lon": -122.42, "detalle": "Centro de ingeniería en Silicon Valley", "clave": "California" },
+          { "nombre": "Ciudad de México", "lat": 19.43, "lon": -99.13, "detalle": "Expansión en Latinoamérica", "clave": "Ciudad de México" },
+          { "nombre": "Tokio", "lat": 35.68, "lon": 139.65, "detalle": "Nodo principal en Asia", "clave": "Tokio" }
+        ],
+        "destacar": 1
+      }
+    },
+    {
+      "titulo": "Chat IA en vivo",
+      "narracion": "Segundo, una ventana de Claude donde el prompt se escribe solo, analiza un segundo y muestra la respuesta clave subrayada a mano.",
+      "visual": {
+        "tipo": "chat-ia",
+        "modelo": "Claude",
+        "prompt": "¿Por qué Rust evita el 70% de fallas críticas de memoria?",
+        "respuesta": "Porque su sistema de propiedad verifica cada referencia al compilar, eliminando fugas sin recolector de basura.",
+        "destacar": "verifica cada referencia al compilar",
+        "clavePrompt": "el prompt",
+        "claveRespuesta": "la respuesta"
+      }
+    },
+    {
+      "titulo": "Repo Open Source",
+      "narracion": "Tercero, una tarjeta oficial de GitHub para herramientas gratis: cuenta las estrellas en vivo y un cursor hace clic en Star con chispas.",
+      "visual": {
+        "tipo": "repo",
+        "nombre": "devmorado/ytm-rs",
+        "descripcion": "Cliente nativo de YouTube Music escrito en Rust, cuatro veces más ligero que Electron.",
+        "lenguaje": "Rust",
+        "estrellas": 2840,
+        "tags": ["rust", "open-source", "audio"],
+        "clave": "GitHub"
+      }
+    },
+    {
+      "titulo": "Cita verificada",
+      "narracion": "Y cuarto, una tarjeta editorial estilo Vox para declaraciones oficiales con logo de marca, subrayado neón y fuente verificada.",
+      "visual": {
+        "tipo": "cita",
+        "autor": "Anthropic",
+        "cargo": "Equipo de Seguridad Criptográfica",
+        "texto": "Los modelos de IA ya colaboran con investigadores para fortalecer la seguridad del futuro.",
+        "resaltar": "fortalecer la seguridad",
+        "fuente": "Anthropic Research",
+        "clave": "declaraciones oficiales"
+      },
+      "impacto": {
+        "frase": "subrayado neón",
+        "resaltar": "neón"
+      }
+    },
+    {
+      "titulo": "Code Morphing Pro",
+      "narracion": "Y quinto, transformación mágica de código token por token: primero ves un ciclo largo, luego muta a filter y map, y al final queda limpio con tipos.",
+      "visual": {
+        "tipo": "morph",
+        "archivo": "precios.ts",
+        "lenguaje": "typescript",
+        "pasos": [
+          {
+            "titulo": "Antes",
+            "codigo": "const caros = [];\nfor (const p of items) {\n  if (p.precio > 100) {\n    caros.push(p.nombre);\n  }\n}"
+          },
+          {
+            "titulo": "Filter + Map",
+            "clave": "filter y map",
+            "codigo": "const caros = items\n  .filter((p) => p.precio > 100)\n  .map((p) => p.nombre);"
+          },
+          {
+            "titulo": "Tipado",
+            "clave": "con tipos",
+            "resaltar": [1, 3],
+            "codigo": "const caros: string[] = items\n  .filter(({ precio }) => precio > 100)\n  .map(({ nombre }) => nombre);"
+          }
+        ],
+        "salida": "50% menos líneas · 0 mutaciones"
+      }
+    }
+  ],
+  "cierre": {
+    "titulo": "¿Cuál escena usas primero?",
+    "narracion": "Cuéntame en los comentarios cuál de estas cuatro escenas te atrapó más y sígueme en DevMorado."
+  },
+  "descripcion": "Demo de nuevas escenas tech: Globo 3D WebGL, Chat IA en vivo, tarjeta GitHub y Cita editorial.",
+  "hashtags": ["#devmorado", "#tecnologia", "#programacion", "#remotion"]
+}

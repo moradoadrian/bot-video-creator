@@ -316,7 +316,19 @@ export type Visual =
   /** Comparador Antes vs. Después estilo GitHub diff con Prism y tachado animado. */
   | { tipo: 'diff'; archivo?: string; titulo?: string; clave?: string; lineas: { tipo: 'contexto' | 'antes' | 'despues'; texto: string }[] }
   /** Línea de tiempo vertical con columna luminosa dibujada en vivo y fecha destacada. */
-  | { tipo: 'timeline'; titulo?: string; hitos: { fecha: string; texto: string; detalle?: string; clave?: string }[]; destacar?: number };
+  | { tipo: 'timeline'; titulo?: string; hitos: { fecha: string; texto: string; detalle?: string; clave?: string }[]; destacar?: number }
+  /** Globo 3D WebGL interactivo (cobe) que gira hacia cada país/ciudad con arcos luminosos. */
+  | { tipo: 'mapa3d'; titulo?: string; puntos: { nombre: string; lat: number; lon: number; detalle?: string; clave?: string }[]; destacar?: number }
+  /** Ventana de chat con IA: prompt tecleándose, indicador pensando y respuesta streaming con subrayado neón. */
+  | { tipo: 'chat-ia'; modelo: string; prompt: string; respuesta: string; destacar?: string; clavePrompt?: string; claveRespuesta?: string }
+  /** Tarjeta GitHub Open Source con contador de estrellas en vivo y cursor estilo Screen Studio haciendo clic en ★ Star. */
+  | { tipo: 'repo'; nombre: string; descripcion: string; lenguaje?: string; estrellas: number; tags?: string[]; clave?: string }
+  /** Tarjeta editorial de cita/declaración verificada estilo Vox con logo de marca y frase resaltada. */
+  | { tipo: 'cita'; autor: string; cargo?: string; texto: string; resaltar?: string; fuente?: string; clave?: string }
+  /** Transformación de código token-por-token estilo Magic Move: cada paso vuela sus tokens hacia el siguiente. */
+  | { tipo: 'morph'; archivo?: string; lenguaje?: string; pasos: PasoMorph[]; salida?: string };
+
+export type PasoMorph = { titulo?: string; codigo: string; resaltar?: number[]; clave?: string };
 
 export const NIVELES_ALERTA = ['peligro', 'aviso', 'info'] as const;
 export type NivelAlerta = (typeof NIVELES_ALERTA)[number];

@@ -96,7 +96,18 @@ export const sonidosDeVisual = (v: Visual, ms: number[], fps = 30): Efecto[] => 
     case 'dispositivo3d':
     case 'diff':
     case 'timeline':
+    case 'mapa3d':
+    case 'cita':
       return efectos(BANCO.aparece, ms, fps);
+    case 'chat-ia':
+      return [...efectos(BANCO.comando, ms.slice(0, 1), fps), ...efectos(BANCO.notificacion, ms.slice(1, 2), fps)];
+    case 'repo':
+      return [...efectos(BANCO.aparece, ms.slice(0, 1), fps), ...efectos(BANCO.cifraFin, ms.slice(0, 1).map((t) => t + 1.35), fps)];
+    case 'morph':
+      return [
+        ...efectos(BANCO.marcador, ms, fps),
+        ...(v.salida && ms.length ? efectos(BANCO.terminalOk, [ms[ms.length - 1] + 0.65], fps) : []),
+      ];
     default:
       return efectos(BANCO.aparece, ms, fps);
   }

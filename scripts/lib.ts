@@ -215,6 +215,67 @@ const VisualSchema = z.discriminatedUnion('tipo', [
     hitos: z.array(z.object({ fecha: z.string().min(1).max(12), texto: z.string().min(1).max(32), detalle: z.string().max(52).optional(), clave: z.string().min(1).optional() })).min(2).max(5),
     destacar: z.number().int().min(0).optional(),
   }).refine((v) => v.destacar === undefined || v.destacar < v.hitos.length, '"destacar" es el índice (desde 0) de un hito que existe'),
+  z.object({
+    tipo: z.literal('mapa3d'),
+    titulo: z.string().max(34).optional(),
+    puntos: z
+      .array(
+        z.object({
+          nombre: z.string().min(1).max(26),
+          lat: z.number().min(-90).max(90),
+          lon: z.number().min(-180).max(180),
+          detalle: z.string().max(48).optional(),
+          clave: z.string().min(1).optional(),
+        }),
+      )
+      .min(1)
+      .max(4),
+    destacar: z.number().int().min(0).optional(),
+  }).refine((v) => v.destacar === undefined || v.destacar < v.puntos.length, '"destacar" es el índice (desde 0) de un punto que existe'),
+  z.object({
+    tipo: z.literal('chat-ia'),
+    modelo: z.string().min(1).max(28),
+    prompt: z.string().min(1).max(110),
+    respuesta: z.string().min(1).max(170),
+    destacar: z.string().max(60).optional(),
+    clavePrompt: z.string().min(1).optional(),
+    claveRespuesta: z.string().min(1).optional(),
+  }),
+  z.object({
+    tipo: z.literal('repo'),
+    nombre: z.string().min(1).max(38),
+    descripcion: z.string().min(1).max(120),
+    lenguaje: z.string().max(20).optional(),
+    estrellas: z.number().min(0),
+    tags: z.array(z.string().min(1).max(18)).max(4).optional(),
+    clave: z.string().min(1).optional(),
+  }),
+  z.object({
+    tipo: z.literal('cita'),
+    autor: z.string().min(1).max(32),
+    cargo: z.string().max(42).optional(),
+    texto: z.string().min(1).max(150),
+    resaltar: z.string().max(50).optional(),
+    fuente: z.string().max(32).optional(),
+    clave: z.string().min(1).optional(),
+  }),
+  z.object({
+    tipo: z.literal('morph'),
+    archivo: z.string().max(32).optional(),
+    lenguaje: z.string().max(20).optional(),
+    pasos: z
+      .array(
+        z.object({
+          titulo: z.string().max(22).optional(),
+          codigo: z.string().min(1).max(600),
+          resaltar: z.array(z.number().int().min(1)).max(12).optional(),
+          clave: z.string().min(1).optional(),
+        }),
+      )
+      .min(2)
+      .max(4),
+    salida: z.string().max(80).optional(),
+  }),
 ]);
 
 const ClaveOpcional = z.string().min(1).optional();

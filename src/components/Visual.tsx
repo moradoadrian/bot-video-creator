@@ -1459,7 +1459,7 @@ export const VisualVista: React.FC<Props> = ({ visual, narracion, duracionSeg, p
       {visual.tipo === 'cascada' && <Cascada v={visual} {...comun} />}
       {visual.tipo === 'verificar' && <Verificar v={visual} {...comun} />}
       {visual.tipo === 'imagen' && <Imagenes v={visual} {...comun} />}
-      {(TIPOS_ESCENA as readonly string[]).includes(visual.tipo) && <EscenaVista v={visual} {...comun} />}
+      {(TIPOS_ESCENA as readonly string[]).includes(visual.tipo) && <EscenaVista v={visual} {...comun} duracionSeg={duracionSeg} />}
     </div>
   );
 };

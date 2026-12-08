@@ -16,6 +16,8 @@ import { AnotacionMano } from './AnotacionMano';
 import { Dispositivo3D } from './Dispositivo3D';
 import { Escala, Tendencia } from './EscenasDatos';
 import { DiffCodigo, Timeline } from './EscenasExtra';
+import { ChatIA, CitaEditorial, Mapa3D, RepoGitHub } from './EscenasTech';
+import { MorphCodigo } from './MorphCodigo';
 import { Particulas } from './Movimiento';
 import { Ctx, entrada, fijar, panelGlass, sacudida } from './visualComun';
 
@@ -873,10 +875,33 @@ export const Terminal: React.FC<Base & { v: Extract<Visual, { tipo: 'terminal' }
 };
 
 /** Tipos de visual que son escenas animadas. */
-export const TIPOS_ESCENA = ['celular', 'cifra', 'titular', 'grafica', 'alerta', 'terminal', 'tendencia', 'escala', 'dispositivo3d', 'diff', 'timeline'] as const;
+export const TIPOS_ESCENA = [
+  'celular',
+  'cifra',
+  'titular',
+  'grafica',
+  'alerta',
+  'terminal',
+  'tendencia',
+  'escala',
+  'dispositivo3d',
+  'diff',
+  'timeline',
+  'mapa3d',
+  'chat-ia',
+  'repo',
+  'cita',
+  'morph',
+] as const;
 
 /** Elige la escena según el tipo. */
-export const EscenaVista: React.FC<Base & { v: Visual; ancho: number; alto: number }> = ({ v, ancho, alto, ...base }) => {
+export const EscenaVista: React.FC<Base & { v: Visual; ancho: number; alto: number; duracionSeg?: number }> = ({
+  v,
+  ancho,
+  alto,
+  duracionSeg,
+  ...base
+}) => {
   const escena =
     v.tipo === 'celular' ? <Celular v={v} {...base} />
     : v.tipo === 'cifra' ? <Cifra v={v} {...base} />
@@ -889,6 +914,11 @@ export const EscenaVista: React.FC<Base & { v: Visual; ancho: number; alto: numb
     : v.tipo === 'dispositivo3d' ? <Dispositivo3D v={v} acento={base.acento} paleta={base.paleta} />
     : v.tipo === 'diff' ? <DiffCodigo v={v} {...base} />
     : v.tipo === 'timeline' ? <Timeline v={v} {...base} />
+    : v.tipo === 'mapa3d' ? <Mapa3D v={v} {...base} />
+    : v.tipo === 'chat-ia' ? <ChatIA v={v} {...base} />
+    : v.tipo === 'repo' ? <RepoGitHub v={v} {...base} />
+    : v.tipo === 'cita' ? <CitaEditorial v={v} {...base} />
+    : v.tipo === 'morph' ? <MorphCodigo v={v} {...base} duracionSeg={duracionSeg ?? 10} ancho={ANCHO_ESCENA} alto={ALTO_ESCENA} />
     : null;
   return (
     <Ajuste ancho={ancho} alto={alto}>

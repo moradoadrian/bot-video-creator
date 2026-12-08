@@ -6,6 +6,7 @@ import '@fontsource/plus-jakarta-sans/600.css';
 import '@fontsource/plus-jakarta-sans/700.css';
 import '@fontsource/plus-jakarta-sans/800.css';
 import { noise2D } from '@remotion/noise';
+import { TransitionSeries, springTiming } from '@remotion/transitions';
 import React from 'react';
 import {
   AbsoluteFill,
@@ -37,12 +38,15 @@ import { PersonajeAnimado } from './components/PersonajeAnimado';
 import { Gesto, limpiarGestos } from './personaje';
 import { inicioDePasos } from './depurador';
 import { Transicion } from './components/Transicion';
+import { LightLeakCine, presentacionCorte } from './components/TransicionesCine';
+import { MicroLottie } from './components/MicroLottie';
 import { Particulas, squash } from './components/Movimiento';
 import { ANTES, DESPUES, DESPUES_CIERRE, botonSeguir, insignia, piezaLlegada, piezaSalida, rayaGancho } from './transiciones';
+import { MITAD_TRANS, TRANS_CINE_FRAMES, duracionSecuenciaTransicion } from './transicionesCine';
 import { FPS as FPS_VIDEO } from './bloques';
 
 const fijar01 = (x: number) => Math.min(1, Math.max(0, x));
-import { agruparPalabras, esClave, indiceActual, palabrasClave } from './subtitulos';
+import { agruparPalabras, esClave, esPalabraFuerte, indiceActual, palabrasClave } from './subtitulos';
 import { VisualVista } from './components/Visual';
 import { conRelleno, golpesDeCamara, reencuadre, zoomCamara } from './camara';
 import { BarridoLuz, DestelloCorte, Polvo, PostProceso } from './components/Produccion';
@@ -239,6 +243,10 @@ const Subtitulo: React.FC<{
             const yaDicha = i < activa;
             const s = esActiva ? spring({ frame: Math.max(0, (t - p.inicio) * fps), fps, config: { damping: 14, stiffness: 280 } }) : 1;
             const clave = esClave(p.texto, claves);
+            const fuerte = esPalabraFuerte(p.texto);
+            const colorFuerte = acento === '#FF7A8A' ? '#FFB454' : '#FF7A8A';
+            const colorDest = clave ? acento : fuerte ? colorFuerte : acento;
+            const resaltaSolida = esActiva && (clave || fuerte);
             return (
               <span
                 key={i}
@@ -246,20 +254,20 @@ const Subtitulo: React.FC<{
                   display: 'inline-block',
                   padding: esActiva ? '2px 11px' : '2px 2px',
                   borderRadius: 11,
-                  background: esActiva ? (clave ? acento : `${acento}2B`) : 'transparent',
-                  border: esActiva && !clave ? `1px solid ${acento}66` : '1px solid transparent',
-                  boxShadow: esActiva && clave ? `0 0 18px ${acento}66` : 'none',
+                  background: esActiva ? (resaltaSolida ? colorDest : `${acento}2B`) : 'transparent',
+                  border: esActiva && !resaltaSolida ? `1px solid ${acento}66` : '1px solid transparent',
+                  boxShadow: resaltaSolida ? `0 0 20px ${colorDest}77` : 'none',
                   color: esActiva
-                    ? clave
+                    ? resaltaSolida
                       ? FONDO
                       : TINTA
                     : yaDicha
-                      ? clave
-                        ? acento
+                      ? clave || fuerte
+                        ? colorDest
                         : TINTA
                       : TENUE,
-                  fontWeight: esActiva || clave ? 800 : 700,
-                  transform: esActiva ? `scale(${0.96 + 0.09 * s})` : 'none',
+                  fontWeight: esActiva || clave || fuerte ? 800 : 700,
+                  transform: esActiva ? `scale(${(fuerte ? 0.96 + 0.12 * s : 0.96 + 0.09 * s).toFixed(3)})` : 'none',
                 }}
               >
                 {p.texto}
@@ -763,13 +771,10 @@ const BloqueVista: React.FC<{
   // Alrededor del corte el contenido se retira (sale) o llega (entra) mientras la pieza de la transición viaja
   const sale = b.tipo === 'cierre' ? 0 : fijar01((frame - (durationInFrames - ANTES)) / ANTES);
   const llega = b.tipo === 'gancho' ? 1 : fijar01(frame / 7);
-  // En noticias el contenido sale atravesando la cámara (crece y se desenfoca) y el nuevo llega desde atrás
-  const llegaSuave = 1 - (1 - llega) ** 3;
+  // En noticias, @remotion/transitions maneja el cruce visual sin caer a negro entre escenas
   const transicionContenido: React.CSSProperties = dinamico
     ? {
-        opacity: llega * (1 - sale ** 2),
-        transform: `scale(${1 + 0.14 * sale ** 2 - 0.06 * (1 - llegaSuave)})`,
-        filter: sale + (1 - llega) > 0.02 ? `blur(${8 * sale ** 2 + 6 * (1 - llegaSuave)}px)` : undefined,
+        opacity: 1,
         transformOrigin: '50% 42%',
       }
     : {
@@ -839,7 +844,8 @@ const BloqueVista: React.FC<{
         {impacto && (
           <>
             <TextoCinetico frase={impacto.frase} tiempos={impacto.ts} desde={impacto.desde} hasta={impacto.hasta} resaltar={impacto.resaltar} acento={acento} />
-            {/* Un golpe real por palabra; la resaltada, el más fuerte */}
+            {/* Riser corto justo antes del golpe de texto + golpe real por palabra */}
+            {sonidos && impacto.desde > 0.55 && <Efectos en={[impacto.desde - 0.55]} archivo="riser.wav" volumen={0.22} frames={20} />}
             {sonidos && sonidosDeImpacto(impacto.frase, impacto.ts, impacto.resaltar, fps).map((x) => <Efectos key={x.archivo} {...x} />)}
           </>
         )}
@@ -1039,9 +1045,75 @@ const BloqueVista: React.FC<{
       : b.visual && b.visual.tipo !== 'recorrido'
         ? tiemposVisual(b.visual, b.narracion, duracionSeg, palabras)
         : [];
+    // Pattern Interrupt automático en frame 0 según el tipo de gancho: VS Split Diagonal o Shock/Cifra
+    const esVs = b.visual?.tipo === 'versus' || /\b(vs\.?|contra)\b/i.test(b.titulo);
+    const esShock = !esVs && (/\d|[$€%]/.test(b.titulo) || b.visual?.tipo === 'cifra' || b.visual?.tipo === 'alerta');
+    const pBurst = fijar01(frame / 18);
+    const colorB = paleta[1] ?? '#6CC4FF';
+
     return conCamara(
       momentos,
       <>
+        {/* Pattern Interrupt visual en los primeros 18 cuadros del gancho */}
+        {esVs && (
+          <AbsoluteFill style={{ pointerEvents: 'none', overflow: 'hidden' }}>
+            <div
+              style={{
+                position: 'absolute',
+                inset: 0,
+                background: `linear-gradient(118deg, ${acento}24 0%, transparent 46%, transparent 54%, ${colorB}24 100%)`,
+                opacity: 0.72,
+              }}
+            />
+            {pBurst < 1 && (
+              <div
+                style={{
+                  position: 'absolute',
+                  left: '48%',
+                  top: -200,
+                  width: 8,
+                  height: 2300,
+                  transform: `rotate(24deg) scaleY(${0.3 + pBurst * 0.9})`,
+                  background: `linear-gradient(180deg, transparent, ${TINTA}, ${acento}, transparent)`,
+                  boxShadow: `0 0 38px ${acento}`,
+                  opacity: (1 - pBurst) * 0.85,
+                }}
+              />
+            )}
+          </AbsoluteFill>
+        )}
+        {esShock && pBurst < 1 && (
+          <AbsoluteFill style={{ pointerEvents: 'none', overflow: 'hidden' }}>
+            <div
+              style={{
+                position: 'absolute',
+                left: 540 - (140 + pBurst * 420),
+                top: 460 - (140 + pBurst * 420),
+                width: (140 + pBurst * 420) * 2,
+                height: (140 + pBurst * 420) * 2,
+                borderRadius: '50%',
+                border: `4px solid ${acento}`,
+                boxShadow: `0 0 32px ${acento}88`,
+                opacity: (1 - pBurst) * 0.55,
+              }}
+            />
+            <div
+              style={{
+                position: 'absolute',
+                left: 0,
+                right: 0,
+                top: 455,
+                height: 6,
+                background: `linear-gradient(90deg, transparent 5%, ${acento} 50%, transparent 95%)`,
+                boxShadow: `0 0 28px ${acento}`,
+                opacity: (1 - pBurst) * 0.75,
+                transform: `scaleX(${0.35 + pBurst * 0.85})`,
+              }}
+            />
+          </AbsoluteFill>
+        )}
+        {sonidos && (dinamico || esVs || esShock) && <Efectos en={[0]} archivo="subdrop.wav" volumen={0.28} frames={18} />}
+
         <div style={{ position: 'absolute', top: 210, left: 70, right: 160, display: 'flex', flexDirection: 'column', gap: 34 }}>
           <EtiquetaGlitch texto={`// ${b.etiqueta ?? 'JavaScript desde cero'}`} color={acento} />
           <TituloPorPalabras
@@ -1138,7 +1210,10 @@ const BloqueVista: React.FC<{
           gap: 22,
         }}
       >
-        <div style={{ display: 'flex', alignItems: 'center', gap: 20 }}>
+        <div style={{ position: 'relative', display: 'flex', alignItems: 'center', gap: 20 }}>
+          <Sequence from={Math.max(0, Math.round(T_BOTON * fps))} durationInFrames={32} layout="none">
+            <MicroLottie tipo="spark" size={160} style={{ position: 'absolute', left: 95, top: -35 }} />
+          </Sequence>
           <div
             style={{
               fontFamily: MONO,
@@ -1232,7 +1307,11 @@ const archivoAmbiente = (escenas: EscenaCodigo[]) => {
       e.visual?.tipo === 'dispositivo3d' ||
       e.visual?.tipo === 'tendencia' ||
       e.visual?.tipo === 'escala' ||
-      e.visual?.tipo === 'diff',
+      e.visual?.tipo === 'diff' ||
+      e.visual?.tipo === 'mapa3d' ||
+      e.visual?.tipo === 'chat-ia' ||
+      e.visual?.tipo === 'repo' ||
+      e.visual?.tipo === 'morph',
   );
   return esTechDinamico ? 'sfx/ambiente-pulso.wav' : 'sfx/ambiente.wav';
 };
@@ -1263,38 +1342,91 @@ export const CodigoVideo: React.FC<CodigoProps> = ({ guion, timing, marca }) => 
   const archivo = `${guion.slug.split('-').slice(0, 3).join('-')}.js`;
   // Noticias: ninguna escena trae código. Solo ellas llevan el acabado nuevo; los videos de código quedan igual
   const dinamico = !guion.escenas.some((e) => e.codigo);
-  let inicio = 0;
+  const inicios = frames.reduce<number[]>((acc, f) => [...acc, (acc[acc.length - 1] ?? 0) + f], [0]);
 
   return (
     <AbsoluteFill>
       {marca.sonidos && <Ambiente frames={frames} conVoz={timing.conAudio} archivo={archivoAmbiente(guion.escenas)} />}
       <Fondo colores={marca.colores} />
       <Polvo colores={marca.colores} />
-      {bloques.map((b, i) => {
-        const desde = inicio;
-        inicio += frames[i];
-        const audio = timing.conAudio ? staticFile(`audio/${guion.slug}/bloque-${i}.mp3`) : undefined;
-        return (
-          <Sequence key={i} from={desde} durationInFrames={frames[i]} name={`${i}-${b.tipo}`}>
-            <BloqueVista
-              b={b}
-              acento={marca.colores[i % marca.colores.length]}
-              paleta={marca.colores.map((_, k) => marca.colores[(i + 1 + k) % marca.colores.length])}
-              total={guion.escenas.length}
-              duracionSeg={timing.duraciones[i]}
-              handle={marca.handle}
-              ctaSecundario={marca.ctaSecundario}
-              archivo={archivo}
-              audio={audio}
-              palabras={timing.palabras?.[i]}
-              personaje={marca.personaje}
-              sonidos={marca.sonidos}
-              dinamico={dinamico}
-            />
-            {audio && <Audio src={audio} />}
-          </Sequence>
-        );
-      })}
+      {dinamico ? (
+        <>
+          <TransitionSeries>
+            {bloques.map((b, i) => {
+              const audio = timing.conAudio ? staticFile(`audio/${guion.slug}/bloque-${i}.mp3`) : undefined;
+              const offsetInicio = i > 0 ? MITAD_TRANS : 0;
+              const offsetFin = i < bloques.length - 1 ? MITAD_TRANS : 0;
+              return (
+                <React.Fragment key={i}>
+                  <TransitionSeries.Sequence durationInFrames={duracionSecuenciaTransicion(frames[i], i, bloques.length)} name={`${i}-${b.tipo}`}>
+                    <Sequence
+                      from={offsetInicio}
+                      durationInFrames={frames[i]}
+                      premountFor={offsetInicio}
+                      postmountFor={offsetFin}
+                      styleWhilePremounted={{ opacity: 1, display: 'flex' }}
+                      styleWhilePostmounted={{ opacity: 1, display: 'flex' }}
+                    >
+                      <BloqueVista
+                        b={b}
+                        acento={marca.colores[i % marca.colores.length]}
+                        paleta={marca.colores.map((_, k) => marca.colores[(i + 1 + k) % marca.colores.length])}
+                        total={guion.escenas.length}
+                        duracionSeg={timing.duraciones[i]}
+                        handle={marca.handle}
+                        ctaSecundario={marca.ctaSecundario}
+                        archivo={archivo}
+                        audio={audio}
+                        palabras={timing.palabras?.[i]}
+                        personaje={marca.personaje}
+                        sonidos={marca.sonidos}
+                        dinamico={dinamico}
+                      />
+                    </Sequence>
+                  </TransitionSeries.Sequence>
+                  {i < bloques.length - 1 && (
+                    <TransitionSeries.Transition
+                      presentation={presentacionCorte(i, bloques.length - 1)}
+                      timing={springTiming({ config: { damping: 200 }, durationInFrames: TRANS_CINE_FRAMES })}
+                    />
+                  )}
+                </React.Fragment>
+              );
+            })}
+          </TransitionSeries>
+          {timing.conAudio &&
+            bloques.map((_, i) => (
+              <Sequence key={`voz-${i}`} from={inicios[i]} durationInFrames={frames[i]} layout="none">
+                <Audio src={staticFile(`audio/${guion.slug}/bloque-${i}.mp3`)} />
+              </Sequence>
+            ))}
+        </>
+      ) : (
+        bloques.map((b, i) => {
+          const desde = inicios[i];
+          const audio = timing.conAudio ? staticFile(`audio/${guion.slug}/bloque-${i}.mp3`) : undefined;
+          return (
+            <Sequence key={i} from={desde} durationInFrames={frames[i]} name={`${i}-${b.tipo}`}>
+              <BloqueVista
+                b={b}
+                acento={marca.colores[i % marca.colores.length]}
+                paleta={marca.colores.map((_, k) => marca.colores[(i + 1 + k) % marca.colores.length])}
+                total={guion.escenas.length}
+                duracionSeg={timing.duraciones[i]}
+                handle={marca.handle}
+                ctaSecundario={marca.ctaSecundario}
+                archivo={archivo}
+                audio={audio}
+                palabras={timing.palabras?.[i]}
+                personaje={marca.personaje}
+                sonidos={marca.sonidos}
+                dinamico={dinamico}
+              />
+              {audio && <Audio src={audio} />}
+            </Sequence>
+          );
+        })
+      )}
       {/* Viñeta y grano encima de las escenas para cohesionar tarjetas, capturas y texto */}
       <PostProceso />
       <Progreso frames={frames} colores={marca.colores} />
@@ -1322,7 +1454,12 @@ export const CodigoVideo: React.FC<CodigoProps> = ({ guion, timing, marca }) => 
               antes={ANTES}
               despues={despues}
             />
-            {dinamico && <DestelloCorte color={color(i)} antes={ANTES} />}
+            {dinamico && (
+              <>
+                <LightLeakCine color={color(i)} colorSec={color(i - 1)} semilla={i} />
+                <DestelloCorte color={color(i)} antes={ANTES} />
+              </>
+            )}
             {marca.sonidos && !dinamico && <Audio src={staticFile('sfx/morph.wav')} volume={0.35} />}
             {marca.sonidos && dinamico && (
               <>
