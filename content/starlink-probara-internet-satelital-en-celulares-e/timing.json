@@ -1,0 +1,1178 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    9.87,
+    13.09,
+    14.45,
+    14.76,
+    14.6,
+    14.52,
+    13.17
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "Imagina",
+        "inicio": 0,
+        "fin": 0.4
+      },
+      {
+        "texto": "tener",
+        "inicio": 0.48,
+        "fin": 0.72
+      },
+      {
+        "texto": "internet",
+        "inicio": 0.96,
+        "fin": 1.2
+      },
+      {
+        "texto": "en",
+        "inicio": 1.24,
+        "fin": 1.28
+      },
+      {
+        "texto": "tu",
+        "inicio": 1.36,
+        "fin": 1.44
+      },
+      {
+        "texto": "celular",
+        "inicio": 1.52,
+        "fin": 1.92
+      },
+      {
+        "texto": "donde",
+        "inicio": 2.08,
+        "fin": 2.32
+      },
+      {
+        "texto": "no",
+        "inicio": 2.48,
+        "fin": 2.56
+      },
+      {
+        "texto": "hay",
+        "inicio": 2.64,
+        "fin": 2.8
+      },
+      {
+        "texto": "ni",
+        "inicio": 2.96,
+        "fin": 3.12
+      },
+      {
+        "texto": "una",
+        "inicio": 3.2,
+        "fin": 3.36
+      },
+      {
+        "texto": "antena.",
+        "inicio": 3.48,
+        "fin": 3.92
+      },
+      {
+        "texto": "México",
+        "inicio": 4.48,
+        "fin": 4.88
+      },
+      {
+        "texto": "acaba",
+        "inicio": 4.96,
+        "fin": 5.28
+      },
+      {
+        "texto": "de",
+        "inicio": 5.32,
+        "fin": 5.36
+      },
+      {
+        "texto": "autorizar",
+        "inicio": 5.48,
+        "fin": 5.84
+      },
+      {
+        "texto": "a",
+        "inicio": 5.893,
+        "fin": 5.947
+      },
+      {
+        "texto": "Starlink",
+        "inicio": 6,
+        "fin": 6.56
+      },
+      {
+        "texto": "probar",
+        "inicio": 6.64,
+        "fin": 6.96
+      },
+      {
+        "texto": "justo",
+        "inicio": 7.04,
+        "fin": 7.44
+      },
+      {
+        "texto": "eso,",
+        "inicio": 7.6,
+        "fin": 8.08
+      },
+      {
+        "texto": "directo",
+        "inicio": 8.16,
+        "fin": 8.72
+      },
+      {
+        "texto": "desde",
+        "inicio": 8.8,
+        "fin": 9
+      },
+      {
+        "texto": "el",
+        "inicio": 9.04,
+        "fin": 9.08
+      },
+      {
+        "texto": "espacio.",
+        "inicio": 9.12,
+        "fin": 9.84
+      }
+    ],
+    [
+      {
+        "texto": "Según",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "Wired",
+        "inicio": 0.4,
+        "fin": 0.72
+      },
+      {
+        "texto": "en",
+        "inicio": 0.76,
+        "fin": 0.8
+      },
+      {
+        "texto": "español,",
+        "inicio": 0.88,
+        "fin": 1.52
+      },
+      {
+        "texto": "que",
+        "inicio": 1.6,
+        "fin": 1.68
+      },
+      {
+        "texto": "cita",
+        "inicio": 1.76,
+        "fin": 1.92
+      },
+      {
+        "texto": "al",
+        "inicio": 2,
+        "fin": 2.08
+      },
+      {
+        "texto": "sitio",
+        "inicio": 2.16,
+        "fin": 2.4
+      },
+      {
+        "texto": "Nitro",
+        "inicio": 2.48,
+        "fin": 2.96
+      },
+      {
+        "texto": "y",
+        "inicio": 3.04,
+        "fin": 3.08
+      },
+      {
+        "texto": "documentos",
+        "inicio": 3.12,
+        "fin": 3.6
+      },
+      {
+        "texto": "oficiales,",
+        "inicio": 3.68,
+        "fin": 4.56
+      },
+      {
+        "texto": "la",
+        "inicio": 4.6,
+        "fin": 4.64
+      },
+      {
+        "texto": "Comisión",
+        "inicio": 4.72,
+        "fin": 5.04
+      },
+      {
+        "texto": "Reguladora",
+        "inicio": 5.12,
+        "fin": 5.68
+      },
+      {
+        "texto": "de",
+        "inicio": 5.72,
+        "fin": 5.76
+      },
+      {
+        "texto": "Telecomunicaciones",
+        "inicio": 5.84,
+        "fin": 6.88
+      },
+      {
+        "texto": "dio",
+        "inicio": 6.96,
+        "fin": 7.12
+      },
+      {
+        "texto": "el",
+        "inicio": 7.2,
+        "fin": 7.28
+      },
+      {
+        "texto": "permiso",
+        "inicio": 7.4,
+        "fin": 7.68
+      },
+      {
+        "texto": "en",
+        "inicio": 7.72,
+        "fin": 7.76
+      },
+      {
+        "texto": "noviembre.",
+        "inicio": 7.84,
+        "fin": 8.8
+      },
+      {
+        "texto": "Es",
+        "inicio": 8.88,
+        "fin": 8.96
+      },
+      {
+        "texto": "para",
+        "inicio": 9.04,
+        "fin": 9.12
+      },
+      {
+        "texto": "probar",
+        "inicio": 9.2,
+        "fin": 9.52
+      },
+      {
+        "texto": "Direct",
+        "inicio": 9.6,
+        "fin": 9.92
+      },
+      {
+        "texto": "to",
+        "inicio": 10,
+        "fin": 10.16
+      },
+      {
+        "texto": "Cell,",
+        "inicio": 10.28,
+        "fin": 10.64
+      },
+      {
+        "texto": "que",
+        "inicio": 10.72,
+        "fin": 10.8
+      },
+      {
+        "texto": "conecta",
+        "inicio": 10.88,
+        "fin": 11.12
+      },
+      {
+        "texto": "satélites",
+        "inicio": 11.2,
+        "fin": 11.76
+      },
+      {
+        "texto": "con",
+        "inicio": 11.84,
+        "fin": 11.92
+      },
+      {
+        "texto": "celulares.",
+        "inicio": 12.04,
+        "fin": 13.12
+      }
+    ],
+    [
+      {
+        "texto": "Las",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "pruebas",
+        "inicio": 0.28,
+        "fin": 0.56
+      },
+      {
+        "texto": "serán",
+        "inicio": 0.64,
+        "fin": 0.8
+      },
+      {
+        "texto": "en",
+        "inicio": 0.88,
+        "fin": 0.96
+      },
+      {
+        "texto": "catorce",
+        "inicio": 1,
+        "fin": 1.4
+      },
+      {
+        "texto": "estados,",
+        "inicio": 1.44,
+        "fin": 2.16
+      },
+      {
+        "texto": "como",
+        "inicio": 2.28,
+        "fin": 2.4
+      },
+      {
+        "texto": "Chiapas,",
+        "inicio": 2.48,
+        "fin": 3.12
+      },
+      {
+        "texto": "Oaxaca,",
+        "inicio": 3.2,
+        "fin": 3.92
+      },
+      {
+        "texto": "Sonora",
+        "inicio": 4.04,
+        "fin": 4.48
+      },
+      {
+        "texto": "y",
+        "inicio": 4.52,
+        "fin": 4.56
+      },
+      {
+        "texto": "Nuevo",
+        "inicio": 4.68,
+        "fin": 4.8
+      },
+      {
+        "texto": "León,",
+        "inicio": 4.88,
+        "fin": 5.44
+      },
+      {
+        "texto": "con",
+        "inicio": 5.52,
+        "fin": 5.68
+      },
+      {
+        "texto": "diez",
+        "inicio": 5.76,
+        "fin": 5.88
+      },
+      {
+        "texto": "megahercios",
+        "inicio": 5.92,
+        "fin": 6.48
+      },
+      {
+        "texto": "de",
+        "inicio": 6.52,
+        "fin": 6.56
+      },
+      {
+        "texto": "espectro,",
+        "inicio": 6.64,
+        "fin": 7.333
+      },
+      {
+        "texto": "durante",
+        "inicio": 7.387,
+        "fin": 7.6
+      },
+      {
+        "texto": "al",
+        "inicio": 7.64,
+        "fin": 7.68
+      },
+      {
+        "texto": "menos",
+        "inicio": 7.76,
+        "fin": 8.16
+      },
+      {
+        "texto": "dos",
+        "inicio": 8.28,
+        "fin": 8.4
+      },
+      {
+        "texto": "años.",
+        "inicio": 8.48,
+        "fin": 9.493
+      },
+      {
+        "texto": "Probarán",
+        "inicio": 9.547,
+        "fin": 9.84
+      },
+      {
+        "texto": "mensajes",
+        "inicio": 9.96,
+        "fin": 10.48
+      },
+      {
+        "texto": "SMS,",
+        "inicio": 10.64,
+        "fin": 11.56
+      },
+      {
+        "texto": "aplicaciones",
+        "inicio": 11.6,
+        "fin": 12.16
+      },
+      {
+        "texto": "de",
+        "inicio": 12.2,
+        "fin": 12.24
+      },
+      {
+        "texto": "datos",
+        "inicio": 12.32,
+        "fin": 12.8
+      },
+      {
+        "texto": "y",
+        "inicio": 12.84,
+        "fin": 12.88
+      },
+      {
+        "texto": "llamadas",
+        "inicio": 12.92,
+        "fin": 13.28
+      },
+      {
+        "texto": "de",
+        "inicio": 13.32,
+        "fin": 13.36
+      },
+      {
+        "texto": "voz.",
+        "inicio": 13.44,
+        "fin": 14.48
+      }
+    ],
+    [
+      {
+        "texto": "La",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "primera",
+        "inicio": 0.16,
+        "fin": 0.64
+      },
+      {
+        "texto": "usa",
+        "inicio": 0.72,
+        "fin": 0.88
+      },
+      {
+        "texto": "entre",
+        "inicio": 1.04,
+        "fin": 1.2
+      },
+      {
+        "texto": "diez",
+        "inicio": 1.28,
+        "fin": 1.68
+      },
+      {
+        "texto": "y",
+        "inicio": 1.76,
+        "fin": 1.84
+      },
+      {
+        "texto": "cien",
+        "inicio": 1.92,
+        "fin": 2.08
+      },
+      {
+        "texto": "teléfonos",
+        "inicio": 2.16,
+        "fin": 2.64
+      },
+      {
+        "texto": "controlados",
+        "inicio": 2.84,
+        "fin": 3.28
+      },
+      {
+        "texto": "por",
+        "inicio": 3.32,
+        "fin": 3.36
+      },
+      {
+        "texto": "Starlink.",
+        "inicio": 3.44,
+        "fin": 4.68
+      },
+      {
+        "texto": "La",
+        "inicio": 4.72,
+        "fin": 4.8
+      },
+      {
+        "texto": "segunda",
+        "inicio": 4.92,
+        "fin": 5.36
+      },
+      {
+        "texto": "permitiría",
+        "inicio": 5.52,
+        "fin": 6
+      },
+      {
+        "texto": "hasta",
+        "inicio": 6.04,
+        "fin": 6.4
+      },
+      {
+        "texto": "mil",
+        "inicio": 6.52,
+        "fin": 6.64
+      },
+      {
+        "texto": "teléfonos",
+        "inicio": 6.72,
+        "fin": 7.12
+      },
+      {
+        "texto": "por",
+        "inicio": 7.2,
+        "fin": 7.28
+      },
+      {
+        "texto": "estado,",
+        "inicio": 7.6,
+        "fin": 7.947
+      },
+      {
+        "texto": "de",
+        "inicio": 7.973,
+        "fin": 8
+      },
+      {
+        "texto": "clientes",
+        "inicio": 8.08,
+        "fin": 8.4
+      },
+      {
+        "texto": "de",
+        "inicio": 8.44,
+        "fin": 8.48
+      },
+      {
+        "texto": "operadores",
+        "inicio": 8.6,
+        "fin": 8.96
+      },
+      {
+        "texto": "móviles,",
+        "inicio": 9.04,
+        "fin": 9.92
+      },
+      {
+        "texto": "pero",
+        "inicio": 10,
+        "fin": 10.12
+      },
+      {
+        "texto": "depende",
+        "inicio": 10.16,
+        "fin": 10.533
+      },
+      {
+        "texto": "de",
+        "inicio": 10.587,
+        "fin": 10.64
+      },
+      {
+        "texto": "convenios",
+        "inicio": 10.72,
+        "fin": 11.12
+      },
+      {
+        "texto": "con",
+        "inicio": 11.2,
+        "fin": 11.28
+      },
+      {
+        "texto": "esas",
+        "inicio": 11.32,
+        "fin": 11.52
+      },
+      {
+        "texto": "compañías",
+        "inicio": 11.64,
+        "fin": 12.24
+      },
+      {
+        "texto": "y",
+        "inicio": 12.32,
+        "fin": 12.36
+      },
+      {
+        "texto": "de",
+        "inicio": 12.4,
+        "fin": 12.48
+      },
+      {
+        "texto": "que",
+        "inicio": 12.52,
+        "fin": 12.56
+      },
+      {
+        "texto": "las",
+        "inicio": 12.64,
+        "fin": 12.72
+      },
+      {
+        "texto": "autoridades",
+        "inicio": 12.8,
+        "fin": 13.36
+      },
+      {
+        "texto": "los",
+        "inicio": 13.44,
+        "fin": 13.52
+      },
+      {
+        "texto": "aprueben.",
+        "inicio": 13.6,
+        "fin": 14.8
+      }
+    ],
+    [
+      {
+        "texto": "Spectrum",
+        "inicio": 0,
+        "fin": 0.48
+      },
+      {
+        "texto": "Intelligence",
+        "inicio": 0.6,
+        "fin": 1.2
+      },
+      {
+        "texto": "calcula",
+        "inicio": 1.36,
+        "fin": 1.6
+      },
+      {
+        "texto": "que",
+        "inicio": 1.68,
+        "fin": 1.76
+      },
+      {
+        "texto": "unos",
+        "inicio": 1.92,
+        "fin": 2.08
+      },
+      {
+        "texto": "tres",
+        "inicio": 2.16,
+        "fin": 2.4
+      },
+      {
+        "texto": "punto",
+        "inicio": 2.48,
+        "fin": 2.72
+      },
+      {
+        "texto": "setenta",
+        "inicio": 2.84,
+        "fin": 3.12
+      },
+      {
+        "texto": "y",
+        "inicio": 3.2,
+        "fin": 3.24
+      },
+      {
+        "texto": "ocho",
+        "inicio": 3.28,
+        "fin": 3.44
+      },
+      {
+        "texto": "millones",
+        "inicio": 3.52,
+        "fin": 4
+      },
+      {
+        "texto": "de",
+        "inicio": 4.08,
+        "fin": 4.16
+      },
+      {
+        "texto": "personas",
+        "inicio": 4.32,
+        "fin": 4.56
+      },
+      {
+        "texto": "en",
+        "inicio": 4.64,
+        "fin": 4.72
+      },
+      {
+        "texto": "México",
+        "inicio": 4.76,
+        "fin": 5.28
+      },
+      {
+        "texto": "viven",
+        "inicio": 5.36,
+        "fin": 5.6
+      },
+      {
+        "texto": "sin",
+        "inicio": 5.68,
+        "fin": 5.76
+      },
+      {
+        "texto": "cobertura",
+        "inicio": 5.84,
+        "fin": 6.32
+      },
+      {
+        "texto": "móvil.",
+        "inicio": 6.4,
+        "fin": 7.48
+      },
+      {
+        "texto": "Los",
+        "inicio": 7.52,
+        "fin": 7.6
+      },
+      {
+        "texto": "catorce",
+        "inicio": 7.68,
+        "fin": 8
+      },
+      {
+        "texto": "estados",
+        "inicio": 8.08,
+        "fin": 8.4
+      },
+      {
+        "texto": "elegidos",
+        "inicio": 8.44,
+        "fin": 8.96
+      },
+      {
+        "texto": "concentran",
+        "inicio": 9.04,
+        "fin": 9.68
+      },
+      {
+        "texto": "uno",
+        "inicio": 9.76,
+        "fin": 9.84
+      },
+      {
+        "texto": "punto",
+        "inicio": 10,
+        "fin": 10.24
+      },
+      {
+        "texto": "sesenta",
+        "inicio": 10.32,
+        "fin": 10.72
+      },
+      {
+        "texto": "millones,",
+        "inicio": 10.8,
+        "fin": 11.653
+      },
+      {
+        "texto": "el",
+        "inicio": 11.707,
+        "fin": 11.76
+      },
+      {
+        "texto": "cuarenta",
+        "inicio": 11.8,
+        "fin": 12.12
+      },
+      {
+        "texto": "y",
+        "inicio": 12.16,
+        "fin": 12.2
+      },
+      {
+        "texto": "dos",
+        "inicio": 12.24,
+        "fin": 12.4
+      },
+      {
+        "texto": "punto",
+        "inicio": 12.48,
+        "fin": 12.8
+      },
+      {
+        "texto": "dos",
+        "inicio": 12.88,
+        "fin": 12.96
+      },
+      {
+        "texto": "por",
+        "inicio": 13.04,
+        "fin": 13.12
+      },
+      {
+        "texto": "ciento.",
+        "inicio": 13.2,
+        "fin": 14.64
+      }
+    ],
+    [
+      {
+        "texto": "El",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "permiso",
+        "inicio": 0.16,
+        "fin": 0.64
+      },
+      {
+        "texto": "es",
+        "inicio": 0.72,
+        "fin": 0.88
+      },
+      {
+        "texto": "solo",
+        "inicio": 0.96,
+        "fin": 1.2
+      },
+      {
+        "texto": "para",
+        "inicio": 1.32,
+        "fin": 1.44
+      },
+      {
+        "texto": "pruebas,",
+        "inicio": 1.48,
+        "fin": 2.12
+      },
+      {
+        "texto": "y",
+        "inicio": 2.16,
+        "fin": 2.24
+      },
+      {
+        "texto": "no",
+        "inicio": 2.32,
+        "fin": 2.4
+      },
+      {
+        "texto": "autoriza",
+        "inicio": 2.56,
+        "fin": 2.88
+      },
+      {
+        "texto": "vender",
+        "inicio": 2.92,
+        "fin": 3.2
+      },
+      {
+        "texto": "telefonía",
+        "inicio": 3.28,
+        "fin": 3.68
+      },
+      {
+        "texto": "satelital.",
+        "inicio": 3.76,
+        "fin": 5.04
+      },
+      {
+        "texto": "Además,",
+        "inicio": 5.08,
+        "fin": 5.733
+      },
+      {
+        "texto": "las",
+        "inicio": 5.787,
+        "fin": 5.84
+      },
+      {
+        "texto": "pruebas",
+        "inicio": 5.88,
+        "fin": 6.16
+      },
+      {
+        "texto": "no",
+        "inicio": 6.24,
+        "fin": 6.32
+      },
+      {
+        "texto": "empiezan",
+        "inicio": 6.4,
+        "fin": 6.8
+      },
+      {
+        "texto": "de",
+        "inicio": 6.84,
+        "fin": 6.88
+      },
+      {
+        "texto": "inmediato.",
+        "inicio": 6.92,
+        "fin": 8.027
+      },
+      {
+        "texto": "Tampoco",
+        "inicio": 8.053,
+        "fin": 8.32
+      },
+      {
+        "texto": "se",
+        "inicio": 8.4,
+        "fin": 8.48
+      },
+      {
+        "texto": "sabe",
+        "inicio": 8.56,
+        "fin": 8.88
+      },
+      {
+        "texto": "qué",
+        "inicio": 8.92,
+        "fin": 8.96
+      },
+      {
+        "texto": "operadores",
+        "inicio": 9.04,
+        "fin": 9.52
+      },
+      {
+        "texto": "participarán,",
+        "inicio": 9.6,
+        "fin": 10.56
+      },
+      {
+        "texto": "ni",
+        "inicio": 10.64,
+        "fin": 10.72
+      },
+      {
+        "texto": "cuánto",
+        "inicio": 10.76,
+        "fin": 11.04
+      },
+      {
+        "texto": "costaría.",
+        "inicio": 11.16,
+        "fin": 12.2
+      },
+      {
+        "texto": "Todavía",
+        "inicio": 12.24,
+        "fin": 12.64
+      },
+      {
+        "texto": "no",
+        "inicio": 12.72,
+        "fin": 12.88
+      },
+      {
+        "texto": "puedes",
+        "inicio": 12.92,
+        "fin": 13.2
+      },
+      {
+        "texto": "contratarlo.",
+        "inicio": 13.32,
+        "fin": 14.56
+      }
+    ],
+    [
+      {
+        "texto": "Si",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "hubiera",
+        "inicio": 0.16,
+        "fin": 0.4
+      },
+      {
+        "texto": "internet",
+        "inicio": 0.6,
+        "fin": 0.8
+      },
+      {
+        "texto": "satelital",
+        "inicio": 0.88,
+        "fin": 1.36
+      },
+      {
+        "texto": "en",
+        "inicio": 1.4,
+        "fin": 1.44
+      },
+      {
+        "texto": "tu",
+        "inicio": 1.48,
+        "fin": 1.52
+      },
+      {
+        "texto": "celular,",
+        "inicio": 1.6,
+        "fin": 2.4
+      },
+      {
+        "texto": "¿lo",
+        "inicio": 2.44,
+        "fin": 2.56
+      },
+      {
+        "texto": "usarías",
+        "inicio": 2.64,
+        "fin": 3.36
+      },
+      {
+        "texto": "o",
+        "inicio": 3.44,
+        "fin": 3.68
+      },
+      {
+        "texto": "te",
+        "inicio": 3.76,
+        "fin": 3.8
+      },
+      {
+        "texto": "importaría",
+        "inicio": 3.84,
+        "fin": 4.4
+      },
+      {
+        "texto": "más",
+        "inicio": 4.44,
+        "fin": 4.56
+      },
+      {
+        "texto": "el",
+        "inicio": 4.64,
+        "fin": 4.72
+      },
+      {
+        "texto": "precio?",
+        "inicio": 5.24,
+        "fin": 5.787
+      },
+      {
+        "texto": "Cuéntame",
+        "inicio": 5.813,
+        "fin": 6.08
+      },
+      {
+        "texto": "en",
+        "inicio": 6.107,
+        "fin": 6.133
+      },
+      {
+        "texto": "los",
+        "inicio": 6.16,
+        "fin": 6.24
+      },
+      {
+        "texto": "comentarios.",
+        "inicio": 6.32,
+        "fin": 7.64
+      },
+      {
+        "texto": "Soy",
+        "inicio": 7.68,
+        "fin": 7.84
+      },
+      {
+        "texto": "DevMorado,",
+        "inicio": 7.92,
+        "fin": 8.66
+      },
+      {
+        "texto": "y",
+        "inicio": 8.68,
+        "fin": 8.7
+      },
+      {
+        "texto": "aquí",
+        "inicio": 8.72,
+        "fin": 9.04
+      },
+      {
+        "texto": "te",
+        "inicio": 9.08,
+        "fin": 9.12
+      },
+      {
+        "texto": "explico",
+        "inicio": 9.24,
+        "fin": 9.52
+      },
+      {
+        "texto": "la",
+        "inicio": 9.56,
+        "fin": 9.6
+      },
+      {
+        "texto": "tecnología",
+        "inicio": 9.68,
+        "fin": 10.32
+      },
+      {
+        "texto": "sin",
+        "inicio": 10.4,
+        "fin": 10.64
+      },
+      {
+        "texto": "rollos.",
+        "inicio": 10.72,
+        "fin": 11.52
+      },
+      {
+        "texto": "Síguenos",
+        "inicio": 11.56,
+        "fin": 12
+      },
+      {
+        "texto": "para",
+        "inicio": 12.12,
+        "fin": 12.24
+      },
+      {
+        "texto": "más",
+        "inicio": 12.28,
+        "fin": 12.4
+      },
+      {
+        "texto": "noticias.",
+        "inicio": 12.52,
+        "fin": 13.2
+      }
+    ]
+  ]
+}

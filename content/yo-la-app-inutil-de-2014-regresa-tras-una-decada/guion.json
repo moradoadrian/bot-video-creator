@@ -1,0 +1,176 @@
+{
+  "slug": "yo-la-app-inutil-de-2014-regresa-tras-una-decada",
+  "tema": "Yo, la app inútil de 2014, regresa tras una década",
+  "gancho": {
+    "titulo": "¡Regresó la app más inútil!",
+    "narracion": "Una app que solo te dejaba mandar la palabra \"yo\" a tus amigos, y nada más, acaba de regresar después de diez años.",
+    "visual": {
+      "tipo": "titular",
+      "medio": "The Verge",
+      "titular": "Yo, una de las apps más inútiles de la historia, ha regresado",
+      "resumen": "Diez años después de cerrar, Yo vuelve.",
+      "clave": "palabra",
+      "subrayar": "ha regresado",
+      "claveSubrayar": "regresar"
+    }
+  },
+  "cierre": {
+    "titulo": "¿Tú mandarías un yo?",
+    "narracion": "Una app que no hacía nada y hoy hasta da ternura. Dime en los comentarios: ¿le mandarías un \"yo\" a alguien? Soy DevMorado, y aquí te explico la tecnología sin rollos. Síguenos."
+  },
+  "descripcion": "Según The Verge, Yo, la app de 2014 que solo permitía enviar la palabra \"yo\", regresó una década después con Apple Watch, CarPlay, widgets, código abierto y cifrado Signal. Te cuento qué cambió.",
+  "hashtags": [
+    "#yo",
+    "#apps",
+    "#nostalgia",
+    "#privacidad",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué era Yo?",
+      "narracion": "Según The Verge, Yo debutó en dos mil catorce. Mandabas un \"yo\" a un amigo, literalmente solo esa palabra, y él podía mandarte otro de regreso. Eso era todo, no hacía nada más.",
+      "visual": {
+        "tipo": "flujo",
+        "pasos": [
+          {
+            "texto": "Tú",
+            "detalle": "Mandas un \"yo\"",
+            "icono": "usuario",
+            "clave": "Mandabas"
+          },
+          {
+            "texto": "Tu amigo",
+            "detalle": "Recibe el \"yo\"",
+            "icono": "pantalla",
+            "clave": "amigo"
+          },
+          {
+            "texto": "Otro \"yo\"",
+            "detalle": "Respuesta",
+            "icono": "check",
+            "clave": "otro"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "no hacía nada más",
+        "resaltar": "nada"
+      }
+    },
+    {
+      "titulo": "Su final",
+      "narracion": "Con el tiempo, la app agregó algunas funciones de verdad, pero no fue suficiente para salvarla. Después de dos años tuvo que cerrar. Además, en su momento mucha gente la criticaba por tonta y molesta.",
+      "visual": {
+        "tipo": "timeline",
+        "titulo": "La vida de Yo",
+        "hitos": [
+          {
+            "fecha": "Después",
+            "texto": "Agrega funciones",
+            "detalle": "No fue suficiente",
+            "clave": "funciones"
+          },
+          {
+            "fecha": "Dos años",
+            "texto": "Cierra",
+            "detalle": "Forzada a apagarse",
+            "clave": "cerrar"
+          },
+          {
+            "fecha": "En su época",
+            "texto": "Criticada",
+            "detalle": "Tonta y molesta",
+            "clave": "tonta y molesta"
+          }
+        ],
+        "destacar": 1
+      }
+    },
+    {
+      "titulo": "Lo nuevo",
+      "narracion": "La nueva versión suma cosas modernas: compatibilidad con Apple Watch, CarPlay y widgets. También es de código abierto y trae cifrado de extremo a extremo con el Protocolo Signal.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          {
+            "texto": "Apple Watch",
+            "detalle": "Compatibilidad",
+            "icono": "pantalla",
+            "clave": "Apple Watch"
+          },
+          {
+            "texto": "CarPlay",
+            "detalle": "En el coche",
+            "icono": "avion",
+            "clave": "CarPlay"
+          },
+          {
+            "texto": "Widgets",
+            "detalle": "En tu pantalla",
+            "icono": "capas",
+            "clave": "widgets"
+          },
+          {
+            "texto": "Código abierto",
+            "detalle": "Open source",
+            "icono": "codigo",
+            "clave": "código abierto"
+          },
+          {
+            "texto": "Cifrado",
+            "detalle": "Protocolo Signal",
+            "icono": "candado",
+            "clave": "cifrado"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "¿Por qué ahora?",
+      "narracion": "The Verge opina que hoy, tan simple que llega a lo absurdo, Yo se siente encantadoramente nostálgica. Era de un tiempo más inocente, cuando internet parecía menos un error y a veces hasta era divertido.",
+      "visual": {
+        "tipo": "versus",
+        "lados": [
+          {
+            "texto": "2014",
+            "detalle": "Tonta y molesta",
+            "icono": "alerta",
+            "clave": "absurdo"
+          },
+          {
+            "texto": "2026",
+            "detalle": "Nostálgica y simple",
+            "icono": "check",
+            "clave": "nostálgica"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "menos un error",
+        "resaltar": "error"
+      }
+    },
+    {
+      "titulo": "Privacidad total",
+      "narracion": "Y ojo con esto: el sitio de la app dice que ni siquiera ellos pueden leer tus \"yos\". Claro, es lo que afirma la app, pero el cifrado de Signal está pensado justo para eso.",
+      "visual": {
+        "tipo": "alerta",
+        "nivel": "info",
+        "titulo": "Cifrado de extremo a extremo",
+        "texto": "Según su sitio, ni ellos pueden leer tus \"yos\".",
+        "boton": "Entendido",
+        "clave": "ni siquiera ellos"
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 5 dic 2026",
+  "portada": {
+    "titulo": "Regresó la app Yo",
+    "frase": "La más inútil de 2014 vuelve"
+  }
+}

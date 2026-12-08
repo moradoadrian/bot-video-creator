@@ -1,0 +1,1138 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    7.81,
+    13.17,
+    13.24,
+    11.31,
+    13.24,
+    10.76,
+    11.89
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "Una",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "app",
+        "inicio": 0.32,
+        "fin": 0.48
+      },
+      {
+        "texto": "que",
+        "inicio": 0.56,
+        "fin": 0.64
+      },
+      {
+        "texto": "solo",
+        "inicio": 0.8,
+        "fin": 1.04
+      },
+      {
+        "texto": "te",
+        "inicio": 1.08,
+        "fin": 1.12
+      },
+      {
+        "texto": "dejaba",
+        "inicio": 1.2,
+        "fin": 1.52
+      },
+      {
+        "texto": "mandar",
+        "inicio": 1.64,
+        "fin": 1.84
+      },
+      {
+        "texto": "la",
+        "inicio": 1.92,
+        "fin": 2
+      },
+      {
+        "texto": "palabra",
+        "inicio": 2.08,
+        "fin": 2.4
+      },
+      {
+        "texto": "\"yo\"",
+        "inicio": 2.56,
+        "fin": 2.96
+      },
+      {
+        "texto": "a",
+        "inicio": 3,
+        "fin": 3.04
+      },
+      {
+        "texto": "tus",
+        "inicio": 3.08,
+        "fin": 3.2
+      },
+      {
+        "texto": "amigos,",
+        "inicio": 3.28,
+        "fin": 3.92
+      },
+      {
+        "texto": "y",
+        "inicio": 4,
+        "fin": 4.08
+      },
+      {
+        "texto": "nada",
+        "inicio": 4.16,
+        "fin": 4.4
+      },
+      {
+        "texto": "más,",
+        "inicio": 4.48,
+        "fin": 5.12
+      },
+      {
+        "texto": "acaba",
+        "inicio": 5.24,
+        "fin": 5.52
+      },
+      {
+        "texto": "de",
+        "inicio": 5.56,
+        "fin": 5.6
+      },
+      {
+        "texto": "regresar",
+        "inicio": 5.68,
+        "fin": 6.08
+      },
+      {
+        "texto": "después",
+        "inicio": 6.2,
+        "fin": 6.48
+      },
+      {
+        "texto": "de",
+        "inicio": 6.6,
+        "fin": 6.72
+      },
+      {
+        "texto": "diez",
+        "inicio": 6.84,
+        "fin": 7.04
+      },
+      {
+        "texto": "años.",
+        "inicio": 7.2,
+        "fin": 7.76
+      }
+    ],
+    [
+      {
+        "texto": "Según",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "The",
+        "inicio": 0.4,
+        "fin": 0.48
+      },
+      {
+        "texto": "Verge,",
+        "inicio": 0.52,
+        "fin": 1.2
+      },
+      {
+        "texto": "Yo",
+        "inicio": 1.4,
+        "fin": 1.6
+      },
+      {
+        "texto": "debutó",
+        "inicio": 1.68,
+        "fin": 2.08
+      },
+      {
+        "texto": "en",
+        "inicio": 2.12,
+        "fin": 2.16
+      },
+      {
+        "texto": "dos",
+        "inicio": 2.24,
+        "fin": 2.32
+      },
+      {
+        "texto": "mil",
+        "inicio": 2.4,
+        "fin": 2.56
+      },
+      {
+        "texto": "catorce.",
+        "inicio": 2.6,
+        "fin": 3.64
+      },
+      {
+        "texto": "Mandabas",
+        "inicio": 3.68,
+        "fin": 4.08
+      },
+      {
+        "texto": "un",
+        "inicio": 4.24,
+        "fin": 4.4
+      },
+      {
+        "texto": "\"yo\"",
+        "inicio": 4.48,
+        "fin": 4.96
+      },
+      {
+        "texto": "a",
+        "inicio": 5,
+        "fin": 5.04
+      },
+      {
+        "texto": "un",
+        "inicio": 5.12,
+        "fin": 5.2
+      },
+      {
+        "texto": "amigo,",
+        "inicio": 5.28,
+        "fin": 5.88
+      },
+      {
+        "texto": "literalmente",
+        "inicio": 5.92,
+        "fin": 6.64
+      },
+      {
+        "texto": "solo",
+        "inicio": 6.68,
+        "fin": 6.88
+      },
+      {
+        "texto": "esa",
+        "inicio": 6.96,
+        "fin": 7.12
+      },
+      {
+        "texto": "palabra,",
+        "inicio": 7.2,
+        "fin": 7.867
+      },
+      {
+        "texto": "y",
+        "inicio": 7.893,
+        "fin": 7.92
+      },
+      {
+        "texto": "él",
+        "inicio": 8,
+        "fin": 8.16
+      },
+      {
+        "texto": "podía",
+        "inicio": 8.24,
+        "fin": 8.4
+      },
+      {
+        "texto": "mandarte",
+        "inicio": 8.48,
+        "fin": 8.96
+      },
+      {
+        "texto": "otro",
+        "inicio": 9.04,
+        "fin": 9.28
+      },
+      {
+        "texto": "de",
+        "inicio": 9.32,
+        "fin": 9.36
+      },
+      {
+        "texto": "regreso.",
+        "inicio": 9.44,
+        "fin": 10.28
+      },
+      {
+        "texto": "Eso",
+        "inicio": 10.32,
+        "fin": 10.48
+      },
+      {
+        "texto": "era",
+        "inicio": 10.56,
+        "fin": 10.64
+      },
+      {
+        "texto": "todo,",
+        "inicio": 10.92,
+        "fin": 11.227
+      },
+      {
+        "texto": "no",
+        "inicio": 11.253,
+        "fin": 11.28
+      },
+      {
+        "texto": "hacía",
+        "inicio": 11.333,
+        "fin": 11.76
+      },
+      {
+        "texto": "nada",
+        "inicio": 11.8,
+        "fin": 12.08
+      },
+      {
+        "texto": "más.",
+        "inicio": 12.12,
+        "fin": 13.2
+      }
+    ],
+    [
+      {
+        "texto": "Con",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "el",
+        "inicio": 0.24,
+        "fin": 0.32
+      },
+      {
+        "texto": "tiempo,",
+        "inicio": 0.36,
+        "fin": 0.92
+      },
+      {
+        "texto": "la",
+        "inicio": 0.96,
+        "fin": 1.04
+      },
+      {
+        "texto": "app",
+        "inicio": 1.16,
+        "fin": 1.28
+      },
+      {
+        "texto": "agregó",
+        "inicio": 1.36,
+        "fin": 1.64
+      },
+      {
+        "texto": "algunas",
+        "inicio": 1.68,
+        "fin": 2
+      },
+      {
+        "texto": "funciones",
+        "inicio": 2.08,
+        "fin": 2.48
+      },
+      {
+        "texto": "de",
+        "inicio": 2.52,
+        "fin": 2.56
+      },
+      {
+        "texto": "verdad,",
+        "inicio": 2.64,
+        "fin": 3.387
+      },
+      {
+        "texto": "pero",
+        "inicio": 3.493,
+        "fin": 3.64
+      },
+      {
+        "texto": "no",
+        "inicio": 3.68,
+        "fin": 3.76
+      },
+      {
+        "texto": "fue",
+        "inicio": 3.84,
+        "fin": 3.92
+      },
+      {
+        "texto": "suficiente",
+        "inicio": 4,
+        "fin": 4.56
+      },
+      {
+        "texto": "para",
+        "inicio": 4.64,
+        "fin": 4.72
+      },
+      {
+        "texto": "salvarla.",
+        "inicio": 4.84,
+        "fin": 5.893
+      },
+      {
+        "texto": "Después",
+        "inicio": 5.947,
+        "fin": 6.16
+      },
+      {
+        "texto": "de",
+        "inicio": 6.24,
+        "fin": 6.32
+      },
+      {
+        "texto": "dos",
+        "inicio": 6.44,
+        "fin": 6.56
+      },
+      {
+        "texto": "años",
+        "inicio": 6.64,
+        "fin": 7.04
+      },
+      {
+        "texto": "tuvo",
+        "inicio": 7.08,
+        "fin": 7.28
+      },
+      {
+        "texto": "que",
+        "inicio": 7.32,
+        "fin": 7.36
+      },
+      {
+        "texto": "cerrar.",
+        "inicio": 7.44,
+        "fin": 8.52
+      },
+      {
+        "texto": "Además,",
+        "inicio": 8.56,
+        "fin": 9.08
+      },
+      {
+        "texto": "en",
+        "inicio": 9.12,
+        "fin": 9.2
+      },
+      {
+        "texto": "su",
+        "inicio": 9.28,
+        "fin": 9.36
+      },
+      {
+        "texto": "momento",
+        "inicio": 9.52,
+        "fin": 9.84
+      },
+      {
+        "texto": "mucha",
+        "inicio": 9.88,
+        "fin": 10.16
+      },
+      {
+        "texto": "gente",
+        "inicio": 10.2,
+        "fin": 10.4
+      },
+      {
+        "texto": "la",
+        "inicio": 10.48,
+        "fin": 10.56
+      },
+      {
+        "texto": "criticaba",
+        "inicio": 10.68,
+        "fin": 11.12
+      },
+      {
+        "texto": "por",
+        "inicio": 11.24,
+        "fin": 11.36
+      },
+      {
+        "texto": "tonta",
+        "inicio": 11.44,
+        "fin": 11.76
+      },
+      {
+        "texto": "y",
+        "inicio": 11.84,
+        "fin": 11.88
+      },
+      {
+        "texto": "molesta.",
+        "inicio": 11.92,
+        "fin": 13.28
+      }
+    ],
+    [
+      {
+        "texto": "La",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "nueva",
+        "inicio": 0.16,
+        "fin": 0.4
+      },
+      {
+        "texto": "versión",
+        "inicio": 0.56,
+        "fin": 0.88
+      },
+      {
+        "texto": "suma",
+        "inicio": 0.96,
+        "fin": 1.2
+      },
+      {
+        "texto": "cosas",
+        "inicio": 1.28,
+        "fin": 1.52
+      },
+      {
+        "texto": "modernas:",
+        "inicio": 1.72,
+        "fin": 2.507
+      },
+      {
+        "texto": "compatibilidad",
+        "inicio": 2.613,
+        "fin": 3.12
+      },
+      {
+        "texto": "con",
+        "inicio": 3.2,
+        "fin": 3.28
+      },
+      {
+        "texto": "Apple",
+        "inicio": 3.36,
+        "fin": 3.6
+      },
+      {
+        "texto": "Watch,",
+        "inicio": 3.68,
+        "fin": 4.2
+      },
+      {
+        "texto": "CarPlay",
+        "inicio": 4.24,
+        "fin": 4.88
+      },
+      {
+        "texto": "y",
+        "inicio": 4.96,
+        "fin": 5.04
+      },
+      {
+        "texto": "widgets.",
+        "inicio": 5.56,
+        "fin": 6.12
+      },
+      {
+        "texto": "También",
+        "inicio": 6.16,
+        "fin": 6.32
+      },
+      {
+        "texto": "es",
+        "inicio": 6.4,
+        "fin": 6.48
+      },
+      {
+        "texto": "de",
+        "inicio": 6.52,
+        "fin": 6.56
+      },
+      {
+        "texto": "código",
+        "inicio": 6.6,
+        "fin": 6.88
+      },
+      {
+        "texto": "abierto",
+        "inicio": 7,
+        "fin": 7.44
+      },
+      {
+        "texto": "y",
+        "inicio": 7.52,
+        "fin": 7.6
+      },
+      {
+        "texto": "trae",
+        "inicio": 7.68,
+        "fin": 7.84
+      },
+      {
+        "texto": "cifrado",
+        "inicio": 7.88,
+        "fin": 8.32
+      },
+      {
+        "texto": "de",
+        "inicio": 8.36,
+        "fin": 8.4
+      },
+      {
+        "texto": "extremo",
+        "inicio": 8.48,
+        "fin": 8.9
+      },
+      {
+        "texto": "a",
+        "inicio": 8.92,
+        "fin": 8.94
+      },
+      {
+        "texto": "extremo",
+        "inicio": 8.96,
+        "fin": 9.44
+      },
+      {
+        "texto": "con",
+        "inicio": 9.52,
+        "fin": 9.6
+      },
+      {
+        "texto": "el",
+        "inicio": 9.64,
+        "fin": 9.68
+      },
+      {
+        "texto": "Protocolo",
+        "inicio": 9.76,
+        "fin": 10.24
+      },
+      {
+        "texto": "Signal.",
+        "inicio": 10.32,
+        "fin": 11.36
+      }
+    ],
+    [
+      {
+        "texto": "The",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "Verge",
+        "inicio": 0.2,
+        "fin": 0.48
+      },
+      {
+        "texto": "opina",
+        "inicio": 0.56,
+        "fin": 0.88
+      },
+      {
+        "texto": "que",
+        "inicio": 0.96,
+        "fin": 1.04
+      },
+      {
+        "texto": "hoy,",
+        "inicio": 1.12,
+        "fin": 1.68
+      },
+      {
+        "texto": "tan",
+        "inicio": 1.76,
+        "fin": 1.84
+      },
+      {
+        "texto": "simple",
+        "inicio": 2,
+        "fin": 2.16
+      },
+      {
+        "texto": "que",
+        "inicio": 2.24,
+        "fin": 2.32
+      },
+      {
+        "texto": "llega",
+        "inicio": 2.373,
+        "fin": 2.56
+      },
+      {
+        "texto": "a",
+        "inicio": 2.6,
+        "fin": 2.64
+      },
+      {
+        "texto": "lo",
+        "inicio": 2.68,
+        "fin": 2.72
+      },
+      {
+        "texto": "absurdo,",
+        "inicio": 2.84,
+        "fin": 3.64
+      },
+      {
+        "texto": "Yo",
+        "inicio": 3.68,
+        "fin": 3.76
+      },
+      {
+        "texto": "se",
+        "inicio": 3.84,
+        "fin": 3.92
+      },
+      {
+        "texto": "siente",
+        "inicio": 3.96,
+        "fin": 4.32
+      },
+      {
+        "texto": "encantadoramente",
+        "inicio": 4.4,
+        "fin": 5.44
+      },
+      {
+        "texto": "nostálgica.",
+        "inicio": 5.6,
+        "fin": 6.84
+      },
+      {
+        "texto": "Era",
+        "inicio": 6.88,
+        "fin": 6.96
+      },
+      {
+        "texto": "de",
+        "inicio": 7.04,
+        "fin": 7.093
+      },
+      {
+        "texto": "un",
+        "inicio": 7.147,
+        "fin": 7.2
+      },
+      {
+        "texto": "tiempo",
+        "inicio": 7.24,
+        "fin": 7.52
+      },
+      {
+        "texto": "más",
+        "inicio": 7.56,
+        "fin": 7.68
+      },
+      {
+        "texto": "inocente,",
+        "inicio": 7.76,
+        "fin": 8.587
+      },
+      {
+        "texto": "cuando",
+        "inicio": 8.613,
+        "fin": 8.72
+      },
+      {
+        "texto": "internet",
+        "inicio": 8.8,
+        "fin": 9.2
+      },
+      {
+        "texto": "parecía",
+        "inicio": 9.32,
+        "fin": 9.68
+      },
+      {
+        "texto": "menos",
+        "inicio": 9.76,
+        "fin": 10
+      },
+      {
+        "texto": "un",
+        "inicio": 10.08,
+        "fin": 10.16
+      },
+      {
+        "texto": "error",
+        "inicio": 10.24,
+        "fin": 10.72
+      },
+      {
+        "texto": "y",
+        "inicio": 10.76,
+        "fin": 10.8
+      },
+      {
+        "texto": "a",
+        "inicio": 10.88,
+        "fin": 10.92
+      },
+      {
+        "texto": "veces",
+        "inicio": 10.96,
+        "fin": 11.44
+      },
+      {
+        "texto": "hasta",
+        "inicio": 11.48,
+        "fin": 11.76
+      },
+      {
+        "texto": "era",
+        "inicio": 11.84,
+        "fin": 11.92
+      },
+      {
+        "texto": "divertido.",
+        "inicio": 12,
+        "fin": 13.28
+      }
+    ],
+    [
+      {
+        "texto": "Y",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "ojo",
+        "inicio": 0.12,
+        "fin": 0.32
+      },
+      {
+        "texto": "con",
+        "inicio": 0.4,
+        "fin": 0.48
+      },
+      {
+        "texto": "esto:",
+        "inicio": 0.64,
+        "fin": 1.2
+      },
+      {
+        "texto": "el",
+        "inicio": 1.28,
+        "fin": 1.36
+      },
+      {
+        "texto": "sitio",
+        "inicio": 1.44,
+        "fin": 1.6
+      },
+      {
+        "texto": "de",
+        "inicio": 1.64,
+        "fin": 1.68
+      },
+      {
+        "texto": "la",
+        "inicio": 1.76,
+        "fin": 1.84
+      },
+      {
+        "texto": "app",
+        "inicio": 1.92,
+        "fin": 2.24
+      },
+      {
+        "texto": "dice",
+        "inicio": 2.36,
+        "fin": 2.48
+      },
+      {
+        "texto": "que",
+        "inicio": 2.56,
+        "fin": 2.64
+      },
+      {
+        "texto": "ni",
+        "inicio": 2.72,
+        "fin": 2.8
+      },
+      {
+        "texto": "siquiera",
+        "inicio": 2.84,
+        "fin": 3.36
+      },
+      {
+        "texto": "ellos",
+        "inicio": 3.44,
+        "fin": 3.84
+      },
+      {
+        "texto": "pueden",
+        "inicio": 3.893,
+        "fin": 4.08
+      },
+      {
+        "texto": "leer",
+        "inicio": 4.16,
+        "fin": 4.32
+      },
+      {
+        "texto": "tus",
+        "inicio": 4.4,
+        "fin": 4.56
+      },
+      {
+        "texto": "\"yos\".",
+        "inicio": 4.587,
+        "fin": 5.44
+      },
+      {
+        "texto": "Claro,",
+        "inicio": 5.48,
+        "fin": 5.96
+      },
+      {
+        "texto": "es",
+        "inicio": 6,
+        "fin": 6.08
+      },
+      {
+        "texto": "lo",
+        "inicio": 6.12,
+        "fin": 6.16
+      },
+      {
+        "texto": "que",
+        "inicio": 6.24,
+        "fin": 6.28
+      },
+      {
+        "texto": "afirma",
+        "inicio": 6.32,
+        "fin": 6.64
+      },
+      {
+        "texto": "la",
+        "inicio": 6.68,
+        "fin": 6.72
+      },
+      {
+        "texto": "app,",
+        "inicio": 6.8,
+        "fin": 7.32
+      },
+      {
+        "texto": "pero",
+        "inicio": 7.36,
+        "fin": 7.467
+      },
+      {
+        "texto": "el",
+        "inicio": 7.493,
+        "fin": 7.52
+      },
+      {
+        "texto": "cifrado",
+        "inicio": 7.6,
+        "fin": 7.92
+      },
+      {
+        "texto": "de",
+        "inicio": 8,
+        "fin": 8.08
+      },
+      {
+        "texto": "Signal",
+        "inicio": 8.16,
+        "fin": 8.56
+      },
+      {
+        "texto": "está",
+        "inicio": 8.64,
+        "fin": 8.8
+      },
+      {
+        "texto": "pensado",
+        "inicio": 8.84,
+        "fin": 9.36
+      },
+      {
+        "texto": "justo",
+        "inicio": 9.52,
+        "fin": 9.76
+      },
+      {
+        "texto": "para",
+        "inicio": 9.84,
+        "fin": 9.92
+      },
+      {
+        "texto": "eso.",
+        "inicio": 10,
+        "fin": 10.8
+      }
+    ],
+    [
+      {
+        "texto": "Una",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "app",
+        "inicio": 0.36,
+        "fin": 0.48
+      },
+      {
+        "texto": "que",
+        "inicio": 0.56,
+        "fin": 0.64
+      },
+      {
+        "texto": "no",
+        "inicio": 0.72,
+        "fin": 0.8
+      },
+      {
+        "texto": "hacía",
+        "inicio": 0.853,
+        "fin": 1.2
+      },
+      {
+        "texto": "nada",
+        "inicio": 1.24,
+        "fin": 1.68
+      },
+      {
+        "texto": "y",
+        "inicio": 1.76,
+        "fin": 1.84
+      },
+      {
+        "texto": "hoy",
+        "inicio": 1.92,
+        "fin": 2.24
+      },
+      {
+        "texto": "hasta",
+        "inicio": 2.28,
+        "fin": 2.56
+      },
+      {
+        "texto": "da",
+        "inicio": 2.64,
+        "fin": 2.72
+      },
+      {
+        "texto": "ternura.",
+        "inicio": 2.88,
+        "fin": 3.787
+      },
+      {
+        "texto": "Dime",
+        "inicio": 3.813,
+        "fin": 3.92
+      },
+      {
+        "texto": "en",
+        "inicio": 3.96,
+        "fin": 4
+      },
+      {
+        "texto": "los",
+        "inicio": 4.08,
+        "fin": 4.16
+      },
+      {
+        "texto": "comentarios:",
+        "inicio": 4.2,
+        "fin": 5.067
+      },
+      {
+        "texto": "¿le",
+        "inicio": 5.093,
+        "fin": 5.2
+      },
+      {
+        "texto": "mandarías",
+        "inicio": 5.32,
+        "fin": 5.76
+      },
+      {
+        "texto": "un",
+        "inicio": 5.92,
+        "fin": 6.08
+      },
+      {
+        "texto": "\"yo\"",
+        "inicio": 6.12,
+        "fin": 6.52
+      },
+      {
+        "texto": "a",
+        "inicio": 6.56,
+        "fin": 6.64
+      },
+      {
+        "texto": "alguien?",
+        "inicio": 6.72,
+        "fin": 7.64
+      },
+      {
+        "texto": "Soy",
+        "inicio": 7.68,
+        "fin": 7.84
+      },
+      {
+        "texto": "DevMorado,",
+        "inicio": 7.92,
+        "fin": 8.58
+      },
+      {
+        "texto": "y",
+        "inicio": 8.6,
+        "fin": 8.62
+      },
+      {
+        "texto": "aquí",
+        "inicio": 8.64,
+        "fin": 8.8
+      },
+      {
+        "texto": "te",
+        "inicio": 8.827,
+        "fin": 8.853
+      },
+      {
+        "texto": "explico",
+        "inicio": 8.88,
+        "fin": 9.2
+      },
+      {
+        "texto": "la",
+        "inicio": 9.24,
+        "fin": 9.28
+      },
+      {
+        "texto": "tecnología",
+        "inicio": 9.36,
+        "fin": 10.16
+      },
+      {
+        "texto": "sin",
+        "inicio": 10.24,
+        "fin": 10.4
+      },
+      {
+        "texto": "rollos.",
+        "inicio": 10.48,
+        "fin": 11.24
+      },
+      {
+        "texto": "Síguenos.",
+        "inicio": 11.28,
+        "fin": 11.92
+      }
+    ]
+  ]
+}

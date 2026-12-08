@@ -1,0 +1,1143 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    9.09,
+    13.01,
+    12.59,
+    13.87,
+    11.96,
+    13.48,
+    8.28
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "¿Por",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "qué",
+        "inicio": 0.28,
+        "fin": 0.32
+      },
+      {
+        "texto": "todo",
+        "inicio": 0.48,
+        "fin": 0.72
+      },
+      {
+        "texto": "mundo",
+        "inicio": 0.8,
+        "fin": 1.04
+      },
+      {
+        "texto": "habla",
+        "inicio": 1.12,
+        "fin": 1.28
+      },
+      {
+        "texto": "de",
+        "inicio": 1.36,
+        "fin": 1.44
+      },
+      {
+        "texto": "Rust?",
+        "inicio": 1.52,
+        "fin": 2.32
+      },
+      {
+        "texto": "Ya",
+        "inicio": 2.36,
+        "fin": 2.4
+      },
+      {
+        "texto": "está",
+        "inicio": 2.48,
+        "fin": 2.613
+      },
+      {
+        "texto": "en",
+        "inicio": 2.667,
+        "fin": 2.72
+      },
+      {
+        "texto": "Linux,",
+        "inicio": 3,
+        "fin": 3.36
+      },
+      {
+        "texto": "en",
+        "inicio": 3.4,
+        "fin": 3.44
+      },
+      {
+        "texto": "Windows",
+        "inicio": 3.52,
+        "fin": 4
+      },
+      {
+        "texto": "y",
+        "inicio": 4.04,
+        "fin": 4.08
+      },
+      {
+        "texto": "en",
+        "inicio": 4.12,
+        "fin": 4.16
+      },
+      {
+        "texto": "Android,",
+        "inicio": 4.24,
+        "fin": 4.96
+      },
+      {
+        "texto": "y",
+        "inicio": 5,
+        "fin": 5.04
+      },
+      {
+        "texto": "los",
+        "inicio": 5.12,
+        "fin": 5.2
+      },
+      {
+        "texto": "programadores",
+        "inicio": 5.36,
+        "fin": 5.76
+      },
+      {
+        "texto": "lo",
+        "inicio": 5.8,
+        "fin": 5.84
+      },
+      {
+        "texto": "eligen",
+        "inicio": 5.92,
+        "fin": 6.24
+      },
+      {
+        "texto": "como",
+        "inicio": 6.32,
+        "fin": 6.4
+      },
+      {
+        "texto": "su",
+        "inicio": 6.48,
+        "fin": 6.56
+      },
+      {
+        "texto": "lenguaje",
+        "inicio": 6.64,
+        "fin": 7.04
+      },
+      {
+        "texto": "más",
+        "inicio": 7.12,
+        "fin": 7.28
+      },
+      {
+        "texto": "admirado",
+        "inicio": 7.36,
+        "fin": 7.92
+      },
+      {
+        "texto": "año",
+        "inicio": 8.04,
+        "fin": 8.24
+      },
+      {
+        "texto": "tras",
+        "inicio": 8.32,
+        "fin": 8.56
+      },
+      {
+        "texto": "año.",
+        "inicio": 8.64,
+        "fin": 9.04
+      }
+    ],
+    [
+      {
+        "texto": "Rust",
+        "inicio": 0,
+        "fin": 0.48
+      },
+      {
+        "texto": "es",
+        "inicio": 0.56,
+        "fin": 0.64
+      },
+      {
+        "texto": "un",
+        "inicio": 0.68,
+        "fin": 0.72
+      },
+      {
+        "texto": "lenguaje",
+        "inicio": 0.76,
+        "fin": 1.2
+      },
+      {
+        "texto": "de",
+        "inicio": 1.24,
+        "fin": 1.28
+      },
+      {
+        "texto": "programación",
+        "inicio": 1.44,
+        "fin": 2
+      },
+      {
+        "texto": "que",
+        "inicio": 2.04,
+        "fin": 2.08
+      },
+      {
+        "texto": "empezó",
+        "inicio": 2.16,
+        "fin": 2.533
+      },
+      {
+        "texto": "en",
+        "inicio": 2.587,
+        "fin": 2.64
+      },
+      {
+        "texto": "dos",
+        "inicio": 2.72,
+        "fin": 2.8
+      },
+      {
+        "texto": "mil",
+        "inicio": 2.88,
+        "fin": 3.04
+      },
+      {
+        "texto": "seis",
+        "inicio": 3.12,
+        "fin": 3.36
+      },
+      {
+        "texto": "como",
+        "inicio": 3.44,
+        "fin": 3.6
+      },
+      {
+        "texto": "proyecto",
+        "inicio": 3.68,
+        "fin": 4.08
+      },
+      {
+        "texto": "personal",
+        "inicio": 4.32,
+        "fin": 4.56
+      },
+      {
+        "texto": "de",
+        "inicio": 4.64,
+        "fin": 4.72
+      },
+      {
+        "texto": "Graydon",
+        "inicio": 4.84,
+        "fin": 5.12
+      },
+      {
+        "texto": "Hoare.",
+        "inicio": 5.2,
+        "fin": 6.373
+      },
+      {
+        "texto": "Mozilla,",
+        "inicio": 6.587,
+        "fin": 6.84
+      },
+      {
+        "texto": "la",
+        "inicio": 6.88,
+        "fin": 6.96
+      },
+      {
+        "texto": "de",
+        "inicio": 7.04,
+        "fin": 7.2
+      },
+      {
+        "texto": "Firefox,",
+        "inicio": 7.52,
+        "fin": 7.88
+      },
+      {
+        "texto": "lo",
+        "inicio": 7.92,
+        "fin": 8
+      },
+      {
+        "texto": "adoptó,",
+        "inicio": 8.2,
+        "fin": 8.84
+      },
+      {
+        "texto": "en",
+        "inicio": 8.88,
+        "fin": 8.96
+      },
+      {
+        "texto": "dos",
+        "inicio": 9.04,
+        "fin": 9.12
+      },
+      {
+        "texto": "mil",
+        "inicio": 9.2,
+        "fin": 9.28
+      },
+      {
+        "texto": "quince",
+        "inicio": 9.36,
+        "fin": 9.6
+      },
+      {
+        "texto": "salió",
+        "inicio": 9.64,
+        "fin": 9.84
+      },
+      {
+        "texto": "su",
+        "inicio": 9.88,
+        "fin": 9.92
+      },
+      {
+        "texto": "versión",
+        "inicio": 10,
+        "fin": 10.24
+      },
+      {
+        "texto": "estable",
+        "inicio": 10.36,
+        "fin": 10.88
+      },
+      {
+        "texto": "y",
+        "inicio": 10.96,
+        "fin": 11
+      },
+      {
+        "texto": "hoy",
+        "inicio": 11.04,
+        "fin": 11.2
+      },
+      {
+        "texto": "lo",
+        "inicio": 11.28,
+        "fin": 11.36
+      },
+      {
+        "texto": "cuida",
+        "inicio": 11.44,
+        "fin": 11.68
+      },
+      {
+        "texto": "una",
+        "inicio": 11.76,
+        "fin": 11.84
+      },
+      {
+        "texto": "fundación.",
+        "inicio": 11.96,
+        "fin": 13.04
+      }
+    ],
+    [
+      {
+        "texto": "¿Por",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "qué",
+        "inicio": 0.2,
+        "fin": 0.24
+      },
+      {
+        "texto": "importa?",
+        "inicio": 0.44,
+        "fin": 1.36
+      },
+      {
+        "texto": "Microsoft",
+        "inicio": 1.44,
+        "fin": 2
+      },
+      {
+        "texto": "calcula",
+        "inicio": 2.16,
+        "fin": 2.4
+      },
+      {
+        "texto": "que",
+        "inicio": 2.48,
+        "fin": 2.56
+      },
+      {
+        "texto": "cerca",
+        "inicio": 2.68,
+        "fin": 2.88
+      },
+      {
+        "texto": "del",
+        "inicio": 2.96,
+        "fin": 3.12
+      },
+      {
+        "texto": "setenta",
+        "inicio": 3.2,
+        "fin": 3.68
+      },
+      {
+        "texto": "por",
+        "inicio": 3.76,
+        "fin": 3.92
+      },
+      {
+        "texto": "ciento",
+        "inicio": 4,
+        "fin": 4.24
+      },
+      {
+        "texto": "de",
+        "inicio": 4.32,
+        "fin": 4.4
+      },
+      {
+        "texto": "sus",
+        "inicio": 4.48,
+        "fin": 4.56
+      },
+      {
+        "texto": "fallas",
+        "inicio": 4.68,
+        "fin": 4.88
+      },
+      {
+        "texto": "de",
+        "inicio": 4.92,
+        "fin": 4.96
+      },
+      {
+        "texto": "seguridad",
+        "inicio": 5.04,
+        "fin": 5.68
+      },
+      {
+        "texto": "son",
+        "inicio": 5.76,
+        "fin": 5.84
+      },
+      {
+        "texto": "errores",
+        "inicio": 5.92,
+        "fin": 6.32
+      },
+      {
+        "texto": "de",
+        "inicio": 6.36,
+        "fin": 6.4
+      },
+      {
+        "texto": "memoria:",
+        "inicio": 6.52,
+        "fin": 7.547
+      },
+      {
+        "texto": "datos",
+        "inicio": 7.653,
+        "fin": 7.76
+      },
+      {
+        "texto": "que",
+        "inicio": 7.8,
+        "fin": 7.84
+      },
+      {
+        "texto": "se",
+        "inicio": 7.92,
+        "fin": 8
+      },
+      {
+        "texto": "borran",
+        "inicio": 8.12,
+        "fin": 8.48
+      },
+      {
+        "texto": "y",
+        "inicio": 8.56,
+        "fin": 8.6
+      },
+      {
+        "texto": "luego",
+        "inicio": 8.64,
+        "fin": 8.88
+      },
+      {
+        "texto": "se",
+        "inicio": 8.96,
+        "fin": 9.04
+      },
+      {
+        "texto": "usan.",
+        "inicio": 9.52,
+        "fin": 10.08
+      },
+      {
+        "texto": "Rust",
+        "inicio": 10.16,
+        "fin": 10.64
+      },
+      {
+        "texto": "está",
+        "inicio": 10.76,
+        "fin": 10.96
+      },
+      {
+        "texto": "hecho",
+        "inicio": 11.04,
+        "fin": 11.2
+      },
+      {
+        "texto": "para",
+        "inicio": 11.28,
+        "fin": 11.36
+      },
+      {
+        "texto": "evitarlos.",
+        "inicio": 11.44,
+        "fin": 12.64
+      }
+    ],
+    [
+      {
+        "texto": "Su",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "truco",
+        "inicio": 0.24,
+        "fin": 0.56
+      },
+      {
+        "texto": "se",
+        "inicio": 0.64,
+        "fin": 0.72
+      },
+      {
+        "texto": "llama",
+        "inicio": 0.76,
+        "fin": 1.04
+      },
+      {
+        "texto": "propiedad.",
+        "inicio": 1.28,
+        "fin": 2.56
+      },
+      {
+        "texto": "Cada",
+        "inicio": 2.6,
+        "fin": 2.8
+      },
+      {
+        "texto": "dato",
+        "inicio": 2.88,
+        "fin": 3.28
+      },
+      {
+        "texto": "tiene",
+        "inicio": 3.32,
+        "fin": 3.68
+      },
+      {
+        "texto": "un",
+        "inicio": 3.76,
+        "fin": 3.92
+      },
+      {
+        "texto": "solo",
+        "inicio": 3.96,
+        "fin": 4.16
+      },
+      {
+        "texto": "dueño.",
+        "inicio": 4.24,
+        "fin": 5.04
+      },
+      {
+        "texto": "Si",
+        "inicio": 5.08,
+        "fin": 5.12
+      },
+      {
+        "texto": "se",
+        "inicio": 5.2,
+        "fin": 5.28
+      },
+      {
+        "texto": "lo",
+        "inicio": 5.32,
+        "fin": 5.36
+      },
+      {
+        "texto": "pasas",
+        "inicio": 5.44,
+        "fin": 5.68
+      },
+      {
+        "texto": "a",
+        "inicio": 5.72,
+        "fin": 5.76
+      },
+      {
+        "texto": "otra",
+        "inicio": 5.84,
+        "fin": 6
+      },
+      {
+        "texto": "variable,",
+        "inicio": 6.24,
+        "fin": 6.72
+      },
+      {
+        "texto": "la",
+        "inicio": 6.8,
+        "fin": 6.88
+      },
+      {
+        "texto": "primera",
+        "inicio": 7,
+        "fin": 7.36
+      },
+      {
+        "texto": "ya",
+        "inicio": 7.44,
+        "fin": 7.52
+      },
+      {
+        "texto": "no",
+        "inicio": 7.6,
+        "fin": 7.68
+      },
+      {
+        "texto": "puede",
+        "inicio": 7.76,
+        "fin": 7.92
+      },
+      {
+        "texto": "usarlo,",
+        "inicio": 8,
+        "fin": 8.773
+      },
+      {
+        "texto": "como",
+        "inicio": 8.827,
+        "fin": 8.88
+      },
+      {
+        "texto": "un",
+        "inicio": 8.96,
+        "fin": 9.04
+      },
+      {
+        "texto": "libro",
+        "inicio": 9.12,
+        "fin": 9.28
+      },
+      {
+        "texto": "que",
+        "inicio": 9.32,
+        "fin": 9.36
+      },
+      {
+        "texto": "regalas.",
+        "inicio": 9.44,
+        "fin": 10.347
+      },
+      {
+        "texto": "Y",
+        "inicio": 10.373,
+        "fin": 10.4
+      },
+      {
+        "texto": "si",
+        "inicio": 10.48,
+        "fin": 10.56
+      },
+      {
+        "texto": "lo",
+        "inicio": 10.6,
+        "fin": 10.64
+      },
+      {
+        "texto": "intentas,",
+        "inicio": 10.84,
+        "fin": 11.48
+      },
+      {
+        "texto": "Rust",
+        "inicio": 11.52,
+        "fin": 11.92
+      },
+      {
+        "texto": "no",
+        "inicio": 12,
+        "fin": 12.08
+      },
+      {
+        "texto": "te",
+        "inicio": 12.12,
+        "fin": 12.16
+      },
+      {
+        "texto": "deja",
+        "inicio": 12.24,
+        "fin": 12.48
+      },
+      {
+        "texto": "ni",
+        "inicio": 12.56,
+        "fin": 12.64
+      },
+      {
+        "texto": "compilar.",
+        "inicio": 12.76,
+        "fin": 13.92
+      }
+    ],
+    [
+      {
+        "texto": "Y",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "es",
+        "inicio": 0.16,
+        "fin": 0.32
+      },
+      {
+        "texto": "rapidísimo.",
+        "inicio": 0.4,
+        "fin": 1.92
+      },
+      {
+        "texto": "JavaScript",
+        "inicio": 2,
+        "fin": 2.56
+      },
+      {
+        "texto": "usa",
+        "inicio": 2.64,
+        "fin": 2.8
+      },
+      {
+        "texto": "un",
+        "inicio": 2.84,
+        "fin": 2.88
+      },
+      {
+        "texto": "recolector",
+        "inicio": 2.96,
+        "fin": 3.44
+      },
+      {
+        "texto": "de",
+        "inicio": 3.52,
+        "fin": 3.6
+      },
+      {
+        "texto": "basura",
+        "inicio": 3.72,
+        "fin": 4
+      },
+      {
+        "texto": "que",
+        "inicio": 4.08,
+        "fin": 4.16
+      },
+      {
+        "texto": "limpia",
+        "inicio": 4.24,
+        "fin": 4.56
+      },
+      {
+        "texto": "la",
+        "inicio": 4.6,
+        "fin": 4.64
+      },
+      {
+        "texto": "memoria",
+        "inicio": 4.72,
+        "fin": 5.12
+      },
+      {
+        "texto": "mientras",
+        "inicio": 5.16,
+        "fin": 5.44
+      },
+      {
+        "texto": "tu",
+        "inicio": 5.52,
+        "fin": 5.6
+      },
+      {
+        "texto": "programa",
+        "inicio": 5.76,
+        "fin": 6
+      },
+      {
+        "texto": "corre.",
+        "inicio": 6.08,
+        "fin": 6.92
+      },
+      {
+        "texto": "Rust",
+        "inicio": 6.96,
+        "fin": 7.44
+      },
+      {
+        "texto": "no",
+        "inicio": 7.52,
+        "fin": 7.6
+      },
+      {
+        "texto": "lo",
+        "inicio": 7.64,
+        "fin": 7.68
+      },
+      {
+        "texto": "necesita:",
+        "inicio": 7.72,
+        "fin": 8.68
+      },
+      {
+        "texto": "decide",
+        "inicio": 8.72,
+        "fin": 9.04
+      },
+      {
+        "texto": "al",
+        "inicio": 9.12,
+        "fin": 9.2
+      },
+      {
+        "texto": "compilar",
+        "inicio": 9.32,
+        "fin": 9.84
+      },
+      {
+        "texto": "cuándo",
+        "inicio": 9.92,
+        "fin": 10.213
+      },
+      {
+        "texto": "liberar",
+        "inicio": 10.267,
+        "fin": 10.64
+      },
+      {
+        "texto": "cada",
+        "inicio": 10.68,
+        "fin": 10.88
+      },
+      {
+        "texto": "dato.",
+        "inicio": 10.96,
+        "fin": 12
+      }
+    ],
+    [
+      {
+        "texto": "Ojo:",
+        "inicio": 0,
+        "fin": 0.8
+      },
+      {
+        "texto": "cuesta",
+        "inicio": 0.84,
+        "fin": 1.12
+      },
+      {
+        "texto": "aprenderlo",
+        "inicio": 1.2,
+        "fin": 1.92
+      },
+      {
+        "texto": "y",
+        "inicio": 1.96,
+        "fin": 2
+      },
+      {
+        "texto": "su",
+        "inicio": 2.08,
+        "fin": 2.16
+      },
+      {
+        "texto": "compilador",
+        "inicio": 2.28,
+        "fin": 2.72
+      },
+      {
+        "texto": "es",
+        "inicio": 2.88,
+        "fin": 2.96
+      },
+      {
+        "texto": "estricto.",
+        "inicio": 3.04,
+        "fin": 4.08
+      },
+      {
+        "texto": "Si",
+        "inicio": 4.12,
+        "fin": 4.16
+      },
+      {
+        "texto": "vas",
+        "inicio": 4.24,
+        "fin": 4.32
+      },
+      {
+        "texto": "empezando,",
+        "inicio": 4.4,
+        "fin": 5.12
+      },
+      {
+        "texto": "primero",
+        "inicio": 5.2,
+        "fin": 5.44
+      },
+      {
+        "texto": "domina",
+        "inicio": 5.52,
+        "fin": 5.84
+      },
+      {
+        "texto": "lo",
+        "inicio": 5.88,
+        "fin": 5.92
+      },
+      {
+        "texto": "básico.",
+        "inicio": 5.96,
+        "fin": 7
+      },
+      {
+        "texto": "Cuando",
+        "inicio": 7.04,
+        "fin": 7.2
+      },
+      {
+        "texto": "quieras",
+        "inicio": 7.28,
+        "fin": 7.44
+      },
+      {
+        "texto": "probarlo,",
+        "inicio": 7.52,
+        "fin": 8.04
+      },
+      {
+        "texto": "escribes",
+        "inicio": 8.08,
+        "fin": 8.64
+      },
+      {
+        "texto": "cargo",
+        "inicio": 8.72,
+        "fin": 9.04
+      },
+      {
+        "texto": "new,",
+        "inicio": 9.12,
+        "fin": 9.72
+      },
+      {
+        "texto": "luego",
+        "inicio": 9.76,
+        "fin": 10.16
+      },
+      {
+        "texto": "cargo",
+        "inicio": 10.24,
+        "fin": 10.56
+      },
+      {
+        "texto": "run,",
+        "inicio": 10.64,
+        "fin": 11.24
+      },
+      {
+        "texto": "y",
+        "inicio": 11.28,
+        "fin": 11.36
+      },
+      {
+        "texto": "ya",
+        "inicio": 11.44,
+        "fin": 11.6
+      },
+      {
+        "texto": "tienes",
+        "inicio": 11.64,
+        "fin": 11.92
+      },
+      {
+        "texto": "tu",
+        "inicio": 11.96,
+        "fin": 12
+      },
+      {
+        "texto": "primer",
+        "inicio": 12.16,
+        "fin": 12.32
+      },
+      {
+        "texto": "programa.",
+        "inicio": 12.52,
+        "fin": 13.52
+      }
+    ],
+    [
+      {
+        "texto": "¿Quieres",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "que",
+        "inicio": 0.28,
+        "fin": 0.32
+      },
+      {
+        "texto": "hagamos",
+        "inicio": 0.347,
+        "fin": 0.64
+      },
+      {
+        "texto": "tu",
+        "inicio": 0.72,
+        "fin": 0.8
+      },
+      {
+        "texto": "primer",
+        "inicio": 0.96,
+        "fin": 1.12
+      },
+      {
+        "texto": "programa",
+        "inicio": 1.28,
+        "fin": 1.52
+      },
+      {
+        "texto": "en",
+        "inicio": 1.56,
+        "fin": 1.6
+      },
+      {
+        "texto": "Rust",
+        "inicio": 1.68,
+        "fin": 2
+      },
+      {
+        "texto": "paso",
+        "inicio": 2.08,
+        "fin": 2.32
+      },
+      {
+        "texto": "a",
+        "inicio": 2.36,
+        "fin": 2.4
+      },
+      {
+        "texto": "paso?",
+        "inicio": 2.48,
+        "fin": 3.2
+      },
+      {
+        "texto": "Déjamelo",
+        "inicio": 3.28,
+        "fin": 3.6
+      },
+      {
+        "texto": "en",
+        "inicio": 3.64,
+        "fin": 3.68
+      },
+      {
+        "texto": "los",
+        "inicio": 3.72,
+        "fin": 3.76
+      },
+      {
+        "texto": "comentarios,",
+        "inicio": 3.84,
+        "fin": 4.64
+      },
+      {
+        "texto": "guarda",
+        "inicio": 4.76,
+        "fin": 4.96
+      },
+      {
+        "texto": "este",
+        "inicio": 5.04,
+        "fin": 5.12
+      },
+      {
+        "texto": "video",
+        "inicio": 5.36,
+        "fin": 5.6
+      },
+      {
+        "texto": "y",
+        "inicio": 5.68,
+        "fin": 5.76
+      },
+      {
+        "texto": "sígueme",
+        "inicio": 5.84,
+        "fin": 6.24
+      },
+      {
+        "texto": "para",
+        "inicio": 6.32,
+        "fin": 6.4
+      },
+      {
+        "texto": "aprender",
+        "inicio": 6.48,
+        "fin": 6.8
+      },
+      {
+        "texto": "a",
+        "inicio": 6.84,
+        "fin": 6.88
+      },
+      {
+        "texto": "programar",
+        "inicio": 7.08,
+        "fin": 7.44
+      },
+      {
+        "texto": "desde",
+        "inicio": 7.52,
+        "fin": 7.76
+      },
+      {
+        "texto": "cero.",
+        "inicio": 7.8,
+        "fin": 8.32
+      }
+    ]
+  ]
+}

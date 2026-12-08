@@ -1,0 +1,993 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    7.81,
+    11.47,
+    10.92,
+    10.76,
+    12.43,
+    10.03,
+    10.27
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "¿Te",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "desespera",
+        "inicio": 0.16,
+        "fin": 0.613
+      },
+      {
+        "texto": "hablar",
+        "inicio": 0.667,
+        "fin": 0.88
+      },
+      {
+        "texto": "con",
+        "inicio": 0.96,
+        "fin": 1.04
+      },
+      {
+        "texto": "un",
+        "inicio": 1.08,
+        "fin": 1.12
+      },
+      {
+        "texto": "chatbot",
+        "inicio": 1.2,
+        "fin": 1.68
+      },
+      {
+        "texto": "que",
+        "inicio": 1.72,
+        "fin": 1.76
+      },
+      {
+        "texto": "no",
+        "inicio": 1.92,
+        "fin": 2
+      },
+      {
+        "texto": "entiende",
+        "inicio": 2.12,
+        "fin": 2.48
+      },
+      {
+        "texto": "nada?",
+        "inicio": 2.56,
+        "fin": 3.16
+      },
+      {
+        "texto": "En",
+        "inicio": 3.44,
+        "fin": 3.52
+      },
+      {
+        "texto": "California,",
+        "inicio": 3.6,
+        "fin": 4.24
+      },
+      {
+        "texto": "desde",
+        "inicio": 4.32,
+        "fin": 4.48
+      },
+      {
+        "texto": "dos",
+        "inicio": 4.56,
+        "fin": 4.64
+      },
+      {
+        "texto": "mil",
+        "inicio": 4.72,
+        "fin": 4.8
+      },
+      {
+        "texto": "veintisiete,",
+        "inicio": 4.84,
+        "fin": 5.48
+      },
+      {
+        "texto": "podrás",
+        "inicio": 5.6,
+        "fin": 5.92
+      },
+      {
+        "texto": "exigir",
+        "inicio": 6,
+        "fin": 6.32
+      },
+      {
+        "texto": "una",
+        "inicio": 6.44,
+        "fin": 6.56
+      },
+      {
+        "texto": "persona",
+        "inicio": 6.8,
+        "fin": 7.04
+      },
+      {
+        "texto": "de",
+        "inicio": 7.08,
+        "fin": 7.12
+      },
+      {
+        "texto": "verdad.",
+        "inicio": 7.2,
+        "fin": 7.76
+      }
+    ],
+    [
+      {
+        "texto": "Según",
+        "inicio": 0,
+        "fin": 0.4
+      },
+      {
+        "texto": "Ars",
+        "inicio": 0.48,
+        "fin": 0.72
+      },
+      {
+        "texto": "Technica,",
+        "inicio": 0.8,
+        "fin": 1.6
+      },
+      {
+        "texto": "desde",
+        "inicio": 1.68,
+        "fin": 1.84
+      },
+      {
+        "texto": "el",
+        "inicio": 1.92,
+        "fin": 2
+      },
+      {
+        "texto": "primero",
+        "inicio": 2.12,
+        "fin": 2.4
+      },
+      {
+        "texto": "de",
+        "inicio": 2.44,
+        "fin": 2.48
+      },
+      {
+        "texto": "enero",
+        "inicio": 2.6,
+        "fin": 2.8
+      },
+      {
+        "texto": "de",
+        "inicio": 2.88,
+        "fin": 2.96
+      },
+      {
+        "texto": "dos",
+        "inicio": 3.04,
+        "fin": 3.12
+      },
+      {
+        "texto": "mil",
+        "inicio": 3.2,
+        "fin": 3.28
+      },
+      {
+        "texto": "veintisiete,",
+        "inicio": 3.32,
+        "fin": 4.24
+      },
+      {
+        "texto": "los",
+        "inicio": 4.32,
+        "fin": 4.4
+      },
+      {
+        "texto": "californianos",
+        "inicio": 4.48,
+        "fin": 5.2
+      },
+      {
+        "texto": "podrán",
+        "inicio": 5.28,
+        "fin": 5.52
+      },
+      {
+        "texto": "exigir",
+        "inicio": 5.64,
+        "fin": 6.08
+      },
+      {
+        "texto": "un",
+        "inicio": 6.16,
+        "fin": 6.24
+      },
+      {
+        "texto": "agente",
+        "inicio": 6.32,
+        "fin": 6.64
+      },
+      {
+        "texto": "humano",
+        "inicio": 6.72,
+        "fin": 7.04
+      },
+      {
+        "texto": "de",
+        "inicio": 7.12,
+        "fin": 7.2
+      },
+      {
+        "texto": "servicio",
+        "inicio": 7.32,
+        "fin": 7.6
+      },
+      {
+        "texto": "al",
+        "inicio": 7.68,
+        "fin": 7.76
+      },
+      {
+        "texto": "cliente.",
+        "inicio": 8.28,
+        "fin": 8.84
+      },
+      {
+        "texto": "Adiós",
+        "inicio": 8.88,
+        "fin": 9.28
+      },
+      {
+        "texto": "a",
+        "inicio": 9.36,
+        "fin": 9.44
+      },
+      {
+        "texto": "los",
+        "inicio": 9.52,
+        "fin": 9.6
+      },
+      {
+        "texto": "chatbots",
+        "inicio": 9.72,
+        "fin": 10
+      },
+      {
+        "texto": "obligatorios.",
+        "inicio": 10.08,
+        "fin": 11.52
+      }
+    ],
+    [
+      {
+        "texto": "La",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "solicitud",
+        "inicio": 0.2,
+        "fin": 0.8
+      },
+      {
+        "texto": "debe",
+        "inicio": 0.88,
+        "fin": 1
+      },
+      {
+        "texto": "atenderse",
+        "inicio": 1.04,
+        "fin": 1.6
+      },
+      {
+        "texto": "en",
+        "inicio": 1.68,
+        "fin": 1.76
+      },
+      {
+        "texto": "máximo",
+        "inicio": 1.8,
+        "fin": 2.32
+      },
+      {
+        "texto": "quince",
+        "inicio": 2.36,
+        "fin": 2.64
+      },
+      {
+        "texto": "minutos,",
+        "inicio": 2.72,
+        "fin": 3.467
+      },
+      {
+        "texto": "o",
+        "inicio": 3.493,
+        "fin": 3.52
+      },
+      {
+        "texto": "agendarse",
+        "inicio": 3.6,
+        "fin": 4.16
+      },
+      {
+        "texto": "en",
+        "inicio": 4.24,
+        "fin": 4.32
+      },
+      {
+        "texto": "un",
+        "inicio": 4.36,
+        "fin": 4.4
+      },
+      {
+        "texto": "día",
+        "inicio": 4.48,
+        "fin": 4.64
+      },
+      {
+        "texto": "hábil.",
+        "inicio": 4.72,
+        "fin": 5.72
+      },
+      {
+        "texto": "Aplica",
+        "inicio": 5.76,
+        "fin": 6.16
+      },
+      {
+        "texto": "solo",
+        "inicio": 6.24,
+        "fin": 6.4
+      },
+      {
+        "texto": "a",
+        "inicio": 6.48,
+        "fin": 6.56
+      },
+      {
+        "texto": "empresas",
+        "inicio": 6.64,
+        "fin": 6.96
+      },
+      {
+        "texto": "con",
+        "inicio": 7.04,
+        "fin": 7.12
+      },
+      {
+        "texto": "ingresos",
+        "inicio": 7.2,
+        "fin": 7.52
+      },
+      {
+        "texto": "de",
+        "inicio": 7.6,
+        "fin": 7.64
+      },
+      {
+        "texto": "al",
+        "inicio": 7.68,
+        "fin": 7.76
+      },
+      {
+        "texto": "menos",
+        "inicio": 7.88,
+        "fin": 8.16
+      },
+      {
+        "texto": "quinientos",
+        "inicio": 8.28,
+        "fin": 8.8
+      },
+      {
+        "texto": "millones",
+        "inicio": 8.92,
+        "fin": 9.2
+      },
+      {
+        "texto": "de",
+        "inicio": 9.28,
+        "fin": 9.36
+      },
+      {
+        "texto": "dólares",
+        "inicio": 9.4,
+        "fin": 9.76
+      },
+      {
+        "texto": "al",
+        "inicio": 9.8,
+        "fin": 9.84
+      },
+      {
+        "texto": "año.",
+        "inicio": 9.92,
+        "fin": 10.96
+      }
+    ],
+    [
+      {
+        "texto": "Además,",
+        "inicio": 0,
+        "fin": 0.8
+      },
+      {
+        "texto": "las",
+        "inicio": 0.88,
+        "fin": 0.96
+      },
+      {
+        "texto": "empresas",
+        "inicio": 1.04,
+        "fin": 1.52
+      },
+      {
+        "texto": "no",
+        "inicio": 1.6,
+        "fin": 1.76
+      },
+      {
+        "texto": "pueden",
+        "inicio": 1.84,
+        "fin": 2.08
+      },
+      {
+        "texto": "hacerte",
+        "inicio": 2.12,
+        "fin": 2.48
+      },
+      {
+        "texto": "creer",
+        "inicio": 2.56,
+        "fin": 2.88
+      },
+      {
+        "texto": "que",
+        "inicio": 2.96,
+        "fin": 3.04
+      },
+      {
+        "texto": "un",
+        "inicio": 3.12,
+        "fin": 3.2
+      },
+      {
+        "texto": "chatbot",
+        "inicio": 3.36,
+        "fin": 3.76
+      },
+      {
+        "texto": "es",
+        "inicio": 3.84,
+        "fin": 3.92
+      },
+      {
+        "texto": "una",
+        "inicio": 4,
+        "fin": 4.16
+      },
+      {
+        "texto": "persona.",
+        "inicio": 4.72,
+        "fin": 5.307
+      },
+      {
+        "texto": "Y",
+        "inicio": 5.333,
+        "fin": 5.36
+      },
+      {
+        "texto": "el",
+        "inicio": 5.44,
+        "fin": 5.52
+      },
+      {
+        "texto": "chatbot",
+        "inicio": 5.64,
+        "fin": 6.08
+      },
+      {
+        "texto": "debe",
+        "inicio": 6.16,
+        "fin": 6.32
+      },
+      {
+        "texto": "avisar",
+        "inicio": 6.4,
+        "fin": 6.72
+      },
+      {
+        "texto": "de",
+        "inicio": 6.8,
+        "fin": 6.88
+      },
+      {
+        "texto": "forma",
+        "inicio": 7.08,
+        "fin": 7.28
+      },
+      {
+        "texto": "clara",
+        "inicio": 7.36,
+        "fin": 7.6
+      },
+      {
+        "texto": "y",
+        "inicio": 7.64,
+        "fin": 7.68
+      },
+      {
+        "texto": "visible",
+        "inicio": 8,
+        "fin": 8.32
+      },
+      {
+        "texto": "que",
+        "inicio": 8.4,
+        "fin": 8.48
+      },
+      {
+        "texto": "fue",
+        "inicio": 8.533,
+        "fin": 8.64
+      },
+      {
+        "texto": "generado",
+        "inicio": 8.8,
+        "fin": 9.12
+      },
+      {
+        "texto": "artificialmente.",
+        "inicio": 9.2,
+        "fin": 10.8
+      }
+    ],
+    [
+      {
+        "texto": "Fiscales",
+        "inicio": 0,
+        "fin": 0.48
+      },
+      {
+        "texto": "locales",
+        "inicio": 0.56,
+        "fin": 1.04
+      },
+      {
+        "texto": "podrán",
+        "inicio": 1.12,
+        "fin": 1.36
+      },
+      {
+        "texto": "multar",
+        "inicio": 1.48,
+        "fin": 1.68
+      },
+      {
+        "texto": "hasta",
+        "inicio": 1.72,
+        "fin": 1.92
+      },
+      {
+        "texto": "con",
+        "inicio": 2,
+        "fin": 2.16
+      },
+      {
+        "texto": "cinco",
+        "inicio": 2.24,
+        "fin": 2.48
+      },
+      {
+        "texto": "mil",
+        "inicio": 2.64,
+        "fin": 2.8
+      },
+      {
+        "texto": "dólares",
+        "inicio": 2.88,
+        "fin": 3.2
+      },
+      {
+        "texto": "la",
+        "inicio": 3.28,
+        "fin": 3.36
+      },
+      {
+        "texto": "primera",
+        "inicio": 3.48,
+        "fin": 3.68
+      },
+      {
+        "texto": "vez",
+        "inicio": 3.76,
+        "fin": 4.16
+      },
+      {
+        "texto": "y",
+        "inicio": 4.2,
+        "fin": 4.24
+      },
+      {
+        "texto": "diez",
+        "inicio": 4.32,
+        "fin": 4.56
+      },
+      {
+        "texto": "mil",
+        "inicio": 4.64,
+        "fin": 4.8
+      },
+      {
+        "texto": "más",
+        "inicio": 4.88,
+        "fin": 5.12
+      },
+      {
+        "texto": "por",
+        "inicio": 5.24,
+        "fin": 5.36
+      },
+      {
+        "texto": "cada",
+        "inicio": 5.44,
+        "fin": 5.6
+      },
+      {
+        "texto": "infracción",
+        "inicio": 5.68,
+        "fin": 6.08
+      },
+      {
+        "texto": "siguiente.",
+        "inicio": 6.16,
+        "fin": 7.44
+      },
+      {
+        "texto": "Según",
+        "inicio": 7.52,
+        "fin": 7.76
+      },
+      {
+        "texto": "Ars",
+        "inicio": 7.84,
+        "fin": 8
+      },
+      {
+        "texto": "Technica,",
+        "inicio": 8.08,
+        "fin": 8.827
+      },
+      {
+        "texto": "grupos",
+        "inicio": 8.853,
+        "fin": 9.12
+      },
+      {
+        "texto": "empresariales",
+        "inicio": 9.2,
+        "fin": 9.76
+      },
+      {
+        "texto": "se",
+        "inicio": 9.84,
+        "fin": 9.92
+      },
+      {
+        "texto": "opusieron",
+        "inicio": 10.12,
+        "fin": 10.64
+      },
+      {
+        "texto": "y",
+        "inicio": 10.72,
+        "fin": 10.8
+      },
+      {
+        "texto": "pidieron",
+        "inicio": 10.88,
+        "fin": 11.2
+      },
+      {
+        "texto": "vetarla.",
+        "inicio": 11.32,
+        "fin": 12.48
+      }
+    ],
+    [
+      {
+        "texto": "El",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "autor,",
+        "inicio": 0.28,
+        "fin": 0.8
+      },
+      {
+        "texto": "Rick",
+        "inicio": 0.92,
+        "fin": 1.04
+      },
+      {
+        "texto": "Chavez",
+        "inicio": 1.12,
+        "fin": 1.44
+      },
+      {
+        "texto": "Zbur,",
+        "inicio": 1.48,
+        "fin": 2.08
+      },
+      {
+        "texto": "dice",
+        "inicio": 2.2,
+        "fin": 2.32
+      },
+      {
+        "texto": "que",
+        "inicio": 2.36,
+        "fin": 2.4
+      },
+      {
+        "texto": "la",
+        "inicio": 2.48,
+        "fin": 2.56
+      },
+      {
+        "texto": "gente",
+        "inicio": 2.6,
+        "fin": 2.96
+      },
+      {
+        "texto": "no",
+        "inicio": 3.04,
+        "fin": 3.2
+      },
+      {
+        "texto": "logra",
+        "inicio": 3.32,
+        "fin": 3.52
+      },
+      {
+        "texto": "llegar",
+        "inicio": 3.56,
+        "fin": 3.8
+      },
+      {
+        "texto": "a",
+        "inicio": 3.84,
+        "fin": 3.88
+      },
+      {
+        "texto": "un",
+        "inicio": 3.92,
+        "fin": 4
+      },
+      {
+        "texto": "humano",
+        "inicio": 4.12,
+        "fin": 4.4
+      },
+      {
+        "texto": "cuando",
+        "inicio": 4.44,
+        "fin": 4.64
+      },
+      {
+        "texto": "lo",
+        "inicio": 4.68,
+        "fin": 4.72
+      },
+      {
+        "texto": "necesita.",
+        "inicio": 4.8,
+        "fin": 6.12
+      },
+      {
+        "texto": "Maine",
+        "inicio": 6.16,
+        "fin": 6.52
+      },
+      {
+        "texto": "y",
+        "inicio": 6.56,
+        "fin": 6.64
+      },
+      {
+        "texto": "Utah",
+        "inicio": 6.72,
+        "fin": 7.2
+      },
+      {
+        "texto": "ya",
+        "inicio": 7.28,
+        "fin": 7.36
+      },
+      {
+        "texto": "exigen",
+        "inicio": 7.48,
+        "fin": 7.76
+      },
+      {
+        "texto": "avisar",
+        "inicio": 7.84,
+        "fin": 8.16
+      },
+      {
+        "texto": "cuando",
+        "inicio": 8.24,
+        "fin": 8.48
+      },
+      {
+        "texto": "hablas",
+        "inicio": 8.56,
+        "fin": 8.8
+      },
+      {
+        "texto": "con",
+        "inicio": 8.84,
+        "fin": 8.88
+      },
+      {
+        "texto": "una",
+        "inicio": 8.96,
+        "fin": 9.12
+      },
+      {
+        "texto": "IA.",
+        "inicio": 9.28,
+        "fin": 10.08
+      }
+    ],
+    [
+      {
+        "texto": "Imagínate",
+        "inicio": 0,
+        "fin": 0.56
+      },
+      {
+        "texto": "exigir",
+        "inicio": 0.68,
+        "fin": 0.96
+      },
+      {
+        "texto": "un",
+        "inicio": 1.04,
+        "fin": 1.12
+      },
+      {
+        "texto": "humano",
+        "inicio": 1.24,
+        "fin": 1.6
+      },
+      {
+        "texto": "cada",
+        "inicio": 1.68,
+        "fin": 1.92
+      },
+      {
+        "texto": "vez",
+        "inicio": 2.04,
+        "fin": 2.16
+      },
+      {
+        "texto": "que",
+        "inicio": 2.2,
+        "fin": 2.24
+      },
+      {
+        "texto": "un",
+        "inicio": 2.32,
+        "fin": 2.4
+      },
+      {
+        "texto": "bot",
+        "inicio": 2.48,
+        "fin": 2.56
+      },
+      {
+        "texto": "te",
+        "inicio": 2.64,
+        "fin": 2.72
+      },
+      {
+        "texto": "desespera.",
+        "inicio": 2.8,
+        "fin": 4.04
+      },
+      {
+        "texto": "Dime",
+        "inicio": 4.08,
+        "fin": 4.24
+      },
+      {
+        "texto": "en",
+        "inicio": 4.28,
+        "fin": 4.32
+      },
+      {
+        "texto": "los",
+        "inicio": 4.36,
+        "fin": 4.4
+      },
+      {
+        "texto": "comentarios:",
+        "inicio": 4.48,
+        "fin": 5.46
+      },
+      {
+        "texto": "¿te",
+        "inicio": 5.48,
+        "fin": 5.52
+      },
+      {
+        "texto": "gustaría",
+        "inicio": 5.6,
+        "fin": 5.92
+      },
+      {
+        "texto": "una",
+        "inicio": 6,
+        "fin": 6.16
+      },
+      {
+        "texto": "ley",
+        "inicio": 6.28,
+        "fin": 6.4
+      },
+      {
+        "texto": "así",
+        "inicio": 6.48,
+        "fin": 6.64
+      },
+      {
+        "texto": "en",
+        "inicio": 6.68,
+        "fin": 6.72
+      },
+      {
+        "texto": "México?",
+        "inicio": 6.8,
+        "fin": 7.84
+      },
+      {
+        "texto": "Síguenos",
+        "inicio": 7.92,
+        "fin": 8.32
+      },
+      {
+        "texto": "para",
+        "inicio": 8.44,
+        "fin": 8.56
+      },
+      {
+        "texto": "más",
+        "inicio": 8.6,
+        "fin": 8.72
+      },
+      {
+        "texto": "noticias",
+        "inicio": 8.8,
+        "fin": 9.2
+      },
+      {
+        "texto": "de",
+        "inicio": 9.24,
+        "fin": 9.28
+      },
+      {
+        "texto": "tecnología.",
+        "inicio": 9.36,
+        "fin": 10.32
+      }
+    ]
+  ]
+}

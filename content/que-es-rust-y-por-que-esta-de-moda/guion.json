@@ -1,0 +1,90 @@
+{
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "slug": "que-es-rust-y-por-que-esta-de-moda",
+  "tema": "Qué es Rust y por qué está de moda",
+  "etiqueta": "Lenguajes · Rust",
+  "portada": { "titulo": "¿Qué es Rust?", "frase": "El lenguaje que todos quieren" },
+  "gancho": {
+    "titulo": "¿Por qué todos hablan de Rust?",
+    "narracion": "¿Por qué todo mundo habla de Rust? Ya está en Linux, en Windows y en Android, y los programadores lo eligen como su lenguaje más admirado año tras año.",
+    "visual": {
+      "tipo": "tarjetas",
+      "items": [
+        { "texto": "Linux", "detalle": "Desde 2022", "icono": "servidor", "clave": "Linux" },
+        { "texto": "Windows", "detalle": "Partes del sistema", "icono": "pantalla", "clave": "Windows" },
+        { "texto": "Android", "detalle": "Código nuevo", "icono": "antena", "clave": "Android" }
+      ]
+    }
+  },
+  "escenas": [
+    {
+      "titulo": "¿Qué es Rust?",
+      "narracion": "Rust es un lenguaje de programación que empezó en dos mil seis como proyecto personal de Graydon Hoare. Mozilla, la de Firefox, lo adoptó, en dos mil quince salió su versión estable y hoy lo cuida una fundación.",
+      "visual": {
+        "tipo": "timeline",
+        "titulo": "Historia de Rust",
+        "hitos": [
+          { "fecha": "2006", "texto": "Proyecto personal", "detalle": "Lo empieza Graydon Hoare", "clave": "dos mil seis" },
+          { "fecha": "2009", "texto": "Mozilla lo adopta", "detalle": "La empresa detrás de Firefox", "clave": "Mozilla" },
+          { "fecha": "2015", "texto": "Versión 1.0", "detalle": "La primera estable", "clave": "dos mil quince" },
+          { "fecha": "2021", "texto": "Rust Foundation", "detalle": "Con Google, Microsoft, AWS y más", "clave": "fundación" }
+        ],
+        "destacar": 2
+      }
+    },
+    {
+      "titulo": "El problema que resuelve",
+      "narracion": "¿Por qué importa? Microsoft calcula que cerca del setenta por ciento de sus fallas de seguridad son errores de memoria: datos que se borran y luego se usan. Rust está hecho para evitarlos.",
+      "visual": {
+        "tipo": "cifra",
+        "valor": 70,
+        "sufijo": " %",
+        "texto": "de fallas de seguridad",
+        "detalle": "son errores de memoria, según Microsoft",
+        "maximo": 100,
+        "clave": "setenta por ciento"
+      },
+      "impacto": { "frase": "hecho para evitarlos", "resaltar": "evitarlos" }
+    },
+    {
+      "titulo": "Cada dato, un dueño",
+      "narracion": "Su truco se llama propiedad. Cada dato tiene un solo dueño. Si se lo pasas a otra variable, la primera ya no puede usarlo, como un libro que regalas. Y si lo intentas, Rust no te deja ni compilar.",
+      "archivo": "main.rs",
+      "codigo": "fn main() {\n  let a = String::from(\"hola\");\n  let b = a;\n  println!(\"{}\", a);\n}",
+      "resaltar": [3, 4],
+      "impacto": { "frase": "no te deja ni compilar", "resaltar": "compilar" }
+    },
+    {
+      "titulo": "Rápido sin recolector",
+      "narracion": "Y es rapidísimo. JavaScript usa un recolector de basura que limpia la memoria mientras tu programa corre. Rust no lo necesita: decide al compilar cuándo liberar cada dato.",
+      "visual": {
+        "tipo": "versus",
+        "lados": [
+          { "texto": "JavaScript", "detalle": "Limpia mientras corre", "icono": "reloj", "clave": "recolector de basura" },
+          { "texto": "Rust", "detalle": "Decide al compilar", "icono": "rayo", "clave": "decide al compilar" }
+        ]
+      }
+    },
+    {
+      "titulo": "¿Lo aprendo ya?",
+      "narracion": "Ojo: cuesta aprenderlo y su compilador es estricto. Si vas empezando, primero domina lo básico. Cuando quieras probarlo, escribes cargo new, luego cargo run, y ya tienes tu primer programa.",
+      "visual": {
+        "tipo": "terminal",
+        "clave": "cargo new",
+        "lineas": [
+          { "texto": "cargo new hola", "tipo": "comando" },
+          { "texto": "cd hola", "tipo": "comando" },
+          { "texto": "cargo run", "tipo": "comando" },
+          { "texto": "Hello, world!", "tipo": "ok" }
+        ]
+      }
+    }
+  ],
+  "cierre": {
+    "titulo": "¿Te animas con Rust?",
+    "narracion": "¿Quieres que hagamos tu primer programa en Rust paso a paso? Déjamelo en los comentarios, guarda este video y sígueme para aprender a programar desde cero."
+  },
+  "descripcion": "Qué es Rust, el lenguaje que ya usan Linux, Windows y Android, cómo evita los errores de memoria y si te conviene aprenderlo hoy.",
+  "hashtags": ["#rust", "#programacion", "#aprendeaprogramar", "#tecnologia", "#desarrolloweb"]
+}

@@ -1,0 +1,152 @@
+{
+  "slug": "california-exige-un-humano-en-lugar-de-un-chatbot",
+  "tema": "California: desde 2027 podrás exigir un humano en lugar de un chatbot",
+  "gancho": {
+    "titulo": "¡Adiós al chatbot eterno!",
+    "narracion": "¿Te desespera hablar con un chatbot que no entiende nada? En California, desde dos mil veintisiete, podrás exigir una persona de verdad.",
+    "visual": {
+      "tipo": "versus",
+      "lados": [
+        {
+          "texto": "Chatbot",
+          "detalle": "Respuestas sin salida",
+          "icono": "engrane",
+          "clave": "chatbot"
+        },
+        {
+          "texto": "Persona real",
+          "detalle": "Tu nuevo derecho",
+          "icono": "usuario",
+          "clave": "persona de verdad"
+        }
+      ]
+    }
+  },
+  "cierre": {
+    "titulo": "¿Lo querrías en México?",
+    "narracion": "Imagínate exigir un humano cada vez que un bot te desespera. Dime en los comentarios: ¿te gustaría una ley así en México? Síguenos para más noticias de tecnología."
+  },
+  "descripcion": "Según Ars Technica, desde el primero de enero de dos mil veintisiete California dará derecho a pedir un agente humano a clientes de grandes empresas. Te explico plazos, multas y qué dice el autor de la ley.",
+  "hashtags": [
+    "#california",
+    "#chatbots",
+    "#inteligenciaartificial",
+    "#servicioalcliente",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué pasó?",
+      "narracion": "Según Ars Technica, desde el primero de enero de dos mil veintisiete, los californianos podrán exigir un agente humano de servicio al cliente. Adiós a los chatbots obligatorios.",
+      "visual": {
+        "tipo": "titular",
+        "medio": "Ars Technica",
+        "titular": "California a clientes hartos de chatbots: desde 2027, puedes exigir un agente humano",
+        "resumen": "Las grandes empresas deberán ofrecer una persona real en 15 minutos o agendar una llamada.",
+        "clave": "Ars Technica",
+        "subrayar": "puedes exigir un agente humano",
+        "claveSubrayar": "agente humano"
+      },
+      "impacto": {
+        "frase": "Adiós a los chatbots",
+        "resaltar": "chatbots"
+      }
+    },
+    {
+      "titulo": "Quince minutos",
+      "narracion": "La solicitud debe atenderse en máximo quince minutos, o agendarse en un día hábil. Aplica solo a empresas con ingresos de al menos quinientos millones de dólares al año.",
+      "visual": {
+        "tipo": "cifra",
+        "valor": 15,
+        "decimales": 0,
+        "prefijo": "",
+        "sufijo": " min",
+        "texto": "Para darte un humano",
+        "detalle": "O agendar en un día hábil",
+        "clave": "quince minutos"
+      }
+    },
+    {
+      "titulo": "Reglas para bots",
+      "narracion": "Además, las empresas no pueden hacerte creer que un chatbot es una persona. Y el chatbot debe avisar de forma clara y visible que fue generado artificialmente.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          {
+            "texto": "No fingir ser humano",
+            "detalle": "Prohibido engañar",
+            "icono": "escudo",
+            "clave": "persona"
+          },
+          {
+            "texto": "Aviso claro",
+            "detalle": "Generado artificialmente",
+            "icono": "alerta",
+            "clave": "clara y visible"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Multas y oposición",
+      "narracion": "Fiscales locales podrán multar hasta con cinco mil dólares la primera vez y diez mil más por cada infracción siguiente. Según Ars Technica, grupos empresariales se opusieron y pidieron vetarla.",
+      "visual": {
+        "tipo": "cascada",
+        "fichas": [
+          {
+            "texto": "Primera infracción",
+            "detalle": "Hasta 5,000 dólares",
+            "icono": "alerta",
+            "clave": "cinco mil dólares"
+          },
+          {
+            "texto": "Cada siguiente",
+            "detalle": "10,000 dólares más",
+            "icono": "carrito",
+            "clave": "diez mil más"
+          },
+          {
+            "texto": "Empresas se oponen",
+            "detalle": "Pidieron vetarla",
+            "icono": "torre",
+            "clave": "se opusieron"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "pidieron vetarla",
+        "resaltar": "vetarla"
+      }
+    },
+    {
+      "titulo": "¿Por qué?",
+      "narracion": "El autor, Rick Chavez Zbur, dice que la gente no logra llegar a un humano cuando lo necesita. Maine y Utah ya exigen avisar cuando hablas con una IA.",
+      "visual": {
+        "tipo": "versus",
+        "lados": [
+          {
+            "texto": "California",
+            "detalle": "Humano en 15 minutos",
+            "icono": "usuario",
+            "clave": "humano"
+          },
+          {
+            "texto": "Maine y Utah",
+            "detalle": "Solo avisar si es IA",
+            "icono": "lista",
+            "clave": "Maine y Utah"
+          }
+        ]
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 5 dic 2026",
+  "portada": {
+    "titulo": "Exige un humano, no un bot",
+    "frase": "Nueva ley en California"
+  }
+}

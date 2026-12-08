@@ -1,0 +1,184 @@
+{
+  "slug": "starlink-probara-internet-satelital-en-celulares-e",
+  "tema": "Starlink probará internet satelital en celulares en México",
+  "gancho": {
+    "titulo": "¡Starlink llega a tu celular!",
+    "narracion": "Imagina tener internet en tu celular donde no hay ni una antena. México acaba de autorizar a Starlink probar justo eso, directo desde el espacio.",
+    "visual": {
+      "tipo": "flujo",
+      "pasos": [
+        {
+          "texto": "Tu celular",
+          "detalle": "Sin antena cerca",
+          "icono": "pantalla",
+          "clave": "celular"
+        },
+        {
+          "texto": "Satélite",
+          "detalle": "Starlink",
+          "icono": "antena",
+          "clave": "Starlink"
+        }
+      ],
+      "final": {
+        "texto": "Internet",
+        "detalle": "Desde el espacio",
+        "icono": "nube",
+        "clave": "espacio"
+      }
+    }
+  },
+  "cierre": {
+    "titulo": "¿Lo usarías?",
+    "narracion": "Si hubiera internet satelital en tu celular, ¿lo usarías o te importaría más el precio? Cuéntame en los comentarios. Soy DevMorado, y aquí te explico la tecnología sin rollos. Síguenos para más noticias."
+  },
+  "descripcion": "Según Wired en español, México autorizó a Starlink probar su tecnología Direct to Cell en catorce estados. Te explico qué se probará, qué falta y por qué todavía no puedes contratarlo.",
+  "hashtags": [
+    "#starlink",
+    "#mexico",
+    "#internetsatelital",
+    "#celulares",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué autorizaron?",
+      "narracion": "Según Wired en español, que cita al sitio Nitro y documentos oficiales, la Comisión Reguladora de Telecomunicaciones dio el permiso en noviembre. Es para probar Direct to Cell, que conecta satélites con celulares.",
+      "visual": {
+        "tipo": "titular",
+        "medio": "Wired en español",
+        "titular": "México autoriza a Starlink probar su tecnología de internet satelital en celulares",
+        "resumen": "Pruebas de mensajes, aplicaciones de datos y voz en 14 entidades del país.",
+        "clave": "Wired en español",
+        "subrayar": "probar su tecnología",
+        "claveSubrayar": "Direct to Cell"
+      }
+    },
+    {
+      "titulo": "Dónde y cómo",
+      "narracion": "Las pruebas serán en catorce estados, como Chiapas, Oaxaca, Sonora y Nuevo León, con diez megahercios de espectro, durante al menos dos años. Probarán mensajes SMS, aplicaciones de datos y llamadas de voz.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          {
+            "texto": "14 estados",
+            "detalle": "Chiapas, Oaxaca, Sonora...",
+            "icono": "antena",
+            "clave": "catorce estados"
+          },
+          {
+            "texto": "10 MHz",
+            "detalle": "Espectro pareado",
+            "icono": "rayo",
+            "clave": "diez megahercios"
+          },
+          {
+            "texto": "Al menos 2 años",
+            "detalle": "Duración del permiso",
+            "icono": "reloj",
+            "clave": "dos años"
+          },
+          {
+            "texto": "SMS, datos y voz",
+            "detalle": "Lo que se probará",
+            "icono": "pantalla",
+            "clave": "mensajes SMS"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Dos tipos de prueba",
+      "narracion": "La primera usa entre diez y cien teléfonos controlados por Starlink. La segunda permitiría hasta mil teléfonos por estado, de clientes de operadores móviles, pero depende de convenios con esas compañías y de que las autoridades los aprueben.",
+      "visual": {
+        "tipo": "versus",
+        "lados": [
+          {
+            "texto": "Prueba interna",
+            "detalle": "10 a 100 teléfonos",
+            "icono": "engrane",
+            "clave": "cien teléfonos"
+          },
+          {
+            "texto": "Con clientes",
+            "detalle": "Hasta 1,000 por estado",
+            "icono": "usuario",
+            "clave": "mil teléfonos"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "las autoridades los aprueben",
+        "resaltar": "autoridades"
+      }
+    },
+    {
+      "titulo": "Por qué importa",
+      "narracion": "Spectrum Intelligence calcula que unos tres punto setenta y ocho millones de personas en México viven sin cobertura móvil. Los catorce estados elegidos concentran uno punto sesenta millones, el cuarenta y dos punto dos por ciento.",
+      "visual": {
+        "tipo": "grafica",
+        "titulo": "Personas sin cobertura móvil",
+        "unidad": "millones",
+        "barras": [
+          {
+            "etiqueta": "Nacional",
+            "valor": 3.78,
+            "clave": "tres punto setenta y ocho millones"
+          },
+          {
+            "etiqueta": "14 estados",
+            "valor": 1.6,
+            "clave": "uno punto sesenta millones"
+          }
+        ],
+        "destacar": 1
+      }
+    },
+    {
+      "titulo": "Ojo con esto",
+      "narracion": "El permiso es solo para pruebas, y no autoriza vender telefonía satelital. Además, las pruebas no empiezan de inmediato. Tampoco se sabe qué operadores participarán, ni cuánto costaría. Todavía no puedes contratarlo.",
+      "visual": {
+        "tipo": "verificar",
+        "items": [
+          {
+            "texto": "Pruebas autorizadas",
+            "detalle": "Permiso de la CRT",
+            "icono": "check",
+            "clave": "El permiso",
+            "veredicto": "confirmado",
+            "claveVeredicto": "solo para pruebas"
+          },
+          {
+            "texto": "Venta del servicio",
+            "detalle": "No autorizada",
+            "icono": "carrito",
+            "clave": "no autoriza",
+            "veredicto": "falso",
+            "claveVeredicto": "vender telefonía satelital"
+          },
+          {
+            "texto": "Operadores y precio",
+            "detalle": "Aún sin definir",
+            "icono": "alerta",
+            "clave": "Tampoco se sabe",
+            "veredicto": "sin-pruebas",
+            "claveVeredicto": "cuánto costaría"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "Todavía no puedes contratarlo",
+        "resaltar": "contratarlo"
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 8 dic 2026",
+  "portada": {
+    "titulo": "Starlink llega a México",
+    "frase": "Internet satelital en tu celular"
+  }
+}

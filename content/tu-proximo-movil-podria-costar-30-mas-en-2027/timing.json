@@ -1,0 +1,1193 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    9.48,
+    14.76,
+    13.24,
+    14.21,
+    12.36,
+    11.39,
+    11.31
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "Si",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "pensabas",
+        "inicio": 0.2,
+        "fin": 0.56
+      },
+      {
+        "texto": "cambiar",
+        "inicio": 0.64,
+        "fin": 0.88
+      },
+      {
+        "texto": "de",
+        "inicio": 0.96,
+        "fin": 1.04
+      },
+      {
+        "texto": "celular",
+        "inicio": 1.12,
+        "fin": 1.44
+      },
+      {
+        "texto": "el",
+        "inicio": 1.52,
+        "fin": 1.6
+      },
+      {
+        "texto": "próximo",
+        "inicio": 1.64,
+        "fin": 2
+      },
+      {
+        "texto": "año,",
+        "inicio": 2.08,
+        "fin": 2.64
+      },
+      {
+        "texto": "aguanta.",
+        "inicio": 2.72,
+        "fin": 3.52
+      },
+      {
+        "texto": "Según",
+        "inicio": 3.76,
+        "fin": 4
+      },
+      {
+        "texto": "un",
+        "inicio": 4.04,
+        "fin": 4.08
+      },
+      {
+        "texto": "reporte",
+        "inicio": 4.16,
+        "fin": 4.56
+      },
+      {
+        "texto": "de",
+        "inicio": 4.6,
+        "fin": 4.64
+      },
+      {
+        "texto": "IDC,",
+        "inicio": 4.8,
+        "fin": 5.6
+      },
+      {
+        "texto": "los",
+        "inicio": 5.68,
+        "fin": 5.76
+      },
+      {
+        "texto": "precios",
+        "inicio": 5.84,
+        "fin": 6.16
+      },
+      {
+        "texto": "podrían",
+        "inicio": 6.24,
+        "fin": 6.56
+      },
+      {
+        "texto": "subir",
+        "inicio": 6.64,
+        "fin": 6.8
+      },
+      {
+        "texto": "hasta",
+        "inicio": 6.84,
+        "fin": 7.12
+      },
+      {
+        "texto": "treinta",
+        "inicio": 7.28,
+        "fin": 7.6
+      },
+      {
+        "texto": "por",
+        "inicio": 7.76,
+        "fin": 7.84
+      },
+      {
+        "texto": "ciento",
+        "inicio": 8,
+        "fin": 8.24
+      },
+      {
+        "texto": "en",
+        "inicio": 8.32,
+        "fin": 8.4
+      },
+      {
+        "texto": "dos",
+        "inicio": 8.44,
+        "fin": 8.48
+      },
+      {
+        "texto": "mil",
+        "inicio": 8.56,
+        "fin": 8.64
+      },
+      {
+        "texto": "veintisiete.",
+        "inicio": 8.72,
+        "fin": 9.44
+      }
+    ],
+    [
+      {
+        "texto": "Según",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "Hipertextual,",
+        "inicio": 0.4,
+        "fin": 1.28
+      },
+      {
+        "texto": "que",
+        "inicio": 1.32,
+        "fin": 1.36
+      },
+      {
+        "texto": "cita",
+        "inicio": 1.44,
+        "fin": 1.68
+      },
+      {
+        "texto": "un",
+        "inicio": 1.72,
+        "fin": 1.76
+      },
+      {
+        "texto": "reporte",
+        "inicio": 1.84,
+        "fin": 2.32
+      },
+      {
+        "texto": "de",
+        "inicio": 2.4,
+        "fin": 2.48
+      },
+      {
+        "texto": "IDC",
+        "inicio": 2.56,
+        "fin": 3.12
+      },
+      {
+        "texto": "vía",
+        "inicio": 3.2,
+        "fin": 3.44
+      },
+      {
+        "texto": "Android",
+        "inicio": 3.52,
+        "fin": 3.84
+      },
+      {
+        "texto": "Authority,",
+        "inicio": 3.92,
+        "fin": 4.8
+      },
+      {
+        "texto": "todas",
+        "inicio": 4.88,
+        "fin": 5.12
+      },
+      {
+        "texto": "las",
+        "inicio": 5.2,
+        "fin": 5.28
+      },
+      {
+        "texto": "marcas",
+        "inicio": 5.36,
+        "fin": 5.6
+      },
+      {
+        "texto": "importantes",
+        "inicio": 5.68,
+        "fin": 6.32
+      },
+      {
+        "texto": "encarecerían",
+        "inicio": 6.4,
+        "fin": 7.04
+      },
+      {
+        "texto": "sus",
+        "inicio": 7.12,
+        "fin": 7.2
+      },
+      {
+        "texto": "celulares",
+        "inicio": 7.28,
+        "fin": 7.76
+      },
+      {
+        "texto": "entre",
+        "inicio": 7.84,
+        "fin": 8.16
+      },
+      {
+        "texto": "diez",
+        "inicio": 8.28,
+        "fin": 8.56
+      },
+      {
+        "texto": "y",
+        "inicio": 8.68,
+        "fin": 8.8
+      },
+      {
+        "texto": "treinta",
+        "inicio": 8.88,
+        "fin": 9.12
+      },
+      {
+        "texto": "por",
+        "inicio": 9.2,
+        "fin": 9.36
+      },
+      {
+        "texto": "ciento",
+        "inicio": 9.44,
+        "fin": 9.68
+      },
+      {
+        "texto": "en",
+        "inicio": 9.76,
+        "fin": 9.84
+      },
+      {
+        "texto": "dos",
+        "inicio": 9.92,
+        "fin": 10
+      },
+      {
+        "texto": "mil",
+        "inicio": 10.08,
+        "fin": 10.16
+      },
+      {
+        "texto": "veintisiete.",
+        "inicio": 10.2,
+        "fin": 11.52
+      },
+      {
+        "texto": "Todavía",
+        "inicio": 11.56,
+        "fin": 11.84
+      },
+      {
+        "texto": "es",
+        "inicio": 11.92,
+        "fin": 12
+      },
+      {
+        "texto": "una",
+        "inicio": 12.08,
+        "fin": 12.16
+      },
+      {
+        "texto": "proyección,",
+        "inicio": 12.24,
+        "fin": 12.96
+      },
+      {
+        "texto": "no",
+        "inicio": 13.04,
+        "fin": 13.2
+      },
+      {
+        "texto": "algo",
+        "inicio": 13.32,
+        "fin": 13.44
+      },
+      {
+        "texto": "confirmado.",
+        "inicio": 13.52,
+        "fin": 14.72
+      }
+    ],
+    [
+      {
+        "texto": "IDC",
+        "inicio": 0,
+        "fin": 0.56
+      },
+      {
+        "texto": "calcula",
+        "inicio": 0.64,
+        "fin": 1.04
+      },
+      {
+        "texto": "que",
+        "inicio": 1.08,
+        "fin": 1.12
+      },
+      {
+        "texto": "se",
+        "inicio": 1.2,
+        "fin": 1.28
+      },
+      {
+        "texto": "enviarán",
+        "inicio": 1.36,
+        "fin": 1.76
+      },
+      {
+        "texto": "unos",
+        "inicio": 1.84,
+        "fin": 2.08
+      },
+      {
+        "texto": "novecientos",
+        "inicio": 2.16,
+        "fin": 2.8
+      },
+      {
+        "texto": "cincuenta",
+        "inicio": 2.84,
+        "fin": 3.2
+      },
+      {
+        "texto": "y",
+        "inicio": 3.28,
+        "fin": 3.36
+      },
+      {
+        "texto": "tres",
+        "inicio": 3.44,
+        "fin": 3.52
+      },
+      {
+        "texto": "millones",
+        "inicio": 3.68,
+        "fin": 4.16
+      },
+      {
+        "texto": "de",
+        "inicio": 4.2,
+        "fin": 4.24
+      },
+      {
+        "texto": "celulares,",
+        "inicio": 4.36,
+        "fin": 5.32
+      },
+      {
+        "texto": "doce",
+        "inicio": 5.36,
+        "fin": 5.6
+      },
+      {
+        "texto": "punto",
+        "inicio": 5.68,
+        "fin": 5.92
+      },
+      {
+        "texto": "seis",
+        "inicio": 6,
+        "fin": 6.16
+      },
+      {
+        "texto": "por",
+        "inicio": 6.24,
+        "fin": 6.32
+      },
+      {
+        "texto": "ciento",
+        "inicio": 6.4,
+        "fin": 6.72
+      },
+      {
+        "texto": "menos",
+        "inicio": 6.84,
+        "fin": 7.04
+      },
+      {
+        "texto": "que",
+        "inicio": 7.12,
+        "fin": 7.2
+      },
+      {
+        "texto": "en",
+        "inicio": 7.28,
+        "fin": 7.36
+      },
+      {
+        "texto": "dos",
+        "inicio": 7.4,
+        "fin": 7.44
+      },
+      {
+        "texto": "mil",
+        "inicio": 7.52,
+        "fin": 7.6
+      },
+      {
+        "texto": "veintiséis.",
+        "inicio": 7.68,
+        "fin": 8.76
+      },
+      {
+        "texto": "Sería",
+        "inicio": 8.8,
+        "fin": 9.04
+      },
+      {
+        "texto": "la",
+        "inicio": 9.12,
+        "fin": 9.2
+      },
+      {
+        "texto": "primera",
+        "inicio": 9.32,
+        "fin": 9.6
+      },
+      {
+        "texto": "vez",
+        "inicio": 9.68,
+        "fin": 9.84
+      },
+      {
+        "texto": "desde",
+        "inicio": 9.92,
+        "fin": 10.08
+      },
+      {
+        "texto": "dos",
+        "inicio": 10.16,
+        "fin": 10.24
+      },
+      {
+        "texto": "mil",
+        "inicio": 10.4,
+        "fin": 10.48
+      },
+      {
+        "texto": "doce",
+        "inicio": 10.56,
+        "fin": 10.96
+      },
+      {
+        "texto": "por",
+        "inicio": 11.04,
+        "fin": 11.12
+      },
+      {
+        "texto": "debajo",
+        "inicio": 11.24,
+        "fin": 11.52
+      },
+      {
+        "texto": "de",
+        "inicio": 11.6,
+        "fin": 11.76
+      },
+      {
+        "texto": "mil",
+        "inicio": 11.88,
+        "fin": 12
+      },
+      {
+        "texto": "millones.",
+        "inicio": 12.12,
+        "fin": 13.28
+      }
+    ],
+    [
+      {
+        "texto": "El",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "precio",
+        "inicio": 0.32,
+        "fin": 0.48
+      },
+      {
+        "texto": "promedio",
+        "inicio": 0.6,
+        "fin": 0.88
+      },
+      {
+        "texto": "de",
+        "inicio": 0.96,
+        "fin": 1
+      },
+      {
+        "texto": "un",
+        "inicio": 1.04,
+        "fin": 1.12
+      },
+      {
+        "texto": "smartphone",
+        "inicio": 1.2,
+        "fin": 1.76
+      },
+      {
+        "texto": "llegaría",
+        "inicio": 1.84,
+        "fin": 2.32
+      },
+      {
+        "texto": "a",
+        "inicio": 2.4,
+        "fin": 2.48
+      },
+      {
+        "texto": "seiscientos",
+        "inicio": 2.56,
+        "fin": 3.2
+      },
+      {
+        "texto": "ochenta",
+        "inicio": 3.28,
+        "fin": 3.6
+      },
+      {
+        "texto": "y",
+        "inicio": 3.64,
+        "fin": 3.68
+      },
+      {
+        "texto": "dos",
+        "inicio": 3.76,
+        "fin": 3.84
+      },
+      {
+        "texto": "dólares",
+        "inicio": 3.92,
+        "fin": 4.32
+      },
+      {
+        "texto": "en",
+        "inicio": 4.4,
+        "fin": 4.48
+      },
+      {
+        "texto": "dos",
+        "inicio": 4.56,
+        "fin": 4.64
+      },
+      {
+        "texto": "mil",
+        "inicio": 4.72,
+        "fin": 4.8
+      },
+      {
+        "texto": "veintisiete,",
+        "inicio": 4.84,
+        "fin": 5.8
+      },
+      {
+        "texto": "un",
+        "inicio": 5.84,
+        "fin": 5.92
+      },
+      {
+        "texto": "aumento",
+        "inicio": 6,
+        "fin": 6.4
+      },
+      {
+        "texto": "de",
+        "inicio": 6.48,
+        "fin": 6.56
+      },
+      {
+        "texto": "dieciséis",
+        "inicio": 6.68,
+        "fin": 7.2
+      },
+      {
+        "texto": "punto",
+        "inicio": 7.28,
+        "fin": 7.6
+      },
+      {
+        "texto": "cinco",
+        "inicio": 7.68,
+        "fin": 7.84
+      },
+      {
+        "texto": "por",
+        "inicio": 7.92,
+        "fin": 8
+      },
+      {
+        "texto": "ciento.",
+        "inicio": 8.08,
+        "fin": 9.067
+      },
+      {
+        "texto": "Y",
+        "inicio": 9.093,
+        "fin": 9.12
+      },
+      {
+        "texto": "en",
+        "inicio": 9.16,
+        "fin": 9.2
+      },
+      {
+        "texto": "dos",
+        "inicio": 9.28,
+        "fin": 9.36
+      },
+      {
+        "texto": "mil",
+        "inicio": 9.4,
+        "fin": 9.44
+      },
+      {
+        "texto": "veintiséis",
+        "inicio": 9.52,
+        "fin": 10.16
+      },
+      {
+        "texto": "ya",
+        "inicio": 10.24,
+        "fin": 10.32
+      },
+      {
+        "texto": "iba",
+        "inicio": 10.4,
+        "fin": 10.48
+      },
+      {
+        "texto": "cerrando",
+        "inicio": 10.6,
+        "fin": 10.88
+      },
+      {
+        "texto": "con",
+        "inicio": 10.96,
+        "fin": 11.04
+      },
+      {
+        "texto": "una",
+        "inicio": 11.12,
+        "fin": 11.28
+      },
+      {
+        "texto": "subida",
+        "inicio": 11.36,
+        "fin": 11.6
+      },
+      {
+        "texto": "de",
+        "inicio": 11.68,
+        "fin": 11.76
+      },
+      {
+        "texto": "casi",
+        "inicio": 11.8,
+        "fin": 12.08
+      },
+      {
+        "texto": "veintinueve",
+        "inicio": 12.12,
+        "fin": 12.88
+      },
+      {
+        "texto": "por",
+        "inicio": 12.96,
+        "fin": 13.04
+      },
+      {
+        "texto": "ciento.",
+        "inicio": 13.12,
+        "fin": 14.24
+      }
+    ],
+    [
+      {
+        "texto": "El",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "impacto",
+        "inicio": 0.16,
+        "fin": 0.56
+      },
+      {
+        "texto": "se",
+        "inicio": 0.64,
+        "fin": 0.68
+      },
+      {
+        "texto": "vería",
+        "inicio": 0.72,
+        "fin": 1.12
+      },
+      {
+        "texto": "en",
+        "inicio": 1.24,
+        "fin": 1.36
+      },
+      {
+        "texto": "todas",
+        "inicio": 1.48,
+        "fin": 1.68
+      },
+      {
+        "texto": "las",
+        "inicio": 1.76,
+        "fin": 1.84
+      },
+      {
+        "texto": "gamas.",
+        "inicio": 1.92,
+        "fin": 2.773
+      },
+      {
+        "texto": "Los",
+        "inicio": 2.827,
+        "fin": 2.88
+      },
+      {
+        "texto": "premium",
+        "inicio": 2.96,
+        "fin": 3.36
+      },
+      {
+        "texto": "serían",
+        "inicio": 3.44,
+        "fin": 3.68
+      },
+      {
+        "texto": "más",
+        "inicio": 3.72,
+        "fin": 3.84
+      },
+      {
+        "texto": "caros,",
+        "inicio": 3.92,
+        "fin": 4.6
+      },
+      {
+        "texto": "los",
+        "inicio": 4.64,
+        "fin": 4.72
+      },
+      {
+        "texto": "de",
+        "inicio": 4.8,
+        "fin": 4.84
+      },
+      {
+        "texto": "gama",
+        "inicio": 4.88,
+        "fin": 5.12
+      },
+      {
+        "texto": "media",
+        "inicio": 5.32,
+        "fin": 5.52
+      },
+      {
+        "texto": "y",
+        "inicio": 5.6,
+        "fin": 5.68
+      },
+      {
+        "texto": "media-alta",
+        "inicio": 5.8,
+        "fin": 6.32
+      },
+      {
+        "texto": "subirían",
+        "inicio": 6.4,
+        "fin": 6.72
+      },
+      {
+        "texto": "de",
+        "inicio": 6.8,
+        "fin": 6.88
+      },
+      {
+        "texto": "precio",
+        "inicio": 7.12,
+        "fin": 7.36
+      },
+      {
+        "texto": "y",
+        "inicio": 7.44,
+        "fin": 7.52
+      },
+      {
+        "texto": "podrían",
+        "inicio": 7.6,
+        "fin": 7.92
+      },
+      {
+        "texto": "traer",
+        "inicio": 8,
+        "fin": 8.32
+      },
+      {
+        "texto": "menos",
+        "inicio": 8.4,
+        "fin": 8.72
+      },
+      {
+        "texto": "RAM,",
+        "inicio": 9.04,
+        "fin": 9.387
+      },
+      {
+        "texto": "y",
+        "inicio": 9.413,
+        "fin": 9.44
+      },
+      {
+        "texto": "los",
+        "inicio": 9.52,
+        "fin": 9.6
+      },
+      {
+        "texto": "de",
+        "inicio": 9.64,
+        "fin": 9.68
+      },
+      {
+        "texto": "gama",
+        "inicio": 9.72,
+        "fin": 9.92
+      },
+      {
+        "texto": "baja",
+        "inicio": 9.96,
+        "fin": 10.4
+      },
+      {
+        "texto": "podrían",
+        "inicio": 10.52,
+        "fin": 10.88
+      },
+      {
+        "texto": "desaparecer.",
+        "inicio": 10.96,
+        "fin": 12.4
+      }
+    ],
+    [
+      {
+        "texto": "El",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "motivo",
+        "inicio": 0.2,
+        "fin": 0.64
+      },
+      {
+        "texto": "es",
+        "inicio": 0.72,
+        "fin": 0.8
+      },
+      {
+        "texto": "la",
+        "inicio": 0.88,
+        "fin": 1.04
+      },
+      {
+        "texto": "crisis",
+        "inicio": 1.12,
+        "fin": 1.44
+      },
+      {
+        "texto": "de",
+        "inicio": 1.48,
+        "fin": 1.52
+      },
+      {
+        "texto": "la",
+        "inicio": 1.6,
+        "fin": 1.68
+      },
+      {
+        "texto": "RAM.",
+        "inicio": 1.76,
+        "fin": 2.613
+      },
+      {
+        "texto": "Según",
+        "inicio": 2.667,
+        "fin": 2.8
+      },
+      {
+        "texto": "Hipertextual,",
+        "inicio": 2.88,
+        "fin": 3.733
+      },
+      {
+        "texto": "los",
+        "inicio": 3.787,
+        "fin": 3.84
+      },
+      {
+        "texto": "servidores",
+        "inicio": 3.92,
+        "fin": 4.32
+      },
+      {
+        "texto": "de",
+        "inicio": 4.347,
+        "fin": 4.373
+      },
+      {
+        "texto": "inteligencia",
+        "inicio": 4.4,
+        "fin": 4.88
+      },
+      {
+        "texto": "artificial",
+        "inicio": 4.96,
+        "fin": 5.6
+      },
+      {
+        "texto": "acaparan",
+        "inicio": 5.68,
+        "fin": 6.16
+      },
+      {
+        "texto": "la",
+        "inicio": 6.24,
+        "fin": 6.32
+      },
+      {
+        "texto": "memoria",
+        "inicio": 6.44,
+        "fin": 6.8
+      },
+      {
+        "texto": "DRAM,",
+        "inicio": 6.88,
+        "fin": 7.56
+      },
+      {
+        "texto": "y",
+        "inicio": 7.6,
+        "fin": 7.68
+      },
+      {
+        "texto": "eso",
+        "inicio": 7.76,
+        "fin": 7.92
+      },
+      {
+        "texto": "deja",
+        "inicio": 8,
+        "fin": 8.4
+      },
+      {
+        "texto": "muy",
+        "inicio": 8.44,
+        "fin": 8.64
+      },
+      {
+        "texto": "pocos",
+        "inicio": 8.72,
+        "fin": 8.96
+      },
+      {
+        "texto": "componentes",
+        "inicio": 9.04,
+        "fin": 9.6
+      },
+      {
+        "texto": "clave",
+        "inicio": 9.76,
+        "fin": 9.92
+      },
+      {
+        "texto": "para",
+        "inicio": 10,
+        "fin": 10.08
+      },
+      {
+        "texto": "los",
+        "inicio": 10.16,
+        "fin": 10.24
+      },
+      {
+        "texto": "celulares.",
+        "inicio": 10.32,
+        "fin": 11.44
+      }
+    ],
+    [
+      {
+        "texto": "Dime",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "en",
+        "inicio": 0.267,
+        "fin": 0.293
+      },
+      {
+        "texto": "los",
+        "inicio": 0.32,
+        "fin": 0.4
+      },
+      {
+        "texto": "comentarios:",
+        "inicio": 0.48,
+        "fin": 1.44
+      },
+      {
+        "texto": "¿vas",
+        "inicio": 1.48,
+        "fin": 1.68
+      },
+      {
+        "texto": "a",
+        "inicio": 1.74,
+        "fin": 1.8
+      },
+      {
+        "texto": "adelantar",
+        "inicio": 1.86,
+        "fin": 2.16
+      },
+      {
+        "texto": "tu",
+        "inicio": 2.24,
+        "fin": 2.32
+      },
+      {
+        "texto": "cambio",
+        "inicio": 2.36,
+        "fin": 2.56
+      },
+      {
+        "texto": "de",
+        "inicio": 2.64,
+        "fin": 2.72
+      },
+      {
+        "texto": "celular",
+        "inicio": 2.8,
+        "fin": 3.36
+      },
+      {
+        "texto": "o",
+        "inicio": 3.44,
+        "fin": 3.68
+      },
+      {
+        "texto": "esperarás",
+        "inicio": 3.76,
+        "fin": 4.24
+      },
+      {
+        "texto": "a",
+        "inicio": 4.28,
+        "fin": 4.32
+      },
+      {
+        "texto": "ver",
+        "inicio": 4.36,
+        "fin": 4.4
+      },
+      {
+        "texto": "los",
+        "inicio": 4.48,
+        "fin": 4.64
+      },
+      {
+        "texto": "precios?",
+        "inicio": 4.76,
+        "fin": 5.787
+      },
+      {
+        "texto": "Soy",
+        "inicio": 5.813,
+        "fin": 5.92
+      },
+      {
+        "texto": "DevMorado,",
+        "inicio": 6,
+        "fin": 6.76
+      },
+      {
+        "texto": "y",
+        "inicio": 6.8,
+        "fin": 6.84
+      },
+      {
+        "texto": "aquí",
+        "inicio": 6.88,
+        "fin": 7.04
+      },
+      {
+        "texto": "te",
+        "inicio": 7.08,
+        "fin": 7.12
+      },
+      {
+        "texto": "explico",
+        "inicio": 7.2,
+        "fin": 7.52
+      },
+      {
+        "texto": "la",
+        "inicio": 7.56,
+        "fin": 7.6
+      },
+      {
+        "texto": "tecnología",
+        "inicio": 7.68,
+        "fin": 8.4
+      },
+      {
+        "texto": "sin",
+        "inicio": 8.52,
+        "fin": 8.64
+      },
+      {
+        "texto": "rollos.",
+        "inicio": 8.72,
+        "fin": 9.48
+      },
+      {
+        "texto": "Síguenos",
+        "inicio": 9.52,
+        "fin": 9.92
+      },
+      {
+        "texto": "para",
+        "inicio": 10.04,
+        "fin": 10.16
+      },
+      {
+        "texto": "más",
+        "inicio": 10.24,
+        "fin": 10.4
+      },
+      {
+        "texto": "noticias.",
+        "inicio": 10.52,
+        "fin": 11.36
+      }
+    ]
+  ]
+}

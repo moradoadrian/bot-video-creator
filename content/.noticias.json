@@ -71,6 +71,62 @@
       "slug": "chamberlain-se-da-licencia-para-usar-tus-datos-en-",
       "fecha": "2026-12-04 18:00:15",
       "estado": "ok"
+    },
+    {
+      "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+      "titulo": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+      "tema": "California: exige un humano en lugar de un chatbot",
+      "slug": "california-exige-un-humano-en-lugar-de-un-chatbot",
+      "fecha": "2026-12-05 09:00:21",
+      "estado": "ok"
+    },
+    {
+      "link": "https://www.theverge.com/tech/1050940/yo-social-app-back",
+      "titulo": "Yo, one of the most pointless apps ever, is back",
+      "tema": "Yo, la app inútil de 2014, regresa tras una década",
+      "slug": "yo-la-app-inutil-de-2014-regresa-tras-una-decada",
+      "fecha": "2026-12-05 18:00:11",
+      "estado": "ok"
+    },
+    {
+      "link": "https://hipertextual.com/mobile/por-que-los-precios-de-los-moviles-subirian-hasta-un-30-en-2027/",
+      "titulo": "Tu próximo móvil podría ser hasta 30 % más caro en 2027, y la culpa es de lo que imaginas",
+      "tema": "Tu próximo móvil podría costar 30% más en 2027",
+      "slug": "tu-proximo-movil-podria-costar-30-mas-en-2027",
+      "fecha": "2026-12-06 09:00:17",
+      "estado": "ok"
+    },
+    {
+      "link": "https://www.xataka.com/opinion/openai-tiene-mala-pinta",
+      "titulo": "OpenAI tiene mala pinta",
+      "tema": "OpenAI en problemas: lo que revela el FT",
+      "slug": "openai-en-problemas-lo-que-revela-el-ft",
+      "fecha": "2026-12-06 18:00:17",
+      "estado": "ok"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+      "titulo": "DoorDash data breach leaks over 273M users’ addresses",
+      "tema": "DoorDash filtra datos de 273 millones de usuarios",
+      "slug": "doordash-filtra-datos-de-273-millones-de-usuarios",
+      "fecha": "2026-12-07 09:00:16",
+      "estado": "ok"
+    },
+    {
+      "link": "https://www.macrumors.com/2026/12/01/meta-working-on-new-irl-social-app/",
+      "titulo": "Meta Working on New IRL Social App",
+      "tema": "IRL, la nueva app de Meta para salir de casa",
+      "slug": "irl-la-nueva-app-de-meta-para-salir-de-casa",
+      "fecha": "2026-12-07 11:40:00",
+      "estado": "ok"
+    },
+    {
+      "link": "https://es.wired.com/articulos/mexico-autoriza-a-starlink-probar-su-tecnologia-de-internet-satelital-en-celulares",
+      "titulo": "México autoriza a Starlink probar su tecnología de internet satelital en celulares",
+      "tema": "Starlink probará internet satelital en celulares en México",
+      "slug": "starlink-probara-internet-satelital-en-celulares-e",
+      "fecha": "2026-12-08 09:00:17",
+      "estado": "ok"
     }
   ]
 }

@@ -1,0 +1,150 @@
+{
+  "slug": "tu-proximo-movil-podria-costar-30-mas-en-2027",
+  "tema": "Tu próximo móvil podría costar hasta 30% más en 2027 por la crisis de la RAM",
+  "gancho": {
+    "titulo": "¡Tu próximo celular costará más!",
+    "narracion": "Si pensabas cambiar de celular el próximo año, aguanta. Según un reporte de IDC, los precios podrían subir hasta treinta por ciento en dos mil veintisiete.",
+    "visual": {
+      "tipo": "titular",
+      "medio": "Hipertextual",
+      "titular": "Tu próximo móvil podría ser hasta 30 % más caro en 2027, y la culpa es de lo que imaginas",
+      "resumen": "Según un reporte de IDC, vía Android Authority",
+      "clave": "IDC",
+      "subrayar": "hasta 30 % más caro",
+      "claveSubrayar": "treinta por ciento"
+    }
+  },
+  "cierre": {
+    "titulo": "¿Cambiarías de celular ya?",
+    "narracion": "Dime en los comentarios: ¿vas a adelantar tu cambio de celular o esperarás a ver los precios? Soy DevMorado, y aquí te explico la tecnología sin rollos. Síguenos para más noticias."
+  },
+  "descripcion": "Según Hipertextual, un reporte de IDC (vía Android Authority) prevé que los celulares suban entre 10 y 30 % en 2027 por la crisis de la RAM. Te explico qué dice y qué falta por confirmarse.",
+  "hashtags": [
+    "#celulares",
+    "#smartphones",
+    "#ram",
+    "#precios",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué pasó?",
+      "narracion": "Según Hipertextual, que cita un reporte de IDC vía Android Authority, todas las marcas importantes encarecerían sus celulares entre diez y treinta por ciento en dos mil veintisiete. Todavía es una proyección, no algo confirmado.",
+      "visual": {
+        "tipo": "versus",
+        "lados": [
+          {
+            "texto": "Hoy",
+            "detalle": "Precios de 2026",
+            "icono": "pantalla",
+            "clave": "Hipertextual"
+          },
+          {
+            "texto": "2027",
+            "detalle": "Entre 10 y 30 % más",
+            "icono": "alerta",
+            "clave": "entre diez y treinta por ciento"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "no algo confirmado",
+        "resaltar": "confirmado"
+      }
+    },
+    {
+      "titulo": "Menos celulares",
+      "narracion": "IDC calcula que se enviarán unos novecientos cincuenta y tres millones de celulares, doce punto seis por ciento menos que en dos mil veintiséis. Sería la primera vez desde dos mil doce por debajo de mil millones.",
+      "visual": {
+        "tipo": "cifra",
+        "valor": 953,
+        "decimales": 0,
+        "sufijo": " M",
+        "texto": "Celulares enviados en 2027",
+        "detalle": "12.6 % menos que en 2026",
+        "clave": "novecientos cincuenta y tres millones"
+      }
+    },
+    {
+      "titulo": "El precio promedio",
+      "narracion": "El precio promedio de un smartphone llegaría a seiscientos ochenta y dos dólares en dos mil veintisiete, un aumento de dieciséis punto cinco por ciento. Y en dos mil veintiséis ya iba cerrando con una subida de casi veintinueve por ciento.",
+      "visual": {
+        "tipo": "cifra",
+        "valor": 682,
+        "decimales": 0,
+        "prefijo": "$",
+        "sufijo": " USD",
+        "texto": "Precio promedio en 2027",
+        "detalle": "16.5 % más que en 2026",
+        "clave": "seiscientos ochenta y dos dólares"
+      }
+    },
+    {
+      "titulo": "¿Quién la paga?",
+      "narracion": "El impacto se vería en todas las gamas. Los premium serían más caros, los de gama media y media-alta subirían de precio y podrían traer menos RAM, y los de gama baja podrían desaparecer.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          {
+            "texto": "Premium",
+            "detalle": "Aún más caros",
+            "icono": "carrito",
+            "clave": "premium"
+          },
+          {
+            "texto": "Gama media y alta",
+            "detalle": "Más precio, menos RAM",
+            "icono": "capas",
+            "clave": "media-alta"
+          },
+          {
+            "texto": "Gama baja",
+            "detalle": "Podrían desaparecer",
+            "icono": "alerta",
+            "clave": "gama baja"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "podrían desaparecer",
+        "resaltar": "desaparecer"
+      }
+    },
+    {
+      "titulo": "La culpa: la RAM",
+      "narracion": "El motivo es la crisis de la RAM. Según Hipertextual, los servidores de inteligencia artificial acaparan la memoria DRAM, y eso deja muy pocos componentes clave para los celulares.",
+      "visual": {
+        "tipo": "flujo",
+        "pasos": [
+          {
+            "texto": "Servidores de IA",
+            "detalle": "Acaparan la DRAM",
+            "icono": "servidor",
+            "clave": "servidores de inteligencia artificial"
+          },
+          {
+            "texto": "Menos memoria",
+            "detalle": "Para celulares",
+            "icono": "base-datos",
+            "clave": "memoria DRAM"
+          }
+        ],
+        "final": {
+          "texto": "Celulares más caros",
+          "detalle": "Proyección para 2027",
+          "icono": "carrito",
+          "clave": "muy pocos componentes"
+        }
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 6 dic 2026",
+  "portada": {
+    "titulo": "Celulares hasta 30% más caros",
+    "frase": "La crisis de la RAM llega a 2027"
+  }
+}

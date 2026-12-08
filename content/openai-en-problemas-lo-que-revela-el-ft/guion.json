@@ -1,0 +1,154 @@
+{
+  "slug": "openai-en-problemas-lo-que-revela-el-ft",
+  "tema": "OpenAI en problemas: lo que revela el Financial Times sobre sus finanzas",
+  "gancho": {
+    "titulo": "¿OpenAI en aprietos?",
+    "narracion": "Según Xataka, OpenAI lleva meses buscando dinero y no lo consigue. El Financial Times revela cuánto pierde la empresa de ChatGPT.",
+    "visual": {
+      "tipo": "titular",
+      "medio": "Xataka",
+      "titular": "OpenAI tiene mala pinta",
+      "resumen": "Un reportaje del Financial Times arroja luz sobre su situación económica",
+      "clave": "Xataka",
+      "subrayar": "mala pinta",
+      "claveSubrayar": "no lo consigue"
+    }
+  },
+  "cierre": {
+    "titulo": "¿Burbuja o futuro?",
+    "narracion": "¿Crees que OpenAI sale adelante o la IA es una burbuja? Cuéntame en los comentarios. Soy DevMorado y aquí te explico la tecnología sin rollos. Síguenos para más noticias."
+  },
+  "descripcion": "Según Xataka, un reportaje del Financial Times muestra que OpenAI no logra cerrar su ronda de inversión y acumula pérdidas enormes. Te explico las cifras y qué se estima hacia dos mil veintisiete.",
+  "hashtags": [
+    "#openai",
+    "#chatgpt",
+    "#anthropic",
+    "#inteligenciaartificial",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "La ronda que se encogió",
+      "narracion": "Desde septiembre, OpenAI busca una ronda de inversión. Pidió treinta mil millones de dólares, pero nadie se animó y tuvo que rebajarla a veinte mil millones. Todavía no se concreta.",
+      "visual": {
+        "tipo": "grafica",
+        "titulo": "Ronda de inversión",
+        "unidad": "mil M USD",
+        "barras": [
+          {
+            "etiqueta": "Original",
+            "valor": 30,
+            "clave": "treinta mil millones"
+          },
+          {
+            "etiqueta": "Rebajada",
+            "valor": 20,
+            "clave": "veinte mil millones"
+          }
+        ],
+        "destacar": 1
+      }
+    },
+    {
+      "titulo": "Cuánto pierde",
+      "narracion": "Según el Financial Times, OpenAI perdió trece mil millones de dólares en el tercer trimestre. El Wall Street Journal da una cifra menor, diez mil novecientos millones. Anthropic, en comparación, perdió quinientos sesenta y siete millones.",
+      "visual": {
+        "tipo": "cifra",
+        "valor": 13000,
+        "decimales": 0,
+        "prefijo": "$",
+        "sufijo": " M",
+        "texto": "Pérdida en el T3",
+        "detalle": "Según el Financial Times",
+        "clave": "trece mil millones"
+      }
+    },
+    {
+      "titulo": "El problema: los gratis",
+      "narracion": "El problema: ChatGPT tiene mil doscientos millones de usuarios semanales, pero solo cerca de cien millones pagan. Atender a los gratis cuesta carísimo: se estima unos catorce mil millones de dólares en inferencia este año.",
+      "visual": {
+        "tipo": "versus",
+        "lados": [
+          {
+            "texto": "Usuarios semanales",
+            "detalle": "1,200 millones",
+            "icono": "usuario",
+            "clave": "mil doscientos millones"
+          },
+          {
+            "texto": "Usuarios de pago",
+            "detalle": "Cerca de 100 millones",
+            "icono": "carrito",
+            "clave": "cien millones"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "cuesta carísimo",
+        "resaltar": "carísimo"
+      }
+    },
+    {
+      "titulo": "La vara de Anthropic",
+      "narracion": "Anthropic salió a bolsa en noviembre y ahora es la vara de medir. OpenAI aspira a valer casi lo mismo, pero un inversor dice al Financial Times que la diferencia debería ser mayor al veinte por ciento.",
+      "visual": {
+        "tipo": "flujo",
+        "pasos": [
+          {
+            "texto": "Anthropic en bolsa",
+            "detalle": "Salió en noviembre",
+            "icono": "torre",
+            "clave": "salió a bolsa"
+          },
+          {
+            "texto": "Referencia",
+            "detalle": "Vara de medir",
+            "icono": "lista",
+            "clave": "vara de medir"
+          },
+          {
+            "texto": "OpenAI aspira",
+            "detalle": "A valer casi lo mismo",
+            "icono": "rayo",
+            "clave": "casi lo mismo"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "¿Qué sigue?",
+      "narracion": "En marzo, OpenAI contemplaba quemar veinticinco mil millones de dólares en dos mil veintiséis y cincuenta y siete mil millones en dos mil veintisiete. Como no cotiza, sus cuentas no son públicas: son estimaciones.",
+      "visual": {
+        "tipo": "grafica",
+        "titulo": "Dinero a quemar",
+        "unidad": "mil M USD",
+        "barras": [
+          {
+            "etiqueta": "2026",
+            "valor": 25,
+            "clave": "veinticinco mil millones"
+          },
+          {
+            "etiqueta": "2027",
+            "valor": 57,
+            "clave": "cincuenta y siete mil millones"
+          }
+        ],
+        "destacar": 1
+      },
+      "impacto": {
+        "frase": "son estimaciones",
+        "resaltar": "estimaciones"
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 6 dic 2026",
+  "portada": {
+    "titulo": "OpenAI en problemas",
+    "frase": "Lo que revela el Financial Times"
+  }
+}

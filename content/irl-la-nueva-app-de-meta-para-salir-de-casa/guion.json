@@ -1,0 +1,161 @@
+{
+  "slug": "irl-la-nueva-app-de-meta-para-salir-de-casa",
+  "tema": "IRL, la nueva app de Meta para salir de casa",
+  "gancho": {
+    "titulo": "Meta quiere sacarte de casa",
+    "narracion": "Meta quiere sacarte de tu casa. Acaba de aparecer IRL, una app para encontrar qué hacer en la vida real. ¿Genial o sospechoso?",
+    "visual": {
+      "tipo": "imagen",
+      "imagenes": [
+        {
+          "src": "meta-irl/sitio-movil.png",
+          "texto": "IRL de Meta",
+          "detalle": "Cosas para hacer IRL",
+          "clave": "IRL"
+        }
+      ],
+      "logo": {
+        "src": "meta-irl/icono.png",
+        "clave": "IRL"
+      }
+    }
+  },
+  "cierre": {
+    "titulo": "¿Te animarías a usarla?",
+    "narracion": "¿Te animarías a usar IRL para salir más, aunque Meta sepa dónde andas? Cuéntame en los comentarios. Soy DevMorado y te explico la tecnología sin rollos. Síguenos para más noticias."
+  },
+  "descripcion": "Según la App Store, Meta prepara IRL, una app gratis para iPhone que reúne eventos locales y llegaría el 27 de abril de 2027. MacRumors y Techweez también la cubren, y te cuento qué datos declara que puede recolectar.",
+  "hashtags": [
+    "#meta",
+    "#irl",
+    "#apple",
+    "#privacidad",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué es IRL?",
+      "narracion": "Según la ficha de la App Store, IRL, de In Real Life, es una app de Meta para descubrir eventos locales: música en vivo, festivales, mercados y noches de trivia, todo en un solo lugar.",
+      "visual": {
+        "tipo": "titular",
+        "medio": "App Store",
+        "titular": "IRL: descubre eventos locales. Cosas por hacer, en la vida real",
+        "resumen": "App de Meta Platforms para iPhone, en preventa.",
+        "clave": "App Store",
+        "subrayar": "eventos locales",
+        "claveSubrayar": "eventos locales"
+      }
+    },
+    {
+      "titulo": "Cómo funciona",
+      "narracion": "Eliges un día y ves qué hay. Te recomienda eventos según tus gustos y lo que les late a tus amigos. Puedes marcar interés, compartir, comprar boletos, pedir indicaciones o agregarlo a tu calendario.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          {
+            "src": "meta-irl/app-1.jpg",
+            "texto": "Elige un día",
+            "detalle": "De hoy al finde",
+            "clave": "Eliges un día"
+          },
+          {
+            "src": "meta-irl/app-2.jpg",
+            "texto": "Para ti",
+            "detalle": "Tus gustos y tus amigos",
+            "clave": "recomienda eventos"
+          },
+          {
+            "src": "meta-irl/app-3.jpg",
+            "texto": "Compártelo",
+            "detalle": "Boletos, ruta, calendario",
+            "clave": "compartir"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "De dónde salen",
+      "narracion": "Según Techweez, reúne eventos de Facebook, Instagram, fuentes externas y de los propios usuarios. MacRumors añade que sus funciones se alimentan de los eventos de Facebook. Hoy esa info anda regada en flyers y calendarios.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          {
+            "texto": "Facebook",
+            "detalle": "Eventos de la red",
+            "icono": "usuario",
+            "clave": "Facebook"
+          },
+          {
+            "texto": "Instagram",
+            "detalle": "Eventos de la red",
+            "icono": "imagen",
+            "clave": "Instagram"
+          },
+          {
+            "texto": "Fuentes externas",
+            "detalle": "Fuera de Meta",
+            "icono": "nube",
+            "clave": "fuentes externas"
+          },
+          {
+            "texto": "Usuarios",
+            "detalle": "Eventos propios",
+            "icono": "formulario",
+            "clave": "propios usuarios"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "La letra chiquita",
+      "narracion": "Ojo con la privacidad. Meta declara en la App Store que puede recolectar tu ubicación, contacto, historial de búsqueda y de navegación. Techweez dice que parte puede usarse para publicidad de terceros. Apple aclara que no verifica esas declaraciones.",
+      "visual": {
+        "tipo": "alerta",
+        "nivel": "aviso",
+        "titulo": "Datos que puede recolectar",
+        "texto": "Ubicación, contacto, búsqueda y navegación. Lo declara el desarrollador.",
+        "boton": "Ver privacidad",
+        "clave": "ubicación"
+      },
+      "impacto": {
+        "frase": "no verifica esas declaraciones",
+        "resaltar": "verifica"
+      }
+    },
+    {
+      "titulo": "¿Cuándo llega?",
+      "narracion": "Por ahora está en preventa, solo para iPhone y gratis, con lanzamiento esperado el veintisiete de abril de dos mil veintisiete. Es para mayores de dieciocho. La ficha no aclara si llegará a México.",
+      "visual": {
+        "tipo": "timeline",
+        "titulo": "Camino de IRL",
+        "hitos": [
+          {
+            "fecha": "Ahora",
+            "texto": "En preventa",
+            "detalle": "Solo iPhone y gratis",
+            "clave": "preventa"
+          },
+          {
+            "fecha": "27 abr 2027",
+            "texto": "Lanzamiento esperado",
+            "detalle": "Fecha de la App Store",
+            "clave": "veintisiete de abril"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "llegará a México",
+        "resaltar": "México"
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 7 dic 2026",
+  "portada": {
+    "titulo": "IRL, la app de Meta",
+    "frase": "Para que salgas de casa"
+  }
+}

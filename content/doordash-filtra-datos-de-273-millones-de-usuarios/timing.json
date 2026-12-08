@@ -1,0 +1,1248 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    11.23,
+    14.52,
+    14.03,
+    15.39,
+    15.23,
+    14.11,
+    10.27
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "Si",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "has",
+        "inicio": 0.24,
+        "fin": 0.32
+      },
+      {
+        "texto": "pedido",
+        "inicio": 0.44,
+        "fin": 0.56
+      },
+      {
+        "texto": "comida",
+        "inicio": 0.64,
+        "fin": 0.96
+      },
+      {
+        "texto": "en",
+        "inicio": 1,
+        "fin": 1.04
+      },
+      {
+        "texto": "DoorDash,",
+        "inicio": 1.12,
+        "fin": 1.92
+      },
+      {
+        "texto": "ponte",
+        "inicio": 1.96,
+        "fin": 2.24
+      },
+      {
+        "texto": "truchas:",
+        "inicio": 2.32,
+        "fin": 3.2
+      },
+      {
+        "texto": "según",
+        "inicio": 3.28,
+        "fin": 3.52
+      },
+      {
+        "texto": "TechCrunch,",
+        "inicio": 3.6,
+        "fin": 4.48
+      },
+      {
+        "texto": "hackers",
+        "inicio": 4.6,
+        "fin": 4.88
+      },
+      {
+        "texto": "robaron",
+        "inicio": 4.96,
+        "fin": 5.28
+      },
+      {
+        "texto": "datos",
+        "inicio": 5.44,
+        "fin": 5.6
+      },
+      {
+        "texto": "de",
+        "inicio": 5.64,
+        "fin": 5.68
+      },
+      {
+        "texto": "más",
+        "inicio": 5.76,
+        "fin": 5.92
+      },
+      {
+        "texto": "de",
+        "inicio": 6,
+        "fin": 6.08
+      },
+      {
+        "texto": "doscientos",
+        "inicio": 6.24,
+        "fin": 6.8
+      },
+      {
+        "texto": "setenta",
+        "inicio": 6.88,
+        "fin": 7.2
+      },
+      {
+        "texto": "y",
+        "inicio": 7.28,
+        "fin": 7.36
+      },
+      {
+        "texto": "tres",
+        "inicio": 7.44,
+        "fin": 7.52
+      },
+      {
+        "texto": "millones",
+        "inicio": 7.68,
+        "fin": 8.16
+      },
+      {
+        "texto": "de",
+        "inicio": 8.24,
+        "fin": 8.32
+      },
+      {
+        "texto": "clientes,",
+        "inicio": 8.4,
+        "fin": 9.2
+      },
+      {
+        "texto": "¡incluyendo",
+        "inicio": 9.307,
+        "fin": 9.92
+      },
+      {
+        "texto": "dónde",
+        "inicio": 10.16,
+        "fin": 10.48
+      },
+      {
+        "texto": "vives!",
+        "inicio": 10.56,
+        "fin": 11.2
+      }
+    ],
+    [
+      {
+        "texto": "Según",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "TechCrunch,",
+        "inicio": 0.4,
+        "fin": 1.2
+      },
+      {
+        "texto": "un",
+        "inicio": 1.28,
+        "fin": 1.36
+      },
+      {
+        "texto": "ciberataque",
+        "inicio": 1.467,
+        "fin": 1.92
+      },
+      {
+        "texto": "a",
+        "inicio": 2,
+        "fin": 2.08
+      },
+      {
+        "texto": "DoorDash",
+        "inicio": 2.2,
+        "fin": 2.56
+      },
+      {
+        "texto": "en",
+        "inicio": 2.6,
+        "fin": 2.64
+      },
+      {
+        "texto": "noviembre",
+        "inicio": 2.72,
+        "fin": 3.36
+      },
+      {
+        "texto": "afectó",
+        "inicio": 3.44,
+        "fin": 3.76
+      },
+      {
+        "texto": "a",
+        "inicio": 3.8,
+        "fin": 3.84
+      },
+      {
+        "texto": "más",
+        "inicio": 3.92,
+        "fin": 4
+      },
+      {
+        "texto": "de",
+        "inicio": 4.08,
+        "fin": 4.16
+      },
+      {
+        "texto": "doscientos",
+        "inicio": 4.32,
+        "fin": 4.8
+      },
+      {
+        "texto": "setenta",
+        "inicio": 4.92,
+        "fin": 5.2
+      },
+      {
+        "texto": "y",
+        "inicio": 5.36,
+        "fin": 5.413
+      },
+      {
+        "texto": "tres",
+        "inicio": 5.467,
+        "fin": 5.52
+      },
+      {
+        "texto": "millones",
+        "inicio": 5.68,
+        "fin": 6.16
+      },
+      {
+        "texto": "de",
+        "inicio": 6.24,
+        "fin": 6.32
+      },
+      {
+        "texto": "clientes.",
+        "inicio": 6.84,
+        "fin": 7.4
+      },
+      {
+        "texto": "La",
+        "inicio": 7.44,
+        "fin": 7.52
+      },
+      {
+        "texto": "cifra",
+        "inicio": 7.56,
+        "fin": 7.84
+      },
+      {
+        "texto": "viene",
+        "inicio": 7.88,
+        "fin": 8.08
+      },
+      {
+        "texto": "de",
+        "inicio": 8.16,
+        "fin": 8.32
+      },
+      {
+        "texto": "Have",
+        "inicio": 8.4,
+        "fin": 8.48
+      },
+      {
+        "texto": "I",
+        "inicio": 8.64,
+        "fin": 8.72
+      },
+      {
+        "texto": "Been",
+        "inicio": 8.8,
+        "fin": 8.88
+      },
+      {
+        "texto": "Pwned,",
+        "inicio": 8.92,
+        "fin": 9.56
+      },
+      {
+        "texto": "el",
+        "inicio": 9.6,
+        "fin": 9.68
+      },
+      {
+        "texto": "servicio",
+        "inicio": 9.8,
+        "fin": 10.08
+      },
+      {
+        "texto": "de",
+        "inicio": 10.12,
+        "fin": 10.16
+      },
+      {
+        "texto": "avisos",
+        "inicio": 10.32,
+        "fin": 10.52
+      },
+      {
+        "texto": "de",
+        "inicio": 10.56,
+        "fin": 10.64
+      },
+      {
+        "texto": "filtraciones",
+        "inicio": 10.76,
+        "fin": 11.28
+      },
+      {
+        "texto": "de",
+        "inicio": 11.36,
+        "fin": 11.44
+      },
+      {
+        "texto": "Troy",
+        "inicio": 11.48,
+        "fin": 11.68
+      },
+      {
+        "texto": "Hunt,",
+        "inicio": 11.76,
+        "fin": 12.267
+      },
+      {
+        "texto": "que",
+        "inicio": 12.293,
+        "fin": 12.32
+      },
+      {
+        "texto": "recibió",
+        "inicio": 12.44,
+        "fin": 12.72
+      },
+      {
+        "texto": "una",
+        "inicio": 12.84,
+        "fin": 12.96
+      },
+      {
+        "texto": "copia",
+        "inicio": 13,
+        "fin": 13.2
+      },
+      {
+        "texto": "de",
+        "inicio": 13.28,
+        "fin": 13.36
+      },
+      {
+        "texto": "los",
+        "inicio": 13.4,
+        "fin": 13.44
+      },
+      {
+        "texto": "datos.",
+        "inicio": 13.52,
+        "fin": 14.56
+      }
+    ],
+    [
+      {
+        "texto": "La",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "filtración",
+        "inicio": 0.16,
+        "fin": 0.64
+      },
+      {
+        "texto": "incluye",
+        "inicio": 0.76,
+        "fin": 1.12
+      },
+      {
+        "texto": "nombres,",
+        "inicio": 1.16,
+        "fin": 1.76
+      },
+      {
+        "texto": "correos,",
+        "inicio": 1.84,
+        "fin": 2.48
+      },
+      {
+        "texto": "teléfonos",
+        "inicio": 2.6,
+        "fin": 3.2
+      },
+      {
+        "texto": "y",
+        "inicio": 3.28,
+        "fin": 3.32
+      },
+      {
+        "texto": "las",
+        "inicio": 3.36,
+        "fin": 3.44
+      },
+      {
+        "texto": "direcciones",
+        "inicio": 3.52,
+        "fin": 4.08
+      },
+      {
+        "texto": "donde",
+        "inicio": 4.16,
+        "fin": 4.32
+      },
+      {
+        "texto": "se",
+        "inicio": 4.36,
+        "fin": 4.4
+      },
+      {
+        "texto": "entregan",
+        "inicio": 4.48,
+        "fin": 4.76
+      },
+      {
+        "texto": "los",
+        "inicio": 4.8,
+        "fin": 4.96
+      },
+      {
+        "texto": "pedidos.",
+        "inicio": 5.04,
+        "fin": 6.04
+      },
+      {
+        "texto": "Es",
+        "inicio": 6.08,
+        "fin": 6.16
+      },
+      {
+        "texto": "delicado",
+        "inicio": 6.24,
+        "fin": 6.8
+      },
+      {
+        "texto": "porque",
+        "inicio": 6.88,
+        "fin": 7.04
+      },
+      {
+        "texto": "revela",
+        "inicio": 7.12,
+        "fin": 7.52
+      },
+      {
+        "texto": "dónde",
+        "inicio": 7.56,
+        "fin": 7.84
+      },
+      {
+        "texto": "vive",
+        "inicio": 7.92,
+        "fin": 8.16
+      },
+      {
+        "texto": "o",
+        "inicio": 8.2,
+        "fin": 8.24
+      },
+      {
+        "texto": "trabaja",
+        "inicio": 8.32,
+        "fin": 8.64
+      },
+      {
+        "texto": "la",
+        "inicio": 8.72,
+        "fin": 8.8
+      },
+      {
+        "texto": "gente.",
+        "inicio": 8.84,
+        "fin": 9.8
+      },
+      {
+        "texto": "Ojo:",
+        "inicio": 9.84,
+        "fin": 10.56
+      },
+      {
+        "texto": "no",
+        "inicio": 10.64,
+        "fin": 10.72
+      },
+      {
+        "texto": "se",
+        "inicio": 10.76,
+        "fin": 10.8
+      },
+      {
+        "texto": "mencionan",
+        "inicio": 10.88,
+        "fin": 11.28
+      },
+      {
+        "texto": "contraseñas",
+        "inicio": 11.4,
+        "fin": 12.08
+      },
+      {
+        "texto": "ni",
+        "inicio": 12.16,
+        "fin": 12.24
+      },
+      {
+        "texto": "datos",
+        "inicio": 12.32,
+        "fin": 12.56
+      },
+      {
+        "texto": "de",
+        "inicio": 12.6,
+        "fin": 12.64
+      },
+      {
+        "texto": "tarjetas.",
+        "inicio": 12.72,
+        "fin": 14.08
+      }
+    ],
+    [
+      {
+        "texto": "DoorDash",
+        "inicio": 0,
+        "fin": 0.56
+      },
+      {
+        "texto": "dice",
+        "inicio": 0.64,
+        "fin": 0.88
+      },
+      {
+        "texto": "que",
+        "inicio": 0.92,
+        "fin": 0.96
+      },
+      {
+        "texto": "los",
+        "inicio": 1.04,
+        "fin": 1.12
+      },
+      {
+        "texto": "hackers",
+        "inicio": 1.2,
+        "fin": 1.6
+      },
+      {
+        "texto": "usaron",
+        "inicio": 1.68,
+        "fin": 2
+      },
+      {
+        "texto": "herramientas",
+        "inicio": 2.053,
+        "fin": 2.56
+      },
+      {
+        "texto": "de",
+        "inicio": 2.64,
+        "fin": 2.693
+      },
+      {
+        "texto": "inteligencia",
+        "inicio": 2.747,
+        "fin": 3.2
+      },
+      {
+        "texto": "artificial",
+        "inicio": 3.28,
+        "fin": 3.84
+      },
+      {
+        "texto": "para",
+        "inicio": 3.92,
+        "fin": 4
+      },
+      {
+        "texto": "entrar.",
+        "inicio": 4.12,
+        "fin": 5.013
+      },
+      {
+        "texto": "Aprovecharon",
+        "inicio": 5.067,
+        "fin": 5.68
+      },
+      {
+        "texto": "una",
+        "inicio": 5.8,
+        "fin": 5.92
+      },
+      {
+        "texto": "vulnerabilidad",
+        "inicio": 6.027,
+        "fin": 6.72
+      },
+      {
+        "texto": "que",
+        "inicio": 6.76,
+        "fin": 6.8
+      },
+      {
+        "texto": "la",
+        "inicio": 6.88,
+        "fin": 7.067
+      },
+      {
+        "texto": "empresa",
+        "inicio": 7.253,
+        "fin": 7.44
+      },
+      {
+        "texto": "no",
+        "inicio": 7.52,
+        "fin": 7.6
+      },
+      {
+        "texto": "precisó",
+        "inicio": 7.68,
+        "fin": 8.16
+      },
+      {
+        "texto": "para",
+        "inicio": 8.24,
+        "fin": 8.4
+      },
+      {
+        "texto": "robar",
+        "inicio": 8.48,
+        "fin": 8.72
+      },
+      {
+        "texto": "datos.",
+        "inicio": 9.28,
+        "fin": 9.88
+      },
+      {
+        "texto": "Ya",
+        "inicio": 9.92,
+        "fin": 10
+      },
+      {
+        "texto": "cerró",
+        "inicio": 10.08,
+        "fin": 10.267
+      },
+      {
+        "texto": "el",
+        "inicio": 10.293,
+        "fin": 10.32
+      },
+      {
+        "texto": "acceso",
+        "inicio": 10.4,
+        "fin": 10.88
+      },
+      {
+        "texto": "y",
+        "inicio": 10.96,
+        "fin": 11.04
+      },
+      {
+        "texto": "parchó",
+        "inicio": 11.12,
+        "fin": 11.32
+      },
+      {
+        "texto": "los",
+        "inicio": 11.36,
+        "fin": 11.44
+      },
+      {
+        "texto": "sistemas,",
+        "inicio": 11.56,
+        "fin": 12.28
+      },
+      {
+        "texto": "pero",
+        "inicio": 12.32,
+        "fin": 12.6
+      },
+      {
+        "texto": "no",
+        "inicio": 12.64,
+        "fin": 12.72
+      },
+      {
+        "texto": "sabe",
+        "inicio": 12.8,
+        "fin": 13.12
+      },
+      {
+        "texto": "quién",
+        "inicio": 13.2,
+        "fin": 13.44
+      },
+      {
+        "texto": "fue",
+        "inicio": 13.52,
+        "fin": 13.92
+      },
+      {
+        "texto": "ni",
+        "inicio": 14,
+        "fin": 14.16
+      },
+      {
+        "texto": "por",
+        "inicio": 14.24,
+        "fin": 14.32
+      },
+      {
+        "texto": "qué.",
+        "inicio": 14.4,
+        "fin": 15.44
+      }
+    ],
+    [
+      {
+        "texto": "Según",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "TechCrunch,",
+        "inicio": 0.4,
+        "fin": 1.2
+      },
+      {
+        "texto": "DoorDash",
+        "inicio": 1.32,
+        "fin": 1.76
+      },
+      {
+        "texto": "es",
+        "inicio": 1.8,
+        "fin": 1.84
+      },
+      {
+        "texto": "de",
+        "inicio": 1.92,
+        "fin": 2
+      },
+      {
+        "texto": "las",
+        "inicio": 2.12,
+        "fin": 2.24
+      },
+      {
+        "texto": "últimas",
+        "inicio": 2.32,
+        "fin": 2.64
+      },
+      {
+        "texto": "empresas",
+        "inicio": 2.72,
+        "fin": 3.12
+      },
+      {
+        "texto": "golpeadas",
+        "inicio": 3.16,
+        "fin": 3.68
+      },
+      {
+        "texto": "por",
+        "inicio": 3.76,
+        "fin": 3.84
+      },
+      {
+        "texto": "ataques",
+        "inicio": 3.96,
+        "fin": 4.24
+      },
+      {
+        "texto": "con",
+        "inicio": 4.32,
+        "fin": 4.4
+      },
+      {
+        "texto": "IA",
+        "inicio": 4.56,
+        "fin": 4.84
+      },
+      {
+        "texto": "este",
+        "inicio": 4.88,
+        "fin": 5.12
+      },
+      {
+        "texto": "año.",
+        "inicio": 5.2,
+        "fin": 5.96
+      },
+      {
+        "texto": "Es",
+        "inicio": 6,
+        "fin": 6.08
+      },
+      {
+        "texto": "su",
+        "inicio": 6.12,
+        "fin": 6.16
+      },
+      {
+        "texto": "segunda",
+        "inicio": 6.24,
+        "fin": 6.64
+      },
+      {
+        "texto": "filtración",
+        "inicio": 6.72,
+        "fin": 7.12
+      },
+      {
+        "texto": "conocida:",
+        "inicio": 7.2,
+        "fin": 8.04
+      },
+      {
+        "texto": "en",
+        "inicio": 8.08,
+        "fin": 8.16
+      },
+      {
+        "texto": "dos",
+        "inicio": 8.2,
+        "fin": 8.24
+      },
+      {
+        "texto": "mil",
+        "inicio": 8.32,
+        "fin": 8.4
+      },
+      {
+        "texto": "diecinueve",
+        "inicio": 8.48,
+        "fin": 9.04
+      },
+      {
+        "texto": "fueron",
+        "inicio": 9.093,
+        "fin": 9.44
+      },
+      {
+        "texto": "cuatro",
+        "inicio": 9.48,
+        "fin": 9.76
+      },
+      {
+        "texto": "punto",
+        "inicio": 9.84,
+        "fin": 10.16
+      },
+      {
+        "texto": "nueve",
+        "inicio": 10.2,
+        "fin": 10.4
+      },
+      {
+        "texto": "millones",
+        "inicio": 10.48,
+        "fin": 10.88
+      },
+      {
+        "texto": "de",
+        "inicio": 10.96,
+        "fin": 11.04
+      },
+      {
+        "texto": "registros;",
+        "inicio": 11.24,
+        "fin": 12.04
+      },
+      {
+        "texto": "ahora,",
+        "inicio": 12.08,
+        "fin": 12.72
+      },
+      {
+        "texto": "doscientos",
+        "inicio": 12.8,
+        "fin": 13.2
+      },
+      {
+        "texto": "setenta",
+        "inicio": 13.28,
+        "fin": 13.6
+      },
+      {
+        "texto": "y",
+        "inicio": 13.68,
+        "fin": 13.72
+      },
+      {
+        "texto": "tres",
+        "inicio": 13.76,
+        "fin": 13.92
+      },
+      {
+        "texto": "millones.",
+        "inicio": 14.04,
+        "fin": 15.28
+      }
+    ],
+    [
+      {
+        "texto": "DoorDash",
+        "inicio": 0,
+        "fin": 0.56
+      },
+      {
+        "texto": "dice",
+        "inicio": 0.68,
+        "fin": 0.8
+      },
+      {
+        "texto": "que",
+        "inicio": 0.88,
+        "fin": 0.96
+      },
+      {
+        "texto": "avisó",
+        "inicio": 1.12,
+        "fin": 1.36
+      },
+      {
+        "texto": "a",
+        "inicio": 1.4,
+        "fin": 1.44
+      },
+      {
+        "texto": "los",
+        "inicio": 1.52,
+        "fin": 1.6
+      },
+      {
+        "texto": "usuarios",
+        "inicio": 1.8,
+        "fin": 2
+      },
+      {
+        "texto": "afectados",
+        "inicio": 2.08,
+        "fin": 2.72
+      },
+      {
+        "texto": "y",
+        "inicio": 2.8,
+        "fin": 2.88
+      },
+      {
+        "texto": "que",
+        "inicio": 2.92,
+        "fin": 2.96
+      },
+      {
+        "texto": "usa",
+        "inicio": 3.04,
+        "fin": 3.36
+      },
+      {
+        "texto": "IA",
+        "inicio": 3.52,
+        "fin": 3.84
+      },
+      {
+        "texto": "para",
+        "inicio": 3.92,
+        "fin": 4.08
+      },
+      {
+        "texto": "encontrar",
+        "inicio": 4.16,
+        "fin": 4.72
+      },
+      {
+        "texto": "y",
+        "inicio": 4.76,
+        "fin": 4.8
+      },
+      {
+        "texto": "corregir",
+        "inicio": 4.88,
+        "fin": 5.28
+      },
+      {
+        "texto": "fallas.",
+        "inicio": 5.4,
+        "fin": 6.16
+      },
+      {
+        "texto": "No",
+        "inicio": 6.24,
+        "fin": 6.32
+      },
+      {
+        "texto": "aclaró",
+        "inicio": 6.4,
+        "fin": 6.773
+      },
+      {
+        "texto": "a",
+        "inicio": 6.827,
+        "fin": 6.88
+      },
+      {
+        "texto": "cuántos",
+        "inicio": 6.92,
+        "fin": 7.2
+      },
+      {
+        "texto": "notificó.",
+        "inicio": 7.28,
+        "fin": 8.507
+      },
+      {
+        "texto": "Mientras",
+        "inicio": 8.533,
+        "fin": 8.8
+      },
+      {
+        "texto": "tanto,",
+        "inicio": 8.84,
+        "fin": 9.413
+      },
+      {
+        "texto": "desconfía",
+        "inicio": 9.467,
+        "fin": 9.84
+      },
+      {
+        "texto": "de",
+        "inicio": 9.92,
+        "fin": 9.96
+      },
+      {
+        "texto": "mensajes",
+        "inicio": 10,
+        "fin": 10.48
+      },
+      {
+        "texto": "raros",
+        "inicio": 10.56,
+        "fin": 10.88
+      },
+      {
+        "texto": "que",
+        "inicio": 10.96,
+        "fin": 11.04
+      },
+      {
+        "texto": "digan",
+        "inicio": 11.08,
+        "fin": 11.36
+      },
+      {
+        "texto": "ser",
+        "inicio": 11.44,
+        "fin": 11.52
+      },
+      {
+        "texto": "de",
+        "inicio": 11.56,
+        "fin": 11.6
+      },
+      {
+        "texto": "la",
+        "inicio": 11.68,
+        "fin": 11.76
+      },
+      {
+        "texto": "app,",
+        "inicio": 11.84,
+        "fin": 12.293
+      },
+      {
+        "texto": "porque",
+        "inicio": 12.347,
+        "fin": 12.56
+      },
+      {
+        "texto": "tienen",
+        "inicio": 12.6,
+        "fin": 12.88
+      },
+      {
+        "texto": "tus",
+        "inicio": 12.92,
+        "fin": 13.04
+      },
+      {
+        "texto": "datos.",
+        "inicio": 13.56,
+        "fin": 14.16
+      }
+    ],
+    [
+      {
+        "texto": "Dime",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "en",
+        "inicio": 0.2,
+        "fin": 0.24
+      },
+      {
+        "texto": "los",
+        "inicio": 0.32,
+        "fin": 0.4
+      },
+      {
+        "texto": "comentarios:",
+        "inicio": 0.48,
+        "fin": 1.36
+      },
+      {
+        "texto": "¿vas",
+        "inicio": 1.4,
+        "fin": 1.52
+      },
+      {
+        "texto": "a",
+        "inicio": 1.6,
+        "fin": 1.64
+      },
+      {
+        "texto": "seguir",
+        "inicio": 1.68,
+        "fin": 1.92
+      },
+      {
+        "texto": "usando",
+        "inicio": 2,
+        "fin": 2.32
+      },
+      {
+        "texto": "apps",
+        "inicio": 2.44,
+        "fin": 2.56
+      },
+      {
+        "texto": "de",
+        "inicio": 2.6,
+        "fin": 2.64
+      },
+      {
+        "texto": "entrega",
+        "inicio": 2.72,
+        "fin": 3.04
+      },
+      {
+        "texto": "después",
+        "inicio": 3.16,
+        "fin": 3.44
+      },
+      {
+        "texto": "de",
+        "inicio": 3.48,
+        "fin": 3.52
+      },
+      {
+        "texto": "esto?",
+        "inicio": 3.68,
+        "fin": 4.72
+      },
+      {
+        "texto": "Soy",
+        "inicio": 4.76,
+        "fin": 4.96
+      },
+      {
+        "texto": "DevMorado,",
+        "inicio": 5.08,
+        "fin": 5.76
+      },
+      {
+        "texto": "y",
+        "inicio": 5.8,
+        "fin": 5.84
+      },
+      {
+        "texto": "aquí",
+        "inicio": 5.92,
+        "fin": 6.08
+      },
+      {
+        "texto": "te",
+        "inicio": 6.12,
+        "fin": 6.16
+      },
+      {
+        "texto": "explico",
+        "inicio": 6.24,
+        "fin": 6.56
+      },
+      {
+        "texto": "la",
+        "inicio": 6.6,
+        "fin": 6.64
+      },
+      {
+        "texto": "tecnología",
+        "inicio": 6.72,
+        "fin": 7.36
+      },
+      {
+        "texto": "sin",
+        "inicio": 7.52,
+        "fin": 7.76
+      },
+      {
+        "texto": "rollos.",
+        "inicio": 7.84,
+        "fin": 8.64
+      },
+      {
+        "texto": "Síguenos",
+        "inicio": 8.68,
+        "fin": 9.04
+      },
+      {
+        "texto": "para",
+        "inicio": 9.12,
+        "fin": 9.28
+      },
+      {
+        "texto": "más",
+        "inicio": 9.36,
+        "fin": 9.52
+      },
+      {
+        "texto": "noticias.",
+        "inicio": 9.6,
+        "fin": 10.32
+      }
+    ]
+  ]
+}

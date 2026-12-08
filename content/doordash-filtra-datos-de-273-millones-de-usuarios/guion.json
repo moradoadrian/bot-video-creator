@@ -1,0 +1,157 @@
+{
+  "slug": "doordash-filtra-datos-de-273-millones-de-usuarios",
+  "tema": "DoorDash filtra datos de 273 millones de usuarios: qué se robaron y qué hacer",
+  "gancho": {
+    "titulo": "¡Filtran datos de DoorDash!",
+    "narracion": "Si has pedido comida en DoorDash, ponte truchas: según TechCrunch, hackers robaron datos de más de doscientos setenta y tres millones de clientes, ¡incluyendo dónde vives!",
+    "visual": {
+      "tipo": "cifra",
+      "valor": 273,
+      "decimales": 0,
+      "sufijo": " M",
+      "texto": "Clientes afectados",
+      "detalle": "Según Have I Been Pwned",
+      "clave": "doscientos setenta y tres millones"
+    }
+  },
+  "cierre": {
+    "titulo": "¿Sigues pidiendo comida?",
+    "narracion": "Dime en los comentarios: ¿vas a seguir usando apps de entrega después de esto? Soy DevMorado, y aquí te explico la tecnología sin rollos. Síguenos para más noticias."
+  },
+  "descripcion": "Según TechCrunch, una filtración en DoorDash afectó a más de 273 millones de clientes, de acuerdo con Have I Been Pwned. Te explico qué datos se expusieron y qué dijo la empresa.",
+  "hashtags": [
+    "#doordash",
+    "#ciberseguridad",
+    "#filtracion",
+    "#privacidad",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué pasó?",
+      "narracion": "Según TechCrunch, un ciberataque a DoorDash en noviembre afectó a más de doscientos setenta y tres millones de clientes. La cifra viene de Have I Been Pwned, el servicio de avisos de filtraciones de Troy Hunt, que recibió una copia de los datos.",
+      "visual": {
+        "tipo": "titular",
+        "medio": "TechCrunch",
+        "titular": "Filtración de DoorDash expone las direcciones de más de 273 millones de usuarios",
+        "clave": "TechCrunch",
+        "subrayar": "273 millones de usuarios",
+        "claveSubrayar": "Have I Been Pwned"
+      }
+    },
+    {
+      "titulo": "Qué datos salieron",
+      "narracion": "La filtración incluye nombres, correos, teléfonos y las direcciones donde se entregan los pedidos. Es delicado porque revela dónde vive o trabaja la gente. Ojo: no se mencionan contraseñas ni datos de tarjetas.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          {
+            "texto": "Nombres",
+            "icono": "usuario",
+            "clave": "nombres"
+          },
+          {
+            "texto": "Correos",
+            "icono": "formulario",
+            "clave": "correos"
+          },
+          {
+            "texto": "Teléfonos",
+            "icono": "antena",
+            "clave": "teléfonos"
+          },
+          {
+            "texto": "Direcciones",
+            "detalle": "Donde entregan pedidos",
+            "icono": "torre",
+            "clave": "direcciones"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "dónde vive o trabaja",
+        "resaltar": "dónde"
+      }
+    },
+    {
+      "titulo": "¿Cómo lo hicieron?",
+      "narracion": "DoorDash dice que los hackers usaron herramientas de inteligencia artificial para entrar. Aprovecharon una vulnerabilidad que la empresa no precisó para robar datos. Ya cerró el acceso y parchó los sistemas, pero no sabe quién fue ni por qué.",
+      "visual": {
+        "tipo": "flujo",
+        "pasos": [
+          {
+            "texto": "Herramientas de IA",
+            "icono": "engrane",
+            "clave": "inteligencia artificial"
+          },
+          {
+            "texto": "Vulnerabilidad",
+            "detalle": "No especificada",
+            "icono": "alerta",
+            "clave": "vulnerabilidad"
+          },
+          {
+            "texto": "Datos robados",
+            "icono": "base-datos",
+            "clave": "datos"
+          }
+        ],
+        "final": {
+          "texto": "Acceso cerrado",
+          "icono": "escudo",
+          "clave": "parchó"
+        }
+      }
+    },
+    {
+      "titulo": "Ya van varias",
+      "narracion": "Según TechCrunch, DoorDash es de las últimas empresas golpeadas por ataques con IA este año. Es su segunda filtración conocida: en dos mil diecinueve fueron cuatro punto nueve millones de registros; ahora, doscientos setenta y tres millones.",
+      "visual": {
+        "tipo": "grafica",
+        "titulo": "Registros afectados",
+        "unidad": "millones",
+        "barras": [
+          {
+            "etiqueta": "2019",
+            "valor": 4.9,
+            "clave": "cuatro punto nueve millones"
+          },
+          {
+            "etiqueta": "Esta vez",
+            "valor": 273,
+            "clave": "doscientos setenta y tres"
+          }
+        ],
+        "destacar": 1
+      }
+    },
+    {
+      "titulo": "¿Qué sigue?",
+      "narracion": "DoorDash dice que avisó a los usuarios afectados y que usa IA para encontrar y corregir fallas. No aclaró a cuántos notificó. Mientras tanto, desconfía de mensajes raros que digan ser de la app, porque tienen tus datos.",
+      "visual": {
+        "tipo": "celular",
+        "app": "Correo",
+        "notificaciones": [
+          {
+            "titulo": "Aviso de seguridad",
+            "texto": "DoorDash dice que notificó a los usuarios afectados",
+            "clave": "avisó"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "desconfía de mensajes raros",
+        "resaltar": "desconfía"
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 7 dic 2026",
+  "portada": {
+    "titulo": "DoorDash filtra tus datos",
+    "frase": "273 millones de usuarios afectados"
+  }
+}

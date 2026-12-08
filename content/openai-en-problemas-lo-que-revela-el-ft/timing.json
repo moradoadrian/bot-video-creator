@@ -1,0 +1,1138 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    8.83,
+    12.36,
+    15.49,
+    15.15,
+    13.09,
+    13.87,
+    10.45
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "Según",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "Xataka,",
+        "inicio": 0.36,
+        "fin": 1.12
+      },
+      {
+        "texto": "OpenAI",
+        "inicio": 1.2,
+        "fin": 1.84
+      },
+      {
+        "texto": "lleva",
+        "inicio": 1.893,
+        "fin": 2.24
+      },
+      {
+        "texto": "meses",
+        "inicio": 2.36,
+        "fin": 2.64
+      },
+      {
+        "texto": "buscando",
+        "inicio": 2.72,
+        "fin": 3.04
+      },
+      {
+        "texto": "dinero",
+        "inicio": 3.16,
+        "fin": 3.52
+      },
+      {
+        "texto": "y",
+        "inicio": 3.6,
+        "fin": 3.68
+      },
+      {
+        "texto": "no",
+        "inicio": 3.76,
+        "fin": 3.84
+      },
+      {
+        "texto": "lo",
+        "inicio": 3.92,
+        "fin": 4
+      },
+      {
+        "texto": "consigue.",
+        "inicio": 4.12,
+        "fin": 4.96
+      },
+      {
+        "texto": "El",
+        "inicio": 5.04,
+        "fin": 5.12
+      },
+      {
+        "texto": "Financial",
+        "inicio": 5.32,
+        "fin": 5.52
+      },
+      {
+        "texto": "Times",
+        "inicio": 5.6,
+        "fin": 6
+      },
+      {
+        "texto": "revela",
+        "inicio": 6.08,
+        "fin": 6.48
+      },
+      {
+        "texto": "cuánto",
+        "inicio": 6.56,
+        "fin": 6.96
+      },
+      {
+        "texto": "pierde",
+        "inicio": 7.04,
+        "fin": 7.28
+      },
+      {
+        "texto": "la",
+        "inicio": 7.32,
+        "fin": 7.36
+      },
+      {
+        "texto": "empresa",
+        "inicio": 7.56,
+        "fin": 7.76
+      },
+      {
+        "texto": "de",
+        "inicio": 7.8,
+        "fin": 7.84
+      },
+      {
+        "texto": "ChatGPT.",
+        "inicio": 7.92,
+        "fin": 8.8
+      }
+    ],
+    [
+      {
+        "texto": "Desde",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "septiembre,",
+        "inicio": 0.32,
+        "fin": 1.04
+      },
+      {
+        "texto": "OpenAI",
+        "inicio": 1.12,
+        "fin": 1.76
+      },
+      {
+        "texto": "busca",
+        "inicio": 1.88,
+        "fin": 2.08
+      },
+      {
+        "texto": "una",
+        "inicio": 2.16,
+        "fin": 2.32
+      },
+      {
+        "texto": "ronda",
+        "inicio": 2.4,
+        "fin": 2.64
+      },
+      {
+        "texto": "de",
+        "inicio": 2.68,
+        "fin": 2.72
+      },
+      {
+        "texto": "inversión.",
+        "inicio": 2.76,
+        "fin": 3.8
+      },
+      {
+        "texto": "Pidió",
+        "inicio": 3.84,
+        "fin": 4.16
+      },
+      {
+        "texto": "treinta",
+        "inicio": 4.24,
+        "fin": 4.56
+      },
+      {
+        "texto": "mil",
+        "inicio": 4.72,
+        "fin": 4.88
+      },
+      {
+        "texto": "millones",
+        "inicio": 4.96,
+        "fin": 5.44
+      },
+      {
+        "texto": "de",
+        "inicio": 5.48,
+        "fin": 5.52
+      },
+      {
+        "texto": "dólares,",
+        "inicio": 5.56,
+        "fin": 6.24
+      },
+      {
+        "texto": "pero",
+        "inicio": 6.32,
+        "fin": 6.44
+      },
+      {
+        "texto": "nadie",
+        "inicio": 6.48,
+        "fin": 6.72
+      },
+      {
+        "texto": "se",
+        "inicio": 6.8,
+        "fin": 6.88
+      },
+      {
+        "texto": "animó",
+        "inicio": 7.04,
+        "fin": 7.44
+      },
+      {
+        "texto": "y",
+        "inicio": 7.52,
+        "fin": 7.6
+      },
+      {
+        "texto": "tuvo",
+        "inicio": 7.64,
+        "fin": 7.84
+      },
+      {
+        "texto": "que",
+        "inicio": 7.88,
+        "fin": 7.92
+      },
+      {
+        "texto": "rebajarla",
+        "inicio": 8,
+        "fin": 8.56
+      },
+      {
+        "texto": "a",
+        "inicio": 8.64,
+        "fin": 8.68
+      },
+      {
+        "texto": "veinte",
+        "inicio": 8.72,
+        "fin": 9.04
+      },
+      {
+        "texto": "mil",
+        "inicio": 9.12,
+        "fin": 9.28
+      },
+      {
+        "texto": "millones.",
+        "inicio": 9.4,
+        "fin": 10.427
+      },
+      {
+        "texto": "Todavía",
+        "inicio": 10.453,
+        "fin": 10.8
+      },
+      {
+        "texto": "no",
+        "inicio": 10.84,
+        "fin": 10.88
+      },
+      {
+        "texto": "se",
+        "inicio": 10.96,
+        "fin": 11.04
+      },
+      {
+        "texto": "concreta.",
+        "inicio": 11.12,
+        "fin": 12.4
+      }
+    ],
+    [
+      {
+        "texto": "Según",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "el",
+        "inicio": 0.36,
+        "fin": 0.4
+      },
+      {
+        "texto": "Financial",
+        "inicio": 0.48,
+        "fin": 0.88
+      },
+      {
+        "texto": "Times,",
+        "inicio": 0.96,
+        "fin": 1.6
+      },
+      {
+        "texto": "OpenAI",
+        "inicio": 1.68,
+        "fin": 2.24
+      },
+      {
+        "texto": "perdió",
+        "inicio": 2.32,
+        "fin": 2.72
+      },
+      {
+        "texto": "trece",
+        "inicio": 2.84,
+        "fin": 3.04
+      },
+      {
+        "texto": "mil",
+        "inicio": 3.2,
+        "fin": 3.36
+      },
+      {
+        "texto": "millones",
+        "inicio": 3.44,
+        "fin": 3.84
+      },
+      {
+        "texto": "de",
+        "inicio": 3.92,
+        "fin": 4
+      },
+      {
+        "texto": "dólares",
+        "inicio": 4.04,
+        "fin": 4.4
+      },
+      {
+        "texto": "en",
+        "inicio": 4.44,
+        "fin": 4.48
+      },
+      {
+        "texto": "el",
+        "inicio": 4.56,
+        "fin": 4.64
+      },
+      {
+        "texto": "tercer",
+        "inicio": 4.76,
+        "fin": 5.04
+      },
+      {
+        "texto": "trimestre.",
+        "inicio": 5.12,
+        "fin": 6.36
+      },
+      {
+        "texto": "El",
+        "inicio": 6.4,
+        "fin": 6.48
+      },
+      {
+        "texto": "Wall",
+        "inicio": 6.56,
+        "fin": 6.64
+      },
+      {
+        "texto": "Street",
+        "inicio": 6.76,
+        "fin": 6.88
+      },
+      {
+        "texto": "Journal",
+        "inicio": 7.08,
+        "fin": 7.28
+      },
+      {
+        "texto": "da",
+        "inicio": 7.36,
+        "fin": 7.44
+      },
+      {
+        "texto": "una",
+        "inicio": 7.52,
+        "fin": 7.6
+      },
+      {
+        "texto": "cifra",
+        "inicio": 7.64,
+        "fin": 7.84
+      },
+      {
+        "texto": "menor,",
+        "inicio": 7.92,
+        "fin": 8.52
+      },
+      {
+        "texto": "diez",
+        "inicio": 8.56,
+        "fin": 8.76
+      },
+      {
+        "texto": "mil",
+        "inicio": 8.8,
+        "fin": 8.96
+      },
+      {
+        "texto": "novecientos",
+        "inicio": 9,
+        "fin": 9.52
+      },
+      {
+        "texto": "millones.",
+        "inicio": 9.6,
+        "fin": 10.8
+      },
+      {
+        "texto": "Anthropic,",
+        "inicio": 10.88,
+        "fin": 11.48
+      },
+      {
+        "texto": "en",
+        "inicio": 11.52,
+        "fin": 11.6
+      },
+      {
+        "texto": "comparación,",
+        "inicio": 11.68,
+        "fin": 12.453
+      },
+      {
+        "texto": "perdió",
+        "inicio": 12.507,
+        "fin": 12.8
+      },
+      {
+        "texto": "quinientos",
+        "inicio": 12.92,
+        "fin": 13.36
+      },
+      {
+        "texto": "sesenta",
+        "inicio": 13.44,
+        "fin": 13.76
+      },
+      {
+        "texto": "y",
+        "inicio": 13.8,
+        "fin": 13.84
+      },
+      {
+        "texto": "siete",
+        "inicio": 13.92,
+        "fin": 14.16
+      },
+      {
+        "texto": "millones.",
+        "inicio": 14.24,
+        "fin": 15.52
+      }
+    ],
+    [
+      {
+        "texto": "El",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "problema:",
+        "inicio": 0.24,
+        "fin": 1.2
+      },
+      {
+        "texto": "ChatGPT",
+        "inicio": 1.32,
+        "fin": 2
+      },
+      {
+        "texto": "tiene",
+        "inicio": 2.04,
+        "fin": 2.4
+      },
+      {
+        "texto": "mil",
+        "inicio": 2.52,
+        "fin": 2.64
+      },
+      {
+        "texto": "doscientos",
+        "inicio": 2.76,
+        "fin": 3.2
+      },
+      {
+        "texto": "millones",
+        "inicio": 3.28,
+        "fin": 3.68
+      },
+      {
+        "texto": "de",
+        "inicio": 3.707,
+        "fin": 3.733
+      },
+      {
+        "texto": "usuarios",
+        "inicio": 3.76,
+        "fin": 4.16
+      },
+      {
+        "texto": "semanales,",
+        "inicio": 4.2,
+        "fin": 5.093
+      },
+      {
+        "texto": "pero",
+        "inicio": 5.147,
+        "fin": 5.28
+      },
+      {
+        "texto": "solo",
+        "inicio": 5.32,
+        "fin": 5.6
+      },
+      {
+        "texto": "cerca",
+        "inicio": 5.72,
+        "fin": 5.92
+      },
+      {
+        "texto": "de",
+        "inicio": 6.04,
+        "fin": 6.16
+      },
+      {
+        "texto": "cien",
+        "inicio": 6.2,
+        "fin": 6.4
+      },
+      {
+        "texto": "millones",
+        "inicio": 6.48,
+        "fin": 6.88
+      },
+      {
+        "texto": "pagan.",
+        "inicio": 6.92,
+        "fin": 7.96
+      },
+      {
+        "texto": "Atender",
+        "inicio": 8,
+        "fin": 8.32
+      },
+      {
+        "texto": "a",
+        "inicio": 8.36,
+        "fin": 8.4
+      },
+      {
+        "texto": "los",
+        "inicio": 8.48,
+        "fin": 8.56
+      },
+      {
+        "texto": "gratis",
+        "inicio": 8.8,
+        "fin": 9.04
+      },
+      {
+        "texto": "cuesta",
+        "inicio": 9.173,
+        "fin": 9.44
+      },
+      {
+        "texto": "carísimo:",
+        "inicio": 9.56,
+        "fin": 10.587
+      },
+      {
+        "texto": "se",
+        "inicio": 10.613,
+        "fin": 10.64
+      },
+      {
+        "texto": "estima",
+        "inicio": 10.72,
+        "fin": 11.04
+      },
+      {
+        "texto": "unos",
+        "inicio": 11.16,
+        "fin": 11.28
+      },
+      {
+        "texto": "catorce",
+        "inicio": 11.36,
+        "fin": 11.76
+      },
+      {
+        "texto": "mil",
+        "inicio": 11.92,
+        "fin": 12.08
+      },
+      {
+        "texto": "millones",
+        "inicio": 12.16,
+        "fin": 12.56
+      },
+      {
+        "texto": "de",
+        "inicio": 12.6,
+        "fin": 12.64
+      },
+      {
+        "texto": "dólares",
+        "inicio": 12.72,
+        "fin": 13.04
+      },
+      {
+        "texto": "en",
+        "inicio": 13.08,
+        "fin": 13.12
+      },
+      {
+        "texto": "inferencia",
+        "inicio": 13.2,
+        "fin": 13.84
+      },
+      {
+        "texto": "este",
+        "inicio": 13.92,
+        "fin": 14.16
+      },
+      {
+        "texto": "año.",
+        "inicio": 14.24,
+        "fin": 15.2
+      }
+    ],
+    [
+      {
+        "texto": "Anthropic",
+        "inicio": 0,
+        "fin": 0.56
+      },
+      {
+        "texto": "salió",
+        "inicio": 0.6,
+        "fin": 0.827
+      },
+      {
+        "texto": "a",
+        "inicio": 0.853,
+        "fin": 0.88
+      },
+      {
+        "texto": "bolsa",
+        "inicio": 0.92,
+        "fin": 1.16
+      },
+      {
+        "texto": "en",
+        "inicio": 1.2,
+        "fin": 1.28
+      },
+      {
+        "texto": "noviembre",
+        "inicio": 1.36,
+        "fin": 1.92
+      },
+      {
+        "texto": "y",
+        "inicio": 2,
+        "fin": 2.08
+      },
+      {
+        "texto": "ahora",
+        "inicio": 2.16,
+        "fin": 2.56
+      },
+      {
+        "texto": "es",
+        "inicio": 2.64,
+        "fin": 2.72
+      },
+      {
+        "texto": "la",
+        "inicio": 2.76,
+        "fin": 2.8
+      },
+      {
+        "texto": "vara",
+        "inicio": 2.92,
+        "fin": 3.04
+      },
+      {
+        "texto": "de",
+        "inicio": 3.08,
+        "fin": 3.12
+      },
+      {
+        "texto": "medir.",
+        "inicio": 3.2,
+        "fin": 4.36
+      },
+      {
+        "texto": "OpenAI",
+        "inicio": 4.4,
+        "fin": 5.04
+      },
+      {
+        "texto": "aspira",
+        "inicio": 5.12,
+        "fin": 5.44
+      },
+      {
+        "texto": "a",
+        "inicio": 5.467,
+        "fin": 5.493
+      },
+      {
+        "texto": "valer",
+        "inicio": 5.52,
+        "fin": 5.92
+      },
+      {
+        "texto": "casi",
+        "inicio": 5.96,
+        "fin": 6.24
+      },
+      {
+        "texto": "lo",
+        "inicio": 6.28,
+        "fin": 6.32
+      },
+      {
+        "texto": "mismo,",
+        "inicio": 6.4,
+        "fin": 7.067
+      },
+      {
+        "texto": "pero",
+        "inicio": 7.173,
+        "fin": 7.32
+      },
+      {
+        "texto": "un",
+        "inicio": 7.36,
+        "fin": 7.44
+      },
+      {
+        "texto": "inversor",
+        "inicio": 7.48,
+        "fin": 7.92
+      },
+      {
+        "texto": "dice",
+        "inicio": 8.04,
+        "fin": 8.16
+      },
+      {
+        "texto": "al",
+        "inicio": 8.2,
+        "fin": 8.24
+      },
+      {
+        "texto": "Financial",
+        "inicio": 8.32,
+        "fin": 8.72
+      },
+      {
+        "texto": "Times",
+        "inicio": 8.8,
+        "fin": 9.36
+      },
+      {
+        "texto": "que",
+        "inicio": 9.44,
+        "fin": 9.52
+      },
+      {
+        "texto": "la",
+        "inicio": 9.56,
+        "fin": 9.6
+      },
+      {
+        "texto": "diferencia",
+        "inicio": 9.64,
+        "fin": 10.16
+      },
+      {
+        "texto": "debería",
+        "inicio": 10.2,
+        "fin": 10.48
+      },
+      {
+        "texto": "ser",
+        "inicio": 10.56,
+        "fin": 10.72
+      },
+      {
+        "texto": "mayor",
+        "inicio": 10.84,
+        "fin": 11.12
+      },
+      {
+        "texto": "al",
+        "inicio": 11.2,
+        "fin": 11.36
+      },
+      {
+        "texto": "veinte",
+        "inicio": 11.4,
+        "fin": 11.68
+      },
+      {
+        "texto": "por",
+        "inicio": 11.76,
+        "fin": 11.92
+      },
+      {
+        "texto": "ciento.",
+        "inicio": 11.96,
+        "fin": 13.12
+      }
+    ],
+    [
+      {
+        "texto": "En",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "marzo,",
+        "inicio": 0.16,
+        "fin": 0.76
+      },
+      {
+        "texto": "OpenAI",
+        "inicio": 0.8,
+        "fin": 1.36
+      },
+      {
+        "texto": "contemplaba",
+        "inicio": 1.44,
+        "fin": 2
+      },
+      {
+        "texto": "quemar",
+        "inicio": 2.04,
+        "fin": 2.32
+      },
+      {
+        "texto": "veinticinco",
+        "inicio": 2.4,
+        "fin": 3.12
+      },
+      {
+        "texto": "mil",
+        "inicio": 3.28,
+        "fin": 3.44
+      },
+      {
+        "texto": "millones",
+        "inicio": 3.52,
+        "fin": 3.92
+      },
+      {
+        "texto": "de",
+        "inicio": 4,
+        "fin": 4.08
+      },
+      {
+        "texto": "dólares",
+        "inicio": 4.12,
+        "fin": 4.48
+      },
+      {
+        "texto": "en",
+        "inicio": 4.52,
+        "fin": 4.56
+      },
+      {
+        "texto": "dos",
+        "inicio": 4.64,
+        "fin": 4.72
+      },
+      {
+        "texto": "mil",
+        "inicio": 4.8,
+        "fin": 4.88
+      },
+      {
+        "texto": "veintiséis",
+        "inicio": 4.96,
+        "fin": 5.84
+      },
+      {
+        "texto": "y",
+        "inicio": 5.92,
+        "fin": 6
+      },
+      {
+        "texto": "cincuenta",
+        "inicio": 6.04,
+        "fin": 6.48
+      },
+      {
+        "texto": "y",
+        "inicio": 6.56,
+        "fin": 6.587
+      },
+      {
+        "texto": "siete",
+        "inicio": 6.613,
+        "fin": 6.8
+      },
+      {
+        "texto": "mil",
+        "inicio": 6.96,
+        "fin": 7.12
+      },
+      {
+        "texto": "millones",
+        "inicio": 7.2,
+        "fin": 7.76
+      },
+      {
+        "texto": "en",
+        "inicio": 7.8,
+        "fin": 7.84
+      },
+      {
+        "texto": "dos",
+        "inicio": 7.92,
+        "fin": 8
+      },
+      {
+        "texto": "mil",
+        "inicio": 8.08,
+        "fin": 8.16
+      },
+      {
+        "texto": "veintisiete.",
+        "inicio": 8.24,
+        "fin": 9.653
+      },
+      {
+        "texto": "Como",
+        "inicio": 9.707,
+        "fin": 9.76
+      },
+      {
+        "texto": "no",
+        "inicio": 9.84,
+        "fin": 9.92
+      },
+      {
+        "texto": "cotiza,",
+        "inicio": 10.04,
+        "fin": 10.613
+      },
+      {
+        "texto": "sus",
+        "inicio": 10.667,
+        "fin": 10.72
+      },
+      {
+        "texto": "cuentas",
+        "inicio": 10.76,
+        "fin": 11.2
+      },
+      {
+        "texto": "no",
+        "inicio": 11.28,
+        "fin": 11.36
+      },
+      {
+        "texto": "son",
+        "inicio": 11.44,
+        "fin": 11.52
+      },
+      {
+        "texto": "públicas:",
+        "inicio": 11.6,
+        "fin": 12.373
+      },
+      {
+        "texto": "son",
+        "inicio": 12.427,
+        "fin": 12.48
+      },
+      {
+        "texto": "estimaciones.",
+        "inicio": 12.56,
+        "fin": 13.92
+      }
+    ],
+    [
+      {
+        "texto": "¿Crees",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "que",
+        "inicio": 0.28,
+        "fin": 0.32
+      },
+      {
+        "texto": "OpenAI",
+        "inicio": 0.4,
+        "fin": 0.96
+      },
+      {
+        "texto": "sale",
+        "inicio": 1.08,
+        "fin": 1.2
+      },
+      {
+        "texto": "adelante",
+        "inicio": 1.36,
+        "fin": 1.92
+      },
+      {
+        "texto": "o",
+        "inicio": 2,
+        "fin": 2.24
+      },
+      {
+        "texto": "la",
+        "inicio": 2.32,
+        "fin": 2.4
+      },
+      {
+        "texto": "IA",
+        "inicio": 2.48,
+        "fin": 2.72
+      },
+      {
+        "texto": "es",
+        "inicio": 2.8,
+        "fin": 2.88
+      },
+      {
+        "texto": "una",
+        "inicio": 2.96,
+        "fin": 3.04
+      },
+      {
+        "texto": "burbuja?",
+        "inicio": 3.08,
+        "fin": 4
+      },
+      {
+        "texto": "Cuéntame",
+        "inicio": 4.04,
+        "fin": 4.32
+      },
+      {
+        "texto": "en",
+        "inicio": 4.36,
+        "fin": 4.4
+      },
+      {
+        "texto": "los",
+        "inicio": 4.44,
+        "fin": 4.48
+      },
+      {
+        "texto": "comentarios.",
+        "inicio": 4.52,
+        "fin": 5.48
+      },
+      {
+        "texto": "Soy",
+        "inicio": 5.52,
+        "fin": 5.6
+      },
+      {
+        "texto": "DevMorado",
+        "inicio": 5.68,
+        "fin": 6.24
+      },
+      {
+        "texto": "y",
+        "inicio": 6.32,
+        "fin": 6.36
+      },
+      {
+        "texto": "aquí",
+        "inicio": 6.4,
+        "fin": 6.6
+      },
+      {
+        "texto": "te",
+        "inicio": 6.64,
+        "fin": 6.68
+      },
+      {
+        "texto": "explico",
+        "inicio": 6.72,
+        "fin": 7.04
+      },
+      {
+        "texto": "la",
+        "inicio": 7.08,
+        "fin": 7.12
+      },
+      {
+        "texto": "tecnología",
+        "inicio": 7.2,
+        "fin": 7.92
+      },
+      {
+        "texto": "sin",
+        "inicio": 8.04,
+        "fin": 8.16
+      },
+      {
+        "texto": "rollos.",
+        "inicio": 8.24,
+        "fin": 9
+      },
+      {
+        "texto": "Síguenos",
+        "inicio": 9.04,
+        "fin": 9.36
+      },
+      {
+        "texto": "para",
+        "inicio": 9.44,
+        "fin": 9.52
+      },
+      {
+        "texto": "más",
+        "inicio": 9.56,
+        "fin": 9.68
+      },
+      {
+        "texto": "noticias.",
+        "inicio": 9.76,
+        "fin": 10.4
+      }
+    ]
+  ]
+}
