@@ -1,0 +1,143 @@
+{
+  "slug": "openai-y-anthropic-hallan-fallas-en-el-cifrado",
+  "tema": "OpenAI y Anthropic confirman que sus modelos privados hallaron fallas matemáticas en el cifrado de internet",
+  "etiqueta": "Noticia · 5 dic 2026",
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "gancho": {
+    "titulo": "Fallas en el cifrado de internet",
+    "narracion": "OpenAI y Anthropic acaban de confirmar algo enorme: sus modelos privados encontraron fallas matemáticas en el cifrado que protege internet.",
+    "visual": {
+      "tipo": "titular",
+      "medio": "Comunicado conjunto",
+      "titular": "OpenAI y Anthropic confirman fallas en el cifrado de internet",
+      "clave": "OpenAI",
+      "subrayar": "fallas en el cifrado",
+      "claveSubrayar": "fallas matemáticas"
+    }
+  },
+  "escenas": [
+    {
+      "titulo": "El aviso de la NSA",
+      "narracion": "El dos de diciembre la NSA lanzó un aviso que dejó a todos con dudas. Hoy sábado, OpenAI y Anthropic confirmaron en un comunicado conjunto que ellos avisaron al gobierno de Estados Unidos sobre estas debilidades.",
+      "visual": {
+        "tipo": "alerta",
+        "nivel": "aviso",
+        "titulo": "Aviso de la NSA · 2 dic",
+        "texto": "OpenAI y Anthropic notificaron al gobierno de EE. UU. sobre fallas en el cifrado.",
+        "boton": "Confirmado",
+        "clave": "NSA"
+      },
+      "impacto": {
+        "frase": "avisaron al gobierno",
+        "resaltar": "gobierno"
+      }
+    },
+    {
+      "titulo": "Cómo las encontraron",
+      "narracion": "Sus investigadores hallaron las debilidades por separado mientras probaban modelos de inteligencia artificial que todavía no son públicos. Esto importa porque el cifrado es el candado matemático que protege desde tus contraseñas hasta tus pagos en línea.",
+      "visual": {
+        "tipo": "flujo",
+        "pasos": [
+          {
+            "texto": "Hallazgo por separado",
+            "detalle": "Investigadores de ambas",
+            "icono": "usuario",
+            "clave": "por separado"
+          },
+          {
+            "texto": "Modelos no públicos",
+            "detalle": "Pruebas internas de IA",
+            "icono": "codigo",
+            "clave": "todavía no son públicos"
+          },
+          {
+            "texto": "Cifrado de internet",
+            "detalle": "Candado matemático",
+            "icono": "candado",
+            "clave": "candado matemático"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "tus pagos en línea.",
+        "resaltar": "pagos"
+      }
+    },
+    {
+      "titulo": "¿Estamos en peligro?",
+      "narracion": "Antes de que cunda el pánico, ambas empresas aclararon dos puntos clave. Primero, ¿hay peligro inmediato hoy? Aclaran que no es una amenaza inmediata. Segundo, ¿afecta a los estándares poscuánticos del NIST? También confirmaron que esos estándares siguen intactos.",
+      "visual": {
+        "tipo": "verificar",
+        "items": [
+          {
+            "texto": "Amenaza inmediata",
+            "detalle": "Riesgo urgente hoy",
+            "icono": "alerta",
+            "clave": "peligro inmediato",
+            "veredicto": "falso",
+            "claveVeredicto": "no es una amenaza inmediata"
+          },
+          {
+            "texto": "Estándares del NIST",
+            "detalle": "Cifrado poscuántico",
+            "icono": "escudo",
+            "clave": "estándares poscuánticos",
+            "veredicto": "confirmado",
+            "claveVeredicto": "siguen intactos"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "La carrera a 2027",
+      "narracion": "Tras el aviso de la NSA del dos de diciembre y el comunicado conjunto de hoy sábado, ambas compañías adelantan su propia migración a criptografía poscuántica al primer semestre de dos mil veintisiete. El cifrado de internet entra en una nueva era.",
+      "visual": {
+        "tipo": "timeline",
+        "titulo": "Ruta hacia el poscuántico",
+        "destacar": 2,
+        "hitos": [
+          {
+            "fecha": "2 dic 2026",
+            "texto": "Aviso oficial de la NSA",
+            "detalle": "Tras reporte al gobierno de EE. UU.",
+            "clave": "dos de diciembre"
+          },
+          {
+            "fecha": "5 dic 2026",
+            "texto": "Comunicado conjunto",
+            "detalle": "OpenAI y Anthropic confirman el hallazgo",
+            "clave": "hoy sábado"
+          },
+          {
+            "fecha": "1er sem 2027",
+            "texto": "Migración poscuántica",
+            "detalle": "Adelantan el cambio de cifrado",
+            "clave": "primer semestre"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "una nueva era.",
+        "resaltar": "era."
+      }
+    }
+  ],
+  "cierre": {
+    "titulo": "¿La IA va muy rápido?",
+    "narracion": "La misma inteligencia artificial que usamos cada día ya está encontrando grietas en las matemáticas de internet. ¿Crees que esto nos protege o te preocupa? Cuéntame en comentarios y síguenos para más noticias de tecnología."
+  },
+  "portada": {
+    "titulo": "Fallas en el cifrado",
+    "frase": "OpenAI y Anthropic lo confirman"
+  },
+  "descripcion": "OpenAI y Anthropic confirmaron en un comunicado conjunto que sus modelos privados encontraron debilidades matemáticas en el cifrado de internet y adelantarán su migración a criptografía poscuántica al primer semestre de 2027.",
+  "hashtags": [
+    "#openai",
+    "#anthropic",
+    "#ciberseguridad",
+    "#inteligenciaartificial",
+    "#tecnologia",
+    "#noticias"
+  ]
+}
