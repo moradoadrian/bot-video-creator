@@ -1,0 +1,69 @@
+{
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "slug": "avengers-doomsday-estreno-vidas-robadas",
+  "tema": "Avengers: Doomsday se estrena esta semana: Doom quiere deshacer Endgame",
+  "etiqueta": "Estreno",
+  "portada": { "titulo": "Doom viene por Endgame", "frase": "Vidas robadas" },
+  "gancho": {
+    "titulo": "Endgame tuvo un precio",
+    "narracion": "Todo lo que los Avengers lograron en Endgame… tiene un precio. Y en unas horas, alguien viene a cobrarlo.",
+    "visual": { "tipo": "imagen", "imagenes": [
+      { "src": "avengers/doom.mp4", "texto": "Avengers: Doomsday", "detalle": "Tráiler final de Marvel", "insignia": "TRÁILER", "x": 50, "velocidad": 0.6 }
+    ] }
+  },
+  "escenas": [
+    {
+      "titulo": "Vuelve, pero no como héroe",
+      "narracion": "Robert Downey Junior, el hombre que fue Iron Man, regresa a Marvel. Pero esta vez no viene a salvarnos. Es el Doctor Doom.",
+      "visual": { "tipo": "imagen", "imagenes": [
+        { "src": "avengers/doom.mp4", "texto": "Doctor Doom", "detalle": "Robert Downey Jr.", "insignia": "TRÁILER", "x": 50, "velocidad": 0.45, "desdeSeg": 1 }
+      ] },
+      "impacto": { "frase": "Es el Doctor Doom", "resaltar": "Doom" }
+    },
+    {
+      "titulo": "Vidas robadas",
+      "narracion": "El tráiler final lo confirma: el robo en el tiempo de Endgame hizo que los universos empezaran a chocar. Y Doom acusa a los héroes de vivir vidas robadas… que ahora tienen que devolver.",
+      "visual": { "tipo": "imagen", "imagenes": [
+        { "src": "avengers/batalla.mp4", "texto": "Universos en choque", "detalle": "Por el robo de Endgame", "insignia": "TRÁILER", "x": 50, "velocidad": 0.65 }
+      ] },
+      "impacto": { "frase": "vidas robadas", "resaltar": "robadas" }
+    },
+    {
+      "titulo": "Lo que Steve puede perder",
+      "narracion": "Y nadie tiene más que perder que Steve Rogers. Dejó el escudo, se quedó con Peggy, y ahora tiene un hijo. Hasta que tocan a su puerta, y le piden que vuelva.",
+      "visual": { "tipo": "imagen", "imagenes": [
+        { "src": "avengers/steve.mp4", "texto": "Steve Rogers", "detalle": "Ahora es papá", "insignia": "TRÁILER", "x": 50, "velocidad": 0.45 }
+      ] }
+    },
+    {
+      "titulo": "Tres universos",
+      "narracion": "Para detener a Doom, se juntan héroes de tres universos: los Avengers, los Cuatro Fantásticos con Pedro Pascal, y los X-Men originales, con Patrick Stewart e Ian McKellen de regreso.",
+      "visual": { "tipo": "imagen", "imagenes": [
+        { "src": "avengers/heroes.mp4", "texto": "Avengers", "detalle": "Thor, Shang-Chi y más", "insignia": "TRÁILER", "x": 50, "velocidad": 0.8, "clave": "Avengers" },
+        { "src": "avengers/equipo.mp4", "texto": "X-Men", "detalle": "Cíclope vuelve a la batalla", "insignia": "TRÁILER", "x": 50, "velocidad": 0.8, "clave": "X-Men" }
+      ] }
+    },
+    {
+      "titulo": "Un récord antes del estreno",
+      "narracion": "La gente está desesperada por verla. Su tráiler final sumó quinientos sesenta y tres millones de vistas en sus primeras veinticuatro horas. Es el tráiler más visto de Disney en ese tiempo.",
+      "visual": { "tipo": "cifra", "valor": 563, "sufijo": " M", "texto": "Vistas en 24 horas", "detalle": "El tráiler más visto de Disney", "clave": "quinientos" }
+    },
+    {
+      "titulo": "¿Cuándo la ves?",
+      "narracion": "En algunos cines hay funciones de medianoche desde hoy. En México, Colombia, Chile, Argentina y Perú se estrena el dieciséis de diciembre. En España el diecisiete, y en Estados Unidos el dieciocho.",
+      "visual": { "tipo": "tarjetas", "items": [
+        { "texto": "Medianoche", "detalle": "Preestrenos en algunos cines", "icono": "reloj", "clave": "medianoche" },
+        { "texto": "16 de diciembre", "detalle": "México y Latinoamérica", "icono": "pantalla", "clave": "dieciséis" },
+        { "texto": "17 de diciembre", "detalle": "España", "icono": "avion", "clave": "diecisiete" },
+        { "texto": "18 de diciembre", "detalle": "Estados Unidos", "icono": "torre", "clave": "dieciocho" }
+      ] }
+    }
+  ],
+  "cierre": {
+    "titulo": "¿Quién no regresa?",
+    "narracion": "La pregunta ya no es si van a ganar. Es quién no va a regresar. ¿Tú ya tienes tus boletos? Dime con quién vas a verla, y sígueme en DevMorado."
+  },
+  "descripcion": "Avengers: Doomsday llega a los cines: Robert Downey Jr. es el Doctor Doom, el tráiler final confirma que el robo en el tiempo de Endgame provocó el choque de universos, y Steve Rogers tiene mucho que perder. Estreno: 16 de diciembre en México y Latinoamérica, 17 en España y 18 en EE. UU. Imágenes: tráiler final de Marvel Studios.",
+  "hashtags": ["#avengers", "#avengersdoomsday", "#marvel", "#doctordoom", "#robertdowneyjr", "#estrenos", "#DevMorado"]
+}

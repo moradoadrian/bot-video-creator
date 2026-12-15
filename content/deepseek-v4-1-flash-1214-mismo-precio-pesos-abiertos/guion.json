@@ -1,0 +1,75 @@
+{
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "slug": "deepseek-v4-1-flash-1214-mismo-precio-pesos-abiertos",
+  "tema": "DeepSeek V4.1 Flash 1214: nueva versión al mismo precio y con pesos abiertos",
+  "etiqueta": "Noticia IA",
+  "portada": { "titulo": "DeepSeek lo volvió a hacer", "frase": "Mismo precio, mucho mejor" },
+  "gancho": {
+    "titulo": "¡DeepSeek lo volvió a hacer!",
+    "narracion": "DeepSeek acaba de sacar una nueva versión de V4.1 Flash. Cuesta lo mismo de siempre, puedes descargarla gratis, y el salto es tremendo.",
+    "visual": { "tipo": "imagen", "imagenes": [
+      { "src": "deepseek/pelicano.mp4", "texto": "V4.1 Flash 1214", "detalle": "Escena 3D hecha con IA", "insignia": "VIDEO OFICIAL", "x": 50 }
+    ] }
+  },
+  "escenas": [
+    {
+      "titulo": "El salto",
+      "narracion": "Comparado con la versión de octubre, en Terminal Bench, una prueba de tareas reales en la terminal, pasó de treinta y nueve a sesenta y uno puntos. Y en SWE sweep casi triplicó su resultado.",
+      "visual": { "tipo": "versus", "lados": [
+        { "texto": "38.9", "detalle": "Versión de octubre", "icono": "reloj", "clave": "octubre" },
+        { "texto": "61.1", "detalle": "Versión nueva, 1214", "icono": "rayo", "clave": "sesenta y uno" }
+      ] },
+      "impacto": { "frase": "casi triplicó", "resaltar": "triplicó" }
+    },
+    {
+      "titulo": "Contra los grandes",
+      "narracion": "Y ojo: en esa misma prueba queda a la par de GPT seis punto dos Sol, cerca de Claude Opus cinco punto cinco, y solo Kimi K tres punto uno Pro le gana. Eso sí, en matemáticas avanzadas todavía se queda atrás.",
+      "visual": { "tipo": "grafica", "titulo": "Terminal Bench 4.1", "barras": [
+        { "etiqueta": "DeepSeek", "valor": 61.1, "clave": "a la par" },
+        { "etiqueta": "GPT 6.2 Sol", "valor": 61.5, "clave": "Sol" },
+        { "etiqueta": "Opus 5.5", "valor": 66.4, "clave": "Opus" },
+        { "etiqueta": "Kimi K3.1", "valor": 68.2, "clave": "Kimi" }
+      ], "destacar": 0 }
+    },
+    {
+      "titulo": "Ya usa tu computadora",
+      "narracion": "La gran novedad es que usa tu computadora. Con el programa de agente adecuado y tus permisos, lee la pantalla y trabaja en segundo plano. En el video oficial arma una sala en Blender y luego diseña un póster en Photoshop.",
+      "visual": { "tipo": "imagen", "imagenes": [
+        { "src": "deepseek/blender.mp4", "texto": "Arma una sala 3D", "detalle": "En Blender, solo", "insignia": "VIDEO OFICIAL", "x": 50, "clave": "Blender" },
+        { "src": "deepseek/photoshop.mp4", "texto": "Diseña un póster", "detalle": "En Photoshop", "insignia": "VIDEO OFICIAL", "x": 50, "clave": "póster" }
+      ] }
+    },
+    {
+      "titulo": "Hasta hace tus compras",
+      "narracion": "En otra demo le piden un mouse, un teclado y un monitor con presupuesto de tres mil yuanes. Compara opciones, lee reseñas y deja el pedido listo, sin pagar, para que tú confirmes.",
+      "visual": { "tipo": "imagen", "imagenes": [
+        { "src": "deepseek/pedido.mp4", "texto": "Pedido listo", "detalle": "Tú confirmas el pago", "insignia": "VIDEO OFICIAL", "x": 50 }
+      ] }
+    },
+    {
+      "titulo": "Más rápido",
+      "narracion": "Además termina las tareas mucho más rápido, porque ahora usa varias herramientas al mismo tiempo, en lugar de esperar una por una. Y con pocas instrucciones puede recrear en 3D escenas sacadas de un video.",
+      "visual": { "tipo": "imagen", "imagenes": [
+        { "src": "deepseek/robot.mp4", "velocidad": 0.7, "texto": "Escenas en 3D", "detalle": "Recreadas desde un video", "insignia": "VIDEO OFICIAL", "x": 50 }
+      ] },
+      "impacto": { "frase": "al mismo tiempo", "resaltar": "tiempo" }
+    },
+    {
+      "titulo": "Mismo precio, pesos abiertos",
+      "narracion": "Y lo mejor: el precio no cambió. Cuesta quince centavos de dólar por millón de tokens de entrada en horario valle, tiene un millón de tokens de contexto, y los pesos son abiertos con licencia MIT en Hugging Face.",
+      "visual": { "tipo": "tarjetas", "items": [
+        { "texto": "Mismo precio", "detalle": "$0.15 por millón de tokens", "icono": "check", "clave": "no cambió" },
+        { "texto": "1M de contexto", "detalle": "Un millón de tokens", "icono": "capas", "clave": "contexto" },
+        { "texto": "Pesos abiertos", "detalle": "Licencia MIT", "icono": "candado", "clave": "pesos" },
+        { "texto": "Hugging Face", "detalle": "Descárgalo gratis", "icono": "nube", "clave": "Hugging Face" }
+      ] }
+    }
+  ],
+  "cierre": {
+    "titulo": "¿Ya lo probaste?",
+    "narracion": "¿Lo vas a probar? Cuéntame en los comentarios, y sígueme en DevMorado para más noticias de inteligencia artificial."
+  },
+  "descripcion": "DeepSeek lanzó V4.1-Flash-1214 el 14 de diciembre: mejora fuerte en tareas de agente (Terminal Bench 4.1 de 38.9 a 61.1), uso de la computadora y llamadas a herramientas en paralelo. Mismo precio en la API (deepseek-flash) y pesos abiertos con licencia MIT en Hugging Face. Cifras y videos: DeepSeek (api-docs.deepseek.com/updates y @deepseek_ai).",
+  "hashtags": ["#deepseek", "#inteligenciaartificial", "#ia", "#opensource", "#programacion", "#noticiastech", "#DevMorado"]
+}

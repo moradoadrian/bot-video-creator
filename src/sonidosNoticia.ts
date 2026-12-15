@@ -10,7 +10,7 @@
  * Los volúmenes vienen de medir cada archivo (RMS) y llevarlo al nivel de su papel, para que la
  * mezcla quede pareja bajo la voz. Sin React: se puede probar.
  */
-import { DUR_CUENTA, tiemposTerminal, tiemposTitular } from './components/Escenas';
+import { tiemposTerminal, tiemposTitular } from './components/Escenas';
 import { Visual } from './types';
 
 type Sonido = { archivos: string[]; volumen: number; dur: number };
@@ -30,8 +30,6 @@ export const BANCO = {
   alerta: s(['error_005'], 0.9, 0.5),
   /** La cifra empieza a contar (tono que sube). */
   cifraInicio: s(['phaserUp3'], 0.5, 0.54),
-  /** La cifra llega a su valor: remate musical corto. */
-  cifraFin: s(['jingles_HIT01'], 0.6, 0.51),
   /** Una barra de la gráfica crece. */
   barra: s(['phaserUp1', 'phaserUp2', 'phaserUp4', 'phaserUp5'], 0.6, 0.52),
   /** La ventana del titular se abre (hoja de papel). */
@@ -42,6 +40,8 @@ export const BANCO = {
   comando: s(['select_001', 'select_002'], 0.45, 0.04),
   terminalOk: s(['confirmation_001'], 0.33, 0.29),
   terminalError: s(['error_002'], 0.65, 0.17),
+  /** El cursor da clic en un botón (la estrella del repo): clic seco de interfaz, más presente que la tecla. */
+  clic: s(['select_002'], 0.8, 0.04),
   /** Cada palabra del golpe de texto. */
   palabra: s(['impactPunch_medium_000', 'impactPunch_medium_001', 'impactPunch_medium_003'], 0.55, 0.46),
   /** La palabra resaltada del golpe de texto: el golpe más fuerte. */
@@ -71,7 +71,8 @@ export const sonidosDeVisual = (v: Visual, ms: number[], fps = 30): Efecto[] => 
     case 'alerta':
       return efectos(BANCO.alerta, ms.slice(0, 1), fps);
     case 'cifra':
-      return [...efectos(BANCO.cifraInicio, [ms[0]], fps), ...efectos(BANCO.cifraFin, [ms[0] + DUR_CUENTA], fps)];
+      // Sin remate al final: el confeti del anillo sale en silencio (el usuario no quiere ese sonido)
+      return efectos(BANCO.cifraInicio, [ms[0]], fps);
     case 'grafica':
       return efectos(BANCO.barra, ms, fps);
     case 'titular': {
@@ -103,7 +104,8 @@ export const sonidosDeVisual = (v: Visual, ms: number[], fps = 30): Efecto[] => 
     case 'chat-ia':
       return [...efectos(BANCO.comando, ms.slice(0, 1), fps), ...efectos(BANCO.notificacion, ms.slice(1, 2), fps)];
     case 'repo':
-      return [...efectos(BANCO.aparece, ms.slice(0, 1), fps), ...efectos(BANCO.cifraFin, ms.slice(0, 1).map((t) => t + 1.35), fps)];
+      // La tarjeta cae y luego solo suena el clic del cursor en ★ Star (tClick = ms[0] + 1.35 en RepoGitHub), sin remate
+      return [...efectos(BANCO.aparece, ms.slice(0, 1), fps), ...efectos(BANCO.clic, ms.slice(0, 1).map((t) => t + 1.32), fps)];
     case 'morph':
       return [
         ...efectos(BANCO.marcador, ms, fps),

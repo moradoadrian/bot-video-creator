@@ -1,0 +1,78 @@
+{
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "slug": "meta-ia-reconstruye-lo-que-ves-desde-tu-cerebro",
+  "tema": "Meta Brain Perception Decoder: una IA que reconstruye video, sonido y diálogos desde la actividad del cerebro",
+  "etiqueta": "Noticia IA",
+  "portada": { "titulo": "La IA que lee lo que ves", "frase": "Desde tu cerebro" },
+  "gancho": {
+    "titulo": "¿Una IA que ve lo que ves?",
+    "narracion": "Esta persona estaba viendo Friends. Y esto es lo que una IA de Meta reconstruyó, leyendo solo su actividad cerebral.",
+    "visual": { "tipo": "imagen", "imagenes": [
+      { "src": "meta-cerebro/vio-1.mp4", "texto": "Lo que vio", "detalle": "Escena original", "insignia": "DEMO DE META", "x": 50, "velocidad": 0.8 },
+      { "src": "meta-cerebro/ia-1.mp4", "texto": "Lo que leyó la IA", "detalle": "Reconstruido del cerebro", "insignia": "DEMO DE META", "x": 50, "velocidad": 0.8, "clave": "esto" }
+    ] }
+  },
+  "escenas": [
+    {
+      "titulo": "¿Cómo lo hace?",
+      "narracion": "Mientras alguien ve una película dentro de un resonador, se graba la actividad de su cerebro. El modelo toma hasta treinta segundos de esas señales, y reconstruye el video, el sonido y hasta los diálogos.",
+      "visual": { "tipo": "recorrido", "pasos": [
+        { "texto": "Ve una película", "detalle": "Dentro de un resonador", "icono": "pantalla", "clave": "ve una película" },
+        { "texto": "Señales del cerebro", "detalle": "Resonancia magnética", "icono": "antena", "clave": "actividad" },
+        { "texto": "Hasta 30 segundos", "detalle": "Entran al modelo", "icono": "reloj", "clave": "treinta segundos" },
+        { "texto": "Video, sonido y texto", "detalle": "Reconstruidos", "icono": "imagen", "clave": "reconstruye" }
+      ] }
+    },
+    {
+      "titulo": "Lee hasta los diálogos",
+      "narracion": "En una escena, un personaje abre una factura y dice: that can't be good, eso no puede ser bueno. Y la IA reconstruyó: that can't be right. No es la misma frase, pero sí la misma idea.",
+      "visual": { "tipo": "versus", "lados": [
+        { "texto": "\"That can't be good\"", "detalle": "Lo que se dijo", "icono": "usuario", "clave": "dice" },
+        { "texto": "\"That can't be right\"", "detalle": "Lo que leyó la IA", "icono": "engrane", "clave": "reconstruyó" }
+      ] },
+      "impacto": { "frase": "la misma idea", "resaltar": "idea" }
+    },
+    {
+      "titulo": "Reconstruye la idea",
+      "narracion": "Mira esta otra escena. No copia los píxeles ni a los mismos actores. Lo que recupera es la idea: cuántas personas hay, si es una discusión, y qué está pasando.",
+      "visual": { "tipo": "imagen", "imagenes": [
+        { "src": "meta-cerebro/vio-2.mp4", "texto": "Lo que vio", "detalle": "Escena original", "insignia": "DEMO DE META", "x": 50, "velocidad": 0.8 },
+        { "src": "meta-cerebro/ia-2.mp4", "texto": "Lo que leyó la IA", "detalle": "Reconstruido del cerebro", "insignia": "DEMO DE META", "x": 50, "velocidad": 0.8, "clave": "Lo que recupera" }
+      ] }
+    },
+    {
+      "titulo": "Universal Brain Model",
+      "narracion": "Todo se apoya en Universal Brain Model: un solo modelo que entiende cinco tipos de señales del cerebro, del electroencefalograma a la resonancia. Lo entrenaron con ciento trece mil horas de grabaciones de más de treinta y cinco mil personas.",
+      "visual": { "tipo": "imagen", "imagenes": [
+        { "src": "meta-cerebro/cinco-senales.png", "texto": "Un modelo, 5 señales", "detalle": "EEG, MEG, iEEG, fMRI, fNIRS", "insignia": "PAPER DE META" }
+      ] }
+    },
+    {
+      "titulo": "¿Ya lee mentes?",
+      "narracion": "Tranquilo, todavía no. Necesita más de sesenta horas de resonancia de cada persona, solo funciona dentro del escáner, no es en tiempo real, y lo probaron con solo cuatro voluntarios.",
+      "visual": { "tipo": "tarjetas", "items": [
+        { "texto": "60+ horas", "detalle": "De escáner por persona", "icono": "reloj", "clave": "sesenta horas" },
+        { "texto": "Solo en el escáner", "detalle": "Un resonador de hospital", "icono": "torre", "clave": "escáner" },
+        { "texto": "No es en vivo", "detalle": "Sin tiempo real", "icono": "alerta", "clave": "tiempo real" },
+        { "texto": "4 voluntarios", "detalle": "Todavía es investigación", "icono": "usuario", "clave": "cuatro" }
+      ] }
+    },
+    {
+      "titulo": "Y es abierto",
+      "narracion": "Lo mejor: Meta liberó Universal Brain Model. El código es MIT, los pesos están en Hugging Face para investigación, y quedó primero en las setenta y cuatro tareas de NeuralBench. El código del decodificador llegará cuando publiquen el artículo.",
+      "visual": { "tipo": "tarjetas", "items": [
+        { "texto": "Código MIT", "detalle": "En GitHub", "icono": "codigo", "clave": "MIT" },
+        { "texto": "Hugging Face", "detalle": "Pesos para investigación", "icono": "nube", "clave": "Hugging Face" },
+        { "texto": "#1 en NeuralBench", "detalle": "74 tareas", "icono": "check", "clave": "primero" },
+        { "texto": "Decodificador", "detalle": "Código próximamente", "icono": "candado", "clave": "decodificador" }
+      ] }
+    }
+  ],
+  "cierre": {
+    "titulo": "¿Te dejarías leer?",
+    "narracion": "Hoy necesita un escáner gigante. ¿Pero qué pasará cuando quepa en unos audífonos? ¿Tú te dejarías leer el cerebro? Te leo en los comentarios, y sígueme en DevMorado."
+  },
+  "descripcion": "Meta FAIR presentó Brain Perception Decoder: reconstruye la idea general del video, el sonido y los diálogos de una película a partir de hasta 30 s de resonancia magnética funcional (fMRI). Se basa en Universal Brain Model, un modelo abierto para cinco tipos de señales cerebrales entrenado con 113 mil horas de grabaciones. Límites: decenas de horas de escáner por persona, 4 voluntarios, no funciona en tiempo real. Videos y figuras: demo y paper de Meta (github.com/facebookresearch/brain-perception-decoder).",
+  "hashtags": ["#meta", "#inteligenciaartificial", "#neurociencia", "#cerebro", "#ia", "#noticiastech", "#DevMorado"]
+}

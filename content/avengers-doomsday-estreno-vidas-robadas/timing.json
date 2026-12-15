@@ -1,0 +1,1191 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    6.84,
+    8.99,
+    12.43,
+    10.37,
+    11.55,
+    12.2,
+    12.93,
+    9.48
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "Todo",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "lo",
+        "inicio": 0.28,
+        "fin": 0.32
+      },
+      {
+        "texto": "que",
+        "inicio": 0.4,
+        "fin": 0.44
+      },
+      {
+        "texto": "los",
+        "inicio": 0.48,
+        "fin": 0.56
+      },
+      {
+        "texto": "Avengers",
+        "inicio": 0.64,
+        "fin": 1.12
+      },
+      {
+        "texto": "lograron",
+        "inicio": 1.2,
+        "fin": 1.52
+      },
+      {
+        "texto": "en",
+        "inicio": 1.6,
+        "fin": 1.68
+      },
+      {
+        "texto": "Endgame…",
+        "inicio": 1.76,
+        "fin": 2.8
+      },
+      {
+        "texto": "tiene",
+        "inicio": 2.88,
+        "fin": 3.04
+      },
+      {
+        "texto": "un",
+        "inicio": 3.12,
+        "fin": 3.2
+      },
+      {
+        "texto": "precio.",
+        "inicio": 3.4,
+        "fin": 4.16
+      },
+      {
+        "texto": "Y",
+        "inicio": 4.2,
+        "fin": 4.24
+      },
+      {
+        "texto": "en",
+        "inicio": 4.28,
+        "fin": 4.32
+      },
+      {
+        "texto": "unas",
+        "inicio": 4.4,
+        "fin": 4.56
+      },
+      {
+        "texto": "horas,",
+        "inicio": 4.64,
+        "fin": 5.36
+      },
+      {
+        "texto": "alguien",
+        "inicio": 5.48,
+        "fin": 5.76
+      },
+      {
+        "texto": "viene",
+        "inicio": 5.84,
+        "fin": 6
+      },
+      {
+        "texto": "a",
+        "inicio": 6.08,
+        "fin": 6.16
+      },
+      {
+        "texto": "cobrarlo.",
+        "inicio": 6.24,
+        "fin": 6.8
+      }
+    ],
+    [
+      {
+        "texto": "Robert",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "Downey",
+        "inicio": 0.32,
+        "fin": 0.64
+      },
+      {
+        "texto": "Junior,",
+        "inicio": 0.72,
+        "fin": 1.44
+      },
+      {
+        "texto": "el",
+        "inicio": 1.52,
+        "fin": 1.6
+      },
+      {
+        "texto": "hombre",
+        "inicio": 1.64,
+        "fin": 1.84
+      },
+      {
+        "texto": "que",
+        "inicio": 1.92,
+        "fin": 2
+      },
+      {
+        "texto": "fue",
+        "inicio": 2.08,
+        "fin": 2.24
+      },
+      {
+        "texto": "Iron",
+        "inicio": 2.4,
+        "fin": 2.64
+      },
+      {
+        "texto": "Man,",
+        "inicio": 2.76,
+        "fin": 3.2
+      },
+      {
+        "texto": "regresa",
+        "inicio": 3.28,
+        "fin": 3.76
+      },
+      {
+        "texto": "a",
+        "inicio": 3.8,
+        "fin": 3.84
+      },
+      {
+        "texto": "Marvel.",
+        "inicio": 3.92,
+        "fin": 4.907
+      },
+      {
+        "texto": "Pero",
+        "inicio": 4.933,
+        "fin": 5.04
+      },
+      {
+        "texto": "esta",
+        "inicio": 5.12,
+        "fin": 5.28
+      },
+      {
+        "texto": "vez",
+        "inicio": 5.48,
+        "fin": 5.68
+      },
+      {
+        "texto": "no",
+        "inicio": 5.76,
+        "fin": 5.92
+      },
+      {
+        "texto": "viene",
+        "inicio": 5.96,
+        "fin": 6.16
+      },
+      {
+        "texto": "a",
+        "inicio": 6.2,
+        "fin": 6.24
+      },
+      {
+        "texto": "salvarnos.",
+        "inicio": 6.36,
+        "fin": 7.48
+      },
+      {
+        "texto": "Es",
+        "inicio": 7.52,
+        "fin": 7.6
+      },
+      {
+        "texto": "el",
+        "inicio": 7.68,
+        "fin": 7.76
+      },
+      {
+        "texto": "Doctor",
+        "inicio": 7.96,
+        "fin": 8.16
+      },
+      {
+        "texto": "Doom.",
+        "inicio": 8.2,
+        "fin": 9.04
+      }
+    ],
+    [
+      {
+        "texto": "El",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "tráiler",
+        "inicio": 0.2,
+        "fin": 0.48
+      },
+      {
+        "texto": "final",
+        "inicio": 0.56,
+        "fin": 0.88
+      },
+      {
+        "texto": "lo",
+        "inicio": 0.96,
+        "fin": 1.04
+      },
+      {
+        "texto": "confirma:",
+        "inicio": 1.16,
+        "fin": 2.213
+      },
+      {
+        "texto": "el",
+        "inicio": 2.267,
+        "fin": 2.32
+      },
+      {
+        "texto": "robo",
+        "inicio": 2.4,
+        "fin": 2.52
+      },
+      {
+        "texto": "en",
+        "inicio": 2.56,
+        "fin": 2.6
+      },
+      {
+        "texto": "el",
+        "inicio": 2.64,
+        "fin": 2.8
+      },
+      {
+        "texto": "tiempo",
+        "inicio": 2.84,
+        "fin": 3.12
+      },
+      {
+        "texto": "de",
+        "inicio": 3.2,
+        "fin": 3.28
+      },
+      {
+        "texto": "Endgame",
+        "inicio": 3.36,
+        "fin": 3.92
+      },
+      {
+        "texto": "hizo",
+        "inicio": 4,
+        "fin": 4.16
+      },
+      {
+        "texto": "que",
+        "inicio": 4.2,
+        "fin": 4.24
+      },
+      {
+        "texto": "los",
+        "inicio": 4.32,
+        "fin": 4.4
+      },
+      {
+        "texto": "universos",
+        "inicio": 4.48,
+        "fin": 4.96
+      },
+      {
+        "texto": "empezaran",
+        "inicio": 5.04,
+        "fin": 5.52
+      },
+      {
+        "texto": "a",
+        "inicio": 5.56,
+        "fin": 5.6
+      },
+      {
+        "texto": "chocar.",
+        "inicio": 5.64,
+        "fin": 6.76
+      },
+      {
+        "texto": "Y",
+        "inicio": 6.8,
+        "fin": 6.88
+      },
+      {
+        "texto": "Doom",
+        "inicio": 6.92,
+        "fin": 7.28
+      },
+      {
+        "texto": "acusa",
+        "inicio": 7.36,
+        "fin": 7.68
+      },
+      {
+        "texto": "a",
+        "inicio": 7.72,
+        "fin": 7.76
+      },
+      {
+        "texto": "los",
+        "inicio": 7.84,
+        "fin": 7.92
+      },
+      {
+        "texto": "héroes",
+        "inicio": 7.96,
+        "fin": 8.24
+      },
+      {
+        "texto": "de",
+        "inicio": 8.28,
+        "fin": 8.32
+      },
+      {
+        "texto": "vivir",
+        "inicio": 8.36,
+        "fin": 8.64
+      },
+      {
+        "texto": "vidas",
+        "inicio": 8.76,
+        "fin": 8.96
+      },
+      {
+        "texto": "robadas…",
+        "inicio": 9.08,
+        "fin": 10.107
+      },
+      {
+        "texto": "que",
+        "inicio": 10.133,
+        "fin": 10.16
+      },
+      {
+        "texto": "ahora",
+        "inicio": 10.24,
+        "fin": 10.8
+      },
+      {
+        "texto": "tienen",
+        "inicio": 10.84,
+        "fin": 11.12
+      },
+      {
+        "texto": "que",
+        "inicio": 11.16,
+        "fin": 11.2
+      },
+      {
+        "texto": "devolver.",
+        "inicio": 11.28,
+        "fin": 12.48
+      }
+    ],
+    [
+      {
+        "texto": "Y",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "nadie",
+        "inicio": 0.16,
+        "fin": 0.48
+      },
+      {
+        "texto": "tiene",
+        "inicio": 0.52,
+        "fin": 0.8
+      },
+      {
+        "texto": "más",
+        "inicio": 0.84,
+        "fin": 1.04
+      },
+      {
+        "texto": "que",
+        "inicio": 1.12,
+        "fin": 1.2
+      },
+      {
+        "texto": "perder",
+        "inicio": 1.28,
+        "fin": 1.6
+      },
+      {
+        "texto": "que",
+        "inicio": 1.64,
+        "fin": 1.68
+      },
+      {
+        "texto": "Steve",
+        "inicio": 1.76,
+        "fin": 2
+      },
+      {
+        "texto": "Rogers.",
+        "inicio": 2.08,
+        "fin": 3.04
+      },
+      {
+        "texto": "Dejó",
+        "inicio": 3.12,
+        "fin": 3.253
+      },
+      {
+        "texto": "el",
+        "inicio": 3.28,
+        "fin": 3.36
+      },
+      {
+        "texto": "escudo,",
+        "inicio": 3.48,
+        "fin": 4.2
+      },
+      {
+        "texto": "se",
+        "inicio": 4.24,
+        "fin": 4.32
+      },
+      {
+        "texto": "quedó",
+        "inicio": 4.36,
+        "fin": 4.56
+      },
+      {
+        "texto": "con",
+        "inicio": 4.64,
+        "fin": 4.72
+      },
+      {
+        "texto": "Peggy,",
+        "inicio": 4.8,
+        "fin": 5.56
+      },
+      {
+        "texto": "y",
+        "inicio": 5.6,
+        "fin": 5.64
+      },
+      {
+        "texto": "ahora",
+        "inicio": 5.68,
+        "fin": 5.92
+      },
+      {
+        "texto": "tiene",
+        "inicio": 5.96,
+        "fin": 6.08
+      },
+      {
+        "texto": "un",
+        "inicio": 6.16,
+        "fin": 6.24
+      },
+      {
+        "texto": "hijo.",
+        "inicio": 6.56,
+        "fin": 7.24
+      },
+      {
+        "texto": "Hasta",
+        "inicio": 7.28,
+        "fin": 7.44
+      },
+      {
+        "texto": "que",
+        "inicio": 7.52,
+        "fin": 7.6
+      },
+      {
+        "texto": "tocan",
+        "inicio": 7.68,
+        "fin": 7.84
+      },
+      {
+        "texto": "a",
+        "inicio": 7.88,
+        "fin": 7.92
+      },
+      {
+        "texto": "su",
+        "inicio": 8,
+        "fin": 8.08
+      },
+      {
+        "texto": "puerta,",
+        "inicio": 8.12,
+        "fin": 8.76
+      },
+      {
+        "texto": "y",
+        "inicio": 8.8,
+        "fin": 8.84
+      },
+      {
+        "texto": "le",
+        "inicio": 8.88,
+        "fin": 8.96
+      },
+      {
+        "texto": "piden",
+        "inicio": 9.04,
+        "fin": 9.28
+      },
+      {
+        "texto": "que",
+        "inicio": 9.32,
+        "fin": 9.36
+      },
+      {
+        "texto": "vuelva.",
+        "inicio": 9.44,
+        "fin": 10.4
+      }
+    ],
+    [
+      {
+        "texto": "Para",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "detener",
+        "inicio": 0.28,
+        "fin": 0.56
+      },
+      {
+        "texto": "a",
+        "inicio": 0.6,
+        "fin": 0.64
+      },
+      {
+        "texto": "Doom,",
+        "inicio": 0.72,
+        "fin": 1.2
+      },
+      {
+        "texto": "se",
+        "inicio": 1.28,
+        "fin": 1.36
+      },
+      {
+        "texto": "juntan",
+        "inicio": 1.4,
+        "fin": 1.68
+      },
+      {
+        "texto": "héroes",
+        "inicio": 1.76,
+        "fin": 2
+      },
+      {
+        "texto": "de",
+        "inicio": 2.08,
+        "fin": 2.24
+      },
+      {
+        "texto": "tres",
+        "inicio": 2.36,
+        "fin": 2.48
+      },
+      {
+        "texto": "universos:",
+        "inicio": 2.56,
+        "fin": 3.56
+      },
+      {
+        "texto": "los",
+        "inicio": 3.6,
+        "fin": 3.68
+      },
+      {
+        "texto": "Avengers,",
+        "inicio": 3.76,
+        "fin": 4.6
+      },
+      {
+        "texto": "los",
+        "inicio": 4.64,
+        "fin": 4.8
+      },
+      {
+        "texto": "Cuatro",
+        "inicio": 4.84,
+        "fin": 5.04
+      },
+      {
+        "texto": "Fantásticos",
+        "inicio": 5.12,
+        "fin": 5.76
+      },
+      {
+        "texto": "con",
+        "inicio": 5.84,
+        "fin": 5.92
+      },
+      {
+        "texto": "Pedro",
+        "inicio": 6,
+        "fin": 6.16
+      },
+      {
+        "texto": "Pascal,",
+        "inicio": 6.24,
+        "fin": 7
+      },
+      {
+        "texto": "y",
+        "inicio": 7.04,
+        "fin": 7.12
+      },
+      {
+        "texto": "los",
+        "inicio": 7.24,
+        "fin": 7.36
+      },
+      {
+        "texto": "X-Men",
+        "inicio": 7.52,
+        "fin": 7.68
+      },
+      {
+        "texto": "originales,",
+        "inicio": 7.76,
+        "fin": 8.613
+      },
+      {
+        "texto": "con",
+        "inicio": 8.667,
+        "fin": 8.72
+      },
+      {
+        "texto": "Patrick",
+        "inicio": 8.88,
+        "fin": 9.04
+      },
+      {
+        "texto": "Stewart",
+        "inicio": 9.12,
+        "fin": 9.52
+      },
+      {
+        "texto": "e",
+        "inicio": 9.6,
+        "fin": 9.64
+      },
+      {
+        "texto": "Ian",
+        "inicio": 9.68,
+        "fin": 9.84
+      },
+      {
+        "texto": "McKellen",
+        "inicio": 9.92,
+        "fin": 10.32
+      },
+      {
+        "texto": "de",
+        "inicio": 10.36,
+        "fin": 10.4
+      },
+      {
+        "texto": "regreso.",
+        "inicio": 10.48,
+        "fin": 11.6
+      }
+    ],
+    [
+      {
+        "texto": "La",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "gente",
+        "inicio": 0.16,
+        "fin": 0.48
+      },
+      {
+        "texto": "está",
+        "inicio": 0.6,
+        "fin": 0.76
+      },
+      {
+        "texto": "desesperada",
+        "inicio": 0.8,
+        "fin": 1.76
+      },
+      {
+        "texto": "por",
+        "inicio": 1.84,
+        "fin": 1.92
+      },
+      {
+        "texto": "verla.",
+        "inicio": 2.04,
+        "fin": 2.773
+      },
+      {
+        "texto": "Su",
+        "inicio": 2.827,
+        "fin": 2.88
+      },
+      {
+        "texto": "tráiler",
+        "inicio": 2.96,
+        "fin": 3.28
+      },
+      {
+        "texto": "final",
+        "inicio": 3.44,
+        "fin": 3.6
+      },
+      {
+        "texto": "sumó",
+        "inicio": 3.68,
+        "fin": 4
+      },
+      {
+        "texto": "quinientos",
+        "inicio": 4.12,
+        "fin": 4.56
+      },
+      {
+        "texto": "sesenta",
+        "inicio": 4.68,
+        "fin": 4.96
+      },
+      {
+        "texto": "y",
+        "inicio": 5.12,
+        "fin": 5.173
+      },
+      {
+        "texto": "tres",
+        "inicio": 5.227,
+        "fin": 5.28
+      },
+      {
+        "texto": "millones",
+        "inicio": 5.44,
+        "fin": 6
+      },
+      {
+        "texto": "de",
+        "inicio": 6.04,
+        "fin": 6.08
+      },
+      {
+        "texto": "vistas",
+        "inicio": 6.12,
+        "fin": 6.56
+      },
+      {
+        "texto": "en",
+        "inicio": 6.6,
+        "fin": 6.64
+      },
+      {
+        "texto": "sus",
+        "inicio": 6.72,
+        "fin": 6.88
+      },
+      {
+        "texto": "primeras",
+        "inicio": 7.04,
+        "fin": 7.28
+      },
+      {
+        "texto": "veinticuatro",
+        "inicio": 7.36,
+        "fin": 7.92
+      },
+      {
+        "texto": "horas.",
+        "inicio": 8,
+        "fin": 8.84
+      },
+      {
+        "texto": "Es",
+        "inicio": 8.88,
+        "fin": 8.96
+      },
+      {
+        "texto": "el",
+        "inicio": 9,
+        "fin": 9.04
+      },
+      {
+        "texto": "tráiler",
+        "inicio": 9.12,
+        "fin": 9.6
+      },
+      {
+        "texto": "más",
+        "inicio": 9.64,
+        "fin": 9.84
+      },
+      {
+        "texto": "visto",
+        "inicio": 9.92,
+        "fin": 10.16
+      },
+      {
+        "texto": "de",
+        "inicio": 10.24,
+        "fin": 10.32
+      },
+      {
+        "texto": "Disney",
+        "inicio": 10.52,
+        "fin": 10.72
+      },
+      {
+        "texto": "en",
+        "inicio": 10.8,
+        "fin": 10.88
+      },
+      {
+        "texto": "ese",
+        "inicio": 10.96,
+        "fin": 11.12
+      },
+      {
+        "texto": "tiempo.",
+        "inicio": 11.2,
+        "fin": 12.24
+      }
+    ],
+    [
+      {
+        "texto": "En",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "algunos",
+        "inicio": 0.16,
+        "fin": 0.48
+      },
+      {
+        "texto": "cines",
+        "inicio": 0.52,
+        "fin": 0.88
+      },
+      {
+        "texto": "hay",
+        "inicio": 0.96,
+        "fin": 1.04
+      },
+      {
+        "texto": "funciones",
+        "inicio": 1.12,
+        "fin": 1.52
+      },
+      {
+        "texto": "de",
+        "inicio": 1.56,
+        "fin": 1.6
+      },
+      {
+        "texto": "medianoche",
+        "inicio": 1.68,
+        "fin": 2.24
+      },
+      {
+        "texto": "desde",
+        "inicio": 2.32,
+        "fin": 2.56
+      },
+      {
+        "texto": "hoy.",
+        "inicio": 2.64,
+        "fin": 3.4
+      },
+      {
+        "texto": "En",
+        "inicio": 3.44,
+        "fin": 3.52
+      },
+      {
+        "texto": "México,",
+        "inicio": 3.6,
+        "fin": 4.24
+      },
+      {
+        "texto": "Colombia,",
+        "inicio": 4.32,
+        "fin": 4.92
+      },
+      {
+        "texto": "Chile,",
+        "inicio": 4.96,
+        "fin": 5.4
+      },
+      {
+        "texto": "Argentina",
+        "inicio": 5.44,
+        "fin": 6
+      },
+      {
+        "texto": "y",
+        "inicio": 6.08,
+        "fin": 6.16
+      },
+      {
+        "texto": "Perú",
+        "inicio": 6.24,
+        "fin": 6.72
+      },
+      {
+        "texto": "se",
+        "inicio": 6.76,
+        "fin": 6.8
+      },
+      {
+        "texto": "estrena",
+        "inicio": 6.88,
+        "fin": 7.28
+      },
+      {
+        "texto": "el",
+        "inicio": 7.32,
+        "fin": 7.36
+      },
+      {
+        "texto": "dieciséis",
+        "inicio": 7.44,
+        "fin": 7.92
+      },
+      {
+        "texto": "de",
+        "inicio": 7.96,
+        "fin": 8
+      },
+      {
+        "texto": "diciembre.",
+        "inicio": 8.08,
+        "fin": 8.987
+      },
+      {
+        "texto": "En",
+        "inicio": 9.013,
+        "fin": 9.04
+      },
+      {
+        "texto": "España",
+        "inicio": 9.12,
+        "fin": 9.52
+      },
+      {
+        "texto": "el",
+        "inicio": 9.56,
+        "fin": 9.6
+      },
+      {
+        "texto": "diecisiete,",
+        "inicio": 9.68,
+        "fin": 10.52
+      },
+      {
+        "texto": "y",
+        "inicio": 10.56,
+        "fin": 10.587
+      },
+      {
+        "texto": "en",
+        "inicio": 10.613,
+        "fin": 10.64
+      },
+      {
+        "texto": "Estados",
+        "inicio": 10.72,
+        "fin": 11.04
+      },
+      {
+        "texto": "Unidos",
+        "inicio": 11.12,
+        "fin": 11.52
+      },
+      {
+        "texto": "el",
+        "inicio": 11.6,
+        "fin": 11.68
+      },
+      {
+        "texto": "dieciocho.",
+        "inicio": 11.76,
+        "fin": 12.96
+      }
+    ],
+    [
+      {
+        "texto": "La",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "pregunta",
+        "inicio": 0.16,
+        "fin": 0.64
+      },
+      {
+        "texto": "ya",
+        "inicio": 0.8,
+        "fin": 0.96
+      },
+      {
+        "texto": "no",
+        "inicio": 1.04,
+        "fin": 1.12
+      },
+      {
+        "texto": "es",
+        "inicio": 1.2,
+        "fin": 1.36
+      },
+      {
+        "texto": "si",
+        "inicio": 1.4,
+        "fin": 1.44
+      },
+      {
+        "texto": "van",
+        "inicio": 1.52,
+        "fin": 1.6
+      },
+      {
+        "texto": "a",
+        "inicio": 1.68,
+        "fin": 1.72
+      },
+      {
+        "texto": "ganar.",
+        "inicio": 1.76,
+        "fin": 2.56
+      },
+      {
+        "texto": "Es",
+        "inicio": 2.68,
+        "fin": 2.8
+      },
+      {
+        "texto": "quién",
+        "inicio": 2.88,
+        "fin": 3.2
+      },
+      {
+        "texto": "no",
+        "inicio": 3.28,
+        "fin": 3.44
+      },
+      {
+        "texto": "va",
+        "inicio": 3.52,
+        "fin": 3.6
+      },
+      {
+        "texto": "a",
+        "inicio": 3.64,
+        "fin": 3.68
+      },
+      {
+        "texto": "regresar.",
+        "inicio": 3.76,
+        "fin": 4.88
+      },
+      {
+        "texto": "¿Tú",
+        "inicio": 4.9,
+        "fin": 4.96
+      },
+      {
+        "texto": "ya",
+        "inicio": 5.04,
+        "fin": 5.12
+      },
+      {
+        "texto": "tienes",
+        "inicio": 5.2,
+        "fin": 5.36
+      },
+      {
+        "texto": "tus",
+        "inicio": 5.387,
+        "fin": 5.44
+      },
+      {
+        "texto": "boletos?",
+        "inicio": 5.52,
+        "fin": 6.56
+      },
+      {
+        "texto": "Dime",
+        "inicio": 6.613,
+        "fin": 6.72
+      },
+      {
+        "texto": "con",
+        "inicio": 6.8,
+        "fin": 6.88
+      },
+      {
+        "texto": "quién",
+        "inicio": 6.92,
+        "fin": 7.04
+      },
+      {
+        "texto": "vas",
+        "inicio": 7.12,
+        "fin": 7.2
+      },
+      {
+        "texto": "a",
+        "inicio": 7.227,
+        "fin": 7.253
+      },
+      {
+        "texto": "verla,",
+        "inicio": 7.28,
+        "fin": 7.88
+      },
+      {
+        "texto": "y",
+        "inicio": 7.92,
+        "fin": 8
+      },
+      {
+        "texto": "sígueme",
+        "inicio": 8.04,
+        "fin": 8.48
+      },
+      {
+        "texto": "en",
+        "inicio": 8.56,
+        "fin": 8.64
+      },
+      {
+        "texto": "DevMorado.",
+        "inicio": 8.72,
+        "fin": 9.52
+      }
+    ]
+  ]
+}

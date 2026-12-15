@@ -1,0 +1,69 @@
+{
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "slug": "por-que-los-arreglos-empiezan-en-cero",
+  "tema": "Por qué los arreglos empiezan en cero",
+  "gancho": {
+    "titulo": "¿Por qué desde cero?",
+    "narracion": "El primer elemento de un arreglo está en la posición cero, no en la uno. Parece un capricho de los programadores, pero tiene una muy buena razón. Hoy te la explico, y vas a dejar de equivocarte con las posiciones."
+  },
+  "escenas": [
+    {
+      "titulo": "La posición es una distancia",
+      "narracion": "El número entre corchetes no dice en qué lugar va el dato. Dice cuántos pasos lo separan del inicio. Pan está justo al inicio, a cero pasos. Leche está a un paso. Por eso el primero es el cero.",
+      "codigo": "let lista = [\"pan\", \"leche\", \"té\"];\n\nconsole.log(lista[0]); // 0 pasos\nconsole.log(lista[1]); // 1 paso",
+      "resaltar": [3, 4],
+      "salida": "pan\nleche",
+      "archivo": "distancia.js"
+    },
+    {
+      "titulo": "Así lo busca la memoria",
+      "narracion": "En la memoria, los datos del arreglo van uno pegado al otro. Para encontrar uno, la computadora toma la dirección donde empieza y le suma la posición por el tamaño de cada dato. Con cero, cae justo en el inicio, sin restar nada. Es una cuenta más rápida.",
+      "codigo": "let inicio = 1000;\nlet tamano = 8;\n\n// dirección = inicio + i * tamano\nconsole.log(inicio + 0 * tamano);\nconsole.log(inicio + 2 * tamano);",
+      "resaltar": [4, 5, 6],
+      "salida": "1000\n1016",
+      "archivo": "memoria.js"
+    },
+    {
+      "titulo": "El último es length menos uno",
+      "narracion": "Esto tiene una consecuencia importante. Si la lista tiene tres datos, las posiciones son cero, uno y dos. O sea, el último dato siempre está en length menos uno.",
+      "codigo": "let lista = [\"pan\", \"leche\", \"té\"];\nlet ultimo = lista.length - 1;\n\nconsole.log(ultimo);\nconsole.log(lista[ultimo]);",
+      "resaltar": [2, 5],
+      "salida": "2\nté",
+      "archivo": "ultimo.js"
+    },
+    {
+      "titulo": "El error más común",
+      "narracion": "Y aquí cae casi todo el que empieza. Pide la posición tres, pensando que es el tercer dato. Pero la posición tres no existe, y JavaScript no marca error: te regresa undefined, y tu programa sigue como si nada.",
+      "codigo": "let lista = [\"pan\", \"leche\", \"té\"];\n\nconsole.log(lista[3]);",
+      "resaltar": [3],
+      "salida": "undefined",
+      "archivo": "error.js"
+    },
+    {
+      "titulo": "Por eso el for empieza en cero",
+      "narracion": "Ahora ya entiendes por qué los ciclos empiezan en cero y usan menor que, no menor o igual. La i va de cero a dos, justo las posiciones que existen, y nunca se sale de la lista.",
+      "codigo": "let lista = [\"pan\", \"leche\", \"té\"];\nlet n = lista.length;\n\nfor (let i = 0; i < n; i++) {\n  console.log(i, lista[i]);\n}",
+      "resaltar": [4],
+      "salida": "0 pan\n1 leche\n2 té",
+      "archivo": "for.js"
+    }
+  ],
+  "cierre": {
+    "titulo": "¿Ya te había pasado?",
+    "narracion": "Cuéntame en los comentarios: ¿alguna vez te salió undefined por contar desde uno? Sígueme en DevMorado para aprender a programar desde cero. En el siguiente: cómo recorrer un arreglo completo con un ciclo for."
+  },
+  "descripcion": "Por qué los arreglos empiezan en la posición cero: la posición es la distancia desde el inicio, así la memoria encuentra cada dato. Además: el último está en length - 1 y el error de pedir lista[3].",
+  "hashtags": [
+    "#programacion",
+    "#javascript",
+    "#aprendeaprogramar",
+    "#arreglos",
+    "#arrays",
+    "#DevMorado"
+  ],
+  "portada": {
+    "titulo": "¿Por qué empiezan en 0?",
+    "frase": "La razón detrás de lista[0]"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "slug": "tu-propia-ia-gratis-sin-internet-en-tu-pc",
+  "tema": "Cómo tener tu propia IA gratis en tu computadora, sin internet y sin suscripción, con Ollama",
+  "etiqueta": "Truco IA",
+  "portada": { "titulo": "IA SIN INTERNET", "frase": "Gratis y en tu PC" },
+  "gancho": {
+    "titulo": "Tu propia IA, gratis y sin internet",
+    "narracion": "¿Y si te digo que puedes tener tu propio ChatGPT, gratis, y que funciona aunque desconectes el internet?",
+    "visual": { "tipo": "tarjetas", "items": [
+      { "texto": "IA GRATIS", "detalle": "Sin suscripción", "icono": "check", "clave": "gratis" },
+      { "texto": "SIN INTERNET", "detalle": "Funciona desconectada", "icono": "antena", "clave": "desconectes" }
+    ] }
+  },
+  "escenas": [
+    {
+      "titulo": "El problema",
+      "narracion": "Las IA en la nube te cobran una suscripción cada mes, no sirven si se te cae el internet, y todo lo que les escribes se va a los servidores de otra empresa. Tus datos viajan.",
+      "visual": { "tipo": "tarjetas", "items": [
+        { "texto": "Pago cada mes", "detalle": "Suscripción", "icono": "reloj", "clave": "suscripción" },
+        { "texto": "Sin red, no sirve", "detalle": "Depende del internet", "icono": "nube", "clave": "se te cae" },
+        { "texto": "Tus chats viajan", "detalle": "A servidores ajenos", "icono": "servidor", "clave": "servidores" }
+      ] },
+      "impacto": { "frase": "Tus datos viajan", "resaltar": "datos" }
+    },
+    {
+      "titulo": "La solución: IA local",
+      "narracion": "La solución es una IA local, o de pesos abiertos. Es un modelo que descargas una sola vez, se guarda en tu disco y corre en tu propia computadora. Sin cuentas, sin pagos y sin mandar nada a nadie. Es tuya.",
+      "visual": { "tipo": "recorrido", "pasos": [
+        { "texto": "Lo descargas", "detalle": "Una sola vez", "icono": "nube", "clave": "descargas" },
+        { "texto": "Vive en tu disco", "detalle": "Pesos abiertos", "icono": "base-datos", "clave": "disco" },
+        { "texto": "Corre en tu PC", "detalle": "Sin mandar nada", "icono": "pantalla", "clave": "propia computadora" }
+      ] },
+      "impacto": { "frase": "Es tuya", "resaltar": "tuya" }
+    },
+    {
+      "titulo": "3 pasos con Ollama",
+      "narracion": "Lo más fácil es con Ollama. Paso uno: descárgalo gratis desde ollama punto com. Paso dos: abre la terminal y escribe un solo comando. Paso tres: espera la descarga del modelo y pregúntale lo que quieras.",
+      "visual": { "tipo": "recorrido", "pasos": [
+        { "texto": "1. Instala Ollama", "detalle": "ollama.com", "icono": "nube", "clave": "Paso uno" },
+        { "texto": "2. Abre la terminal", "detalle": "Escribe un comando", "icono": "codigo", "clave": "Paso dos" },
+        { "texto": "3. Pregunta", "detalle": "Lo que quieras", "icono": "usuario", "clave": "Paso tres" }
+      ] }
+    },
+    {
+      "titulo": "El comando",
+      "narracion": "El comando es: ollama run llama tres punto dos. La primera vez descarga el modelo, y listo. Desde ahí, aunque apagues el wifi, te sigue respondiendo.",
+      "visual": { "tipo": "terminal", "clave": "ollama run", "lineas": [
+        { "texto": "ollama run llama3.2", "tipo": "comando" },
+        { "texto": "pulling manifest...", "tipo": "salida" },
+        { "texto": "success", "tipo": "ok" },
+        { "texto": ">>> ¿Qué es una API?", "tipo": "comando" },
+        { "texto": "Una API es un puente entre apps", "tipo": "salida" }
+      ] },
+      "impacto": { "frase": "te sigue respondiendo", "resaltar": "respondiendo" }
+    },
+    {
+      "titulo": "NVIDIA también entró",
+      "narracion": "Y no es cosa de nicho. NVIDIA acaba de entrar a esta carrera con Nemotron tres punto cinco Bolt, una familia de modelos pensados para correr en tu propia máquina, con una versión pequeña para equipos más modestos.",
+      "visual": { "tipo": "tarjetas", "items": [
+        { "texto": "Nemotron 3.5 Bolt", "detalle": "De NVIDIA", "icono": "rayo", "clave": "Nemotron" },
+        { "texto": "Corre en tu máquina", "detalle": "IA local", "icono": "pantalla", "clave": "propia máquina" },
+        { "texto": "Versión pequeña", "detalle": "Para equipos modestos", "icono": "capas", "clave": "pequeña" }
+      ] }
+    },
+    {
+      "titulo": "Lo que necesitas",
+      "narracion": "¿Qué necesitas? Con ocho gigas de RAM ya corren los modelos pequeños. Con dieciséis gigas o una tarjeta gráfica, corren los más grandes y más rápidos. En una PC sencilla va más lento que ChatGPT, pero es tuya, es privada y es gratis.",
+      "visual": { "tipo": "tarjetas", "items": [
+        { "texto": "8 GB de RAM", "detalle": "Modelos pequeños", "icono": "engrane", "clave": "ocho gigas" },
+        { "texto": "16 GB o GPU", "detalle": "Más grandes y rápidos", "icono": "rayo", "clave": "dieciséis" },
+        { "texto": "PC sencilla", "detalle": "Más lento, pero tuyo", "icono": "reloj", "clave": "más lento" }
+      ] },
+      "impacto": { "frase": "es privada y es gratis", "resaltar": "privada" }
+    }
+  ],
+  "cierre": {
+    "titulo": "¡Guárdalo!",
+    "narracion": "Guárdalo para cuando lo vayas a instalar. ¡Sígueme en DevMorado!"
+  },
+  "descripcion": "Tu propia IA gratis y sin internet: instala Ollama desde ollama.com y en la terminal escribe ollama run llama3.2.\nLa primera vez descarga el modelo; después responde aunque estés desconectado, y tus chats no salen de tu PC.",
+  "hashtags": ["#inteligenciaartificial", "#ia", "#programacion", "#ollama", "#devmorado"]
+}

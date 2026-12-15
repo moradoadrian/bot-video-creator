@@ -947,7 +947,6 @@ test('largo de noticias: pide recortar si se pasa y el ejemplo del prompt está 
 test('sonidos de noticias: cada archivo existe, alterna variantes y cae en el momento de su acción', async () => {
   const { existsSync } = await import('node:fs');
   const { BANCO, efectos, sonidosDeImpacto, sonidosDeVisual } = await import('../src/sonidosNoticia');
-  const { DUR_CUENTA } = await import('../src/components/Escenas');
   for (const [nombre, s] of Object.entries(BANCO)) {
     for (const a of s.archivos) assert.ok(existsSync(new URL(`../public/sfx/${a}`, import.meta.url)), `${nombre}: falta public/sfx/${a}`);
     assert.ok(s.volumen > 0 && s.volumen <= 1, `${nombre}: volumen fuera de rango`);
@@ -955,9 +954,13 @@ test('sonidos de noticias: cada archivo existe, alterna variantes y cae en el mo
   // Tres barras seguidas no repiten la misma grabación
   const barras = efectos(BANCO.barra, [1, 2, 3]);
   assert.equal(new Set(barras.map((e) => e.archivo)).size, 3);
-  // La cifra suena al empezar a contar y al llegar a su valor
+  // La cifra suena al empezar a contar; el confeti del final sale sin sonido
   const cifra = sonidosDeVisual({ tipo: 'cifra', valor: 5, texto: 'x' }, [2]);
-  assert.deepEqual(cifra.flatMap((e) => e.en), [2, 2 + DUR_CUENTA]);
+  assert.deepEqual(cifra.flatMap((e) => e.en), [2]);
+  // Repo: la tarjeta cae y luego el clic en la estrella, sin remate
+  const repo = sonidosDeVisual({ tipo: 'repo', nombre: 'a/b', estrellas: 10 } as never, [1]);
+  assert.ok(repo.some((e) => e.archivo.includes('select_002') && Math.abs(e.en[0] - 2.32) < 1e-9));
+  assert.ok(!repo.some((e) => e.archivo.includes('jingles')));
   // Terminal: tecla en los comandos, campanita solo en la línea "ok"
   const term = sonidosDeVisual({ tipo: 'terminal', clave: 'x', lineas: [{ texto: 'npm i' }, { texto: 'listo', tipo: 'ok' }] }, [1]);
   assert.equal(term.find((e) => e.archivo.includes('confirmation'))!.en.length, 1);
