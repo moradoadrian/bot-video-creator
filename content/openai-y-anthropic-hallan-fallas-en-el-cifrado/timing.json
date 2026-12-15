@@ -1,0 +1,1070 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    8.91,
+    13.79,
+    15.39,
+    18.68,
+    15.65,
+    13.24
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "OpenAI",
+        "inicio": 0,
+        "fin": 0.72
+      },
+      {
+        "texto": "y",
+        "inicio": 0.8,
+        "fin": 0.84
+      },
+      {
+        "texto": "Anthropic",
+        "inicio": 0.88,
+        "fin": 1.52
+      },
+      {
+        "texto": "acaban",
+        "inicio": 1.6,
+        "fin": 1.92
+      },
+      {
+        "texto": "de",
+        "inicio": 1.96,
+        "fin": 2
+      },
+      {
+        "texto": "confirmar",
+        "inicio": 2.08,
+        "fin": 2.56
+      },
+      {
+        "texto": "algo",
+        "inicio": 2.72,
+        "fin": 2.88
+      },
+      {
+        "texto": "enorme:",
+        "inicio": 3.04,
+        "fin": 4.08
+      },
+      {
+        "texto": "sus",
+        "inicio": 4.16,
+        "fin": 4.24
+      },
+      {
+        "texto": "modelos",
+        "inicio": 4.32,
+        "fin": 4.64
+      },
+      {
+        "texto": "privados",
+        "inicio": 4.72,
+        "fin": 5.2
+      },
+      {
+        "texto": "encontraron",
+        "inicio": 5.28,
+        "fin": 5.84
+      },
+      {
+        "texto": "fallas",
+        "inicio": 5.92,
+        "fin": 6.16
+      },
+      {
+        "texto": "matemáticas",
+        "inicio": 6.24,
+        "fin": 6.88
+      },
+      {
+        "texto": "en",
+        "inicio": 6.92,
+        "fin": 6.96
+      },
+      {
+        "texto": "el",
+        "inicio": 7.04,
+        "fin": 7.12
+      },
+      {
+        "texto": "cifrado",
+        "inicio": 7.16,
+        "fin": 7.6
+      },
+      {
+        "texto": "que",
+        "inicio": 7.68,
+        "fin": 7.76
+      },
+      {
+        "texto": "protege",
+        "inicio": 7.84,
+        "fin": 8.16
+      },
+      {
+        "texto": "internet.",
+        "inicio": 8.44,
+        "fin": 8.88
+      }
+    ],
+    [
+      {
+        "texto": "El",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "dos",
+        "inicio": 0.16,
+        "fin": 0.32
+      },
+      {
+        "texto": "de",
+        "inicio": 0.36,
+        "fin": 0.4
+      },
+      {
+        "texto": "diciembre",
+        "inicio": 0.44,
+        "fin": 1.04
+      },
+      {
+        "texto": "la",
+        "inicio": 1.12,
+        "fin": 1.28
+      },
+      {
+        "texto": "NSA",
+        "inicio": 1.44,
+        "fin": 1.92
+      },
+      {
+        "texto": "lanzó",
+        "inicio": 2,
+        "fin": 2.28
+      },
+      {
+        "texto": "un",
+        "inicio": 2.32,
+        "fin": 2.4
+      },
+      {
+        "texto": "aviso",
+        "inicio": 2.48,
+        "fin": 2.8
+      },
+      {
+        "texto": "que",
+        "inicio": 2.84,
+        "fin": 2.88
+      },
+      {
+        "texto": "dejó",
+        "inicio": 2.96,
+        "fin": 3.16
+      },
+      {
+        "texto": "a",
+        "inicio": 3.2,
+        "fin": 3.36
+      },
+      {
+        "texto": "todos",
+        "inicio": 3.52,
+        "fin": 3.68
+      },
+      {
+        "texto": "con",
+        "inicio": 3.76,
+        "fin": 3.92
+      },
+      {
+        "texto": "dudas.",
+        "inicio": 3.96,
+        "fin": 4.987
+      },
+      {
+        "texto": "Hoy",
+        "inicio": 5.013,
+        "fin": 5.12
+      },
+      {
+        "texto": "sábado,",
+        "inicio": 5.2,
+        "fin": 5.88
+      },
+      {
+        "texto": "OpenAI",
+        "inicio": 5.92,
+        "fin": 6.48
+      },
+      {
+        "texto": "y",
+        "inicio": 6.52,
+        "fin": 6.56
+      },
+      {
+        "texto": "Anthropic",
+        "inicio": 6.64,
+        "fin": 7.2
+      },
+      {
+        "texto": "confirmaron",
+        "inicio": 7.28,
+        "fin": 7.84
+      },
+      {
+        "texto": "en",
+        "inicio": 7.88,
+        "fin": 7.92
+      },
+      {
+        "texto": "un",
+        "inicio": 8,
+        "fin": 8.08
+      },
+      {
+        "texto": "comunicado",
+        "inicio": 8.16,
+        "fin": 8.64
+      },
+      {
+        "texto": "conjunto",
+        "inicio": 8.8,
+        "fin": 9.28
+      },
+      {
+        "texto": "que",
+        "inicio": 9.36,
+        "fin": 9.52
+      },
+      {
+        "texto": "ellos",
+        "inicio": 9.6,
+        "fin": 9.84
+      },
+      {
+        "texto": "avisaron",
+        "inicio": 9.92,
+        "fin": 10.32
+      },
+      {
+        "texto": "al",
+        "inicio": 10.4,
+        "fin": 10.48
+      },
+      {
+        "texto": "gobierno",
+        "inicio": 10.52,
+        "fin": 10.88
+      },
+      {
+        "texto": "de",
+        "inicio": 10.92,
+        "fin": 10.96
+      },
+      {
+        "texto": "Estados",
+        "inicio": 11.04,
+        "fin": 11.28
+      },
+      {
+        "texto": "Unidos",
+        "inicio": 11.36,
+        "fin": 11.76
+      },
+      {
+        "texto": "sobre",
+        "inicio": 11.8,
+        "fin": 12.08
+      },
+      {
+        "texto": "estas",
+        "inicio": 12.16,
+        "fin": 12.4
+      },
+      {
+        "texto": "debilidades.",
+        "inicio": 12.48,
+        "fin": 13.84
+      }
+    ],
+    [
+      {
+        "texto": "Sus",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "investigadores",
+        "inicio": 0.24,
+        "fin": 0.96
+      },
+      {
+        "texto": "hallaron",
+        "inicio": 1.08,
+        "fin": 1.36
+      },
+      {
+        "texto": "las",
+        "inicio": 1.44,
+        "fin": 1.52
+      },
+      {
+        "texto": "debilidades",
+        "inicio": 1.6,
+        "fin": 2.16
+      },
+      {
+        "texto": "por",
+        "inicio": 2.24,
+        "fin": 2.32
+      },
+      {
+        "texto": "separado",
+        "inicio": 2.4,
+        "fin": 3.04
+      },
+      {
+        "texto": "mientras",
+        "inicio": 3.08,
+        "fin": 3.44
+      },
+      {
+        "texto": "probaban",
+        "inicio": 3.56,
+        "fin": 3.92
+      },
+      {
+        "texto": "modelos",
+        "inicio": 4.04,
+        "fin": 4.24
+      },
+      {
+        "texto": "de",
+        "inicio": 4.28,
+        "fin": 4.32
+      },
+      {
+        "texto": "inteligencia",
+        "inicio": 4.4,
+        "fin": 4.88
+      },
+      {
+        "texto": "artificial",
+        "inicio": 4.96,
+        "fin": 5.6
+      },
+      {
+        "texto": "que",
+        "inicio": 5.72,
+        "fin": 5.84
+      },
+      {
+        "texto": "todavía",
+        "inicio": 5.96,
+        "fin": 6.4
+      },
+      {
+        "texto": "no",
+        "inicio": 6.48,
+        "fin": 6.64
+      },
+      {
+        "texto": "son",
+        "inicio": 6.72,
+        "fin": 6.8
+      },
+      {
+        "texto": "públicos.",
+        "inicio": 6.88,
+        "fin": 8.133
+      },
+      {
+        "texto": "Esto",
+        "inicio": 8.187,
+        "fin": 8.28
+      },
+      {
+        "texto": "importa",
+        "inicio": 8.32,
+        "fin": 8.88
+      },
+      {
+        "texto": "porque",
+        "inicio": 8.96,
+        "fin": 9.12
+      },
+      {
+        "texto": "el",
+        "inicio": 9.16,
+        "fin": 9.2
+      },
+      {
+        "texto": "cifrado",
+        "inicio": 9.28,
+        "fin": 9.76
+      },
+      {
+        "texto": "es",
+        "inicio": 9.84,
+        "fin": 9.92
+      },
+      {
+        "texto": "el",
+        "inicio": 10,
+        "fin": 10.08
+      },
+      {
+        "texto": "candado",
+        "inicio": 10.16,
+        "fin": 10.56
+      },
+      {
+        "texto": "matemático",
+        "inicio": 10.68,
+        "fin": 11.28
+      },
+      {
+        "texto": "que",
+        "inicio": 11.36,
+        "fin": 11.44
+      },
+      {
+        "texto": "protege",
+        "inicio": 11.52,
+        "fin": 11.92
+      },
+      {
+        "texto": "desde",
+        "inicio": 12,
+        "fin": 12.24
+      },
+      {
+        "texto": "tus",
+        "inicio": 12.293,
+        "fin": 12.4
+      },
+      {
+        "texto": "contraseñas",
+        "inicio": 12.52,
+        "fin": 13.2
+      },
+      {
+        "texto": "hasta",
+        "inicio": 13.28,
+        "fin": 13.52
+      },
+      {
+        "texto": "tus",
+        "inicio": 13.56,
+        "fin": 13.76
+      },
+      {
+        "texto": "pagos",
+        "inicio": 13.88,
+        "fin": 14.08
+      },
+      {
+        "texto": "en",
+        "inicio": 14.16,
+        "fin": 14.24
+      },
+      {
+        "texto": "línea.",
+        "inicio": 14.32,
+        "fin": 15.44
+      }
+    ],
+    [
+      {
+        "texto": "Antes",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "de",
+        "inicio": 0.36,
+        "fin": 0.4
+      },
+      {
+        "texto": "que",
+        "inicio": 0.48,
+        "fin": 0.56
+      },
+      {
+        "texto": "cunda",
+        "inicio": 0.6,
+        "fin": 0.8
+      },
+      {
+        "texto": "el",
+        "inicio": 0.88,
+        "fin": 0.96
+      },
+      {
+        "texto": "pánico,",
+        "inicio": 1,
+        "fin": 1.72
+      },
+      {
+        "texto": "ambas",
+        "inicio": 1.76,
+        "fin": 1.92
+      },
+      {
+        "texto": "empresas",
+        "inicio": 2,
+        "fin": 2.4
+      },
+      {
+        "texto": "aclararon",
+        "inicio": 2.48,
+        "fin": 3.12
+      },
+      {
+        "texto": "dos",
+        "inicio": 3.24,
+        "fin": 3.36
+      },
+      {
+        "texto": "puntos",
+        "inicio": 3.4,
+        "fin": 3.68
+      },
+      {
+        "texto": "clave.",
+        "inicio": 4.16,
+        "fin": 4.72
+      },
+      {
+        "texto": "Primero,",
+        "inicio": 4.8,
+        "fin": 5.627
+      },
+      {
+        "texto": "¿hay",
+        "inicio": 5.653,
+        "fin": 5.84
+      },
+      {
+        "texto": "peligro",
+        "inicio": 5.92,
+        "fin": 6.16
+      },
+      {
+        "texto": "inmediato",
+        "inicio": 6.2,
+        "fin": 6.8
+      },
+      {
+        "texto": "hoy?",
+        "inicio": 6.88,
+        "fin": 7.8
+      },
+      {
+        "texto": "Aclaran",
+        "inicio": 7.84,
+        "fin": 8.32
+      },
+      {
+        "texto": "que",
+        "inicio": 8.44,
+        "fin": 8.56
+      },
+      {
+        "texto": "no",
+        "inicio": 8.64,
+        "fin": 8.72
+      },
+      {
+        "texto": "es",
+        "inicio": 8.8,
+        "fin": 8.88
+      },
+      {
+        "texto": "una",
+        "inicio": 8.96,
+        "fin": 9.04
+      },
+      {
+        "texto": "amenaza",
+        "inicio": 9.12,
+        "fin": 9.52
+      },
+      {
+        "texto": "inmediata.",
+        "inicio": 9.56,
+        "fin": 10.76
+      },
+      {
+        "texto": "Segundo,",
+        "inicio": 10.8,
+        "fin": 11.813
+      },
+      {
+        "texto": "¿afecta",
+        "inicio": 11.867,
+        "fin": 12.2
+      },
+      {
+        "texto": "a",
+        "inicio": 12.24,
+        "fin": 12.28
+      },
+      {
+        "texto": "los",
+        "inicio": 12.32,
+        "fin": 12.4
+      },
+      {
+        "texto": "estándares",
+        "inicio": 12.48,
+        "fin": 12.96
+      },
+      {
+        "texto": "poscuánticos",
+        "inicio": 13.04,
+        "fin": 13.68
+      },
+      {
+        "texto": "del",
+        "inicio": 13.76,
+        "fin": 13.84
+      },
+      {
+        "texto": "NIST?",
+        "inicio": 13.88,
+        "fin": 14.827
+      },
+      {
+        "texto": "También",
+        "inicio": 14.853,
+        "fin": 15.2
+      },
+      {
+        "texto": "confirmaron",
+        "inicio": 15.4,
+        "fin": 15.84
+      },
+      {
+        "texto": "que",
+        "inicio": 15.88,
+        "fin": 15.92
+      },
+      {
+        "texto": "esos",
+        "inicio": 16,
+        "fin": 16.24
+      },
+      {
+        "texto": "estándares",
+        "inicio": 16.36,
+        "fin": 16.96
+      },
+      {
+        "texto": "siguen",
+        "inicio": 17.04,
+        "fin": 17.28
+      },
+      {
+        "texto": "intactos.",
+        "inicio": 17.4,
+        "fin": 18.72
+      }
+    ],
+    [
+      {
+        "texto": "Tras",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "el",
+        "inicio": 0.24,
+        "fin": 0.32
+      },
+      {
+        "texto": "aviso",
+        "inicio": 0.36,
+        "fin": 0.64
+      },
+      {
+        "texto": "de",
+        "inicio": 0.68,
+        "fin": 0.72
+      },
+      {
+        "texto": "la",
+        "inicio": 0.8,
+        "fin": 0.96
+      },
+      {
+        "texto": "NSA",
+        "inicio": 1.12,
+        "fin": 1.64
+      },
+      {
+        "texto": "del",
+        "inicio": 1.68,
+        "fin": 1.84
+      },
+      {
+        "texto": "dos",
+        "inicio": 1.92,
+        "fin": 2
+      },
+      {
+        "texto": "de",
+        "inicio": 2.04,
+        "fin": 2.08
+      },
+      {
+        "texto": "diciembre",
+        "inicio": 2.16,
+        "fin": 2.72
+      },
+      {
+        "texto": "y",
+        "inicio": 2.76,
+        "fin": 2.8
+      },
+      {
+        "texto": "el",
+        "inicio": 2.88,
+        "fin": 2.96
+      },
+      {
+        "texto": "comunicado",
+        "inicio": 3.04,
+        "fin": 3.44
+      },
+      {
+        "texto": "conjunto",
+        "inicio": 3.52,
+        "fin": 4
+      },
+      {
+        "texto": "de",
+        "inicio": 4.04,
+        "fin": 4.08
+      },
+      {
+        "texto": "hoy",
+        "inicio": 4.16,
+        "fin": 4.32
+      },
+      {
+        "texto": "sábado,",
+        "inicio": 4.36,
+        "fin": 5.16
+      },
+      {
+        "texto": "ambas",
+        "inicio": 5.2,
+        "fin": 5.36
+      },
+      {
+        "texto": "compañías",
+        "inicio": 5.44,
+        "fin": 6
+      },
+      {
+        "texto": "adelantan",
+        "inicio": 6.08,
+        "fin": 6.48
+      },
+      {
+        "texto": "su",
+        "inicio": 6.56,
+        "fin": 6.72
+      },
+      {
+        "texto": "propia",
+        "inicio": 6.84,
+        "fin": 7.04
+      },
+      {
+        "texto": "migración",
+        "inicio": 7.08,
+        "fin": 7.52
+      },
+      {
+        "texto": "a",
+        "inicio": 7.56,
+        "fin": 7.6
+      },
+      {
+        "texto": "criptografía",
+        "inicio": 7.72,
+        "fin": 8.24
+      },
+      {
+        "texto": "poscuántica",
+        "inicio": 8.32,
+        "fin": 9.12
+      },
+      {
+        "texto": "al",
+        "inicio": 9.2,
+        "fin": 9.28
+      },
+      {
+        "texto": "primer",
+        "inicio": 9.48,
+        "fin": 9.68
+      },
+      {
+        "texto": "semestre",
+        "inicio": 9.8,
+        "fin": 10.24
+      },
+      {
+        "texto": "de",
+        "inicio": 10.28,
+        "fin": 10.32
+      },
+      {
+        "texto": "dos",
+        "inicio": 10.4,
+        "fin": 10.48
+      },
+      {
+        "texto": "mil",
+        "inicio": 10.56,
+        "fin": 10.64
+      },
+      {
+        "texto": "veintisiete.",
+        "inicio": 10.72,
+        "fin": 12.2
+      },
+      {
+        "texto": "El",
+        "inicio": 12.24,
+        "fin": 12.32
+      },
+      {
+        "texto": "cifrado",
+        "inicio": 12.4,
+        "fin": 12.8
+      },
+      {
+        "texto": "de",
+        "inicio": 12.84,
+        "fin": 12.88
+      },
+      {
+        "texto": "internet",
+        "inicio": 13.2,
+        "fin": 13.52
+      },
+      {
+        "texto": "entra",
+        "inicio": 13.6,
+        "fin": 13.92
+      },
+      {
+        "texto": "en",
+        "inicio": 13.96,
+        "fin": 14
+      },
+      {
+        "texto": "una",
+        "inicio": 14.08,
+        "fin": 14.32
+      },
+      {
+        "texto": "nueva",
+        "inicio": 14.4,
+        "fin": 14.72
+      },
+      {
+        "texto": "era.",
+        "inicio": 14.8,
+        "fin": 15.68
+      }
+    ],
+    [
+      {
+        "texto": "La",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "misma",
+        "inicio": 0.24,
+        "fin": 0.4
+      },
+      {
+        "texto": "inteligencia",
+        "inicio": 0.48,
+        "fin": 0.96
+      },
+      {
+        "texto": "artificial",
+        "inicio": 1.04,
+        "fin": 1.52
+      },
+      {
+        "texto": "que",
+        "inicio": 1.56,
+        "fin": 1.6
+      },
+      {
+        "texto": "usamos",
+        "inicio": 1.68,
+        "fin": 2.08
+      },
+      {
+        "texto": "cada",
+        "inicio": 2.16,
+        "fin": 2.4
+      },
+      {
+        "texto": "día",
+        "inicio": 2.64,
+        "fin": 2.88
+      },
+      {
+        "texto": "ya",
+        "inicio": 2.96,
+        "fin": 3.04
+      },
+      {
+        "texto": "está",
+        "inicio": 3.12,
+        "fin": 3.333
+      },
+      {
+        "texto": "encontrando",
+        "inicio": 3.387,
+        "fin": 3.84
+      },
+      {
+        "texto": "grietas",
+        "inicio": 3.92,
+        "fin": 4.24
+      },
+      {
+        "texto": "en",
+        "inicio": 4.28,
+        "fin": 4.32
+      },
+      {
+        "texto": "las",
+        "inicio": 4.4,
+        "fin": 4.48
+      },
+      {
+        "texto": "matemáticas",
+        "inicio": 4.56,
+        "fin": 5.12
+      },
+      {
+        "texto": "de",
+        "inicio": 5.16,
+        "fin": 5.2
+      },
+      {
+        "texto": "internet.",
+        "inicio": 5.76,
+        "fin": 6.347
+      },
+      {
+        "texto": "¿Crees",
+        "inicio": 6.373,
+        "fin": 6.64
+      },
+      {
+        "texto": "que",
+        "inicio": 6.68,
+        "fin": 6.72
+      },
+      {
+        "texto": "esto",
+        "inicio": 6.8,
+        "fin": 7.04
+      },
+      {
+        "texto": "nos",
+        "inicio": 7.12,
+        "fin": 7.28
+      },
+      {
+        "texto": "protege",
+        "inicio": 7.4,
+        "fin": 8.16
+      },
+      {
+        "texto": "o",
+        "inicio": 8.28,
+        "fin": 8.4
+      },
+      {
+        "texto": "te",
+        "inicio": 8.48,
+        "fin": 8.56
+      },
+      {
+        "texto": "preocupa?",
+        "inicio": 8.64,
+        "fin": 9.627
+      },
+      {
+        "texto": "Cuéntame",
+        "inicio": 9.653,
+        "fin": 9.84
+      },
+      {
+        "texto": "en",
+        "inicio": 9.88,
+        "fin": 9.92
+      },
+      {
+        "texto": "comentarios",
+        "inicio": 10,
+        "fin": 10.64
+      },
+      {
+        "texto": "y",
+        "inicio": 10.72,
+        "fin": 10.8
+      },
+      {
+        "texto": "síguenos",
+        "inicio": 10.84,
+        "fin": 11.28
+      },
+      {
+        "texto": "para",
+        "inicio": 11.4,
+        "fin": 11.52
+      },
+      {
+        "texto": "más",
+        "inicio": 11.56,
+        "fin": 11.68
+      },
+      {
+        "texto": "noticias",
+        "inicio": 11.8,
+        "fin": 12.08
+      },
+      {
+        "texto": "de",
+        "inicio": 12.16,
+        "fin": 12.24
+      },
+      {
+        "texto": "tecnología.",
+        "inicio": 12.28,
+        "fin": 13.28
+      }
+    ]
+  ]
+}
