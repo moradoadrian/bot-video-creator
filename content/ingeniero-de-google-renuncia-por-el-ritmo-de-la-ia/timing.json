@@ -1,0 +1,1015 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    8.05,
+    14.21,
+    13.48,
+    15.49,
+    12.75,
+    10.45
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "Un",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "ingeniero",
+        "inicio": 0.28,
+        "fin": 0.64
+      },
+      {
+        "texto": "que",
+        "inicio": 0.68,
+        "fin": 0.72
+      },
+      {
+        "texto": "trabajó",
+        "inicio": 0.8,
+        "fin": 1.2
+      },
+      {
+        "texto": "catorce",
+        "inicio": 1.28,
+        "fin": 1.84
+      },
+      {
+        "texto": "años",
+        "inicio": 1.92,
+        "fin": 2.16
+      },
+      {
+        "texto": "en",
+        "inicio": 2.2,
+        "fin": 2.24
+      },
+      {
+        "texto": "Google",
+        "inicio": 2.32,
+        "fin": 2.72
+      },
+      {
+        "texto": "acaba",
+        "inicio": 2.8,
+        "fin": 3.2
+      },
+      {
+        "texto": "de",
+        "inicio": 3.24,
+        "fin": 3.28
+      },
+      {
+        "texto": "renunciar,",
+        "inicio": 3.36,
+        "fin": 4.32
+      },
+      {
+        "texto": "y",
+        "inicio": 4.36,
+        "fin": 4.4
+      },
+      {
+        "texto": "su",
+        "inicio": 4.48,
+        "fin": 4.56
+      },
+      {
+        "texto": "carta",
+        "inicio": 4.68,
+        "fin": 4.88
+      },
+      {
+        "texto": "dice",
+        "inicio": 5,
+        "fin": 5.12
+      },
+      {
+        "texto": "que",
+        "inicio": 5.2,
+        "fin": 5.28
+      },
+      {
+        "texto": "la",
+        "inicio": 5.36,
+        "fin": 5.44
+      },
+      {
+        "texto": "IA",
+        "inicio": 5.6,
+        "fin": 6
+      },
+      {
+        "texto": "va",
+        "inicio": 6.16,
+        "fin": 6.24
+      },
+      {
+        "texto": "a",
+        "inicio": 6.28,
+        "fin": 6.32
+      },
+      {
+        "texto": "un",
+        "inicio": 6.4,
+        "fin": 6.48
+      },
+      {
+        "texto": "ritmo",
+        "inicio": 6.56,
+        "fin": 6.96
+      },
+      {
+        "texto": "imprudente.",
+        "inicio": 7.04,
+        "fin": 8
+      }
+    ],
+    [
+      {
+        "texto": "Según",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "TechCrunch,",
+        "inicio": 0.4,
+        "fin": 1.2
+      },
+      {
+        "texto": "Jeff",
+        "inicio": 1.28,
+        "fin": 1.52
+      },
+      {
+        "texto": "Klingner",
+        "inicio": 1.6,
+        "fin": 2.08
+      },
+      {
+        "texto": "renunció",
+        "inicio": 2.16,
+        "fin": 2.64
+      },
+      {
+        "texto": "públicamente",
+        "inicio": 2.72,
+        "fin": 3.36
+      },
+      {
+        "texto": "este",
+        "inicio": 3.44,
+        "fin": 3.68
+      },
+      {
+        "texto": "jueves.",
+        "inicio": 3.72,
+        "fin": 4.68
+      },
+      {
+        "texto": "Explicó",
+        "inicio": 4.72,
+        "fin": 5.08
+      },
+      {
+        "texto": "que",
+        "inicio": 5.12,
+        "fin": 5.2
+      },
+      {
+        "texto": "la",
+        "inicio": 5.227,
+        "fin": 5.253
+      },
+      {
+        "texto": "empresa",
+        "inicio": 5.28,
+        "fin": 5.68
+      },
+      {
+        "texto": "rompió",
+        "inicio": 5.76,
+        "fin": 6.16
+      },
+      {
+        "texto": "su",
+        "inicio": 6.24,
+        "fin": 6.32
+      },
+      {
+        "texto": "promesa",
+        "inicio": 6.44,
+        "fin": 6.8
+      },
+      {
+        "texto": "de",
+        "inicio": 6.92,
+        "fin": 7.04
+      },
+      {
+        "texto": "no",
+        "inicio": 7.08,
+        "fin": 7.12
+      },
+      {
+        "texto": "desarrollar",
+        "inicio": 7.2,
+        "fin": 7.84
+      },
+      {
+        "texto": "IA",
+        "inicio": 8,
+        "fin": 8.24
+      },
+      {
+        "texto": "para",
+        "inicio": 8.32,
+        "fin": 8.48
+      },
+      {
+        "texto": "armas",
+        "inicio": 8.56,
+        "fin": 8.8
+      },
+      {
+        "texto": "autónomas,",
+        "inicio": 8.88,
+        "fin": 9.8
+      },
+      {
+        "texto": "y",
+        "inicio": 9.84,
+        "fin": 9.88
+      },
+      {
+        "texto": "que",
+        "inicio": 9.92,
+        "fin": 10
+      },
+      {
+        "texto": "le",
+        "inicio": 10.04,
+        "fin": 10.08
+      },
+      {
+        "texto": "alarma",
+        "inicio": 10.16,
+        "fin": 10.56
+      },
+      {
+        "texto": "el",
+        "inicio": 10.64,
+        "fin": 10.72
+      },
+      {
+        "texto": "ritmo",
+        "inicio": 10.84,
+        "fin": 11.04
+      },
+      {
+        "texto": "de",
+        "inicio": 11.08,
+        "fin": 11.12
+      },
+      {
+        "texto": "desarrollo",
+        "inicio": 11.2,
+        "fin": 11.68
+      },
+      {
+        "texto": "en",
+        "inicio": 11.76,
+        "fin": 11.84
+      },
+      {
+        "texto": "Google",
+        "inicio": 12.04,
+        "fin": 12.24
+      },
+      {
+        "texto": "y",
+        "inicio": 12.32,
+        "fin": 12.4
+      },
+      {
+        "texto": "otros",
+        "inicio": 12.52,
+        "fin": 12.64
+      },
+      {
+        "texto": "laboratorios.",
+        "inicio": 12.72,
+        "fin": 14.24
+      }
+    ],
+    [
+      {
+        "texto": "En",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "su",
+        "inicio": 0.2,
+        "fin": 0.24
+      },
+      {
+        "texto": "carta",
+        "inicio": 0.32,
+        "fin": 0.52
+      },
+      {
+        "texto": "escribió",
+        "inicio": 0.56,
+        "fin": 1.04
+      },
+      {
+        "texto": "que",
+        "inicio": 1.12,
+        "fin": 1.2
+      },
+      {
+        "texto": "cuando",
+        "inicio": 1.28,
+        "fin": 1.52
+      },
+      {
+        "texto": "la",
+        "inicio": 1.6,
+        "fin": 1.76
+      },
+      {
+        "texto": "IA",
+        "inicio": 1.92,
+        "fin": 2.24
+      },
+      {
+        "texto": "se",
+        "inicio": 2.32,
+        "fin": 2.4
+      },
+      {
+        "texto": "usa",
+        "inicio": 2.48,
+        "fin": 2.72
+      },
+      {
+        "texto": "para",
+        "inicio": 2.8,
+        "fin": 2.88
+      },
+      {
+        "texto": "mejorar",
+        "inicio": 2.96,
+        "fin": 3.44
+      },
+      {
+        "texto": "a",
+        "inicio": 3.52,
+        "fin": 3.56
+      },
+      {
+        "texto": "la",
+        "inicio": 3.6,
+        "fin": 3.76
+      },
+      {
+        "texto": "IA,",
+        "inicio": 3.92,
+        "fin": 4.6
+      },
+      {
+        "texto": "las",
+        "inicio": 4.64,
+        "fin": 4.8
+      },
+      {
+        "texto": "cosas",
+        "inicio": 4.88,
+        "fin": 5.04
+      },
+      {
+        "texto": "avanzan",
+        "inicio": 5.12,
+        "fin": 5.6
+      },
+      {
+        "texto": "más",
+        "inicio": 5.64,
+        "fin": 5.84
+      },
+      {
+        "texto": "rápido",
+        "inicio": 5.92,
+        "fin": 6.24
+      },
+      {
+        "texto": "de",
+        "inicio": 6.28,
+        "fin": 6.32
+      },
+      {
+        "texto": "lo",
+        "inicio": 6.36,
+        "fin": 6.4
+      },
+      {
+        "texto": "que",
+        "inicio": 6.48,
+        "fin": 6.56
+      },
+      {
+        "texto": "podemos",
+        "inicio": 6.64,
+        "fin": 6.96
+      },
+      {
+        "texto": "manejar.",
+        "inicio": 7.04,
+        "fin": 8.28
+      },
+      {
+        "texto": "También",
+        "inicio": 8.32,
+        "fin": 8.48
+      },
+      {
+        "texto": "le",
+        "inicio": 8.56,
+        "fin": 8.64
+      },
+      {
+        "texto": "preocupan",
+        "inicio": 8.68,
+        "fin": 9.12
+      },
+      {
+        "texto": "pandemias",
+        "inicio": 9.16,
+        "fin": 9.68
+      },
+      {
+        "texto": "creadas",
+        "inicio": 9.76,
+        "fin": 10.08
+      },
+      {
+        "texto": "con",
+        "inicio": 10.2,
+        "fin": 10.32
+      },
+      {
+        "texto": "IA",
+        "inicio": 10.4,
+        "fin": 10.8
+      },
+      {
+        "texto": "y",
+        "inicio": 10.88,
+        "fin": 10.96
+      },
+      {
+        "texto": "su",
+        "inicio": 11.04,
+        "fin": 11.12
+      },
+      {
+        "texto": "impacto",
+        "inicio": 11.32,
+        "fin": 11.56
+      },
+      {
+        "texto": "económico",
+        "inicio": 11.6,
+        "fin": 12.32
+      },
+      {
+        "texto": "y",
+        "inicio": 12.347,
+        "fin": 12.373
+      },
+      {
+        "texto": "social.",
+        "inicio": 12.4,
+        "fin": 13.52
+      }
+    ],
+    [
+      {
+        "texto": "En",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "dos",
+        "inicio": 0.2,
+        "fin": 0.24
+      },
+      {
+        "texto": "mil",
+        "inicio": 0.32,
+        "fin": 0.4
+      },
+      {
+        "texto": "dieciocho,",
+        "inicio": 0.48,
+        "fin": 1.28
+      },
+      {
+        "texto": "Google",
+        "inicio": 1.36,
+        "fin": 1.6
+      },
+      {
+        "texto": "prometió",
+        "inicio": 1.68,
+        "fin": 2.16
+      },
+      {
+        "texto": "no",
+        "inicio": 2.24,
+        "fin": 2.4
+      },
+      {
+        "texto": "construir",
+        "inicio": 2.48,
+        "fin": 2.96
+      },
+      {
+        "texto": "IA",
+        "inicio": 3.12,
+        "fin": 3.36
+      },
+      {
+        "texto": "para",
+        "inicio": 3.48,
+        "fin": 3.6
+      },
+      {
+        "texto": "armas",
+        "inicio": 3.68,
+        "fin": 4.08
+      },
+      {
+        "texto": "cuyo",
+        "inicio": 4.12,
+        "fin": 4.4
+      },
+      {
+        "texto": "fin",
+        "inicio": 4.48,
+        "fin": 4.56
+      },
+      {
+        "texto": "principal",
+        "inicio": 4.88,
+        "fin": 5.2
+      },
+      {
+        "texto": "fuera",
+        "inicio": 5.24,
+        "fin": 5.44
+      },
+      {
+        "texto": "lastimar",
+        "inicio": 5.56,
+        "fin": 5.92
+      },
+      {
+        "texto": "personas.",
+        "inicio": 6.12,
+        "fin": 7.24
+      },
+      {
+        "texto": "En",
+        "inicio": 7.28,
+        "fin": 7.36
+      },
+      {
+        "texto": "dos",
+        "inicio": 7.4,
+        "fin": 7.44
+      },
+      {
+        "texto": "mil",
+        "inicio": 7.52,
+        "fin": 7.6
+      },
+      {
+        "texto": "veinticinco",
+        "inicio": 7.68,
+        "fin": 8.32
+      },
+      {
+        "texto": "publicó",
+        "inicio": 8.48,
+        "fin": 8.8
+      },
+      {
+        "texto": "nuevos",
+        "inicio": 8.84,
+        "fin": 9.12
+      },
+      {
+        "texto": "principios",
+        "inicio": 9.2,
+        "fin": 9.84
+      },
+      {
+        "texto": "sin",
+        "inicio": 9.92,
+        "fin": 10.08
+      },
+      {
+        "texto": "esa",
+        "inicio": 10.2,
+        "fin": 10.32
+      },
+      {
+        "texto": "prohibición,",
+        "inicio": 10.36,
+        "fin": 11.32
+      },
+      {
+        "texto": "y",
+        "inicio": 11.36,
+        "fin": 11.44
+      },
+      {
+        "texto": "este",
+        "inicio": 11.56,
+        "fin": 11.68
+      },
+      {
+        "texto": "año",
+        "inicio": 11.76,
+        "fin": 12.08
+      },
+      {
+        "texto": "firmó",
+        "inicio": 12.2,
+        "fin": 12.36
+      },
+      {
+        "texto": "un",
+        "inicio": 12.4,
+        "fin": 12.48
+      },
+      {
+        "texto": "contrato",
+        "inicio": 12.64,
+        "fin": 13.04
+      },
+      {
+        "texto": "para",
+        "inicio": 13.12,
+        "fin": 13.2
+      },
+      {
+        "texto": "dar",
+        "inicio": 13.28,
+        "fin": 13.52
+      },
+      {
+        "texto": "IA",
+        "inicio": 13.68,
+        "fin": 13.96
+      },
+      {
+        "texto": "al",
+        "inicio": 14,
+        "fin": 14.08
+      },
+      {
+        "texto": "Pentágono.",
+        "inicio": 14.16,
+        "fin": 15.52
+      }
+    ],
+    [
+      {
+        "texto": "Klingner",
+        "inicio": 0,
+        "fin": 0.4
+      },
+      {
+        "texto": "dice",
+        "inicio": 0.48,
+        "fin": 0.72
+      },
+      {
+        "texto": "que",
+        "inicio": 0.76,
+        "fin": 0.8
+      },
+      {
+        "texto": "renuncia",
+        "inicio": 0.88,
+        "fin": 1.28
+      },
+      {
+        "texto": "en",
+        "inicio": 1.36,
+        "fin": 1.44
+      },
+      {
+        "texto": "solidaridad",
+        "inicio": 1.6,
+        "fin": 2.08
+      },
+      {
+        "texto": "con",
+        "inicio": 2.16,
+        "fin": 2.32
+      },
+      {
+        "texto": "otros",
+        "inicio": 2.4,
+        "fin": 2.64
+      },
+      {
+        "texto": "investigadores",
+        "inicio": 2.72,
+        "fin": 3.44
+      },
+      {
+        "texto": "que",
+        "inicio": 3.48,
+        "fin": 3.52
+      },
+      {
+        "texto": "dejaron",
+        "inicio": 3.6,
+        "fin": 3.84
+      },
+      {
+        "texto": "laboratorios",
+        "inicio": 3.92,
+        "fin": 4.48
+      },
+      {
+        "texto": "de",
+        "inicio": 4.56,
+        "fin": 4.64
+      },
+      {
+        "texto": "punta,",
+        "inicio": 4.68,
+        "fin": 5.333
+      },
+      {
+        "texto": "como",
+        "inicio": 5.467,
+        "fin": 5.6
+      },
+      {
+        "texto": "Jacob",
+        "inicio": 5.76,
+        "fin": 5.92
+      },
+      {
+        "texto": "Coxon,",
+        "inicio": 5.96,
+        "fin": 6.44
+      },
+      {
+        "texto": "de",
+        "inicio": 6.48,
+        "fin": 6.52
+      },
+      {
+        "texto": "Anthropic,",
+        "inicio": 6.56,
+        "fin": 7.48
+      },
+      {
+        "texto": "y",
+        "inicio": 7.52,
+        "fin": 7.56
+      },
+      {
+        "texto": "anima",
+        "inicio": 7.6,
+        "fin": 8
+      },
+      {
+        "texto": "a",
+        "inicio": 8.08,
+        "fin": 8.16
+      },
+      {
+        "texto": "más",
+        "inicio": 8.2,
+        "fin": 8.4
+      },
+      {
+        "texto": "gente",
+        "inicio": 8.44,
+        "fin": 8.64
+      },
+      {
+        "texto": "a",
+        "inicio": 8.68,
+        "fin": 8.72
+      },
+      {
+        "texto": "hacer",
+        "inicio": 8.773,
+        "fin": 8.88
+      },
+      {
+        "texto": "lo",
+        "inicio": 8.96,
+        "fin": 9.04
+      },
+      {
+        "texto": "mismo.",
+        "inicio": 9.08,
+        "fin": 9.96
+      },
+      {
+        "texto": "Es",
+        "inicio": 10,
+        "fin": 10.16
+      },
+      {
+        "texto": "parte",
+        "inicio": 10.24,
+        "fin": 10.4
+      },
+      {
+        "texto": "de",
+        "inicio": 10.44,
+        "fin": 10.48
+      },
+      {
+        "texto": "una",
+        "inicio": 10.56,
+        "fin": 10.64
+      },
+      {
+        "texto": "lista",
+        "inicio": 10.72,
+        "fin": 10.96
+      },
+      {
+        "texto": "que",
+        "inicio": 11.04,
+        "fin": 11.12
+      },
+      {
+        "texto": "crece",
+        "inicio": 11.24,
+        "fin": 11.4
+      },
+      {
+        "texto": "este",
+        "inicio": 11.44,
+        "fin": 11.68
+      },
+      {
+        "texto": "año.",
+        "inicio": 11.76,
+        "fin": 12.8
+      }
+    ],
+    [
+      {
+        "texto": "¿Crees",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "que",
+        "inicio": 0.28,
+        "fin": 0.32
+      },
+      {
+        "texto": "las",
+        "inicio": 0.4,
+        "fin": 0.48
+      },
+      {
+        "texto": "empresas",
+        "inicio": 0.56,
+        "fin": 0.96
+      },
+      {
+        "texto": "de",
+        "inicio": 1.04,
+        "fin": 1.12
+      },
+      {
+        "texto": "IA",
+        "inicio": 1.2,
+        "fin": 1.52
+      },
+      {
+        "texto": "van",
+        "inicio": 1.6,
+        "fin": 1.76
+      },
+      {
+        "texto": "demasiado",
+        "inicio": 1.84,
+        "fin": 2.32
+      },
+      {
+        "texto": "rápido?",
+        "inicio": 2.4,
+        "fin": 3.28
+      },
+      {
+        "texto": "Cuéntame",
+        "inicio": 3.32,
+        "fin": 3.6
+      },
+      {
+        "texto": "en",
+        "inicio": 3.64,
+        "fin": 3.68
+      },
+      {
+        "texto": "los",
+        "inicio": 3.76,
+        "fin": 3.84
+      },
+      {
+        "texto": "comentarios.",
+        "inicio": 3.88,
+        "fin": 4.92
+      },
+      {
+        "texto": "Soy",
+        "inicio": 4.96,
+        "fin": 5.12
+      },
+      {
+        "texto": "DevMorado,",
+        "inicio": 5.2,
+        "fin": 5.88
+      },
+      {
+        "texto": "y",
+        "inicio": 5.92,
+        "fin": 5.96
+      },
+      {
+        "texto": "aquí",
+        "inicio": 6,
+        "fin": 6.4
+      },
+      {
+        "texto": "te",
+        "inicio": 6.44,
+        "fin": 6.48
+      },
+      {
+        "texto": "explico",
+        "inicio": 6.56,
+        "fin": 6.88
+      },
+      {
+        "texto": "la",
+        "inicio": 6.92,
+        "fin": 6.96
+      },
+      {
+        "texto": "tecnología",
+        "inicio": 7,
+        "fin": 7.68
+      },
+      {
+        "texto": "sin",
+        "inicio": 7.76,
+        "fin": 7.92
+      },
+      {
+        "texto": "rollos.",
+        "inicio": 8,
+        "fin": 8.76
+      },
+      {
+        "texto": "Síguenos",
+        "inicio": 8.8,
+        "fin": 9.2
+      },
+      {
+        "texto": "para",
+        "inicio": 9.32,
+        "fin": 9.44
+      },
+      {
+        "texto": "más",
+        "inicio": 9.48,
+        "fin": 9.6
+      },
+      {
+        "texto": "noticias.",
+        "inicio": 9.72,
+        "fin": 10.48
+      }
+    ]
+  ]
+}

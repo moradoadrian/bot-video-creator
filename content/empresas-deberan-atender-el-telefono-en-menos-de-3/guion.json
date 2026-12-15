@@ -1,0 +1,151 @@
+{
+  "slug": "empresas-deberan-atender-el-telefono-en-menos-de-3",
+  "tema": "Empresas deberán atender el teléfono en menos de 3 min",
+  "gancho": {
+    "titulo": "¡Adiós a la espera eterna!",
+    "narracion": "¿Odias esperar en el teléfono con música en bucle? En España, desde el veintiocho de diciembre, las empresas deberán contestarte en menos de tres minutos.",
+    "visual": {
+      "tipo": "versus",
+      "lados": [
+        {
+          "texto": "Hoy",
+          "detalle": "Espera eterna",
+          "icono": "reloj",
+          "clave": "esperar"
+        },
+        {
+          "texto": "28 de diciembre",
+          "detalle": "Menos de 3 minutos",
+          "icono": "check",
+          "clave": "veintiocho de diciembre"
+        }
+      ]
+    }
+  },
+  "cierre": {
+    "titulo": "¿Lo queremos en México?",
+    "narracion": "¿Te gustaría una ley así en México? Dime en los comentarios y síguenos para más noticias de tecnología explicadas sin rollos."
+  },
+  "descripcion": "Según Xataka, desde el 28 de diciembre las empresas en España deberán atender el 95 % de las llamadas en menos de tres minutos. Te explico a quién aplica y qué puedes hacer.",
+  "hashtags": [
+    "#españa",
+    "#atencionalcliente",
+    "#ley",
+    "#consumidores",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "Qué dice la ley",
+      "narracion": "Según Xataka, la Ley diez diagonal dos mil veinticinco fija que el noventa y cinco por ciento de las llamadas se atienda en menos de tres minutos. El periodo de gracia termina el veintiocho de diciembre.",
+      "visual": {
+        "tipo": "titular",
+        "medio": "Xataka",
+        "titular": "España cambia las normas el 28 de diciembre: atender el teléfono en menos de 3 minutos",
+        "resumen": "La Ley 10/2025 tenía un periodo de gracia de un año.",
+        "clave": "Xataka",
+        "subrayar": "menos de 3 minutos",
+        "claveSubrayar": "menos de tres minutos"
+      }
+    },
+    {
+      "titulo": "El 95 por ciento",
+      "narracion": "Ojo con el detalle: es el noventa y cinco por ciento de las llamadas, de media. Eso significa que todavía podrías ser la excepción que espere más. Y atendida quiere decir que puedas exponer tu motivo y pedir un operador.",
+      "visual": {
+        "tipo": "cifra",
+        "valor": 95,
+        "decimales": 0,
+        "sufijo": " %",
+        "texto": "Llamadas atendidas",
+        "detalle": "En menos de tres minutos, de media",
+        "maximo": 100,
+        "clave": "noventa y cinco por ciento"
+      },
+      "impacto": {
+        "frase": "podrías ser la excepción",
+        "resaltar": "excepción"
+      }
+    },
+    {
+      "titulo": "Lo que prohíbe",
+      "narracion": "La ley prohíbe cortarte la llamada por esperar mucho y que un contestador sea el único medio de atención. Seguirá habiendo bots e IA, pero si lo pides, en cualquier momento, te pasan con una persona.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          {
+            "texto": "Cortar llamada",
+            "detalle": "Prohibido por espera",
+            "icono": "alerta",
+            "clave": "cortarte la llamada"
+          },
+          {
+            "texto": "Solo contestador",
+            "detalle": "No puede ser el único",
+            "icono": "servidor",
+            "clave": "contestador"
+          },
+          {
+            "texto": "Persona real",
+            "detalle": "Si la pides",
+            "icono": "usuario",
+            "clave": "persona"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "A quién afecta",
+      "narracion": "Aplica a agua, gas, electricidad, transporte de pasajeros, correos, telecomunicaciones y servicios financieros. Otras empresas que vendan sobre todo a consumidores, con doscientos cincuenta trabajadores o más, o que facturen más de cincuenta millones de euros. Basta con cumplir uno.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          {
+            "src": "noticias/empresas-deberan-atender-el-telefono-en-menos-de-3/foto-1.jpg",
+            "texto": "Quién debe cumplir",
+            "detalle": "Servicios básicos y grandes"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "Basta con cumplir uno",
+        "resaltar": "uno"
+      }
+    },
+    {
+      "titulo": "Qué puedes hacer",
+      "narracion": "Anota con quién hablaste, fecha, hora y número de referencia de cada gestión. También puedes pedir un justificante en soporte duradero. Aunque la responsabilidad es de la empresa, tu registro refuerza tu reclamación.",
+      "visual": {
+        "tipo": "recorrido",
+        "pasos": [
+          {
+            "texto": "Anota todo",
+            "detalle": "Quién, fecha y hora",
+            "icono": "lista",
+            "clave": "Anota"
+          },
+          {
+            "texto": "Número de referencia",
+            "detalle": "De cada gestión",
+            "icono": "formulario",
+            "clave": "referencia"
+          },
+          {
+            "texto": "Pide justificante",
+            "detalle": "Soporte duradero",
+            "icono": "check",
+            "clave": "justificante"
+          }
+        ]
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 13 dic 2026",
+  "portada": {
+    "titulo": "Máximo 3 minutos en llamada",
+    "frase": "Se acaba la espera eterna"
+  }
+}

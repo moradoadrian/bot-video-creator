@@ -238,7 +238,7 @@ export const medidasImagen = (buf: Buffer): { ext: 'png' | 'jpg' | 'webp'; ancho
   return null;
 };
 
-const leerRepoGithub = async (ownerRepo: string): Promise<InfoRepoGithub | undefined> => {
+export const leerRepoGithub = async (ownerRepo: string): Promise<InfoRepoGithub | undefined> => {
   try {
     const headers: Record<string, string> = { 'user-agent': AGENTE, accept: 'application/vnd.github+json' };
     if (process.env.GITHUB_TOKEN) headers.authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
@@ -289,18 +289,19 @@ export const descargarImagenesNoticia = async (urls: string[], slug: string, max
 /** Lee texto, imágenes editoriales candidatas y posible repo GitHub en una sola petición HTTP. */
 export const leerArticuloConMedios = async (
   url: string,
-): Promise<{ texto?: string; imagenesUrl: string[]; repoGithub?: string }> => {
+): Promise<{ titulo?: string; texto?: string; imagenesUrl: string[]; repoGithub?: string }> => {
   try {
     const r = await fetch(url, { headers: { 'user-agent': AGENTE }, signal: AbortSignal.timeout(20_000) });
     if (!r.ok) return { imagenesUrl: [], repoGithub: extraerRepoGithub(url) };
     const htmlCrudo = await r.text();
     const imagenesUrl = extraerImagenesHtml(htmlCrudo, url);
     const repoGithub = extraerRepoGithub(url, htmlCrudo);
+    const titulo = sinEtiquetas(htmlCrudo.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1] ?? '') || undefined;
     const html = htmlCrudo.replace(/<(script|style|noscript|svg|nav|footer|aside|form)[\s\S]*?<\/\1>/gi, ' ');
     const cuerpo = html.match(/<article[\s\S]*<\/article>/i)?.[0] ?? html;
     const parrafos = (cuerpo.match(/<p[\s>][\s\S]*?<\/p>/gi) ?? []).map(sinEtiquetas).filter((p, i, xs) => p.length > 60 && xs.indexOf(p) === i);
     const texto = parrafos.join('\n\n').slice(0, 9000);
-    return { texto: texto.length > 300 ? texto : undefined, imagenesUrl, repoGithub };
+    return { titulo, texto: texto.length > 300 ? texto : undefined, imagenesUrl, repoGithub };
   } catch {
     return { imagenesUrl: [], repoGithub: extraerRepoGithub(url) };
   }

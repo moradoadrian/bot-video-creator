@@ -40,6 +40,8 @@ export const clavesDe = (v: Visual): string[] => {
     case 'imagen':
       // La primera foto ya está al empezar; el logo solo cuenta si trae clave
       return [...v.imagenes.slice(1).map((i) => (i.clave ?? i.texto)!), ...(v.logo?.clave ? [v.logo.clave] : [])];
+    case 'gala':
+      return v.tomas.slice(1).map((x) => x.clave ?? x.ganador);
     case 'celular':
       return v.notificaciones.map((n) => n.clave ?? n.titulo);
     case 'cifra':

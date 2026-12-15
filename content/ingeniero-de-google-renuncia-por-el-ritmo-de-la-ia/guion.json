@@ -1,0 +1,109 @@
+{
+  "slug": "ingeniero-de-google-renuncia-por-el-ritmo-de-la-ia",
+  "tema": "Ingeniero de Google renuncia por el ritmo de la IA",
+  "gancho": {
+    "titulo": "Renuncia a Google tras 14 años",
+    "narracion": "Un ingeniero que trabajó catorce años en Google acaba de renunciar, y su carta dice que la IA va a un ritmo imprudente.",
+    "visual": {
+      "tipo": "cifra",
+      "valor": 14,
+      "decimales": 0,
+      "prefijo": "",
+      "sufijo": " años",
+      "texto": "Trabajando en Google",
+      "detalle": "Jeff Klingner renunció",
+      "clave": "catorce"
+    }
+  },
+  "cierre": {
+    "titulo": "¿Van demasiado rápido?",
+    "narracion": "¿Crees que las empresas de IA van demasiado rápido? Cuéntame en los comentarios. Soy DevMorado, y aquí te explico la tecnología sin rollos. Síguenos para más noticias."
+  },
+  "descripcion": "Según TechCrunch, Jeff Klingner, ingeniero de Google por catorce años, renunció públicamente por la ruptura de la promesa sobre armas con IA y el ritmo del desarrollo de IA. Te cuento qué dice su carta.",
+  "hashtags": [
+    "#google",
+    "#inteligenciaartificial",
+    "#seguridadIA",
+    "#renuncia",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué pasó?",
+      "narracion": "Según TechCrunch, Jeff Klingner renunció públicamente este jueves. Explicó que la empresa rompió su promesa de no desarrollar IA para armas autónomas, y que le alarma el ritmo de desarrollo en Google y otros laboratorios.",
+      "visual": {
+        "tipo": "titular",
+        "medio": "TechCrunch",
+        "titular": "Ingeniero de Google renuncia por el 'ritmo imprudente del desarrollo de IA'",
+        "clave": "TechCrunch",
+        "subrayar": "ritmo imprudente del desarrollo de IA",
+        "claveSubrayar": "ritmo de desarrollo"
+      }
+    },
+    {
+      "titulo": "Su carta",
+      "narracion": "En su carta escribió que cuando la IA se usa para mejorar a la IA, las cosas avanzan más rápido de lo que podemos manejar. También le preocupan pandemias creadas con IA y su impacto económico y social.",
+      "visual": {
+        "tipo": "cita",
+        "autor": "Jeff Klingner",
+        "cargo": "Ingeniero de Google por 14 años",
+        "texto": "Cuando la IA se usa para mejorar la IA, las cosas avanzan más rápido de lo que podemos manejar.",
+        "resaltar": "más rápido de lo que podemos manejar",
+        "fuente": "TechCrunch",
+        "clave": "cuando la IA se usa"
+      }
+    },
+    {
+      "titulo": "La promesa de las armas",
+      "narracion": "En dos mil dieciocho, Google prometió no construir IA para armas cuyo fin principal fuera lastimar personas. En dos mil veinticinco publicó nuevos principios sin esa prohibición, y este año firmó un contrato para dar IA al Pentágono.",
+      "visual": {
+        "tipo": "versus",
+        "lados": [
+          {
+            "texto": "2018",
+            "detalle": "Promesa: sin armas con IA",
+            "icono": "escudo",
+            "clave": "dos mil dieciocho"
+          },
+          {
+            "texto": "2025",
+            "detalle": "Sin esa prohibición",
+            "icono": "alerta",
+            "clave": "dos mil veinticinco"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "IA al Pentágono",
+        "resaltar": "Pentágono"
+      }
+    },
+    {
+      "titulo": "No se va solo",
+      "narracion": "Klingner dice que renuncia en solidaridad con otros investigadores que dejaron laboratorios de punta, como Jacob Coxon, de Anthropic, y anima a más gente a hacer lo mismo. Es parte de una lista que crece este año.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          {
+            "src": "noticias/ingeniero-de-google-renuncia-por-el-ritmo-de-la-ia/foto-1.webp",
+            "texto": "Renuncia en Google",
+            "detalle": "Por seguridad en IA"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "una lista que crece",
+        "resaltar": "crece"
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 10 dic 2026",
+  "portada": {
+    "titulo": "Renuncia a Google por la IA",
+    "frase": "Tras catorce años, dice basta"
+  }
+}

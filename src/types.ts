@@ -294,6 +294,8 @@ export type Visual =
    * `logo` se posa encima cuando la voz dice su clave (o al inicio, si no trae).
    */
   | { tipo: 'imagen'; imagenes: ImagenVisual[]; logo?: { src: string; clave?: string } }
+  /** Gala de premios a pantalla completa: cada toma (foto o clip) con su categoría y su ganador. La primera está desde el inicio. */
+  | { tipo: 'gala'; tomas: TomaGala[] }
   // ── Escenas animadas (noticias): objetos que actúan, no solo tarjetas que aparecen ──
   /** Un celular que se enciende y recibe notificaciones (vibra con cada una). */
   | { tipo: 'celular'; app: string; notificaciones: { titulo: string; texto: string; clave?: string }[] }
@@ -328,6 +330,18 @@ export type Visual =
   /** Transformación de código token-por-token estilo Magic Move: cada paso vuela sus tokens hacia el siguiente. */
   | { tipo: 'morph'; archivo?: string; lenguaje?: string; pasos: PasoMorph[]; salida?: string };
 
+/** `x`: qué parte de la imagen se ve (0 izquierda, 100 derecha). `conteo`: estatuillas encendidas. */
+export type TomaGala = {
+  src: string;
+  categoria: string;
+  ganador: string;
+  clave?: string;
+  x?: number;
+  desdeSeg?: number;
+  velocidad?: number;
+  conteo?: { van: number; total: number };
+};
+
 export type PasoMorph = { titulo?: string; codigo: string; resaltar?: number[]; clave?: string };
 
 export const NIVELES_ALERTA = ['peligro', 'aviso', 'info'] as const;
@@ -353,6 +367,10 @@ export type ImagenVisual = {
   /** Solo para clips de video (.mp4/.webm): segundo de inicio del recorte y velocidad de reproducción. */
   desdeSeg?: number;
   velocidad?: number;
+  /** Solo clips: con `x` el video llena el panel recortándose (0 muestra la izquierda, 100 la derecha) en vez de verse completo. */
+  x?: number;
+  /** Solo clips: texto de la insignia (por defecto "DEMO REAL"), p. ej. "VIDEO OFICIAL". */
+  insignia?: string;
 };
 
 type Comun = {

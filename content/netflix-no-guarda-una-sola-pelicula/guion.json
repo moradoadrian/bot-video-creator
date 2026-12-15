@@ -1,0 +1,233 @@
+{
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "slug": "netflix-no-guarda-una-sola-pelicula",
+  "tema": "Cómo llega una película de Netflix a tu pantalla",
+  "etiqueta": "¿Cómo funciona?",
+  "portada": {
+    "titulo": "El secreto de Netflix",
+    "frase": "Está más cerca de lo que crees"
+  },
+  "gancho": {
+    "titulo": "¡Netflix no guarda una película!",
+    "narracion": "Netflix no guarda una película: guarda muchísimas versiones de la misma. Y la que estás viendo puede estar en una caja roja como esta, dentro de tu proveedor de internet.",
+    "visual": {
+      "tipo": "imagen",
+      "imagenes": [
+        {
+          "src": "netflix/celular-ancho.jpg",
+          "texto": "Netflix",
+          "detalle": "Foto: stockcatalog"
+        },
+        {
+          "src": "netflix/caja-ancha.png",
+          "texto": "Servidor de Netflix",
+          "detalle": "Foto: Reddit, vía VICE",
+          "clave": "caja roja"
+        }
+      ]
+    }
+  },
+  "escenas": [
+    {
+      "titulo": "Una película, muchas copias",
+      "narracion": "Cuando Netflix recibe una película, no la sube tal cual. La convierte a muchas calidades: desde una muy ligera, para internet lento, hasta 4K. Y aparte guarda los audios y los subtítulos en varios idiomas.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          {
+            "src": "netflix/catalogo.jpg",
+            "texto": "Netflix",
+            "detalle": "Captura de netflix.com"
+          },
+          {
+            "src": "netflix/celular-borroso.jpg",
+            "texto": "240p",
+            "detalle": "Recreación",
+            "clave": "muy ligera"
+          },
+          {
+            "src": "netflix/celular.jpg",
+            "texto": "4K",
+            "detalle": "Foto: stockcatalog",
+            "clave": "4K"
+          },
+          {
+            "src": "netflix/sala.jpg",
+            "texto": "Audios y subtítulos",
+            "detalle": "Foto: Ajay Suresh",
+            "clave": "los audios"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "¿Qué es un códec?",
+      "narracion": "Cada versión se comprime con un códec, que es como la receta para que el video pese menos. H.264 funciona en casi todo. HEVC comprime más. Y AV1, según Netflix, gasta un tercio menos de internet.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          {
+            "texto": "Códec",
+            "detalle": "La receta para pesar menos",
+            "icono": "engrane",
+            "clave": "Cada versión"
+          },
+          {
+            "texto": "H.264",
+            "detalle": "Funciona en casi todo",
+            "icono": "check",
+            "clave": "H.264"
+          },
+          {
+            "texto": "HEVC",
+            "detalle": "Comprime más",
+            "icono": "capas",
+            "clave": "HEVC"
+          },
+          {
+            "texto": "AV1",
+            "detalle": "Un tercio menos de datos",
+            "icono": "rayo",
+            "clave": "AV1"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "¿Por qué empieza borroso?",
+      "narracion": "Después, cada versión se corta en pedacitos de pocos segundos, y tu pantalla los pide uno por uno. ¿Internet lento? Pide uno borroso, pero que llega rápido. ¿Mejoró? El siguiente ya lo pide nítido. Por eso casi nunca se detiene.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          {
+            "src": "netflix/control.jpg",
+            "texto": "Le das play",
+            "detalle": "Foto: Flickr Stock Catalog"
+          },
+          {
+            "src": "netflix/celular-borroso.jpg",
+            "texto": "Internet lento",
+            "detalle": "Recreación",
+            "clave": "uno borroso"
+          },
+          {
+            "src": "netflix/celular.jpg",
+            "texto": "Internet rápido",
+            "detalle": "Foto: stockcatalog",
+            "clave": "ya lo pide nítido"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Si fuera código",
+      "narracion": "Si programas, piénsalo como un ciclo. Mientras veas la película, mide tu internet, elige la calidad, y pide el siguiente pedacito. Y otra vez. El real es más complejo, pero esa es la idea.",
+      "archivo": "reproductor.js",
+      "codigo": "while (viendoPelicula) {\n  const mbps = medirInternet();\n  let calidad = '480p';\n  if (mbps >= 5) calidad = '1080p';\n  if (mbps >= 15) calidad = '4K';\n  pedirPedacito(calidad);\n}",
+      "resaltar": [
+        2,
+        6
+      ]
+    },
+    {
+      "titulo": "La caja roja",
+      "narracion": "¿Y de dónde salen esos pedacitos? Netflix tiene su propia red, llamada Open Connect. Son miles de servidores, y muchos los presta gratis a los proveedores de internet. Así el video no cruza medio mundo: sale de cerca de ti.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          {
+            "src": "netflix/servidores-sala.jpg",
+            "texto": "Open Connect",
+            "detalle": "Foto oficial de Netflix"
+          },
+          {
+            "src": "netflix/servidores-rojos.jpg",
+            "texto": "Servidores de Netflix",
+            "detalle": "Foto oficial de Netflix",
+            "clave": "miles de servidores"
+          },
+          {
+            "src": "netflix/caja-roja.jpg",
+            "texto": "Servidor de Netflix",
+            "detalle": "Foto: Reddit, vía VICE",
+            "clave": "proveedores de internet"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Netflix adivina qué verás",
+      "narracion": "Y aquí viene lo mejor. Netflix predice qué va a ver la gente de tu zona, y lo copia a esas cajas en las horas con menos tráfico, casi siempre de noche. Cuando tú le das play, ya te estaba esperando.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          {
+            "src": "netflix/catalogo.jpg",
+            "texto": "Predice qué verás",
+            "detalle": "Captura de netflix.com"
+          },
+          {
+            "src": "netflix/servidores-rojos.jpg",
+            "texto": "Lo copia de noche",
+            "detalle": "Foto oficial de Netflix",
+            "clave": "lo copia"
+          },
+          {
+            "src": "netflix/sala.jpg",
+            "texto": "Ya te esperaba",
+            "detalle": "Foto: Ajay Suresh",
+            "clave": "le das play"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "te estaba esperando",
+        "resaltar": "esperando"
+      }
+    },
+    {
+      "titulo": "Todo esto en un play",
+      "narracion": "Juntemos todo. Le das play, y tu pantalla le avisa al cerebro de Netflix, que vive en la nube de Amazon. Él revisa tu cuenta y elige el mejor servidor. Y ese servidor te manda la película, pedacito por pedacito.",
+      "visual": {
+        "tipo": "recorrido",
+        "pasos": [
+          {
+            "texto": "Tu pantalla",
+            "detalle": "Le das play",
+            "icono": "pantalla",
+            "clave": "tu pantalla"
+          },
+          {
+            "texto": "Nube de Amazon",
+            "detalle": "El cerebro de Netflix",
+            "icono": "nube",
+            "clave": "la nube de Amazon"
+          },
+          {
+            "texto": "Open Connect",
+            "detalle": "El servidor cercano",
+            "icono": "servidor",
+            "clave": "el mejor servidor"
+          }
+        ],
+        "regreso": {
+          "texto": "Video",
+          "clave": "te manda la película"
+        }
+      }
+    }
+  ],
+  "cierre": {
+    "titulo": "¿Lo sabías?",
+    "narracion": "¿Sabías que tu película podía estar dentro de tu propio proveedor de internet? Te leo en los comentarios, y sígueme en DevMorado."
+  },
+  "descripcion": "🎬 Netflix no guarda una película: guarda muchísimas versiones, y muchas viven en servidores dentro de tu proveedor de internet. Así llega el video a tu pantalla sin trabarse. Fuente: Netflix Open Connect. Fotos: Netflix, VICE, Ajay Suresh, stockcatalog y Flickr Stock Catalog (CC BY 2.0).",
+  "hashtags": [
+    "#netflix",
+    "#programacion",
+    "#tecnologia",
+    "#internet",
+    "#devmorado"
+  ]
+}

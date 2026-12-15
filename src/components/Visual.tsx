@@ -1280,7 +1280,8 @@ const Imagenes: React.FC<{ v: Extract<Visual, { tipo: 'imagen' }>; ms: number[];
                     inset: 0,
                     width: '100%',
                     height: '100%',
-                    objectFit: 'contain',
+                    objectFit: im.x === undefined ? 'contain' : 'cover',
+                    objectPosition: `${im.x ?? 50}% 50%`,
                     transform: `scale(${(1.03 - 0.03 * p).toFixed(4)})`,
                     filter: 'drop-shadow(0 20px 44px rgba(0,0,0,0.65))',
                   }}
@@ -1307,7 +1308,7 @@ const Imagenes: React.FC<{ v: Extract<Visual, { tipo: 'imagen' }>; ms: number[];
                 }}
               >
                 <MicroLottie tipo="pulse" size={20} loop />
-                <span>DEMO REAL</span>
+                <span>{im.insignia ?? 'DEMO REAL'}</span>
               </div>
             </div>
           );

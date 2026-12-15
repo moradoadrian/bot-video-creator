@@ -22,6 +22,7 @@ const IMAGEN_DE_ESCENA = (e: EscenaCodigo): string | undefined => {
   const v = e.visual;
   if (!v) return undefined;
   if (v.tipo === 'imagen') return v.imagenes.find((im) => !ES_VIDEO(im.src))?.src;
+  if (v.tipo === 'gala') return undefined;
   if (v.tipo === 'dispositivo3d' && !ES_VIDEO(v.imagen)) return v.imagen;
   return undefined;
 };
@@ -70,6 +71,9 @@ export const Portada: React.FC<PortadaProps> = ({ guion, marca }) => {
     buscarMarca([titulo, guion.tema, guion.etiqueta].filter(Boolean).join(' ')) ??
     (fuenteCodigo ? buscarMarca([archivoCodigo, primeraMorph?.tipo === 'morph' ? primeraMorph.lenguaje : undefined, guion.lenguaje].filter(Boolean).join(' ')) : null);
 
+  const vg = guion.gancho.visual;
+  const fotoGala = vg?.tipo === 'gala' ? vg.tomas.find((x) => !ES_VIDEO(x.src))?.src : undefined;
+
   const palabras = titulo.trim().split(/\s+/);
   const idxDest = elegirPalabraDestacada(palabras);
   const tamTitulo = titulo.length <= 14 ? 148 : titulo.length <= 24 ? 118 : titulo.length <= 36 ? 98 : 84;
@@ -97,6 +101,13 @@ export const Portada: React.FC<PortadaProps> = ({ guion, marca }) => {
           WebkitMaskImage: 'radial-gradient(ellipse 82% 70% at 45% 46%, #000 18%, transparent 86%)',
         }}
       />
+
+      {fotoGala && (
+        <>
+          <Img src={staticFile(fotoGala)} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover' }} />
+          <AbsoluteFill style={{ background: 'linear-gradient(180deg, rgba(8,6,18,0.35) 0%, rgba(8,6,18,0.1) 30%, rgba(8,6,18,0.82) 58%, rgba(8,6,18,0.97) 82%)' }} />
+        </>
+      )}
 
       {/* Viñeta sutil y textura de grano cinematográfico */}
       <AbsoluteFill
@@ -126,7 +137,7 @@ export const Portada: React.FC<PortadaProps> = ({ guion, marca }) => {
           width: 870,
           display: 'flex',
           flexDirection: 'column',
-          justifyContent: 'center',
+          justifyContent: fotoGala ? 'flex-end' : 'center',
           gap: 36,
         }}
       >

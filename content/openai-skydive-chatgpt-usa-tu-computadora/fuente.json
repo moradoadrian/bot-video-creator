@@ -1,0 +1,17 @@
+{
+  "titulo": "Meet Skydive",
+  "medio": "OpenAI",
+  "link": "https://openai.com/index/meet-skydive/",
+  "fecha": "2026-12-14",
+  "otrasFuentes": [
+    "https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/",
+    "https://www.engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/",
+    "https://aiagentnews.io/stories/openai-rolls-out-skydive-a-faster-computer-use-mode-for-chatgpt-on-macos"
+  ],
+  "texto": "Skydive es una nueva interfaz en la app de escritorio de ChatGPT para macOS que convierte palabras en acciones: escribes o hablas y hace clic, escribe y navega por tus apps. En lugar del ciclo de capturas de pantalla, envía al modelo un video en vivo del escritorio y la voz como audio, de forma continua. Funciona con GPT-6.1 Terra. Tiempo de respuesta 17 veces más rápido en el nivel Default y 26 veces en Fastest frente a la función anterior de uso de computadora. En OSWorld 2.1 tarda unos 2 minutos por tarea contra 11 de antes, con precisión similar. En la prueba de clics del video oficial: Computer Use 12 clics por minuto, Skydive Default 210, Skydive Fastest 322. Se puede interrumpir hablando o moviendo el puntero; dibuja anotaciones en pantalla para señalar dónde hacer clic. Se detiene con el botón de stop, Escape dos veces o el mismo atajo que lo abre. Las imágenes, el video de la pantalla y el audio del micrófono no se guardan; si los filtros de seguridad detectan un riesgo puede conservar una transcripción, un resumen de la pantalla y el registro de acciones. Hace una pausa de unos segundos antes de enviar mensajes o borrar archivos de forma permanente. Disponible desde el 14 de diciembre de 2026 para usuarios Pro fuera del Espacio Económico Europeo, Suiza y Reino Unido, y para Business Premium en todo el mundo. Windows y esas regiones llegarán pronto. Límite: no funciona con la computadora bloqueada y lo frenan apps o sitios lentos.",
+  "videos": {
+    "presentacion/escucha/codigo": "https://vimeo.com/1255049710 (video oficial de OpenAI)",
+    "velocidad": "https://vimeo.com/1255220650 (prueba oficial skydive-eval)",
+    "photoshop": "https://vimeo.com/1254654048 (demo oficial)"
+  }
+}

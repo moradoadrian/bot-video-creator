@@ -1,0 +1,1218 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    8.75,
+    15.73,
+    15.8,
+    13.48,
+    16.2,
+    15.07,
+    12.51
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "Compró",
+        "inicio": 0,
+        "fin": 0.36
+      },
+      {
+        "texto": "una",
+        "inicio": 0.4,
+        "fin": 0.56
+      },
+      {
+        "texto": "tarjeta",
+        "inicio": 0.64,
+        "fin": 0.96
+      },
+      {
+        "texto": "gráfica",
+        "inicio": 1.16,
+        "fin": 1.36
+      },
+      {
+        "texto": "de",
+        "inicio": 1.4,
+        "fin": 1.44
+      },
+      {
+        "texto": "treinta",
+        "inicio": 1.6,
+        "fin": 1.84
+      },
+      {
+        "texto": "dólares",
+        "inicio": 2,
+        "fin": 2.4
+      },
+      {
+        "texto": "y",
+        "inicio": 2.56,
+        "fin": 2.6
+      },
+      {
+        "texto": "la",
+        "inicio": 2.64,
+        "fin": 2.72
+      },
+      {
+        "texto": "modificó",
+        "inicio": 2.8,
+        "fin": 3.2
+      },
+      {
+        "texto": "con",
+        "inicio": 3.28,
+        "fin": 3.36
+      },
+      {
+        "texto": "una",
+        "inicio": 3.44,
+        "fin": 3.52
+      },
+      {
+        "texto": "plancha",
+        "inicio": 3.6,
+        "fin": 3.92
+      },
+      {
+        "texto": "de",
+        "inicio": 3.96,
+        "fin": 4
+      },
+      {
+        "texto": "ropa.",
+        "inicio": 4.08,
+        "fin": 4.4
+      },
+      {
+        "texto": "Sí,",
+        "inicio": 4.8,
+        "fin": 5.2
+      },
+      {
+        "texto": "la",
+        "inicio": 5.28,
+        "fin": 5.36
+      },
+      {
+        "texto": "de",
+        "inicio": 5.4,
+        "fin": 5.44
+      },
+      {
+        "texto": "la",
+        "inicio": 5.48,
+        "fin": 5.52
+      },
+      {
+        "texto": "camisa.",
+        "inicio": 5.6,
+        "fin": 6
+      },
+      {
+        "texto": "Resultado:",
+        "inicio": 6.48,
+        "fin": 7.24
+      },
+      {
+        "texto": "memoria",
+        "inicio": 7.44,
+        "fin": 7.92
+      },
+      {
+        "texto": "duplicada.",
+        "inicio": 7.96,
+        "fin": 8.72
+      }
+    ],
+    [
+      {
+        "texto": "Según",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "Xataka,",
+        "inicio": 0.4,
+        "fin": 1.12
+      },
+      {
+        "texto": "un",
+        "inicio": 1.2,
+        "fin": 1.28
+      },
+      {
+        "texto": "usuario",
+        "inicio": 1.48,
+        "fin": 1.68
+      },
+      {
+        "texto": "de",
+        "inicio": 1.72,
+        "fin": 1.76
+      },
+      {
+        "texto": "Reddit,",
+        "inicio": 1.84,
+        "fin": 2.4
+      },
+      {
+        "texto": "Think286,",
+        "inicio": 2.48,
+        "fin": 4
+      },
+      {
+        "texto": "convirtió",
+        "inicio": 4.12,
+        "fin": 4.4
+      },
+      {
+        "texto": "una",
+        "inicio": 4.48,
+        "fin": 4.72
+      },
+      {
+        "texto": "GeForce",
+        "inicio": 4.84,
+        "fin": 5.28
+      },
+      {
+        "texto": "GTX",
+        "inicio": 5.36,
+        "fin": 6
+      },
+      {
+        "texto": "970",
+        "inicio": 6.08,
+        "fin": 6.64
+      },
+      {
+        "texto": "de",
+        "inicio": 6.76,
+        "fin": 7.2
+      },
+      {
+        "texto": "segunda",
+        "inicio": 7.28,
+        "fin": 7.6
+      },
+      {
+        "texto": "mano",
+        "inicio": 7.72,
+        "fin": 8.08
+      },
+      {
+        "texto": "en",
+        "inicio": 8.16,
+        "fin": 8.24
+      },
+      {
+        "texto": "una",
+        "inicio": 8.36,
+        "fin": 8.48
+      },
+      {
+        "texto": "GPU",
+        "inicio": 8.56,
+        "fin": 9.04
+      },
+      {
+        "texto": "con",
+        "inicio": 9.12,
+        "fin": 9.36
+      },
+      {
+        "texto": "ocho",
+        "inicio": 9.44,
+        "fin": 9.68
+      },
+      {
+        "texto": "gigas",
+        "inicio": 9.76,
+        "fin": 10
+      },
+      {
+        "texto": "de",
+        "inicio": 10.08,
+        "fin": 10.16
+      },
+      {
+        "texto": "VRAM.",
+        "inicio": 10.32,
+        "fin": 11.413
+      },
+      {
+        "texto": "Usó",
+        "inicio": 11.467,
+        "fin": 11.56
+      },
+      {
+        "texto": "una",
+        "inicio": 11.6,
+        "fin": 11.68
+      },
+      {
+        "texto": "estación",
+        "inicio": 11.76,
+        "fin": 12.08
+      },
+      {
+        "texto": "de",
+        "inicio": 12.16,
+        "fin": 12.2
+      },
+      {
+        "texto": "aire",
+        "inicio": 12.24,
+        "fin": 12.4
+      },
+      {
+        "texto": "caliente",
+        "inicio": 12.48,
+        "fin": 13.04
+      },
+      {
+        "texto": "y,",
+        "inicio": 13.12,
+        "fin": 13.173
+      },
+      {
+        "texto": "además,",
+        "inicio": 13.2,
+        "fin": 13.84
+      },
+      {
+        "texto": "una",
+        "inicio": 13.92,
+        "fin": 14
+      },
+      {
+        "texto": "plancha",
+        "inicio": 14.08,
+        "fin": 14.4
+      },
+      {
+        "texto": "para",
+        "inicio": 14.48,
+        "fin": 14.56
+      },
+      {
+        "texto": "la",
+        "inicio": 14.64,
+        "fin": 14.68
+      },
+      {
+        "texto": "ropa.",
+        "inicio": 14.72,
+        "fin": 15.76
+      }
+    ],
+    [
+      {
+        "texto": "Era",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "una",
+        "inicio": 0.24,
+        "fin": 0.48
+      },
+      {
+        "texto": "Asus",
+        "inicio": 0.56,
+        "fin": 0.8
+      },
+      {
+        "texto": "Strix",
+        "inicio": 0.96,
+        "fin": 1.44
+      },
+      {
+        "texto": "GTX",
+        "inicio": 1.52,
+        "fin": 2.16
+      },
+      {
+        "texto": "970",
+        "inicio": 2.24,
+        "fin": 3.2
+      },
+      {
+        "texto": "usada.",
+        "inicio": 3.44,
+        "fin": 4.44
+      },
+      {
+        "texto": "Dato",
+        "inicio": 4.48,
+        "fin": 4.72
+      },
+      {
+        "texto": "curioso:",
+        "inicio": 4.8,
+        "fin": 5.787
+      },
+      {
+        "texto": "en",
+        "inicio": 5.813,
+        "fin": 5.84
+      },
+      {
+        "texto": "dos",
+        "inicio": 5.92,
+        "fin": 6
+      },
+      {
+        "texto": "mil",
+        "inicio": 6.08,
+        "fin": 6.24
+      },
+      {
+        "texto": "quince",
+        "inicio": 6.32,
+        "fin": 6.8
+      },
+      {
+        "texto": "Nvidia",
+        "inicio": 6.88,
+        "fin": 7.2
+      },
+      {
+        "texto": "reconoció",
+        "inicio": 7.28,
+        "fin": 7.76
+      },
+      {
+        "texto": "que",
+        "inicio": 7.84,
+        "fin": 7.92
+      },
+      {
+        "texto": "sus",
+        "inicio": 8.04,
+        "fin": 8.16
+      },
+      {
+        "texto": "cuatro",
+        "inicio": 8.2,
+        "fin": 8.48
+      },
+      {
+        "texto": "gigas",
+        "inicio": 8.52,
+        "fin": 8.96
+      },
+      {
+        "texto": "se",
+        "inicio": 9,
+        "fin": 9.04
+      },
+      {
+        "texto": "dividían",
+        "inicio": 9.12,
+        "fin": 9.6
+      },
+      {
+        "texto": "en",
+        "inicio": 9.68,
+        "fin": 9.84
+      },
+      {
+        "texto": "tres",
+        "inicio": 9.92,
+        "fin": 10.08
+      },
+      {
+        "texto": "punto",
+        "inicio": 10.16,
+        "fin": 10.4
+      },
+      {
+        "texto": "cinco",
+        "inicio": 10.48,
+        "fin": 10.72
+      },
+      {
+        "texto": "rápidos",
+        "inicio": 10.8,
+        "fin": 11.36
+      },
+      {
+        "texto": "y",
+        "inicio": 11.44,
+        "fin": 11.52
+      },
+      {
+        "texto": "quinientos",
+        "inicio": 11.64,
+        "fin": 12.08
+      },
+      {
+        "texto": "doce",
+        "inicio": 12.16,
+        "fin": 12.32
+      },
+      {
+        "texto": "megas",
+        "inicio": 12.4,
+        "fin": 12.72
+      },
+      {
+        "texto": "lentos.",
+        "inicio": 12.76,
+        "fin": 13.653
+      },
+      {
+        "texto": "Por",
+        "inicio": 13.707,
+        "fin": 13.76
+      },
+      {
+        "texto": "eso",
+        "inicio": 13.96,
+        "fin": 14.16
+      },
+      {
+        "texto": "hubo",
+        "inicio": 14.24,
+        "fin": 14.36
+      },
+      {
+        "texto": "demanda",
+        "inicio": 14.4,
+        "fin": 14.72
+      },
+      {
+        "texto": "colectiva.",
+        "inicio": 14.76,
+        "fin": 15.84
+      }
+    ],
+    [
+      {
+        "texto": "Puso",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "la",
+        "inicio": 0.32,
+        "fin": 0.4
+      },
+      {
+        "texto": "plancha",
+        "inicio": 0.44,
+        "fin": 0.72
+      },
+      {
+        "texto": "boca",
+        "inicio": 0.76,
+        "fin": 0.96
+      },
+      {
+        "texto": "abajo",
+        "inicio": 1.04,
+        "fin": 1.44
+      },
+      {
+        "texto": "bajo",
+        "inicio": 1.48,
+        "fin": 1.68
+      },
+      {
+        "texto": "la",
+        "inicio": 1.76,
+        "fin": 1.84
+      },
+      {
+        "texto": "placa",
+        "inicio": 1.92,
+        "fin": 2.24
+      },
+      {
+        "texto": "para",
+        "inicio": 2.36,
+        "fin": 2.48
+      },
+      {
+        "texto": "mantenerla",
+        "inicio": 2.6,
+        "fin": 3.12
+      },
+      {
+        "texto": "a",
+        "inicio": 3.2,
+        "fin": 3.24
+      },
+      {
+        "texto": "unos",
+        "inicio": 3.28,
+        "fin": 3.6
+      },
+      {
+        "texto": "ciento",
+        "inicio": 3.64,
+        "fin": 3.92
+      },
+      {
+        "texto": "veinte",
+        "inicio": 3.96,
+        "fin": 4.16
+      },
+      {
+        "texto": "grados,",
+        "inicio": 4.24,
+        "fin": 5
+      },
+      {
+        "texto": "y",
+        "inicio": 5.04,
+        "fin": 5.08
+      },
+      {
+        "texto": "con",
+        "inicio": 5.12,
+        "fin": 5.2
+      },
+      {
+        "texto": "el",
+        "inicio": 5.28,
+        "fin": 5.36
+      },
+      {
+        "texto": "aire",
+        "inicio": 5.44,
+        "fin": 5.52
+      },
+      {
+        "texto": "caliente",
+        "inicio": 5.6,
+        "fin": 6
+      },
+      {
+        "texto": "a",
+        "inicio": 6.04,
+        "fin": 6.08
+      },
+      {
+        "texto": "cuatrocientos",
+        "inicio": 6.12,
+        "fin": 6.8
+      },
+      {
+        "texto": "grados",
+        "inicio": 6.88,
+        "fin": 7.36
+      },
+      {
+        "texto": "quitó",
+        "inicio": 7.52,
+        "fin": 7.72
+      },
+      {
+        "texto": "los",
+        "inicio": 7.76,
+        "fin": 7.92
+      },
+      {
+        "texto": "chips",
+        "inicio": 7.96,
+        "fin": 8.16
+      },
+      {
+        "texto": "originales.",
+        "inicio": 8.28,
+        "fin": 9.48
+      },
+      {
+        "texto": "Ojo:",
+        "inicio": 9.52,
+        "fin": 10.2
+      },
+      {
+        "texto": "él",
+        "inicio": 10.24,
+        "fin": 10.32
+      },
+      {
+        "texto": "avisa",
+        "inicio": 10.4,
+        "fin": 10.72
+      },
+      {
+        "texto": "que",
+        "inicio": 10.8,
+        "fin": 10.88
+      },
+      {
+        "texto": "la",
+        "inicio": 10.96,
+        "fin": 11.04
+      },
+      {
+        "texto": "plancha",
+        "inicio": 11.08,
+        "fin": 11.36
+      },
+      {
+        "texto": "acumula",
+        "inicio": 11.44,
+        "fin": 12
+      },
+      {
+        "texto": "mucho",
+        "inicio": 12.08,
+        "fin": 12.32
+      },
+      {
+        "texto": "calor.",
+        "inicio": 12.4,
+        "fin": 13.52
+      }
+    ],
+    [
+      {
+        "texto": "Puso",
+        "inicio": 0,
+        "fin": 0.4
+      },
+      {
+        "texto": "ocho",
+        "inicio": 0.48,
+        "fin": 0.72
+      },
+      {
+        "texto": "chips",
+        "inicio": 0.8,
+        "fin": 1.04
+      },
+      {
+        "texto": "Samsung",
+        "inicio": 1.12,
+        "fin": 1.52
+      },
+      {
+        "texto": "de",
+        "inicio": 1.6,
+        "fin": 1.68
+      },
+      {
+        "texto": "un",
+        "inicio": 1.76,
+        "fin": 1.84
+      },
+      {
+        "texto": "giga",
+        "inicio": 1.92,
+        "fin": 2.32
+      },
+      {
+        "texto": "y",
+        "inicio": 2.4,
+        "fin": 2.56
+      },
+      {
+        "texto": "no",
+        "inicio": 2.64,
+        "fin": 2.72
+      },
+      {
+        "texto": "modificó",
+        "inicio": 2.8,
+        "fin": 3.16
+      },
+      {
+        "texto": "el",
+        "inicio": 3.2,
+        "fin": 3.28
+      },
+      {
+        "texto": "firmware:",
+        "inicio": 3.36,
+        "fin": 4.12
+      },
+      {
+        "texto": "la",
+        "inicio": 4.16,
+        "fin": 4.24
+      },
+      {
+        "texto": "VBIOS",
+        "inicio": 4.32,
+        "fin": 4.8
+      },
+      {
+        "texto": "ya",
+        "inicio": 4.88,
+        "fin": 4.96
+      },
+      {
+        "texto": "traía",
+        "inicio": 5.04,
+        "fin": 5.36
+      },
+      {
+        "texto": "un",
+        "inicio": 5.44,
+        "fin": 5.52
+      },
+      {
+        "texto": "perfil",
+        "inicio": 5.68,
+        "fin": 5.84
+      },
+      {
+        "texto": "de",
+        "inicio": 5.88,
+        "fin": 5.92
+      },
+      {
+        "texto": "ocho",
+        "inicio": 6,
+        "fin": 6.16
+      },
+      {
+        "texto": "gigas.",
+        "inicio": 6.24,
+        "fin": 7.08
+      },
+      {
+        "texto": "Solo",
+        "inicio": 7.12,
+        "fin": 7.28
+      },
+      {
+        "texto": "cambió",
+        "inicio": 7.36,
+        "fin": 7.76
+      },
+      {
+        "texto": "una",
+        "inicio": 7.84,
+        "fin": 8
+      },
+      {
+        "texto": "resistencia.",
+        "inicio": 8.08,
+        "fin": 9.24
+      },
+      {
+        "texto": "Resultado:",
+        "inicio": 9.28,
+        "fin": 10.28
+      },
+      {
+        "texto": "GPU-Z",
+        "inicio": 10.32,
+        "fin": 11.12
+      },
+      {
+        "texto": "detectó",
+        "inicio": 11.2,
+        "fin": 11.76
+      },
+      {
+        "texto": "ocho",
+        "inicio": 11.84,
+        "fin": 12
+      },
+      {
+        "texto": "mil",
+        "inicio": 12.16,
+        "fin": 12.4
+      },
+      {
+        "texto": "ciento",
+        "inicio": 12.48,
+        "fin": 12.8
+      },
+      {
+        "texto": "noventa",
+        "inicio": 12.88,
+        "fin": 13.12
+      },
+      {
+        "texto": "y",
+        "inicio": 13.2,
+        "fin": 13.24
+      },
+      {
+        "texto": "dos",
+        "inicio": 13.28,
+        "fin": 13.36
+      },
+      {
+        "texto": "megas.",
+        "inicio": 13.52,
+        "fin": 14.373
+      },
+      {
+        "texto": "El",
+        "inicio": 14.427,
+        "fin": 14.48
+      },
+      {
+        "texto": "firmware",
+        "inicio": 14.6,
+        "fin": 14.96
+      },
+      {
+        "texto": "ya",
+        "inicio": 15.04,
+        "fin": 15.12
+      },
+      {
+        "texto": "lo",
+        "inicio": 15.16,
+        "fin": 15.2
+      },
+      {
+        "texto": "traía.",
+        "inicio": 15.28,
+        "fin": 16.24
+      }
+    ],
+    [
+      {
+        "texto": "En",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "Unigine",
+        "inicio": 0.24,
+        "fin": 0.56
+      },
+      {
+        "texto": "Superposition",
+        "inicio": 0.72,
+        "fin": 1.36
+      },
+      {
+        "texto": "sacó",
+        "inicio": 1.44,
+        "fin": 1.84
+      },
+      {
+        "texto": "mil",
+        "inicio": 1.92,
+        "fin": 2.08
+      },
+      {
+        "texto": "cuatrocientos",
+        "inicio": 2.16,
+        "fin": 2.8
+      },
+      {
+        "texto": "veintinueve",
+        "inicio": 2.84,
+        "fin": 3.28
+      },
+      {
+        "texto": "puntos,",
+        "inicio": 3.36,
+        "fin": 3.96
+      },
+      {
+        "texto": "contra",
+        "inicio": 4,
+        "fin": 4.24
+      },
+      {
+        "texto": "unos",
+        "inicio": 4.32,
+        "fin": 4.64
+      },
+      {
+        "texto": "ochocientos",
+        "inicio": 4.72,
+        "fin": 5.36
+      },
+      {
+        "texto": "de",
+        "inicio": 5.4,
+        "fin": 5.44
+      },
+      {
+        "texto": "la",
+        "inicio": 5.52,
+        "fin": 5.56
+      },
+      {
+        "texto": "original,",
+        "inicio": 5.6,
+        "fin": 6.12
+      },
+      {
+        "texto": "según",
+        "inicio": 6.16,
+        "fin": 6.4
+      },
+      {
+        "texto": "él.",
+        "inicio": 6.48,
+        "fin": 7.16
+      },
+      {
+        "texto": "En",
+        "inicio": 7.2,
+        "fin": 7.28
+      },
+      {
+        "texto": "juegos",
+        "inicio": 7.36,
+        "fin": 7.76
+      },
+      {
+        "texto": "depende",
+        "inicio": 7.92,
+        "fin": 8.16
+      },
+      {
+        "texto": "del",
+        "inicio": 8.24,
+        "fin": 8.32
+      },
+      {
+        "texto": "título.",
+        "inicio": 8.36,
+        "fin": 9.307
+      },
+      {
+        "texto": "Y",
+        "inicio": 9.333,
+        "fin": 9.36
+      },
+      {
+        "texto": "ahora",
+        "inicio": 9.44,
+        "fin": 9.84
+      },
+      {
+        "texto": "va",
+        "inicio": 9.92,
+        "fin": 10
+      },
+      {
+        "texto": "por",
+        "inicio": 10.04,
+        "fin": 10.08
+      },
+      {
+        "texto": "una",
+        "inicio": 10.16,
+        "fin": 10.4
+      },
+      {
+        "texto": "GTX",
+        "inicio": 10.48,
+        "fin": 11.04
+      },
+      {
+        "texto": "980",
+        "inicio": 11.12,
+        "fin": 11.76
+      },
+      {
+        "texto": "Ti:",
+        "inicio": 11.84,
+        "fin": 13.08
+      },
+      {
+        "texto": "de",
+        "inicio": 13.12,
+        "fin": 13.28
+      },
+      {
+        "texto": "seis",
+        "inicio": 13.36,
+        "fin": 13.68
+      },
+      {
+        "texto": "a",
+        "inicio": 13.76,
+        "fin": 13.84
+      },
+      {
+        "texto": "doce",
+        "inicio": 13.92,
+        "fin": 14.16
+      },
+      {
+        "texto": "gigas.",
+        "inicio": 14.24,
+        "fin": 15.12
+      }
+    ],
+    [
+      {
+        "texto": "Un",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "clásico",
+        "inicio": 0.24,
+        "fin": 0.64
+      },
+      {
+        "texto": "revivido",
+        "inicio": 0.76,
+        "fin": 1.2
+      },
+      {
+        "texto": "con",
+        "inicio": 1.28,
+        "fin": 1.36
+      },
+      {
+        "texto": "una",
+        "inicio": 1.48,
+        "fin": 1.6
+      },
+      {
+        "texto": "plancha.",
+        "inicio": 1.64,
+        "fin": 2.6
+      },
+      {
+        "texto": "Dime",
+        "inicio": 2.64,
+        "fin": 2.72
+      },
+      {
+        "texto": "en",
+        "inicio": 2.76,
+        "fin": 2.8
+      },
+      {
+        "texto": "los",
+        "inicio": 2.88,
+        "fin": 2.96
+      },
+      {
+        "texto": "comentarios:",
+        "inicio": 3.04,
+        "fin": 4.016
+      },
+      {
+        "texto": "¿te",
+        "inicio": 4.032,
+        "fin": 4.064
+      },
+      {
+        "texto": "atreverías",
+        "inicio": 4.08,
+        "fin": 4.64
+      },
+      {
+        "texto": "a",
+        "inicio": 4.68,
+        "fin": 4.72
+      },
+      {
+        "texto": "soldar",
+        "inicio": 4.84,
+        "fin": 5.04
+      },
+      {
+        "texto": "memoria",
+        "inicio": 5.16,
+        "fin": 5.44
+      },
+      {
+        "texto": "en",
+        "inicio": 5.48,
+        "fin": 5.52
+      },
+      {
+        "texto": "tu",
+        "inicio": 5.6,
+        "fin": 5.68
+      },
+      {
+        "texto": "tarjeta",
+        "inicio": 5.76,
+        "fin": 6.08
+      },
+      {
+        "texto": "vieja?",
+        "inicio": 6.16,
+        "fin": 6.96
+      },
+      {
+        "texto": "Soy",
+        "inicio": 7.04,
+        "fin": 7.2
+      },
+      {
+        "texto": "DevMorado,",
+        "inicio": 7.28,
+        "fin": 7.947
+      },
+      {
+        "texto": "y",
+        "inicio": 7.973,
+        "fin": 8
+      },
+      {
+        "texto": "aquí",
+        "inicio": 8.08,
+        "fin": 8.24
+      },
+      {
+        "texto": "te",
+        "inicio": 8.267,
+        "fin": 8.293
+      },
+      {
+        "texto": "explico",
+        "inicio": 8.32,
+        "fin": 8.64
+      },
+      {
+        "texto": "la",
+        "inicio": 8.72,
+        "fin": 8.8
+      },
+      {
+        "texto": "tecnología",
+        "inicio": 8.84,
+        "fin": 9.6
+      },
+      {
+        "texto": "sin",
+        "inicio": 9.72,
+        "fin": 9.84
+      },
+      {
+        "texto": "rollos.",
+        "inicio": 9.92,
+        "fin": 10.667
+      },
+      {
+        "texto": "Síguenos",
+        "inicio": 10.693,
+        "fin": 11.2
+      },
+      {
+        "texto": "para",
+        "inicio": 11.32,
+        "fin": 11.44
+      },
+      {
+        "texto": "más",
+        "inicio": 11.48,
+        "fin": 11.6
+      },
+      {
+        "texto": "noticias.",
+        "inicio": 11.72,
+        "fin": 12.56
+      }
+    ]
+  ]
+}

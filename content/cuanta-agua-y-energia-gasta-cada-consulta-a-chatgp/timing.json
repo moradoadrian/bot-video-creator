@@ -1,0 +1,1183 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    9.4,
+    13.95,
+    13.56,
+    12.28,
+    16.35,
+    12.75,
+    12.04
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "Cada",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "vez",
+        "inicio": 0.24,
+        "fin": 0.32
+      },
+      {
+        "texto": "que",
+        "inicio": 0.4,
+        "fin": 0.48
+      },
+      {
+        "texto": "le",
+        "inicio": 0.52,
+        "fin": 0.56
+      },
+      {
+        "texto": "preguntas",
+        "inicio": 0.64,
+        "fin": 1.04
+      },
+      {
+        "texto": "algo",
+        "inicio": 1.16,
+        "fin": 1.28
+      },
+      {
+        "texto": "a",
+        "inicio": 1.32,
+        "fin": 1.36
+      },
+      {
+        "texto": "ChatGPT,",
+        "inicio": 1.44,
+        "fin": 2.32
+      },
+      {
+        "texto": "se",
+        "inicio": 2.4,
+        "fin": 2.48
+      },
+      {
+        "texto": "gasta",
+        "inicio": 2.56,
+        "fin": 2.88
+      },
+      {
+        "texto": "agua",
+        "inicio": 2.96,
+        "fin": 3.28
+      },
+      {
+        "texto": "y",
+        "inicio": 3.44,
+        "fin": 3.48
+      },
+      {
+        "texto": "electricidad.",
+        "inicio": 3.52,
+        "fin": 4.32
+      },
+      {
+        "texto": "OpenAI",
+        "inicio": 4.72,
+        "fin": 5.36
+      },
+      {
+        "texto": "acaba",
+        "inicio": 5.48,
+        "fin": 5.68
+      },
+      {
+        "texto": "de",
+        "inicio": 5.76,
+        "fin": 5.84
+      },
+      {
+        "texto": "publicar",
+        "inicio": 6,
+        "fin": 6.24
+      },
+      {
+        "texto": "cuánto.",
+        "inicio": 6.32,
+        "fin": 7.12
+      },
+      {
+        "texto": "Y",
+        "inicio": 7.2,
+        "fin": 7.28
+      },
+      {
+        "texto": "la",
+        "inicio": 7.36,
+        "fin": 7.44
+      },
+      {
+        "texto": "respuesta",
+        "inicio": 7.68,
+        "fin": 7.92
+      },
+      {
+        "texto": "depende",
+        "inicio": 8.08,
+        "fin": 8.32
+      },
+      {
+        "texto": "de",
+        "inicio": 8.4,
+        "fin": 8.48
+      },
+      {
+        "texto": "quién",
+        "inicio": 8.52,
+        "fin": 8.72
+      },
+      {
+        "texto": "pregunte.",
+        "inicio": 8.8,
+        "fin": 9.36
+      }
+    ],
+    [
+      {
+        "texto": "Antes",
+        "inicio": 0,
+        "fin": 0.56
+      },
+      {
+        "texto": "solo",
+        "inicio": 0.6,
+        "fin": 0.8
+      },
+      {
+        "texto": "había",
+        "inicio": 0.84,
+        "fin": 0.96
+      },
+      {
+        "texto": "un",
+        "inicio": 1.04,
+        "fin": 1.08
+      },
+      {
+        "texto": "comentario",
+        "inicio": 1.12,
+        "fin": 1.6
+      },
+      {
+        "texto": "de",
+        "inicio": 1.68,
+        "fin": 1.76
+      },
+      {
+        "texto": "Sam",
+        "inicio": 1.88,
+        "fin": 2
+      },
+      {
+        "texto": "Altman:",
+        "inicio": 2.08,
+        "fin": 3
+      },
+      {
+        "texto": "una",
+        "inicio": 3.04,
+        "fin": 3.2
+      },
+      {
+        "texto": "quinceava",
+        "inicio": 3.28,
+        "fin": 3.84
+      },
+      {
+        "texto": "parte",
+        "inicio": 3.92,
+        "fin": 4.24
+      },
+      {
+        "texto": "de",
+        "inicio": 4.28,
+        "fin": 4.32
+      },
+      {
+        "texto": "una",
+        "inicio": 4.4,
+        "fin": 4.56
+      },
+      {
+        "texto": "cucharadita",
+        "inicio": 4.6,
+        "fin": 5.2
+      },
+      {
+        "texto": "de",
+        "inicio": 5.24,
+        "fin": 5.28
+      },
+      {
+        "texto": "agua.",
+        "inicio": 5.36,
+        "fin": 6.36
+      },
+      {
+        "texto": "Ahora,",
+        "inicio": 6.4,
+        "fin": 7.013
+      },
+      {
+        "texto": "según",
+        "inicio": 7.067,
+        "fin": 7.2
+      },
+      {
+        "texto": "Xataka,",
+        "inicio": 7.28,
+        "fin": 8.04
+      },
+      {
+        "texto": "OpenAI",
+        "inicio": 8.08,
+        "fin": 8.56
+      },
+      {
+        "texto": "publicó",
+        "inicio": 8.72,
+        "fin": 8.96
+      },
+      {
+        "texto": "un",
+        "inicio": 9,
+        "fin": 9.04
+      },
+      {
+        "texto": "informe",
+        "inicio": 9.12,
+        "fin": 9.56
+      },
+      {
+        "texto": "con",
+        "inicio": 9.6,
+        "fin": 9.68
+      },
+      {
+        "texto": "peticiones",
+        "inicio": 9.76,
+        "fin": 10.32
+      },
+      {
+        "texto": "reales",
+        "inicio": 10.44,
+        "fin": 10.8
+      },
+      {
+        "texto": "de",
+        "inicio": 10.88,
+        "fin": 10.96
+      },
+      {
+        "texto": "ChatGPT",
+        "inicio": 11.08,
+        "fin": 11.76
+      },
+      {
+        "texto": "y",
+        "inicio": 11.84,
+        "fin": 11.92
+      },
+      {
+        "texto": "Codex",
+        "inicio": 12,
+        "fin": 12.4
+      },
+      {
+        "texto": "de",
+        "inicio": 12.48,
+        "fin": 12.56
+      },
+      {
+        "texto": "julio.",
+        "inicio": 12.64,
+        "fin": 14
+      }
+    ],
+    [
+      {
+        "texto": "En",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "la",
+        "inicio": 0.16,
+        "fin": 0.24
+      },
+      {
+        "texto": "consulta",
+        "inicio": 0.48,
+        "fin": 0.72
+      },
+      {
+        "texto": "típica,",
+        "inicio": 0.8,
+        "fin": 1.48
+      },
+      {
+        "texto": "casi",
+        "inicio": 1.52,
+        "fin": 1.92
+      },
+      {
+        "texto": "toda",
+        "inicio": 1.96,
+        "fin": 2.16
+      },
+      {
+        "texto": "el",
+        "inicio": 2.24,
+        "fin": 2.32
+      },
+      {
+        "texto": "agua",
+        "inicio": 2.4,
+        "fin": 2.64
+      },
+      {
+        "texto": "va",
+        "inicio": 2.72,
+        "fin": 2.8
+      },
+      {
+        "texto": "a",
+        "inicio": 2.84,
+        "fin": 2.88
+      },
+      {
+        "texto": "las",
+        "inicio": 2.96,
+        "fin": 3.04
+      },
+      {
+        "texto": "centrales",
+        "inicio": 3.16,
+        "fin": 3.6
+      },
+      {
+        "texto": "que",
+        "inicio": 3.64,
+        "fin": 3.68
+      },
+      {
+        "texto": "generan",
+        "inicio": 3.84,
+        "fin": 4.08
+      },
+      {
+        "texto": "la",
+        "inicio": 4.107,
+        "fin": 4.133
+      },
+      {
+        "texto": "electricidad:",
+        "inicio": 4.16,
+        "fin": 5.4
+      },
+      {
+        "texto": "cero",
+        "inicio": 5.44,
+        "fin": 5.68
+      },
+      {
+        "texto": "punto",
+        "inicio": 5.76,
+        "fin": 6
+      },
+      {
+        "texto": "noventa",
+        "inicio": 6.08,
+        "fin": 6.4
+      },
+      {
+        "texto": "y",
+        "inicio": 6.44,
+        "fin": 6.48
+      },
+      {
+        "texto": "un",
+        "inicio": 6.52,
+        "fin": 6.56
+      },
+      {
+        "texto": "mililitros.",
+        "inicio": 6.64,
+        "fin": 7.96
+      },
+      {
+        "texto": "Dentro",
+        "inicio": 8,
+        "fin": 8.24
+      },
+      {
+        "texto": "del",
+        "inicio": 8.32,
+        "fin": 8.4
+      },
+      {
+        "texto": "centro",
+        "inicio": 8.48,
+        "fin": 8.72
+      },
+      {
+        "texto": "de",
+        "inicio": 8.76,
+        "fin": 8.8
+      },
+      {
+        "texto": "datos,",
+        "inicio": 9.12,
+        "fin": 9.467
+      },
+      {
+        "texto": "solo",
+        "inicio": 9.493,
+        "fin": 9.84
+      },
+      {
+        "texto": "cero",
+        "inicio": 9.92,
+        "fin": 10.24
+      },
+      {
+        "texto": "punto",
+        "inicio": 10.28,
+        "fin": 10.64
+      },
+      {
+        "texto": "cero",
+        "inicio": 10.72,
+        "fin": 11.04
+      },
+      {
+        "texto": "cero",
+        "inicio": 11.12,
+        "fin": 11.28
+      },
+      {
+        "texto": "dos.",
+        "inicio": 11.72,
+        "fin": 12.187
+      },
+      {
+        "texto": "Se",
+        "inicio": 12.213,
+        "fin": 12.24
+      },
+      {
+        "texto": "va",
+        "inicio": 12.32,
+        "fin": 12.4
+      },
+      {
+        "texto": "en",
+        "inicio": 12.44,
+        "fin": 12.48
+      },
+      {
+        "texto": "la",
+        "inicio": 12.56,
+        "fin": 12.64
+      },
+      {
+        "texto": "luz.",
+        "inicio": 12.68,
+        "fin": 13.6
+      }
+    ],
+    [
+      {
+        "texto": "Una",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "consulta",
+        "inicio": 0.48,
+        "fin": 0.72
+      },
+      {
+        "texto": "del",
+        "inicio": 0.8,
+        "fin": 0.88
+      },
+      {
+        "texto": "percentil",
+        "inicio": 1.08,
+        "fin": 1.36
+      },
+      {
+        "texto": "noventa,",
+        "inicio": 1.44,
+        "fin": 2.24
+      },
+      {
+        "texto": "como",
+        "inicio": 2.32,
+        "fin": 2.4
+      },
+      {
+        "texto": "programación",
+        "inicio": 2.48,
+        "fin": 3.04
+      },
+      {
+        "texto": "compleja,",
+        "inicio": 3.12,
+        "fin": 3.88
+      },
+      {
+        "texto": "usa",
+        "inicio": 3.92,
+        "fin": 4.16
+      },
+      {
+        "texto": "unas",
+        "inicio": 4.32,
+        "fin": 4.48
+      },
+      {
+        "texto": "quinientas",
+        "inicio": 4.56,
+        "fin": 5.12
+      },
+      {
+        "texto": "veces",
+        "inicio": 5.2,
+        "fin": 5.52
+      },
+      {
+        "texto": "más",
+        "inicio": 5.6,
+        "fin": 5.84
+      },
+      {
+        "texto": "agua",
+        "inicio": 5.92,
+        "fin": 6.08
+      },
+      {
+        "texto": "en",
+        "inicio": 6.12,
+        "fin": 6.16
+      },
+      {
+        "texto": "el",
+        "inicio": 6.24,
+        "fin": 6.32
+      },
+      {
+        "texto": "centro",
+        "inicio": 6.44,
+        "fin": 6.64
+      },
+      {
+        "texto": "de",
+        "inicio": 6.68,
+        "fin": 6.72
+      },
+      {
+        "texto": "datos",
+        "inicio": 6.8,
+        "fin": 7.12
+      },
+      {
+        "texto": "que",
+        "inicio": 7.2,
+        "fin": 7.28
+      },
+      {
+        "texto": "una",
+        "inicio": 7.36,
+        "fin": 7.52
+      },
+      {
+        "texto": "típica.",
+        "inicio": 7.6,
+        "fin": 8.667
+      },
+      {
+        "texto": "La",
+        "inicio": 8.693,
+        "fin": 8.72
+      },
+      {
+        "texto": "electricidad",
+        "inicio": 8.92,
+        "fin": 9.36
+      },
+      {
+        "texto": "media",
+        "inicio": 9.44,
+        "fin": 9.76
+      },
+      {
+        "texto": "es",
+        "inicio": 9.84,
+        "fin": 9.92
+      },
+      {
+        "texto": "casi",
+        "inicio": 9.96,
+        "fin": 10.32
+      },
+      {
+        "texto": "nueve",
+        "inicio": 10.36,
+        "fin": 10.64
+      },
+      {
+        "texto": "veces",
+        "inicio": 10.72,
+        "fin": 11.04
+      },
+      {
+        "texto": "la",
+        "inicio": 11.08,
+        "fin": 11.12
+      },
+      {
+        "texto": "mediana.",
+        "inicio": 11.2,
+        "fin": 12.32
+      }
+    ],
+    [
+      {
+        "texto": "Según",
+        "inicio": 0,
+        "fin": 0.4
+      },
+      {
+        "texto": "OpenAI,",
+        "inicio": 0.48,
+        "fin": 1.52
+      },
+      {
+        "texto": "de",
+        "inicio": 1.6,
+        "fin": 1.68
+      },
+      {
+        "texto": "marzo",
+        "inicio": 1.8,
+        "fin": 2
+      },
+      {
+        "texto": "a",
+        "inicio": 2.04,
+        "fin": 2.08
+      },
+      {
+        "texto": "julio",
+        "inicio": 2.16,
+        "fin": 2.64
+      },
+      {
+        "texto": "la",
+        "inicio": 2.68,
+        "fin": 2.72
+      },
+      {
+        "texto": "electricidad",
+        "inicio": 2.8,
+        "fin": 3.44
+      },
+      {
+        "texto": "media",
+        "inicio": 3.52,
+        "fin": 3.76
+      },
+      {
+        "texto": "por",
+        "inicio": 3.84,
+        "fin": 3.92
+      },
+      {
+        "texto": "consulta",
+        "inicio": 4,
+        "fin": 4.56
+      },
+      {
+        "texto": "bajó",
+        "inicio": 4.64,
+        "fin": 4.88
+      },
+      {
+        "texto": "veintisiete",
+        "inicio": 4.96,
+        "fin": 5.68
+      },
+      {
+        "texto": "por",
+        "inicio": 5.76,
+        "fin": 5.92
+      },
+      {
+        "texto": "ciento",
+        "inicio": 5.96,
+        "fin": 6.64
+      },
+      {
+        "texto": "y",
+        "inicio": 6.72,
+        "fin": 6.76
+      },
+      {
+        "texto": "el",
+        "inicio": 6.8,
+        "fin": 6.88
+      },
+      {
+        "texto": "agua",
+        "inicio": 6.96,
+        "fin": 7.12
+      },
+      {
+        "texto": "dentro",
+        "inicio": 7.2,
+        "fin": 7.44
+      },
+      {
+        "texto": "de",
+        "inicio": 7.48,
+        "fin": 7.52
+      },
+      {
+        "texto": "las",
+        "inicio": 7.6,
+        "fin": 7.68
+      },
+      {
+        "texto": "instalaciones,",
+        "inicio": 7.8,
+        "fin": 8.667
+      },
+      {
+        "texto": "cuarenta",
+        "inicio": 8.693,
+        "fin": 9
+      },
+      {
+        "texto": "y",
+        "inicio": 9.04,
+        "fin": 9.08
+      },
+      {
+        "texto": "nueve.",
+        "inicio": 9.12,
+        "fin": 10.347
+      },
+      {
+        "texto": "Pero",
+        "inicio": 10.373,
+        "fin": 10.64
+      },
+      {
+        "texto": "Shaolei",
+        "inicio": 10.72,
+        "fin": 11.12
+      },
+      {
+        "texto": "Ren",
+        "inicio": 11.2,
+        "fin": 11.44
+      },
+      {
+        "texto": "advierte:",
+        "inicio": 11.52,
+        "fin": 12.6
+      },
+      {
+        "texto": "si",
+        "inicio": 12.64,
+        "fin": 12.8
+      },
+      {
+        "texto": "todo",
+        "inicio": 12.92,
+        "fin": 13.04
+      },
+      {
+        "texto": "es",
+        "inicio": 13.12,
+        "fin": 13.2
+      },
+      {
+        "texto": "más",
+        "inicio": 13.253,
+        "fin": 13.36
+      },
+      {
+        "texto": "eficiente,",
+        "inicio": 13.44,
+        "fin": 14.2
+      },
+      {
+        "texto": "la",
+        "inicio": 14.24,
+        "fin": 14.4
+      },
+      {
+        "texto": "gente",
+        "inicio": 14.44,
+        "fin": 14.72
+      },
+      {
+        "texto": "lo",
+        "inicio": 14.76,
+        "fin": 14.8
+      },
+      {
+        "texto": "usa",
+        "inicio": 14.88,
+        "fin": 15.12
+      },
+      {
+        "texto": "más.",
+        "inicio": 15.16,
+        "fin": 16.32
+      }
+    ],
+    [
+      {
+        "texto": "Ojo",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "con",
+        "inicio": 0.32,
+        "fin": 0.4
+      },
+      {
+        "texto": "las",
+        "inicio": 0.48,
+        "fin": 0.56
+      },
+      {
+        "texto": "limitaciones:",
+        "inicio": 0.72,
+        "fin": 1.76
+      },
+      {
+        "texto": "los",
+        "inicio": 1.84,
+        "fin": 1.92
+      },
+      {
+        "texto": "datos",
+        "inicio": 2.08,
+        "fin": 2.24
+      },
+      {
+        "texto": "cubren",
+        "inicio": 2.28,
+        "fin": 2.64
+      },
+      {
+        "texto": "solo",
+        "inicio": 2.72,
+        "fin": 2.96
+      },
+      {
+        "texto": "un",
+        "inicio": 3.04,
+        "fin": 3.12
+      },
+      {
+        "texto": "mes,",
+        "inicio": 3.2,
+        "fin": 3.707
+      },
+      {
+        "texto": "y",
+        "inicio": 3.733,
+        "fin": 3.76
+      },
+      {
+        "texto": "las",
+        "inicio": 3.84,
+        "fin": 3.92
+      },
+      {
+        "texto": "cifras",
+        "inicio": 3.96,
+        "fin": 4.24
+      },
+      {
+        "texto": "de",
+        "inicio": 4.28,
+        "fin": 4.32
+      },
+      {
+        "texto": "agua",
+        "inicio": 4.4,
+        "fin": 4.56
+      },
+      {
+        "texto": "de",
+        "inicio": 4.6,
+        "fin": 4.64
+      },
+      {
+        "texto": "la",
+        "inicio": 4.72,
+        "fin": 4.8
+      },
+      {
+        "texto": "red",
+        "inicio": 4.96,
+        "fin": 5.12
+      },
+      {
+        "texto": "son",
+        "inicio": 5.2,
+        "fin": 5.44
+      },
+      {
+        "texto": "solo",
+        "inicio": 5.52,
+        "fin": 5.76
+      },
+      {
+        "texto": "de",
+        "inicio": 5.8,
+        "fin": 5.84
+      },
+      {
+        "texto": "centros",
+        "inicio": 5.92,
+        "fin": 6.24
+      },
+      {
+        "texto": "en",
+        "inicio": 6.28,
+        "fin": 6.32
+      },
+      {
+        "texto": "Estados",
+        "inicio": 6.4,
+        "fin": 6.72
+      },
+      {
+        "texto": "Unidos.",
+        "inicio": 6.8,
+        "fin": 7.66
+      },
+      {
+        "texto": "Tampoco",
+        "inicio": 7.72,
+        "fin": 7.92
+      },
+      {
+        "texto": "incluyen",
+        "inicio": 8,
+        "fin": 8.4
+      },
+      {
+        "texto": "el",
+        "inicio": 8.44,
+        "fin": 8.48
+      },
+      {
+        "texto": "entrenamiento",
+        "inicio": 8.56,
+        "fin": 9.12
+      },
+      {
+        "texto": "de",
+        "inicio": 9.16,
+        "fin": 9.2
+      },
+      {
+        "texto": "modelos.",
+        "inicio": 9.28,
+        "fin": 10.2
+      },
+      {
+        "texto": "Faltan",
+        "inicio": 10.24,
+        "fin": 10.64
+      },
+      {
+        "texto": "piezas",
+        "inicio": 10.72,
+        "fin": 11.04
+      },
+      {
+        "texto": "del",
+        "inicio": 11.12,
+        "fin": 11.2
+      },
+      {
+        "texto": "rompecabezas.",
+        "inicio": 11.28,
+        "fin": 12.8
+      }
+    ],
+    [
+      {
+        "texto": "Ahora",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "sabes",
+        "inicio": 0.32,
+        "fin": 0.64
+      },
+      {
+        "texto": "que",
+        "inicio": 0.76,
+        "fin": 0.88
+      },
+      {
+        "texto": "no",
+        "inicio": 1,
+        "fin": 1.12
+      },
+      {
+        "texto": "todas",
+        "inicio": 1.2,
+        "fin": 1.36
+      },
+      {
+        "texto": "las",
+        "inicio": 1.44,
+        "fin": 1.52
+      },
+      {
+        "texto": "consultas",
+        "inicio": 1.6,
+        "fin": 2.16
+      },
+      {
+        "texto": "pesan",
+        "inicio": 2.28,
+        "fin": 2.4
+      },
+      {
+        "texto": "igual.",
+        "inicio": 2.48,
+        "fin": 3.307
+      },
+      {
+        "texto": "Dime",
+        "inicio": 3.333,
+        "fin": 3.44
+      },
+      {
+        "texto": "en",
+        "inicio": 3.48,
+        "fin": 3.52
+      },
+      {
+        "texto": "los",
+        "inicio": 3.56,
+        "fin": 3.6
+      },
+      {
+        "texto": "comentarios:",
+        "inicio": 3.68,
+        "fin": 4.747
+      },
+      {
+        "texto": "¿la",
+        "inicio": 4.773,
+        "fin": 4.88
+      },
+      {
+        "texto": "IA",
+        "inicio": 4.96,
+        "fin": 5.2
+      },
+      {
+        "texto": "debería",
+        "inicio": 5.28,
+        "fin": 5.6
+      },
+      {
+        "texto": "informar",
+        "inicio": 5.68,
+        "fin": 6.08
+      },
+      {
+        "texto": "así",
+        "inicio": 6.2,
+        "fin": 6.36
+      },
+      {
+        "texto": "su",
+        "inicio": 6.4,
+        "fin": 6.48
+      },
+      {
+        "texto": "consumo?",
+        "inicio": 6.56,
+        "fin": 7.56
+      },
+      {
+        "texto": "Soy",
+        "inicio": 7.6,
+        "fin": 7.76
+      },
+      {
+        "texto": "DevMorado,",
+        "inicio": 7.84,
+        "fin": 8.507
+      },
+      {
+        "texto": "y",
+        "inicio": 8.533,
+        "fin": 8.56
+      },
+      {
+        "texto": "aquí",
+        "inicio": 8.64,
+        "fin": 8.747
+      },
+      {
+        "texto": "te",
+        "inicio": 8.773,
+        "fin": 8.8
+      },
+      {
+        "texto": "explico",
+        "inicio": 8.88,
+        "fin": 9.2
+      },
+      {
+        "texto": "la",
+        "inicio": 9.24,
+        "fin": 9.28
+      },
+      {
+        "texto": "tecnología",
+        "inicio": 9.36,
+        "fin": 10.16
+      },
+      {
+        "texto": "sin",
+        "inicio": 10.24,
+        "fin": 10.4
+      },
+      {
+        "texto": "rollos.",
+        "inicio": 10.48,
+        "fin": 11.24
+      },
+      {
+        "texto": "Síguenos.",
+        "inicio": 11.28,
+        "fin": 12.08
+      }
+    ]
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "slug": "whatsapp-estrena-alerta-de-estafas",
+  "tema": "WhatsApp estrena Alerta de estafas para avisarte de desconocidos sospechosos",
+  "gancho": {
+    "titulo": "¡WhatsApp ya detecta estafas!",
+    "narracion": "¿Te escribe un desconocido ofreciéndote dinero fácil? Ahora WhatsApp pausa la conversación y te avisa antes de que caigas. Se llama Alerta de estafas.",
+    "visual": {
+      "tipo": "flujo",
+      "pasos": [
+        {
+          "texto": "Desconocido",
+          "detalle": "Te escribe",
+          "icono": "usuario",
+          "clave": "desconocido"
+        },
+        {
+          "texto": "Chat en pausa",
+          "detalle": "WhatsApp frena",
+          "icono": "reloj",
+          "clave": "pausa"
+        },
+        {
+          "texto": "Alerta de estafas",
+          "detalle": "Te avisa",
+          "icono": "alerta",
+          "clave": "Alerta de estafas"
+        }
+      ]
+    }
+  },
+  "cierre": {
+    "titulo": "¿La activarías?",
+    "narracion": "Mientras llega, no respondas ofertas raras, bloquea el número y activa la verificación en dos pasos. Dime en los comentarios: ¿la activarías? Soy DevMorado, y aquí te explico la tecnología sin rollos. Síguenos."
+  },
+  "descripcion": "Según Xataka, WhatsApp estrena Alerta de estafas: pausa los chats de desconocidos sospechosos y te avisa, con IA que analiza en tu celular. Te cuento cómo activarla y cuándo llegaría.",
+  "hashtags": [
+    "#whatsapp",
+    "#meta",
+    "#estafas",
+    "#seguridad",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué pasó?",
+      "narracion": "Según Xataka, Meta empezó a desplegar Alerta de estafas en WhatsApp. Si alguien que no tienes en tus contactos te manda algo que parece fraude, la app pausa la conversación y te muestra datos para decidir.",
+      "visual": {
+        "tipo": "titular",
+        "medio": "Xataka",
+        "titular": "WhatsApp estrena \"Alerta de estafas\" para avisar si te escribe un desconocido sospechoso",
+        "clave": "Xataka",
+        "subrayar": "Alerta de estafas",
+        "claveSubrayar": "Alerta de estafas"
+      }
+    },
+    {
+      "titulo": "Tú decides",
+      "narracion": "La app te enseña, por ejemplo, desde dónde escribe esa persona y qué grupos tienen en común. Después puedes bloquear y denunciar, o seguir la conversación si te parece confiable. La decisión sigue siendo tuya.",
+      "visual": {
+        "tipo": "dispositivo3d",
+        "forma": "celular",
+        "imagen": "noticias/whatsapp-estrena-alerta-de-estafas/foto-1.jpg",
+        "titulo": "Alerta de estafas",
+        "detalle": "Datos para decidir",
+        "clave": "desde dónde escribe"
+      },
+      "impacto": {
+        "frase": "la decisión sigue siendo tuya",
+        "resaltar": "tuya"
+      }
+    },
+    {
+      "titulo": "¿Y mi privacidad?",
+      "narracion": "WhatsApp usa cifrado de extremo a extremo, pero según Meta, un modelo de inteligencia artificial analiza los mensajes localmente, en tu celular, justo antes de mostrártelos. La IA solo avisa: no envía denuncias por su cuenta.",
+      "visual": {
+        "tipo": "versus",
+        "lados": [
+          {
+            "texto": "Cifrado",
+            "detalle": "Extremo a extremo",
+            "icono": "candado",
+            "clave": "cifrado"
+          },
+          {
+            "texto": "IA en tu celular",
+            "detalle": "Análisis local",
+            "icono": "pantalla",
+            "clave": "localmente"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "solo avisa",
+        "resaltar": "avisa"
+      }
+    },
+    {
+      "titulo": "Cómo activarla",
+      "narracion": "Es opcional y llega poco a poco. Tendrás que prenderla tú: entra a Configuración, luego Cuenta y después Alerta de estafas. Si aún no te aparece, todavía no te llega el despliegue.",
+      "visual": {
+        "tipo": "recorrido",
+        "pasos": [
+          {
+            "texto": "Configuración",
+            "detalle": "Abre el menú",
+            "icono": "engrane",
+            "clave": "Configuración"
+          },
+          {
+            "texto": "Cuenta",
+            "detalle": "Siguiente paso",
+            "icono": "usuario",
+            "clave": "Cuenta"
+          },
+          {
+            "texto": "Alerta de estafas",
+            "detalle": "Actívala",
+            "icono": "check",
+            "clave": "Alerta de estafas"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "¿Y en México?",
+      "narracion": "Aquí viene lo malo: el despliegue empieza en países de habla inglesa. Meta dice que trabaja para llevarla a más idiomas el año que viene, pero no ha dado fecha para países como el nuestro.",
+      "visual": {
+        "tipo": "verificar",
+        "items": [
+          {
+            "texto": "Países en inglés",
+            "detalle": "Primero",
+            "icono": "check",
+            "clave": "habla inglesa",
+            "veredicto": "confirmado",
+            "claveVeredicto": "habla inglesa"
+          },
+          {
+            "texto": "Más idiomas",
+            "detalle": "El próximo año",
+            "icono": "reloj",
+            "clave": "más idiomas",
+            "veredicto": "sin-pruebas",
+            "claveVeredicto": "más idiomas el año que viene"
+          },
+          {
+            "texto": "Fecha para México",
+            "detalle": "No hay dato",
+            "icono": "alerta",
+            "clave": "no ha dado fecha",
+            "veredicto": "sin-pruebas",
+            "claveVeredicto": "no ha dado fecha"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "no ha dado fecha",
+        "resaltar": "fecha"
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 12 dic 2026",
+  "portada": {
+    "titulo": "WhatsApp detecta estafas",
+    "frase": "Te avisa antes de que respondas"
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "slug": "nasa-reinicia-la-voyager-1-a-mas-de-un-dia-luz",
+  "tema": "NASA reinicia la Voyager 1 a más de un día luz y recupera la comunicación",
+  "gancho": {
+    "titulo": "¡Apagar y prender la Voyager!",
+    "narracion": "¿Tu compu falla y la reinicias? La NASA hizo lo mismo con la Voyager 1, a más de un día luz. Y funcionó.",
+    "visual": {
+      "tipo": "versus",
+      "lados": [
+        {
+          "texto": "Tu compu",
+          "detalle": "La reinicias",
+          "icono": "pantalla",
+          "clave": "reinicias"
+        },
+        {
+          "texto": "Voyager 1",
+          "detalle": "Más de un día luz",
+          "icono": "antena",
+          "clave": "Voyager 1"
+        }
+      ]
+    }
+  },
+  "cierre": {
+    "titulo": "¿Seguirá otros cincuenta?",
+    "narracion": "Una nave de casi cincuenta años, rescatada con manuales viejos. Dime en los comentarios: ¿crees que la Voyager 1 aguante otra década? Soy DevMorado, y te explico la tecnología sin rollos. Síguenos."
+  },
+  "descripcion": "Según Ars Technica, la NASA restauró la comunicación con la Voyager 1 tras reiniciar una computadora a bordo. Te explico qué falló y qué sigue para la nave más lejana.",
+  "hashtags": [
+    "#voyager1",
+    "#nasa",
+    "#espacio",
+    "#ciencia",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué pasó?",
+      "narracion": "Según Ars Technica, el catorce de noviembre la Voyager 1 dejó de mandar datos científicos y de ingeniería. Seguía enviando su señal de radio, pero ya no transmitía información útil a las antenas en tierra.",
+      "visual": {
+        "tipo": "titular",
+        "medio": "Ars Technica",
+        "titular": "Voyager 1 dejó de comunicarse, así que la NASA intentó apagarla y prenderla de nuevo",
+        "resumen": "Voyager 1 ya está a más de un día luz de la Tierra.",
+        "clave": "Ars Technica",
+        "subrayar": "dejó de comunicarse",
+        "claveSubrayar": "dejó de mandar datos"
+      }
+    },
+    {
+      "titulo": "El reinicio",
+      "narracion": "Tras el corte del catorce de noviembre, el equipo reinició el subsistema de datos de vuelo, una computadora a bordo que empaqueta la información. El jueves por la noche la NASA anunció que restauró la comunicación. Apagar y prender funciona.",
+      "visual": {
+        "tipo": "flujo",
+        "pasos": [
+          {
+            "texto": "Sin datos",
+            "detalle": "14 de noviembre",
+            "icono": "alerta",
+            "clave": "catorce de noviembre"
+          },
+          {
+            "texto": "Reinicio del FDS",
+            "detalle": "Computadora a bordo",
+            "icono": "engrane",
+            "clave": "reinició"
+          },
+          {
+            "texto": "Datos de vuelta",
+            "detalle": "Telemetría activa",
+            "icono": "check",
+            "clave": "restauró la comunicación"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "Apagar y prender funciona",
+        "resaltar": "funciona"
+      }
+    },
+    {
+      "titulo": "La causa",
+      "narracion": "El equipo consultó documentos viejos, incluso de mil novecientos ochenta y uno. Hubo cortes parecidos ese año y en dos mil veintitrés, con causas distintas. Ahora corrigieron una lista de ajustes que se había configurado mal. Todavía investigan por qué.",
+      "visual": {
+        "tipo": "timeline",
+        "titulo": "Fallas de comunicación",
+        "hitos": [
+          {
+            "fecha": "1981",
+            "texto": "Primer corte de datos",
+            "detalle": "Causa distinta",
+            "clave": "mil novecientos ochenta y uno"
+          },
+          {
+            "fecha": "2023",
+            "texto": "Otro corte de datos",
+            "detalle": "Causa distinta",
+            "clave": "dos mil veintitrés"
+          },
+          {
+            "fecha": "14 nov 2026",
+            "texto": "Falla más reciente",
+            "detalle": "Vectores mal configurados",
+            "clave": "configurado mal"
+          }
+        ],
+        "destacar": 2
+      }
+    },
+    {
+      "titulo": "Un día luz",
+      "narracion": "La nave está tan lejos que una señal tarda más de veinticuatro horas en llegar, y otro día completo en regresar. Imagina mandar un mensaje y esperar dos días la respuesta.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          {
+            "src": "noticias/nasa-reinicia-la-voyager-1-a-mas-de-un-dia-luz/foto-1.jpg",
+            "texto": "Voyager 1",
+            "detalle": "Más de un día luz",
+            "foco": {
+              "x": 50,
+              "y": 45,
+              "zoom": 1.3,
+              "etiqueta": "Ida y vuelta"
+            }
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "otro día completo",
+        "resaltar": "completo"
+      }
+    },
+    {
+      "titulo": "¿Qué sigue?",
+      "narracion": "Por ahora la NASA mantiene la nave en modo operacional, que no devuelve datos científicos, mientras sigue investigando. La Voyager 1 salió al espacio interestelar en agosto de dos mil doce, y tiene casi cincuenta años.",
+      "visual": {
+        "tipo": "recorrido",
+        "pasos": [
+          {
+            "texto": "Modo operacional",
+            "detalle": "Sin datos científicos",
+            "icono": "engrane",
+            "clave": "modo operacional"
+          },
+          {
+            "texto": "Investigación",
+            "detalle": "¿Por qué falló?",
+            "icono": "lista",
+            "clave": "investigando"
+          },
+          {
+            "texto": "Espacio interestelar",
+            "detalle": "Desde agosto de 2012",
+            "icono": "avion",
+            "clave": "dos mil doce"
+          }
+        ]
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 11 dic 2026",
+  "portada": {
+    "titulo": "NASA reinicia la Voyager 1",
+    "frase": "A más de un día luz de la Tierra"
+  }
+}

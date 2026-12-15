@@ -1,0 +1,1164 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    7.47,
+    13.01,
+    9.48,
+    9.56,
+    9.95,
+    13.87,
+    9.8,
+    8.36,
+    6.84
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "Trescientos",
+        "inicio": 0,
+        "fin": 0.56
+      },
+      {
+        "texto": "treinta",
+        "inicio": 0.64,
+        "fin": 0.88
+      },
+      {
+        "texto": "y",
+        "inicio": 0.96,
+        "fin": 1.04
+      },
+      {
+        "texto": "cuatro",
+        "inicio": 1.08,
+        "fin": 1.28
+      },
+      {
+        "texto": "libros",
+        "inicio": 1.36,
+        "fin": 1.6
+      },
+      {
+        "texto": "de",
+        "inicio": 1.68,
+        "fin": 1.72
+      },
+      {
+        "texto": "programación,",
+        "inicio": 1.76,
+        "fin": 2.72
+      },
+      {
+        "texto": "en",
+        "inicio": 2.8,
+        "fin": 2.88
+      },
+      {
+        "texto": "español,",
+        "inicio": 2.96,
+        "fin": 3.68
+      },
+      {
+        "texto": "y",
+        "inicio": 3.72,
+        "fin": 3.76
+      },
+      {
+        "texto": "todos",
+        "inicio": 4,
+        "fin": 4.4
+      },
+      {
+        "texto": "gratis.",
+        "inicio": 4.56,
+        "fin": 5.36
+      },
+      {
+        "texto": "Sin",
+        "inicio": 5.44,
+        "fin": 5.52
+      },
+      {
+        "texto": "registrarte",
+        "inicio": 5.6,
+        "fin": 6.32
+      },
+      {
+        "texto": "y",
+        "inicio": 6.36,
+        "fin": 6.4
+      },
+      {
+        "texto": "sin",
+        "inicio": 6.48,
+        "fin": 6.56
+      },
+      {
+        "texto": "pagar",
+        "inicio": 6.64,
+        "fin": 6.88
+      },
+      {
+        "texto": "nada.",
+        "inicio": 7.04,
+        "fin": 7.44
+      }
+    ],
+    [
+      {
+        "texto": "Se",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "llama",
+        "inicio": 0.16,
+        "fin": 0.56
+      },
+      {
+        "texto": "librosgratis",
+        "inicio": 0.72,
+        "fin": 1.6
+      },
+      {
+        "texto": "punto",
+        "inicio": 1.68,
+        "fin": 1.92
+      },
+      {
+        "texto": "dev.",
+        "inicio": 2,
+        "fin": 2.8
+      },
+      {
+        "texto": "Es",
+        "inicio": 2.88,
+        "fin": 2.96
+      },
+      {
+        "texto": "una",
+        "inicio": 3.04,
+        "fin": 3.12
+      },
+      {
+        "texto": "biblioteca",
+        "inicio": 3.2,
+        "fin": 3.76
+      },
+      {
+        "texto": "con",
+        "inicio": 3.84,
+        "fin": 3.92
+      },
+      {
+        "texto": "trescientos",
+        "inicio": 4.08,
+        "fin": 4.64
+      },
+      {
+        "texto": "treinta",
+        "inicio": 4.68,
+        "fin": 4.88
+      },
+      {
+        "texto": "y",
+        "inicio": 4.96,
+        "fin": 5.04
+      },
+      {
+        "texto": "cuatro",
+        "inicio": 5.08,
+        "fin": 5.36
+      },
+      {
+        "texto": "libros",
+        "inicio": 5.44,
+        "fin": 5.76
+      },
+      {
+        "texto": "y",
+        "inicio": 5.8,
+        "fin": 5.84
+      },
+      {
+        "texto": "guías,",
+        "inicio": 5.92,
+        "fin": 6.36
+      },
+      {
+        "texto": "en",
+        "inicio": 6.4,
+        "fin": 6.56
+      },
+      {
+        "texto": "cuarenta",
+        "inicio": 6.6,
+        "fin": 7.013
+      },
+      {
+        "texto": "y",
+        "inicio": 7.067,
+        "fin": 7.12
+      },
+      {
+        "texto": "tres",
+        "inicio": 7.24,
+        "fin": 7.36
+      },
+      {
+        "texto": "temas.",
+        "inicio": 7.44,
+        "fin": 8.28
+      },
+      {
+        "texto": "Los",
+        "inicio": 8.32,
+        "fin": 8.4
+      },
+      {
+        "texto": "lees",
+        "inicio": 8.48,
+        "fin": 8.64
+      },
+      {
+        "texto": "en",
+        "inicio": 8.72,
+        "fin": 8.8
+      },
+      {
+        "texto": "línea",
+        "inicio": 8.88,
+        "fin": 9.2
+      },
+      {
+        "texto": "o",
+        "inicio": 9.28,
+        "fin": 9.32
+      },
+      {
+        "texto": "los",
+        "inicio": 9.36,
+        "fin": 9.44
+      },
+      {
+        "texto": "descargas",
+        "inicio": 9.52,
+        "fin": 9.92
+      },
+      {
+        "texto": "en",
+        "inicio": 10,
+        "fin": 10.16
+      },
+      {
+        "texto": "PDF",
+        "inicio": 10.2,
+        "fin": 10.72
+      },
+      {
+        "texto": "o",
+        "inicio": 10.8,
+        "fin": 10.88
+      },
+      {
+        "texto": "EPUB,",
+        "inicio": 10.96,
+        "fin": 11.48
+      },
+      {
+        "texto": "sin",
+        "inicio": 11.52,
+        "fin": 11.76
+      },
+      {
+        "texto": "muros",
+        "inicio": 11.8,
+        "fin": 12
+      },
+      {
+        "texto": "de",
+        "inicio": 12.08,
+        "fin": 12.16
+      },
+      {
+        "texto": "pago.",
+        "inicio": 12.2,
+        "fin": 13.04
+      }
+    ],
+    [
+      {
+        "texto": "Escribes",
+        "inicio": 0,
+        "fin": 0.4
+      },
+      {
+        "texto": "lo",
+        "inicio": 0.44,
+        "fin": 0.48
+      },
+      {
+        "texto": "que",
+        "inicio": 0.56,
+        "fin": 0.64
+      },
+      {
+        "texto": "quieres",
+        "inicio": 0.72,
+        "fin": 0.88
+      },
+      {
+        "texto": "aprender,",
+        "inicio": 0.96,
+        "fin": 1.707
+      },
+      {
+        "texto": "por",
+        "inicio": 1.733,
+        "fin": 1.76
+      },
+      {
+        "texto": "ejemplo",
+        "inicio": 1.84,
+        "fin": 2.32
+      },
+      {
+        "texto": "Python,",
+        "inicio": 2.4,
+        "fin": 3.147
+      },
+      {
+        "texto": "y",
+        "inicio": 3.173,
+        "fin": 3.2
+      },
+      {
+        "texto": "al",
+        "inicio": 3.28,
+        "fin": 3.36
+      },
+      {
+        "texto": "instante",
+        "inicio": 3.64,
+        "fin": 4
+      },
+      {
+        "texto": "te",
+        "inicio": 4.08,
+        "fin": 4.16
+      },
+      {
+        "texto": "filtra",
+        "inicio": 4.24,
+        "fin": 4.56
+      },
+      {
+        "texto": "veintiséis",
+        "inicio": 4.6,
+        "fin": 5.2
+      },
+      {
+        "texto": "libros,",
+        "inicio": 5.28,
+        "fin": 5.88
+      },
+      {
+        "texto": "ordenados",
+        "inicio": 5.92,
+        "fin": 6.32
+      },
+      {
+        "texto": "por",
+        "inicio": 6.4,
+        "fin": 6.56
+      },
+      {
+        "texto": "tema",
+        "inicio": 6.68,
+        "fin": 6.88
+      },
+      {
+        "texto": "y",
+        "inicio": 6.96,
+        "fin": 7.04
+      },
+      {
+        "texto": "con",
+        "inicio": 7.12,
+        "fin": 7.2
+      },
+      {
+        "texto": "su",
+        "inicio": 7.24,
+        "fin": 7.28
+      },
+      {
+        "texto": "botón",
+        "inicio": 7.36,
+        "fin": 7.68
+      },
+      {
+        "texto": "para",
+        "inicio": 7.76,
+        "fin": 7.84
+      },
+      {
+        "texto": "leer",
+        "inicio": 7.92,
+        "fin": 8.24
+      },
+      {
+        "texto": "o",
+        "inicio": 8.32,
+        "fin": 8.36
+      },
+      {
+        "texto": "descargar.",
+        "inicio": 8.4,
+        "fin": 9.52
+      }
+    ],
+    [
+      {
+        "texto": "Los",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "destacados",
+        "inicio": 0.16,
+        "fin": 0.8
+      },
+      {
+        "texto": "viven",
+        "inicio": 0.88,
+        "fin": 1.12
+      },
+      {
+        "texto": "en",
+        "inicio": 1.16,
+        "fin": 1.2
+      },
+      {
+        "texto": "una",
+        "inicio": 1.28,
+        "fin": 1.36
+      },
+      {
+        "texto": "estantería.",
+        "inicio": 1.44,
+        "fin": 2.507
+      },
+      {
+        "texto": "Tocas",
+        "inicio": 2.533,
+        "fin": 2.72
+      },
+      {
+        "texto": "un",
+        "inicio": 2.8,
+        "fin": 2.88
+      },
+      {
+        "texto": "lomo",
+        "inicio": 2.92,
+        "fin": 3.28
+      },
+      {
+        "texto": "y",
+        "inicio": 3.36,
+        "fin": 3.4
+      },
+      {
+        "texto": "se",
+        "inicio": 3.44,
+        "fin": 3.52
+      },
+      {
+        "texto": "abre",
+        "inicio": 3.6,
+        "fin": 3.76
+      },
+      {
+        "texto": "la",
+        "inicio": 3.84,
+        "fin": 3.92
+      },
+      {
+        "texto": "portada:",
+        "inicio": 4.04,
+        "fin": 4.96
+      },
+      {
+        "texto": "aquí,",
+        "inicio": 5.04,
+        "fin": 5.56
+      },
+      {
+        "texto": "Comprehensive",
+        "inicio": 5.6,
+        "fin": 6.24
+      },
+      {
+        "texto": "Rust,",
+        "inicio": 6.28,
+        "fin": 6.92
+      },
+      {
+        "texto": "el",
+        "inicio": 6.96,
+        "fin": 7.04
+      },
+      {
+        "texto": "curso",
+        "inicio": 7.12,
+        "fin": 7.36
+      },
+      {
+        "texto": "de",
+        "inicio": 7.44,
+        "fin": 7.52
+      },
+      {
+        "texto": "Google,",
+        "inicio": 7.8,
+        "fin": 8.12
+      },
+      {
+        "texto": "listo",
+        "inicio": 8.16,
+        "fin": 8.48
+      },
+      {
+        "texto": "para",
+        "inicio": 8.6,
+        "fin": 8.72
+      },
+      {
+        "texto": "leer.",
+        "inicio": 8.8,
+        "fin": 9.6
+      }
+    ],
+    [
+      {
+        "texto": "Y",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "no",
+        "inicio": 0.16,
+        "fin": 0.24
+      },
+      {
+        "texto": "te",
+        "inicio": 0.32,
+        "fin": 0.4
+      },
+      {
+        "texto": "saca",
+        "inicio": 0.44,
+        "fin": 0.72
+      },
+      {
+        "texto": "de",
+        "inicio": 0.76,
+        "fin": 0.8
+      },
+      {
+        "texto": "la",
+        "inicio": 0.88,
+        "fin": 0.96
+      },
+      {
+        "texto": "página.",
+        "inicio": 1,
+        "fin": 2.04
+      },
+      {
+        "texto": "Ciento",
+        "inicio": 2.08,
+        "fin": 2.4
+      },
+      {
+        "texto": "cincuenta",
+        "inicio": 2.44,
+        "fin": 2.8
+      },
+      {
+        "texto": "y",
+        "inicio": 2.88,
+        "fin": 2.92
+      },
+      {
+        "texto": "nueve",
+        "inicio": 2.96,
+        "fin": 3.12
+      },
+      {
+        "texto": "libros",
+        "inicio": 3.2,
+        "fin": 3.6
+      },
+      {
+        "texto": "traen",
+        "inicio": 3.68,
+        "fin": 3.84
+      },
+      {
+        "texto": "su",
+        "inicio": 3.88,
+        "fin": 3.92
+      },
+      {
+        "texto": "lector",
+        "inicio": 4,
+        "fin": 4.4
+      },
+      {
+        "texto": "PDF",
+        "inicio": 4.44,
+        "fin": 4.88
+      },
+      {
+        "texto": "integrado:",
+        "inicio": 5.08,
+        "fin": 5.867
+      },
+      {
+        "texto": "cambias",
+        "inicio": 5.893,
+        "fin": 6.08
+      },
+      {
+        "texto": "de",
+        "inicio": 6.16,
+        "fin": 6.24
+      },
+      {
+        "texto": "página,",
+        "inicio": 6.32,
+        "fin": 7.12
+      },
+      {
+        "texto": "haces",
+        "inicio": 7.2,
+        "fin": 7.36
+      },
+      {
+        "texto": "zoom,",
+        "inicio": 7.68,
+        "fin": 8.04
+      },
+      {
+        "texto": "y",
+        "inicio": 8.08,
+        "fin": 8.107
+      },
+      {
+        "texto": "hasta",
+        "inicio": 8.133,
+        "fin": 8.4
+      },
+      {
+        "texto": "tiene",
+        "inicio": 8.44,
+        "fin": 8.64
+      },
+      {
+        "texto": "modo",
+        "inicio": 8.72,
+        "fin": 8.8
+      },
+      {
+        "texto": "oscuro.",
+        "inicio": 8.88,
+        "fin": 10
+      }
+    ],
+    [
+      {
+        "texto": "JavaScript",
+        "inicio": 0,
+        "fin": 0.56
+      },
+      {
+        "texto": "tiene",
+        "inicio": 0.72,
+        "fin": 0.96
+      },
+      {
+        "texto": "veintitrés",
+        "inicio": 1.04,
+        "fin": 1.6
+      },
+      {
+        "texto": "libros,",
+        "inicio": 1.68,
+        "fin": 2.48
+      },
+      {
+        "texto": "Python",
+        "inicio": 2.72,
+        "fin": 2.96
+      },
+      {
+        "texto": "veintiuno,",
+        "inicio": 3.04,
+        "fin": 4
+      },
+      {
+        "texto": "algoritmos",
+        "inicio": 4.08,
+        "fin": 4.64
+      },
+      {
+        "texto": "diecinueve,",
+        "inicio": 4.76,
+        "fin": 5.76
+      },
+      {
+        "texto": "Java",
+        "inicio": 5.84,
+        "fin": 6.08
+      },
+      {
+        "texto": "catorce",
+        "inicio": 6.16,
+        "fin": 6.56
+      },
+      {
+        "texto": "e",
+        "inicio": 6.88,
+        "fin": 6.92
+      },
+      {
+        "texto": "inteligencia",
+        "inicio": 6.96,
+        "fin": 7.52
+      },
+      {
+        "texto": "artificial",
+        "inicio": 7.6,
+        "fin": 8.16
+      },
+      {
+        "texto": "doce.",
+        "inicio": 8.4,
+        "fin": 9.2
+      },
+      {
+        "texto": "Y",
+        "inicio": 9.24,
+        "fin": 9.28
+      },
+      {
+        "texto": "también",
+        "inicio": 9.36,
+        "fin": 9.6
+      },
+      {
+        "texto": "hay",
+        "inicio": 9.68,
+        "fin": 9.76
+      },
+      {
+        "texto": "Git,",
+        "inicio": 9.84,
+        "fin": 10.4
+      },
+      {
+        "texto": "Docker,",
+        "inicio": 10.48,
+        "fin": 11.04
+      },
+      {
+        "texto": "SQL,",
+        "inicio": 11.12,
+        "fin": 11.92
+      },
+      {
+        "texto": "Rust",
+        "inicio": 12,
+        "fin": 12.48
+      },
+      {
+        "texto": "y",
+        "inicio": 12.6,
+        "fin": 12.72
+      },
+      {
+        "texto": "mucho",
+        "inicio": 12.76,
+        "fin": 13.04
+      },
+      {
+        "texto": "más.",
+        "inicio": 13.12,
+        "fin": 13.84
+      }
+    ],
+    [
+      {
+        "texto": "Detrás",
+        "inicio": 0,
+        "fin": 0.56
+      },
+      {
+        "texto": "hay",
+        "inicio": 0.64,
+        "fin": 0.72
+      },
+      {
+        "texto": "un",
+        "inicio": 0.76,
+        "fin": 0.8
+      },
+      {
+        "texto": "repositorio",
+        "inicio": 0.88,
+        "fin": 1.4
+      },
+      {
+        "texto": "abierto",
+        "inicio": 1.44,
+        "fin": 1.84
+      },
+      {
+        "texto": "de",
+        "inicio": 1.92,
+        "fin": 2
+      },
+      {
+        "texto": "midudev",
+        "inicio": 2.08,
+        "fin": 2.56
+      },
+      {
+        "texto": "con",
+        "inicio": 2.64,
+        "fin": 2.72
+      },
+      {
+        "texto": "más",
+        "inicio": 2.8,
+        "fin": 2.96
+      },
+      {
+        "texto": "de",
+        "inicio": 3.04,
+        "fin": 3.12
+      },
+      {
+        "texto": "seis",
+        "inicio": 3.2,
+        "fin": 3.44
+      },
+      {
+        "texto": "mil",
+        "inicio": 3.52,
+        "fin": 3.68
+      },
+      {
+        "texto": "estrellas",
+        "inicio": 3.8,
+        "fin": 4.16
+      },
+      {
+        "texto": "en",
+        "inicio": 4.24,
+        "fin": 4.32
+      },
+      {
+        "texto": "GitHub.",
+        "inicio": 4.8,
+        "fin": 5.32
+      },
+      {
+        "texto": "Solo",
+        "inicio": 5.36,
+        "fin": 5.52
+      },
+      {
+        "texto": "entran",
+        "inicio": 5.6,
+        "fin": 5.84
+      },
+      {
+        "texto": "recursos",
+        "inicio": 5.92,
+        "fin": 6.32
+      },
+      {
+        "texto": "gratis:",
+        "inicio": 6.4,
+        "fin": 7.16
+      },
+      {
+        "texto": "si",
+        "inicio": 7.2,
+        "fin": 7.28
+      },
+      {
+        "texto": "un",
+        "inicio": 7.36,
+        "fin": 7.4
+      },
+      {
+        "texto": "enlace",
+        "inicio": 7.44,
+        "fin": 7.76
+      },
+      {
+        "texto": "deja",
+        "inicio": 7.84,
+        "fin": 8
+      },
+      {
+        "texto": "de",
+        "inicio": 8.08,
+        "fin": 8.16
+      },
+      {
+        "texto": "serlo,",
+        "inicio": 8.28,
+        "fin": 8.747
+      },
+      {
+        "texto": "se",
+        "inicio": 8.773,
+        "fin": 8.8
+      },
+      {
+        "texto": "retira.",
+        "inicio": 8.88,
+        "fin": 9.84
+      }
+    ],
+    [
+      {
+        "texto": "¿Conoces",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "uno",
+        "inicio": 0.4,
+        "fin": 0.48
+      },
+      {
+        "texto": "que",
+        "inicio": 0.56,
+        "fin": 0.64
+      },
+      {
+        "texto": "falte?",
+        "inicio": 0.72,
+        "fin": 1.52
+      },
+      {
+        "texto": "Llenas",
+        "inicio": 1.56,
+        "fin": 1.84
+      },
+      {
+        "texto": "una",
+        "inicio": 1.92,
+        "fin": 2
+      },
+      {
+        "texto": "ficha,",
+        "inicio": 2.04,
+        "fin": 2.64
+      },
+      {
+        "texto": "ves",
+        "inicio": 2.72,
+        "fin": 2.88
+      },
+      {
+        "texto": "cómo",
+        "inicio": 2.96,
+        "fin": 3.12
+      },
+      {
+        "texto": "quedaría",
+        "inicio": 3.16,
+        "fin": 3.44
+      },
+      {
+        "texto": "en",
+        "inicio": 3.48,
+        "fin": 3.52
+      },
+      {
+        "texto": "el",
+        "inicio": 3.56,
+        "fin": 3.6
+      },
+      {
+        "texto": "catálogo,",
+        "inicio": 3.68,
+        "fin": 4.347
+      },
+      {
+        "texto": "y",
+        "inicio": 4.373,
+        "fin": 4.4
+      },
+      {
+        "texto": "se",
+        "inicio": 4.48,
+        "fin": 4.56
+      },
+      {
+        "texto": "manda",
+        "inicio": 4.64,
+        "fin": 4.88
+      },
+      {
+        "texto": "a",
+        "inicio": 4.92,
+        "fin": 4.96
+      },
+      {
+        "texto": "revisión",
+        "inicio": 5.04,
+        "fin": 5.44
+      },
+      {
+        "texto": "en",
+        "inicio": 5.48,
+        "fin": 5.52
+      },
+      {
+        "texto": "GitHub.",
+        "inicio": 5.6,
+        "fin": 6.44
+      },
+      {
+        "texto": "Sin",
+        "inicio": 6.48,
+        "fin": 6.64
+      },
+      {
+        "texto": "escribir",
+        "inicio": 6.72,
+        "fin": 7.28
+      },
+      {
+        "texto": "código.",
+        "inicio": 7.32,
+        "fin": 8.4
+      }
+    ],
+    [
+      {
+        "texto": "¿Cuál",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "vas",
+        "inicio": 0.24,
+        "fin": 0.32
+      },
+      {
+        "texto": "a",
+        "inicio": 0.36,
+        "fin": 0.4
+      },
+      {
+        "texto": "leer",
+        "inicio": 0.44,
+        "fin": 0.64
+      },
+      {
+        "texto": "primero?",
+        "inicio": 0.76,
+        "fin": 1.52
+      },
+      {
+        "texto": "Cuéntame",
+        "inicio": 1.56,
+        "fin": 1.84
+      },
+      {
+        "texto": "en",
+        "inicio": 1.867,
+        "fin": 1.893
+      },
+      {
+        "texto": "los",
+        "inicio": 1.92,
+        "fin": 2
+      },
+      {
+        "texto": "comentarios,",
+        "inicio": 2.08,
+        "fin": 2.96
+      },
+      {
+        "texto": "guarda",
+        "inicio": 3.04,
+        "fin": 3.28
+      },
+      {
+        "texto": "este",
+        "inicio": 3.36,
+        "fin": 3.44
+      },
+      {
+        "texto": "video",
+        "inicio": 3.6,
+        "fin": 3.76
+      },
+      {
+        "texto": "para",
+        "inicio": 3.84,
+        "fin": 4
+      },
+      {
+        "texto": "no",
+        "inicio": 4.08,
+        "fin": 4.16
+      },
+      {
+        "texto": "perder",
+        "inicio": 4.24,
+        "fin": 4.48
+      },
+      {
+        "texto": "la",
+        "inicio": 4.56,
+        "fin": 4.64
+      },
+      {
+        "texto": "página",
+        "inicio": 4.68,
+        "fin": 5.2
+      },
+      {
+        "texto": "y",
+        "inicio": 5.28,
+        "fin": 5.36
+      },
+      {
+        "texto": "sígueme",
+        "inicio": 5.4,
+        "fin": 5.84
+      },
+      {
+        "texto": "en",
+        "inicio": 5.96,
+        "fin": 6.08
+      },
+      {
+        "texto": "DevMorado.",
+        "inicio": 6.2,
+        "fin": 6.88
+      }
+    ]
+  ]
+}

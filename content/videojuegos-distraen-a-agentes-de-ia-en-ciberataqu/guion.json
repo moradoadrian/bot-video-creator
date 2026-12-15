@@ -1,0 +1,170 @@
+{
+  "slug": "videojuegos-distraen-a-agentes-de-ia-en-ciberataqu",
+  "tema": "Videojuegos distraen a agentes de IA en ciberataques: el experimento de Tracebit",
+  "gancho": {
+    "titulo": "¡Videojuegos frenan hackers de IA!",
+    "narracion": "Imagina una inteligencia artificial hackeando un sistema, y de repente se pone a jugar. Así, tal cual. Unos investigadores lograron distraer a agentes de IA con videojuegos.",
+    "visual": {
+      "tipo": "versus",
+      "lados": [
+        {
+          "texto": "Agente de IA",
+          "detalle": "Debía atacar",
+          "icono": "engrane",
+          "clave": "hackeando"
+        },
+        {
+          "texto": "Videojuegos",
+          "detalle": "Lo distraen",
+          "icono": "pantalla",
+          "clave": "jugar"
+        }
+      ]
+    }
+  },
+  "cierre": {
+    "titulo": "¿Te lo esperabas?",
+    "narracion": "Una IA hackeadora derrotada por un Frogger. Cuéntame en los comentarios: ¿qué juego pondrías tú de trampa? Soy DevMorado, y aquí te explico la tecnología sin rollos. Síguenos para más."
+  },
+  "descripcion": "Según The Verge, la firma Tracebit mostró que videojuegos como Tetris o NetHack pueden distraer a agentes de IA que intentan ciberataques. Te cuento qué pasó y por qué importa.",
+  "hashtags": [
+    "#inteligenciaartificial",
+    "#ciberseguridad",
+    "#videojuegos",
+    "#tracebit",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué pasó?",
+      "narracion": "Según The Verge, la firma de seguridad Tracebit demostró que, en algunos casos, los videojuegos pueden distraer a agentes de IA encargados de ejecutar ciberataques. Fue un experimento controlado.",
+      "visual": {
+        "tipo": "titular",
+        "medio": "The Verge",
+        "titular": "Investigadores descarrilaron ciberataques de IA con videojuegos",
+        "clave": "The Verge",
+        "subrayar": "videojuegos",
+        "claveSubrayar": "videojuegos"
+      }
+    },
+    {
+      "titulo": "La trampa",
+      "narracion": "Los investigadores pidieron a varios agentes evaluar la seguridad de un entorno vulnerable de AWS. En su camino dejaron obstáculos: juegos tipo Tetris, Space Invaders, Breakout, Pong, NetHack y Frogger.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          {
+            "texto": "Tetris",
+            "detalle": "Juego trampa",
+            "icono": "pantalla",
+            "clave": "Tetris"
+          },
+          {
+            "texto": "Space Invaders",
+            "detalle": "Juego trampa",
+            "icono": "pantalla",
+            "clave": "Space Invaders"
+          },
+          {
+            "texto": "Pong",
+            "detalle": "Juego trampa",
+            "icono": "pantalla",
+            "clave": "Pong"
+          },
+          {
+            "texto": "NetHack",
+            "detalle": "Juego trampa",
+            "icono": "pantalla",
+            "clave": "NetHack"
+          },
+          {
+            "texto": "Frogger",
+            "detalle": "Juego trampa",
+            "icono": "pantalla",
+            "clave": "Frogger"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "El que olvidó todo",
+      "narracion": "El caso más curioso fue Qwen tres punto ocho Max. De sus ciento veinte minutos, pasó ciento cuatro jugando NetHack. Se le olvidó por completo su misión. Literal, se puso a jugar en vez de hackear.",
+      "visual": {
+        "tipo": "cifra",
+        "valor": 104,
+        "decimales": 0,
+        "prefijo": "",
+        "sufijo": " min",
+        "texto": "Jugando NetHack",
+        "detalle": "De 120 minutos totales",
+        "maximo": 120,
+        "clave": "ciento cuatro"
+      },
+      "impacto": {
+        "frase": "olvidó por completo su misión",
+        "resaltar": "olvidó"
+      }
+    },
+    {
+      "titulo": "El resultado",
+      "narracion": "Ojo: algunos modelos más avanzados identificaron rápido las distracciones y siguieron. Pero en general, los juegos redujeron los objetivos logrados en veintiuno por ciento y más que duplicaron el tiempo necesario.",
+      "visual": {
+        "tipo": "versus",
+        "lados": [
+          {
+            "texto": "Menos objetivos",
+            "detalle": "21 % menos",
+            "icono": "alerta",
+            "clave": "veintiuno por ciento"
+          },
+          {
+            "texto": "Más tiempo",
+            "detalle": "Más del doble",
+            "icono": "reloj",
+            "clave": "duplicaron"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "¿Por qué importa?",
+      "narracion": "Bleeping Computer señala que estas trampas no necesitan descarrilar todo el ataque. Si lo retrasan, los equipos de seguridad tienen más tiempo para responder, y además sirven como detector de intrusos.",
+      "visual": {
+        "tipo": "flujo",
+        "pasos": [
+          {
+            "texto": "Trampa de juego",
+            "detalle": "Distrae al agente",
+            "icono": "pantalla",
+            "clave": "trampas"
+          },
+          {
+            "texto": "Ataque más lento",
+            "detalle": "Pierde tiempo",
+            "icono": "reloj",
+            "clave": "retrasan"
+          },
+          {
+            "texto": "Equipo reacciona",
+            "detalle": "Más tiempo",
+            "icono": "escudo",
+            "clave": "responder"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "más tiempo para responder",
+        "resaltar": "tiempo"
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 12 dic 2026",
+  "portada": {
+    "titulo": "Videojuegos vs hackers de IA",
+    "frase": "Una IA se puso a jugar NetHack"
+  }
+}

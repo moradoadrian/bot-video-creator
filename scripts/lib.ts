@@ -134,12 +134,32 @@ const VisualSchema = z.discriminatedUnion('tipo', [
             .optional(),
           desdeSeg: z.number().min(0).optional(),
           velocidad: z.number().min(0.25).max(3).optional(),
+          x: z.number().min(0).max(100).optional(),
+          insignia: z.string().min(1).max(16).optional(),
         }),
       )
       .min(1)
       .max(4)
       .refine((xs) => xs.slice(1).every((x) => x.clave || x.texto), 'Desde la segunda foto, cada una necesita clave o texto para saber cuándo entra'),
     logo: z.object({ src: RutaPublica, clave: z.string().min(1).optional() }).optional(),
+  }),
+  z.object({
+    tipo: z.literal('gala'),
+    tomas: z
+      .array(
+        z.object({
+          src: RutaMedioPublico,
+          categoria: z.string().min(1).max(28),
+          ganador: z.string().min(1).max(36),
+          clave: z.string().min(1).optional(),
+          x: z.number().min(0).max(100).optional(),
+          desdeSeg: z.number().min(0).optional(),
+          velocidad: z.number().min(0.25).max(3).optional(),
+          conteo: z.object({ van: z.number().int().min(0), total: z.number().int().min(1).max(8) }).optional(),
+        }),
+      )
+      .min(1)
+      .max(8),
   }),
   // Escenas animadas. Los límites de texto son los que caben en pantalla sin cortarse.
   z.object({

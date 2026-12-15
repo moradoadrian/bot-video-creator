@@ -43,6 +43,8 @@ async function main() {
   await renderMedia({
     composition,
     serveUrl,
+    // Con poca memoria: RENDER_HILOS=2 npm run render -- <slug>
+    ...(process.env.RENDER_HILOS ? { concurrency: Number(process.env.RENDER_HILOS), offthreadVideoCacheSizeInBytes: 1024 ** 3 } : {}),
     codec: 'h264',
     crf: 17,
     x264Preset: 'medium',

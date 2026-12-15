@@ -1,0 +1,317 @@
+{
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "slug": "game-awards-2026-gta-vi-arrasa",
+  "tema": "Ganadores de The Game Awards 2026",
+  "etiqueta": "The Game Awards 2026",
+  "portada": {
+    "titulo": "GTA VI arrasó",
+    "frase": "Los ganadores de la noche"
+  },
+  "gancho": {
+    "titulo": "¡GTA VI es el Juego del Año!",
+    "narracion": "GTA 6 ganó el Juego del Año y se llevó ocho premios en una sola noche. Pero hubo uno que no pudo ganar, y se lo quitó un clásico de 1998.",
+    "visual": {
+      "tipo": "gala",
+      "tomas": [
+        {
+          "src": "goty/Jason_and_Lucia_01.jpg",
+          "categoria": "Juego del Año",
+          "ganador": "GTA VI"
+        },
+        {
+          "src": "goty/Vice_City_27.jpg",
+          "categoria": "8 premios",
+          "ganador": "GTA VI",
+          "clave": "ocho premios"
+        },
+        {
+          "src": "goty/Jason_and_Lucia_08.jpg",
+          "categoria": "Pero perdió uno",
+          "ganador": "¿Contra quién?",
+          "clave": "Pero hubo uno"
+        }
+      ]
+    }
+  },
+  "escenas": [
+    {
+      "titulo": "Los seis nominados",
+      "narracion": "El 10 de diciembre fueron los Game Awards, los Óscar de los videojuegos. Por el Juego del Año competían seis: 007 First Light. Control Resonant. Phantom Blade Zero. Resident Evil Requiem. El regreso de Zelda, Ocarina of Time. Y GTA 6.",
+      "visual": {
+        "tipo": "gala",
+        "tomas": [
+          {
+            "src": "goty/Vice_City_01.jpg",
+            "categoria": "10 de diciembre",
+            "ganador": "The Game Awards",
+            "x": 38
+          },
+          {
+            "src": "goty/bond.mp4",
+            "categoria": "Nominado",
+            "ganador": "007 First Light",
+            "clave": "First Light"
+          },
+          {
+            "src": "goty/control.mp4",
+            "categoria": "Nominado",
+            "ganador": "Control Resonant",
+            "clave": "Control"
+          },
+          {
+            "src": "goty/phantom1.mp4",
+            "categoria": "Nominado",
+            "ganador": "Phantom Blade Zero",
+            "clave": "Phantom"
+          },
+          {
+            "src": "goty/re9.mp4",
+            "categoria": "Nominado",
+            "ganador": "Resident Evil Requiem",
+            "clave": "Resident"
+          },
+          {
+            "src": "goty/zelda1.mp4",
+            "categoria": "Nominado",
+            "ganador": "Zelda: Ocarina of Time",
+            "clave": "El regreso"
+          },
+          {
+            "src": "goty/Vice_City_24.jpg",
+            "categoria": "Nominado",
+            "ganador": "GTA VI",
+            "clave": "Y GTA"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Sus ocho premios",
+      "narracion": "Y ganó GTA 6. Juego del Año. Mejor dirección. Mejor narrativa. Mejor música. Mejor diseño de audio. Mejor actuación, para Manni Pérez, la actriz de Lucia. Mejor juego de acción y aventura. Y el premio que votan los jugadores. Es el primer Juego del Año de Rockstar en esta gala.",
+      "visual": {
+        "tipo": "gala",
+        "tomas": [
+          {
+            "src": "goty/Jason_and_Lucia_01.jpg",
+            "categoria": "Juego del Año",
+            "ganador": "GTA VI",
+            "conteo": {
+              "van": 1,
+              "total": 8
+            }
+          },
+          {
+            "src": "goty/Jason_and_Lucia_09.jpg",
+            "categoria": "Mejor dirección",
+            "ganador": "GTA VI",
+            "clave": "Mejor dirección",
+            "conteo": {
+              "van": 2,
+              "total": 8
+            }
+          },
+          {
+            "src": "goty/Jason_and_Lucia_17.jpg",
+            "categoria": "Mejor narrativa",
+            "ganador": "GTA VI",
+            "clave": "Mejor narrativa",
+            "conteo": {
+              "van": 3,
+              "total": 8
+            }
+          },
+          {
+            "src": "goty/Vice_City_13.jpg",
+            "categoria": "Mejor música",
+            "ganador": "GTA VI",
+            "clave": "Mejor música",
+            "conteo": {
+              "van": 4,
+              "total": 8
+            }
+          },
+          {
+            "src": "goty/Vice_City_27.jpg",
+            "categoria": "Mejor diseño de audio",
+            "ganador": "GTA VI",
+            "clave": "Mejor diseño",
+            "conteo": {
+              "van": 5,
+              "total": 8
+            }
+          },
+          {
+            "src": "goty/Lucia_Caminos_13.jpg",
+            "categoria": "Mejor actuación",
+            "ganador": "Manni L. Perez",
+            "clave": "Mejor actuación",
+            "conteo": {
+              "van": 6,
+              "total": 8
+            },
+            "x": 22
+          },
+          {
+            "src": "goty/Jason_and_Lucia_15.jpg",
+            "categoria": "Acción y aventura",
+            "ganador": "GTA VI",
+            "clave": "Mejor juego",
+            "conteo": {
+              "van": 7,
+              "total": 8
+            }
+          },
+          {
+            "src": "goty/Jason_and_Lucia_08.jpg",
+            "categoria": "La voz de los jugadores",
+            "ganador": "GTA VI",
+            "clave": "Y el premio",
+            "conteo": {
+              "van": 8,
+              "total": 8
+            }
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "El único que perdió",
+      "narracion": "¿Y cuál se le escapó? Mejor dirección de arte. Ese se lo llevó Nintendo, con The Legend of Zelda: Ocarina of Time, la nueva versión del clásico de 1998, para Switch 2.",
+      "visual": {
+        "tipo": "gala",
+        "tomas": [
+          {
+            "src": "goty/Lucia_Caminos_14.jpg",
+            "categoria": "Se le escapó",
+            "ganador": "Dirección de arte",
+            "x": 25
+          },
+          {
+            "src": "goty/zelda2.mp4",
+            "categoria": "Mejor dirección de arte",
+            "ganador": "Zelda: Ocarina of Time",
+            "clave": "Ese se lo llevó"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Acción, rol y pelea",
+      "narracion": "Vamos por género. Mejor juego de acción: Phantom Blade Zero. Mejor juego de rol: The Blood of Dawnwalker. Y el mejor de pelea: Marvel Tokon, Fighting Souls.",
+      "visual": {
+        "tipo": "gala",
+        "tomas": [
+          {
+            "src": "goty/phantom2.mp4",
+            "categoria": "Mejor juego de acción",
+            "ganador": "Phantom Blade Zero"
+          },
+          {
+            "src": "goty/dawn.mp4",
+            "categoria": "Mejor juego de rol",
+            "ganador": "The Blood of Dawnwalker",
+            "clave": "Mejor juego de rol"
+          },
+          {
+            "src": "goty/tokon.mp4",
+            "categoria": "Mejor juego de pelea",
+            "ganador": "Marvel Tōkon",
+            "clave": "Y el mejor"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Para jugar con todos",
+      "narracion": "El mejor multijugador fue Big Walk, que también ganó por su impacto social. Pokémon Pokopia se llevó dos: mejor juego familiar, y mejor simulación y estrategia. Y en carreras, Star Wars: Galactic Racer.",
+      "visual": {
+        "tipo": "gala",
+        "tomas": [
+          {
+            "src": "goty/walk.mp4",
+            "categoria": "Mejor multijugador",
+            "ganador": "Big Walk"
+          },
+          {
+            "src": "goty/poke.mp4",
+            "categoria": "Familiar y simulación",
+            "ganador": "Pokémon Pokopia",
+            "clave": "Pokémon"
+          },
+          {
+            "src": "goty/racer.mp4",
+            "categoria": "Deportes y carreras",
+            "ganador": "SW: Galactic Racer",
+            "clave": "Y en carreras"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "La sorpresa de la noche",
+      "narracion": "El mejor independiente fue Mina the Hollower. Y ojo con esto: The Witcher 3, un juego de 2015, ganó como mejor juego en curso, once años después. Y The Witcher 4 fue elegido el más esperado.",
+      "visual": {
+        "tipo": "gala",
+        "tomas": [
+          {
+            "src": "goty/mina.mp4",
+            "categoria": "Mejor independiente",
+            "ganador": "Mina the Hollower"
+          },
+          {
+            "src": "goty/w3.mp4",
+            "categoria": "Mejor juego en curso",
+            "ganador": "The Witcher 3",
+            "clave": "Y ojo"
+          },
+          {
+            "src": "goty/w4.mp4",
+            "categoria": "El más esperado",
+            "ganador": "The Witcher 4",
+            "clave": "Y The Witcher"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Otros ganadores",
+      "narracion": "Y rapidito. Mejor juego móvil: Where Winds Meet. Mejor apoyo a su comunidad: Crimson Desert. Y en accesibilidad, Marvel Wolverine, que le dio a Insomniac su primer premio en esta gala.",
+      "visual": {
+        "tipo": "gala",
+        "tomas": [
+          {
+            "src": "goty/wwm.mp4",
+            "categoria": "Mejor juego móvil",
+            "ganador": "Where Winds Meet"
+          },
+          {
+            "src": "goty/crimson.mp4",
+            "categoria": "Apoyo a la comunidad",
+            "ganador": "Crimson Desert",
+            "clave": "Mejor apoyo"
+          },
+          {
+            "src": "goty/wolv.mp4",
+            "categoria": "Innovación en accesibilidad",
+            "ganador": "Marvel's Wolverine",
+            "clave": "Y en accesibilidad",
+            "velocidad": 0.8
+          }
+        ]
+      }
+    }
+  ],
+  "cierre": {
+    "titulo": "¿Merecido o robado?",
+    "narracion": "Ahora dime: ¿GTA 6 merecía el Juego del Año, o tu favorito era otro? Te leo en los comentarios, y sígueme en DevMorado."
+  },
+  "descripcion": "🏆 GTA VI es el Juego del Año: ganó 8 premios en The Game Awards 2026 y solo perdió Dirección de Arte, contra Zelda: Ocarina of Time. ¿Merecido o robado? Imágenes: Rockstar Games, Nintendo, Sony y tráilers oficiales de cada juego.",
+  "hashtags": [
+    "#thegameawards",
+    "#goty",
+    "#gtavi",
+    "#videojuegos",
+    "#devmorado"
+  ]
+}

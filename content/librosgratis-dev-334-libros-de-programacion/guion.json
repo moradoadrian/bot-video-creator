@@ -1,0 +1,79 @@
+{
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "slug": "librosgratis-dev-334-libros-de-programacion",
+  "tema": "librosgratis.dev: 334 libros de programación gratis en español",
+  "etiqueta": "Recurso gratis",
+  "portada": { "titulo": "334 libros gratis", "frase": "De programación y en español" },
+  "gancho": {
+    "titulo": "¡334 libros de programación gratis!",
+    "narracion": "Trescientos treinta y cuatro libros de programación, en español, y todos gratis. Sin registrarte y sin pagar nada.",
+    "visual": { "tipo": "imagen", "imagenes": [
+      { "src": "librosgratis/portada-home.png", "texto": "librosgratis.dev", "detalle": "Biblioteca gratis" },
+      { "src": "librosgratis/home.mp4", "texto": "librosgratis.dev", "detalle": "Demo real", "clave": "en español" }
+    ] }
+  },
+  "escenas": [
+    {
+      "titulo": "¿Qué es?",
+      "narracion": "Se llama librosgratis punto dev. Es una biblioteca con trescientos treinta y cuatro libros y guías, en cuarenta y tres temas. Los lees en línea o los descargas en PDF o EPUB, sin muros de pago.",
+      "visual": { "tipo": "tarjetas", "items": [
+        { "texto": "334 libros", "detalle": "Y guías en español", "icono": "lista", "clave": "biblioteca" },
+        { "texto": "43 temas", "detalle": "Lenguajes, herramientas, IA", "icono": "capas", "clave": "cuarenta y tres" },
+        { "texto": "Web, PDF y EPUB", "detalle": "Lees o descargas", "icono": "pantalla", "clave": "en línea" },
+        { "texto": "0 € siempre", "detalle": "Sin registro ni paywall", "icono": "candado", "clave": "sin muros" }
+      ] },
+      "impacto": { "frase": "sin muros de pago", "resaltar": "pago" }
+    },
+    {
+      "titulo": "Busca lo que quieras",
+      "narracion": "Escribes lo que quieres aprender, por ejemplo Python, y al instante te filtra veintiséis libros, ordenados por tema y con su botón para leer o descargar.",
+      "visual": { "tipo": "imagen", "imagenes": [
+        { "src": "librosgratis/buscar.mp4", "texto": "Buscador", "detalle": "Demo real" }
+      ] }
+    },
+    {
+      "titulo": "Una estantería de verdad",
+      "narracion": "Los destacados viven en una estantería. Tocas un lomo y se abre la portada: aquí, Comprehensive Rust, el curso de Google, listo para leer.",
+      "visual": { "tipo": "imagen", "imagenes": [
+        { "src": "librosgratis/estante.mp4", "texto": "Libros destacados", "detalle": "Demo real" }
+      ] }
+    },
+    {
+      "titulo": "Lo lees ahí mismo",
+      "narracion": "Y no te saca de la página. Ciento cincuenta y nueve libros traen su lector PDF integrado: cambias de página, haces zoom, y hasta tiene modo oscuro.",
+      "visual": { "tipo": "imagen", "imagenes": [
+        { "src": "librosgratis/lector.mp4", "texto": "Think Python", "detalle": "Lector integrado" }
+      ] }
+    },
+    {
+      "titulo": "¿Qué temas hay?",
+      "narracion": "JavaScript tiene veintitrés libros, Python veintiuno, algoritmos diecinueve, Java catorce e inteligencia artificial doce. Y también hay Git, Docker, SQL, Rust y mucho más.",
+      "visual": { "tipo": "grafica", "titulo": "Libros por tema", "unidad": "libros", "barras": [
+        { "etiqueta": "JavaScript", "valor": 23, "clave": "JavaScript" },
+        { "etiqueta": "Python", "valor": 21, "clave": "Python" },
+        { "etiqueta": "Algoritmos", "valor": 19, "clave": "algoritmos" },
+        { "etiqueta": "Java", "valor": 14, "clave": "Java catorce" },
+        { "etiqueta": "IA", "valor": 12, "clave": "inteligencia" }
+      ], "destacar": 0 }
+    },
+    {
+      "titulo": "Lo arma la comunidad",
+      "narracion": "Detrás hay un repositorio abierto de midudev con más de seis mil estrellas en GitHub. Solo entran recursos gratis: si un enlace deja de serlo, se retira.",
+      "visual": { "tipo": "repo", "nombre": "midudev/libros-programacion-gratis", "descripcion": "Lista de libros sobre programación en español y gratis", "lenguaje": "TypeScript", "estrellas": 6438, "tags": ["español", "gratis", "comunidad"], "clave": "repositorio" }
+    },
+    {
+      "titulo": "¿Falta un libro?",
+      "narracion": "¿Conoces uno que falte? Llenas una ficha, ves cómo quedaría en el catálogo, y se manda a revisión en GitHub. Sin escribir código.",
+      "visual": { "tipo": "imagen", "imagenes": [
+        { "src": "librosgratis/contribuir.mp4", "texto": "Enviar libro", "detalle": "Demo real" }
+      ] }
+    }
+  ],
+  "cierre": {
+    "titulo": "¿Cuál lees primero?",
+    "narracion": "¿Cuál vas a leer primero? Cuéntame en los comentarios, guarda este video para no perder la página y sígueme en DevMorado."
+  },
+  "descripcion": "librosgratis.dev reúne 334 libros y guías de programación gratis en español, en 43 temas: JavaScript, Python, algoritmos, Git, Docker, SQL, IA y más. Los lees en línea con su lector PDF o los descargas en PDF o EPUB, sin registro. El catálogo vive en el repositorio abierto midudev/libros-programacion-gratis. Capturas: librosgratis.dev.",
+  "hashtags": ["#programacion", "#librosgratis", "#aprenderaprogramar", "#javascript", "#python", "#desarrolloweb", "#DevMorado"]
+}

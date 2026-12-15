@@ -1,0 +1,1178 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    8.99,
+    13.79,
+    13.64,
+    13.01,
+    15.23,
+    10.61,
+    10.61
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "TikTok",
+        "inicio": 0,
+        "fin": 0.48
+      },
+      {
+        "texto": "acaba",
+        "inicio": 0.6,
+        "fin": 0.8
+      },
+      {
+        "texto": "de",
+        "inicio": 0.88,
+        "fin": 0.92
+      },
+      {
+        "texto": "suspender",
+        "inicio": 0.96,
+        "fin": 1.44
+      },
+      {
+        "texto": "la",
+        "inicio": 1.52,
+        "fin": 1.6
+      },
+      {
+        "texto": "cuenta",
+        "inicio": 1.707,
+        "fin": 1.92
+      },
+      {
+        "texto": "de",
+        "inicio": 2.04,
+        "fin": 2.16
+      },
+      {
+        "texto": "El",
+        "inicio": 2.24,
+        "fin": 2.32
+      },
+      {
+        "texto": "Xokas,",
+        "inicio": 2.4,
+        "fin": 3.12
+      },
+      {
+        "texto": "un",
+        "inicio": 3.16,
+        "fin": 3.2
+      },
+      {
+        "texto": "streamer",
+        "inicio": 3.28,
+        "fin": 3.76
+      },
+      {
+        "texto": "con",
+        "inicio": 3.84,
+        "fin": 3.92
+      },
+      {
+        "texto": "casi",
+        "inicio": 3.96,
+        "fin": 4.32
+      },
+      {
+        "texto": "seis",
+        "inicio": 4.4,
+        "fin": 4.56
+      },
+      {
+        "texto": "millones",
+        "inicio": 4.72,
+        "fin": 5.12
+      },
+      {
+        "texto": "de",
+        "inicio": 5.16,
+        "fin": 5.2
+      },
+      {
+        "texto": "seguidores.",
+        "inicio": 5.28,
+        "fin": 6.24
+      },
+      {
+        "texto": "Y",
+        "inicio": 6.28,
+        "fin": 6.32
+      },
+      {
+        "texto": "lo",
+        "inicio": 6.4,
+        "fin": 6.48
+      },
+      {
+        "texto": "más",
+        "inicio": 6.52,
+        "fin": 6.64
+      },
+      {
+        "texto": "raro:",
+        "inicio": 6.68,
+        "fin": 7.36
+      },
+      {
+        "texto": "nadie",
+        "inicio": 7.44,
+        "fin": 7.76
+      },
+      {
+        "texto": "ha",
+        "inicio": 7.8,
+        "fin": 7.84
+      },
+      {
+        "texto": "dicho",
+        "inicio": 7.947,
+        "fin": 8.16
+      },
+      {
+        "texto": "por",
+        "inicio": 8.28,
+        "fin": 8.4
+      },
+      {
+        "texto": "qué.",
+        "inicio": 8.48,
+        "fin": 8.96
+      }
+    ],
+    [
+      {
+        "texto": "Según",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "Xataka,",
+        "inicio": 0.4,
+        "fin": 1.04
+      },
+      {
+        "texto": "desde",
+        "inicio": 1.12,
+        "fin": 1.36
+      },
+      {
+        "texto": "hoy",
+        "inicio": 1.44,
+        "fin": 1.6
+      },
+      {
+        "texto": "quien",
+        "inicio": 1.64,
+        "fin": 1.76
+      },
+      {
+        "texto": "intente",
+        "inicio": 1.84,
+        "fin": 2.24
+      },
+      {
+        "texto": "entrar",
+        "inicio": 2.36,
+        "fin": 2.56
+      },
+      {
+        "texto": "a",
+        "inicio": 2.6,
+        "fin": 2.64
+      },
+      {
+        "texto": "la",
+        "inicio": 2.72,
+        "fin": 2.8
+      },
+      {
+        "texto": "cuenta",
+        "inicio": 2.96,
+        "fin": 3.28
+      },
+      {
+        "texto": "@elxokas",
+        "inicio": 3.44,
+        "fin": 4.64
+      },
+      {
+        "texto": "se",
+        "inicio": 4.72,
+        "fin": 4.8
+      },
+      {
+        "texto": "topa",
+        "inicio": 4.88,
+        "fin": 5.04
+      },
+      {
+        "texto": "con",
+        "inicio": 5.12,
+        "fin": 5.2
+      },
+      {
+        "texto": "el",
+        "inicio": 5.24,
+        "fin": 5.28
+      },
+      {
+        "texto": "mensaje:",
+        "inicio": 5.36,
+        "fin": 6.213
+      },
+      {
+        "texto": "no",
+        "inicio": 6.267,
+        "fin": 6.32
+      },
+      {
+        "texto": "se",
+        "inicio": 6.4,
+        "fin": 6.56
+      },
+      {
+        "texto": "pudo",
+        "inicio": 6.6,
+        "fin": 6.72
+      },
+      {
+        "texto": "encontrar",
+        "inicio": 6.8,
+        "fin": 7.2
+      },
+      {
+        "texto": "esta",
+        "inicio": 7.28,
+        "fin": 7.44
+      },
+      {
+        "texto": "cuenta.",
+        "inicio": 7.52,
+        "fin": 8.68
+      },
+      {
+        "texto": "El",
+        "inicio": 8.72,
+        "fin": 8.8
+      },
+      {
+        "texto": "streamer",
+        "inicio": 8.88,
+        "fin": 9.2
+      },
+      {
+        "texto": "gallego",
+        "inicio": 9.28,
+        "fin": 9.68
+      },
+      {
+        "texto": "tenía",
+        "inicio": 9.76,
+        "fin": 9.92
+      },
+      {
+        "texto": "alrededor",
+        "inicio": 10,
+        "fin": 10.48
+      },
+      {
+        "texto": "de",
+        "inicio": 10.6,
+        "fin": 10.72
+      },
+      {
+        "texto": "cinco",
+        "inicio": 10.84,
+        "fin": 11.12
+      },
+      {
+        "texto": "punto",
+        "inicio": 11.16,
+        "fin": 11.52
+      },
+      {
+        "texto": "nueve",
+        "inicio": 11.56,
+        "fin": 11.84
+      },
+      {
+        "texto": "millones",
+        "inicio": 11.92,
+        "fin": 12.48
+      },
+      {
+        "texto": "de",
+        "inicio": 12.52,
+        "fin": 12.56
+      },
+      {
+        "texto": "seguidores.",
+        "inicio": 12.64,
+        "fin": 13.84
+      }
+    ],
+    [
+      {
+        "texto": "Eran",
+        "inicio": 0,
+        "fin": 0.4
+      },
+      {
+        "texto": "cinco",
+        "inicio": 0.52,
+        "fin": 0.72
+      },
+      {
+        "texto": "punto",
+        "inicio": 0.8,
+        "fin": 1.12
+      },
+      {
+        "texto": "nueve",
+        "inicio": 1.2,
+        "fin": 1.44
+      },
+      {
+        "texto": "millones",
+        "inicio": 1.52,
+        "fin": 2
+      },
+      {
+        "texto": "de",
+        "inicio": 2.04,
+        "fin": 2.08
+      },
+      {
+        "texto": "seguidores,",
+        "inicio": 2.16,
+        "fin": 3.08
+      },
+      {
+        "texto": "y",
+        "inicio": 3.12,
+        "fin": 3.16
+      },
+      {
+        "texto": "en",
+        "inicio": 3.2,
+        "fin": 3.24
+      },
+      {
+        "texto": "la",
+        "inicio": 3.28,
+        "fin": 3.36
+      },
+      {
+        "texto": "cuenta",
+        "inicio": 3.4,
+        "fin": 3.68
+      },
+      {
+        "texto": "mostraba",
+        "inicio": 3.76,
+        "fin": 4.16
+      },
+      {
+        "texto": "sobre",
+        "inicio": 4.24,
+        "fin": 4.48
+      },
+      {
+        "texto": "todo",
+        "inicio": 4.68,
+        "fin": 4.88
+      },
+      {
+        "texto": "clips",
+        "inicio": 4.96,
+        "fin": 5.2
+      },
+      {
+        "texto": "de",
+        "inicio": 5.24,
+        "fin": 5.28
+      },
+      {
+        "texto": "sus",
+        "inicio": 5.36,
+        "fin": 5.44
+      },
+      {
+        "texto": "directos.",
+        "inicio": 5.52,
+        "fin": 6.76
+      },
+      {
+        "texto": "Ojo:",
+        "inicio": 6.8,
+        "fin": 7.547
+      },
+      {
+        "texto": "Xataka",
+        "inicio": 7.573,
+        "fin": 8
+      },
+      {
+        "texto": "aclara",
+        "inicio": 8.12,
+        "fin": 8.48
+      },
+      {
+        "texto": "que",
+        "inicio": 8.56,
+        "fin": 8.64
+      },
+      {
+        "texto": "ni",
+        "inicio": 8.72,
+        "fin": 8.8
+      },
+      {
+        "texto": "TikTok",
+        "inicio": 8.88,
+        "fin": 9.44
+      },
+      {
+        "texto": "ni",
+        "inicio": 9.52,
+        "fin": 9.6
+      },
+      {
+        "texto": "el",
+        "inicio": 9.68,
+        "fin": 9.76
+      },
+      {
+        "texto": "propio",
+        "inicio": 9.88,
+        "fin": 10.08
+      },
+      {
+        "texto": "Xokas",
+        "inicio": 10.12,
+        "fin": 10.56
+      },
+      {
+        "texto": "han",
+        "inicio": 10.64,
+        "fin": 10.72
+      },
+      {
+        "texto": "explicado",
+        "inicio": 10.8,
+        "fin": 11.28
+      },
+      {
+        "texto": "los",
+        "inicio": 11.36,
+        "fin": 11.52
+      },
+      {
+        "texto": "motivos",
+        "inicio": 11.64,
+        "fin": 11.92
+      },
+      {
+        "texto": "de",
+        "inicio": 11.96,
+        "fin": 12
+      },
+      {
+        "texto": "la",
+        "inicio": 12.08,
+        "fin": 12.16
+      },
+      {
+        "texto": "suspensión.",
+        "inicio": 12.2,
+        "fin": 13.68
+      }
+    ],
+    [
+      {
+        "texto": "La",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "suspensión",
+        "inicio": 0.2,
+        "fin": 0.72
+      },
+      {
+        "texto": "llega",
+        "inicio": 0.8,
+        "fin": 1.04
+      },
+      {
+        "texto": "tras",
+        "inicio": 1.12,
+        "fin": 1.36
+      },
+      {
+        "texto": "una",
+        "inicio": 1.44,
+        "fin": 1.52
+      },
+      {
+        "texto": "de",
+        "inicio": 1.6,
+        "fin": 1.68
+      },
+      {
+        "texto": "sus",
+        "inicio": 1.8,
+        "fin": 1.92
+      },
+      {
+        "texto": "mayores",
+        "inicio": 2.08,
+        "fin": 2.48
+      },
+      {
+        "texto": "polémicas.",
+        "inicio": 2.56,
+        "fin": 3.733
+      },
+      {
+        "texto": "Después",
+        "inicio": 3.787,
+        "fin": 4
+      },
+      {
+        "texto": "de",
+        "inicio": 4.04,
+        "fin": 4.08
+      },
+      {
+        "texto": "las",
+        "inicio": 4.16,
+        "fin": 4.24
+      },
+      {
+        "texto": "elecciones",
+        "inicio": 4.32,
+        "fin": 4.72
+      },
+      {
+        "texto": "del",
+        "inicio": 4.8,
+        "fin": 4.88
+      },
+      {
+        "texto": "veintinueve",
+        "inicio": 4.92,
+        "fin": 5.36
+      },
+      {
+        "texto": "de",
+        "inicio": 5.44,
+        "fin": 5.48
+      },
+      {
+        "texto": "noviembre,",
+        "inicio": 5.52,
+        "fin": 6.28
+      },
+      {
+        "texto": "atacó",
+        "inicio": 6.32,
+        "fin": 6.64
+      },
+      {
+        "texto": "en",
+        "inicio": 6.72,
+        "fin": 6.8
+      },
+      {
+        "texto": "un",
+        "inicio": 6.84,
+        "fin": 6.88
+      },
+      {
+        "texto": "directo",
+        "inicio": 6.96,
+        "fin": 7.32
+      },
+      {
+        "texto": "a",
+        "inicio": 7.36,
+        "fin": 7.44
+      },
+      {
+        "texto": "la",
+        "inicio": 7.48,
+        "fin": 7.52
+      },
+      {
+        "texto": "actriz",
+        "inicio": 7.64,
+        "fin": 8
+      },
+      {
+        "texto": "Ester",
+        "inicio": 8.08,
+        "fin": 8.32
+      },
+      {
+        "texto": "Expósito,",
+        "inicio": 8.4,
+        "fin": 9.4
+      },
+      {
+        "texto": "y",
+        "inicio": 9.44,
+        "fin": 9.52
+      },
+      {
+        "texto": "Mbappé,",
+        "inicio": 9.6,
+        "fin": 10.213
+      },
+      {
+        "texto": "su",
+        "inicio": 10.267,
+        "fin": 10.32
+      },
+      {
+        "texto": "pareja,",
+        "inicio": 10.44,
+        "fin": 11
+      },
+      {
+        "texto": "la",
+        "inicio": 11.04,
+        "fin": 11.12
+      },
+      {
+        "texto": "defendió",
+        "inicio": 11.2,
+        "fin": 11.52
+      },
+      {
+        "texto": "en",
+        "inicio": 11.6,
+        "fin": 11.68
+      },
+      {
+        "texto": "X.",
+        "inicio": 11.92,
+        "fin": 12.96
+      }
+    ],
+    [
+      {
+        "texto": "Según",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "Xataka,",
+        "inicio": 0.4,
+        "fin": 1.12
+      },
+      {
+        "texto": "ya",
+        "inicio": 1.2,
+        "fin": 1.28
+      },
+      {
+        "texto": "había",
+        "inicio": 1.36,
+        "fin": 1.6
+      },
+      {
+        "texto": "tenido",
+        "inicio": 1.68,
+        "fin": 2
+      },
+      {
+        "texto": "otros",
+        "inicio": 2.08,
+        "fin": 2.4
+      },
+      {
+        "texto": "choques",
+        "inicio": 2.48,
+        "fin": 2.72
+      },
+      {
+        "texto": "que",
+        "inicio": 2.8,
+        "fin": 2.88
+      },
+      {
+        "texto": "le",
+        "inicio": 2.92,
+        "fin": 2.96
+      },
+      {
+        "texto": "costaron",
+        "inicio": 3.08,
+        "fin": 3.36
+      },
+      {
+        "texto": "negocios:",
+        "inicio": 3.44,
+        "fin": 4.52
+      },
+      {
+        "texto": "en",
+        "inicio": 4.56,
+        "fin": 4.72
+      },
+      {
+        "texto": "julio,",
+        "inicio": 4.76,
+        "fin": 5.32
+      },
+      {
+        "texto": "Burger",
+        "inicio": 5.36,
+        "fin": 5.68
+      },
+      {
+        "texto": "King",
+        "inicio": 5.8,
+        "fin": 5.92
+      },
+      {
+        "texto": "terminó",
+        "inicio": 6,
+        "fin": 6.4
+      },
+      {
+        "texto": "su",
+        "inicio": 6.44,
+        "fin": 6.48
+      },
+      {
+        "texto": "colaboración",
+        "inicio": 6.56,
+        "fin": 7.28
+      },
+      {
+        "texto": "y",
+        "inicio": 7.32,
+        "fin": 7.36
+      },
+      {
+        "texto": "retiró",
+        "inicio": 7.44,
+        "fin": 7.8
+      },
+      {
+        "texto": "su",
+        "inicio": 7.84,
+        "fin": 7.92
+      },
+      {
+        "texto": "menú",
+        "inicio": 8,
+        "fin": 8.16
+      },
+      {
+        "texto": "personalizado.",
+        "inicio": 8.24,
+        "fin": 9.627
+      },
+      {
+        "texto": "Luego",
+        "inicio": 9.653,
+        "fin": 9.92
+      },
+      {
+        "texto": "vino",
+        "inicio": 9.96,
+        "fin": 10.08
+      },
+      {
+        "texto": "el",
+        "inicio": 10.16,
+        "fin": 10.24
+      },
+      {
+        "texto": "choque",
+        "inicio": 10.32,
+        "fin": 10.48
+      },
+      {
+        "texto": "con",
+        "inicio": 10.56,
+        "fin": 10.64
+      },
+      {
+        "texto": "Expósito",
+        "inicio": 10.8,
+        "fin": 11.28
+      },
+      {
+        "texto": "tras",
+        "inicio": 11.36,
+        "fin": 11.44
+      },
+      {
+        "texto": "las",
+        "inicio": 11.52,
+        "fin": 11.6
+      },
+      {
+        "texto": "elecciones,",
+        "inicio": 11.68,
+        "fin": 12.52
+      },
+      {
+        "texto": "y",
+        "inicio": 12.56,
+        "fin": 12.6
+      },
+      {
+        "texto": "ahora",
+        "inicio": 12.64,
+        "fin": 13.04
+      },
+      {
+        "texto": "la",
+        "inicio": 13.12,
+        "fin": 13.2
+      },
+      {
+        "texto": "suspensión",
+        "inicio": 13.24,
+        "fin": 13.68
+      },
+      {
+        "texto": "de",
+        "inicio": 13.76,
+        "fin": 13.84
+      },
+      {
+        "texto": "su",
+        "inicio": 13.88,
+        "fin": 13.92
+      },
+      {
+        "texto": "cuenta.",
+        "inicio": 14,
+        "fin": 15.28
+      }
+    ],
+    [
+      {
+        "texto": "No",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "está",
+        "inicio": 0.16,
+        "fin": 0.32
+      },
+      {
+        "texto": "confirmado",
+        "inicio": 0.52,
+        "fin": 0.88
+      },
+      {
+        "texto": "que",
+        "inicio": 0.96,
+        "fin": 1
+      },
+      {
+        "texto": "el",
+        "inicio": 1.04,
+        "fin": 1.12
+      },
+      {
+        "texto": "veto",
+        "inicio": 1.16,
+        "fin": 1.44
+      },
+      {
+        "texto": "tenga",
+        "inicio": 1.52,
+        "fin": 1.76
+      },
+      {
+        "texto": "que",
+        "inicio": 1.8,
+        "fin": 1.84
+      },
+      {
+        "texto": "ver",
+        "inicio": 1.92,
+        "fin": 2.08
+      },
+      {
+        "texto": "con",
+        "inicio": 2.16,
+        "fin": 2.24
+      },
+      {
+        "texto": "esa",
+        "inicio": 2.36,
+        "fin": 2.48
+      },
+      {
+        "texto": "pelea.",
+        "inicio": 2.52,
+        "fin": 3.387
+      },
+      {
+        "texto": "Tampoco",
+        "inicio": 3.413,
+        "fin": 3.68
+      },
+      {
+        "texto": "se",
+        "inicio": 3.76,
+        "fin": 3.84
+      },
+      {
+        "texto": "sabe",
+        "inicio": 3.92,
+        "fin": 4.24
+      },
+      {
+        "texto": "cuánto",
+        "inicio": 4.32,
+        "fin": 4.64
+      },
+      {
+        "texto": "durará",
+        "inicio": 4.72,
+        "fin": 5.2
+      },
+      {
+        "texto": "ni",
+        "inicio": 5.28,
+        "fin": 5.36
+      },
+      {
+        "texto": "si",
+        "inicio": 5.44,
+        "fin": 5.52
+      },
+      {
+        "texto": "recuperará",
+        "inicio": 5.6,
+        "fin": 6.08
+      },
+      {
+        "texto": "la",
+        "inicio": 6.16,
+        "fin": 6.24
+      },
+      {
+        "texto": "cuenta.",
+        "inicio": 6.28,
+        "fin": 7.253
+      },
+      {
+        "texto": "Por",
+        "inicio": 7.307,
+        "fin": 7.36
+      },
+      {
+        "texto": "ahora",
+        "inicio": 7.4,
+        "fin": 7.68
+      },
+      {
+        "texto": "sigue",
+        "inicio": 7.76,
+        "fin": 7.92
+      },
+      {
+        "texto": "activo",
+        "inicio": 8.08,
+        "fin": 8.24
+      },
+      {
+        "texto": "en",
+        "inicio": 8.32,
+        "fin": 8.4
+      },
+      {
+        "texto": "Twitch,",
+        "inicio": 8.44,
+        "fin": 8.92
+      },
+      {
+        "texto": "YouTube",
+        "inicio": 8.96,
+        "fin": 9.36
+      },
+      {
+        "texto": "e",
+        "inicio": 9.44,
+        "fin": 9.52
+      },
+      {
+        "texto": "Instagram.",
+        "inicio": 9.6,
+        "fin": 10.64
+      }
+    ],
+    [
+      {
+        "texto": "Dime",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "en",
+        "inicio": 0.267,
+        "fin": 0.293
+      },
+      {
+        "texto": "los",
+        "inicio": 0.32,
+        "fin": 0.4
+      },
+      {
+        "texto": "comentarios:",
+        "inicio": 0.48,
+        "fin": 1.44
+      },
+      {
+        "texto": "¿crees",
+        "inicio": 1.493,
+        "fin": 1.68
+      },
+      {
+        "texto": "que",
+        "inicio": 1.72,
+        "fin": 1.76
+      },
+      {
+        "texto": "fue",
+        "inicio": 1.84,
+        "fin": 2
+      },
+      {
+        "texto": "por",
+        "inicio": 2.04,
+        "fin": 2.08
+      },
+      {
+        "texto": "la",
+        "inicio": 2.16,
+        "fin": 2.24
+      },
+      {
+        "texto": "polémica",
+        "inicio": 2.32,
+        "fin": 3.04
+      },
+      {
+        "texto": "o",
+        "inicio": 3.12,
+        "fin": 3.36
+      },
+      {
+        "texto": "por",
+        "inicio": 3.4,
+        "fin": 3.44
+      },
+      {
+        "texto": "otra",
+        "inicio": 3.52,
+        "fin": 3.68
+      },
+      {
+        "texto": "cosa?",
+        "inicio": 3.76,
+        "fin": 4.6
+      },
+      {
+        "texto": "Soy",
+        "inicio": 4.64,
+        "fin": 4.8
+      },
+      {
+        "texto": "DevMorado,",
+        "inicio": 4.92,
+        "fin": 5.627
+      },
+      {
+        "texto": "y",
+        "inicio": 5.653,
+        "fin": 5.68
+      },
+      {
+        "texto": "aquí",
+        "inicio": 5.76,
+        "fin": 5.88
+      },
+      {
+        "texto": "te",
+        "inicio": 5.92,
+        "fin": 5.96
+      },
+      {
+        "texto": "explico",
+        "inicio": 6,
+        "fin": 6.4
+      },
+      {
+        "texto": "la",
+        "inicio": 6.44,
+        "fin": 6.48
+      },
+      {
+        "texto": "tecnología",
+        "inicio": 6.56,
+        "fin": 7.36
+      },
+      {
+        "texto": "sin",
+        "inicio": 7.44,
+        "fin": 7.6
+      },
+      {
+        "texto": "rollos.",
+        "inicio": 7.68,
+        "fin": 8.52
+      },
+      {
+        "texto": "Síguenos",
+        "inicio": 8.56,
+        "fin": 8.96
+      },
+      {
+        "texto": "para",
+        "inicio": 9.08,
+        "fin": 9.2
+      },
+      {
+        "texto": "no",
+        "inicio": 9.28,
+        "fin": 9.36
+      },
+      {
+        "texto": "perderte",
+        "inicio": 9.44,
+        "fin": 9.76
+      },
+      {
+        "texto": "lo",
+        "inicio": 9.8,
+        "fin": 9.84
+      },
+      {
+        "texto": "que",
+        "inicio": 9.92,
+        "fin": 10
+      },
+      {
+        "texto": "sigue.",
+        "inicio": 10.08,
+        "fin": 10.64
+      }
+    ]
+  ]
+}

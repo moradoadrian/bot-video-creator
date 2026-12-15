@@ -1,0 +1,60 @@
+{
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "slug": "archify-diagramas-de-tu-codigo-con-ia",
+  "tema": "Archify: diagramas interactivos de tu código con IA",
+  "etiqueta": "Herramienta gratis",
+  "portada": { "titulo": "Tu código hecho diagrama", "frase": "Gratis y con IA" },
+  "gancho": {
+    "titulo": "¡Tu código hecho diagrama!",
+    "narracion": "Deja de dibujar diagramas a mano. Le describes tu app a una inteligencia artificial, y esto te arma el diagrama completo.",
+    "visual": { "tipo": "imagen", "imagenes": [
+      { "src": "archify/archify-readme-hero.png", "texto": "Archify", "detalle": "Gratis y open source" },
+      { "src": "archify/archify-demo-reach.png", "texto": "Diagrama interactivo", "detalle": "Captura oficial", "clave": "diagrama completo" }
+    ] }
+  },
+  "escenas": [
+    {
+      "titulo": "¿Qué es Archify?",
+      "narracion": "Se llama Archify. Es gratis, de código abierto, y en ocho meses ya pasó las cien mil estrellas en GitHub. No es una app: es una habilidad que le instalas a tu agente, como Claude Code, Codex o Cursor.",
+      "visual": { "tipo": "repo", "nombre": "tt-a1i/archify", "descripcion": "Convierte una idea, un plan o un repositorio en un diagrama interactivo", "lenguaje": "JavaScript", "estrellas": 107300, "tags": ["open-source", "agent-skill", "Apache-2.0"], "clave": "Archify" }
+    },
+    {
+      "titulo": "Se lo pides hablando",
+      "narracion": "Tú escribes algo así: dibuja una petición web. El navegador llama a la API, la API revisa Redis, y si no está, consulta la base de datos. Y te entrega el diagrama en un archivo que abres en tu navegador.",
+      "visual": { "tipo": "chat-ia", "modelo": "Tu agente de IA", "prompt": "Usa Archify: el navegador llama a la API, la API revisa Redis y, si no está, consulta PostgreSQL", "respuesta": "Listo: tu diagrama quedó en un archivo HTML. Ábrelo en tu navegador.", "destacar": "archivo HTML", "clavePrompt": "Tú escribes", "claveRespuesta": "te entrega" }
+    },
+    {
+      "titulo": "No es una imagen fija",
+      "narracion": "Y no es una imagen muerta. Eliges dos puntos y te ilumina el camino que hay entre ellos. Cuando te guste, lo exportas como imagen o hasta como video.",
+      "visual": { "tipo": "imagen", "imagenes": [
+        { "src": "archify/archify-demo-route.png", "texto": "Ilumina el camino", "detalle": "Captura oficial" },
+        { "src": "archify/archify-menu.png", "texto": "Exporta", "detalle": "PNG, SVG y video", "clave": "exportas" }
+      ] }
+    },
+    {
+      "titulo": "Encuentra el desorden",
+      "narracion": "Lo mejor: también lee tu proyecto y te enseña dónde está enredado. Qué archivos dependen de todo, qué funciones son demasiado complejas, y dónde tienes dependencias en círculo.",
+      "visual": { "tipo": "imagen", "imagenes": [
+        { "src": "archify/atlas.png", "texto": "Mapa de tu código", "detalle": "Archivos y dependencias" },
+        { "src": "archify/atlas-3d.png", "texto": "También en 3D", "detalle": "Captura oficial", "clave": "demasiado complejas" }
+      ] }
+    },
+    {
+      "titulo": "¿Cómo lo pruebo?",
+      "narracion": "Para probarlo sin instalar nada, abres la terminal y corres este comando. Solo un consejo: revisa el diagrama antes de compartirlo, porque lo hace una inteligencia artificial y se puede equivocar.",
+      "visual": { "tipo": "terminal", "clave": "abres la terminal", "lineas": [
+        { "texto": "npx skills use \\", "tipo": "comando" },
+        { "texto": "  tt-a1i/archify@archify \\", "tipo": "salida" },
+        { "texto": "  --agent codex", "tipo": "salida" }
+      ] },
+      "impacto": { "frase": "se puede equivocar", "resaltar": "equivocar" }
+    }
+  ],
+  "cierre": {
+    "titulo": "¿Lo usarías?",
+    "narracion": "¿Qué proyecto tuyo te gustaría ver en un diagrama? Cuéntame en los comentarios, guarda este video y sígueme en DevMorado."
+  },
+  "descripcion": "Archify convierte tu idea o tu código en un diagrama interactivo usando tu agente de IA. Es gratis y open source. Búscalo en GitHub: tt-a1i/archify. Capturas: proyecto Archify.",
+  "hashtags": ["#programacion", "#inteligenciaartificial", "#github", "#opensource", "#claudecode", "#desarrolloweb", "#DevMorado"]
+}

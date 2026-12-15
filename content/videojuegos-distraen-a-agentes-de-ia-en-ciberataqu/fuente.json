@@ -1,0 +1,12 @@
+{
+  "titulo": "Researchers derailed AI cyberattacks with video games",
+  "medio": "The Verge",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+  "fecha": "12 de diciembre de 2026",
+  "resumen": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]",
+  "texto": "Tracebit was able to distract AI agents from hacking a system with Tetris, NetHack, and Frogger.\n\nSecurity firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, Pong, NetHack, and Frogger. They found that some agents could be easily distracted and, in the case of Qwen 3.8 Max, which spent 104 of its 120 minutes playing NetHack, could be made to forget its task completely.\n\nWhile some of the more advanced models seemed able to quickly identify the distractions and move past them, overall the games reduced the number of objectives achieved by the agents by 21 percent and more than doubled the time needed to complete those objectives.\n\nBleeping Computer points out that these sorts of traps don’t need to completely derail an AI-powered cyberattack to be effective. Slowing down attacks to give security teams more time to respond, while also acting as an intrusion detection system, can often be enough.",
+  "imagenes": [
+    "noticias/videojuegos-distraen-a-agentes-de-ia-en-ciberataqu/foto-1.webp",
+    "noticias/videojuegos-distraen-a-agentes-de-ia-en-ciberataqu/foto-2.webp"
+  ]
+}

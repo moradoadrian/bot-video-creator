@@ -1,0 +1,1098 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    11.08,
+    12.43,
+    14.99,
+    13.79,
+    13.32,
+    12.36,
+    11.96
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "Imagina",
+        "inicio": 0,
+        "fin": 0.48
+      },
+      {
+        "texto": "una",
+        "inicio": 0.56,
+        "fin": 0.64
+      },
+      {
+        "texto": "inteligencia",
+        "inicio": 0.72,
+        "fin": 1.2
+      },
+      {
+        "texto": "artificial",
+        "inicio": 1.28,
+        "fin": 1.84
+      },
+      {
+        "texto": "hackeando",
+        "inicio": 1.96,
+        "fin": 2.32
+      },
+      {
+        "texto": "un",
+        "inicio": 2.36,
+        "fin": 2.4
+      },
+      {
+        "texto": "sistema,",
+        "inicio": 2.44,
+        "fin": 3.28
+      },
+      {
+        "texto": "y",
+        "inicio": 3.36,
+        "fin": 3.44
+      },
+      {
+        "texto": "de",
+        "inicio": 3.48,
+        "fin": 3.52
+      },
+      {
+        "texto": "repente",
+        "inicio": 3.6,
+        "fin": 4.08
+      },
+      {
+        "texto": "se",
+        "inicio": 4.16,
+        "fin": 4.32
+      },
+      {
+        "texto": "pone",
+        "inicio": 4.4,
+        "fin": 4.48
+      },
+      {
+        "texto": "a",
+        "inicio": 4.52,
+        "fin": 4.56
+      },
+      {
+        "texto": "jugar.",
+        "inicio": 4.6,
+        "fin": 5.16
+      },
+      {
+        "texto": "Así,",
+        "inicio": 5.36,
+        "fin": 5.84
+      },
+      {
+        "texto": "tal",
+        "inicio": 5.92,
+        "fin": 6
+      },
+      {
+        "texto": "cual.",
+        "inicio": 6.08,
+        "fin": 6.32
+      },
+      {
+        "texto": "Unos",
+        "inicio": 6.88,
+        "fin": 7.04
+      },
+      {
+        "texto": "investigadores",
+        "inicio": 7.12,
+        "fin": 7.84
+      },
+      {
+        "texto": "lograron",
+        "inicio": 7.92,
+        "fin": 8.24
+      },
+      {
+        "texto": "distraer",
+        "inicio": 8.36,
+        "fin": 8.72
+      },
+      {
+        "texto": "a",
+        "inicio": 8.747,
+        "fin": 8.773
+      },
+      {
+        "texto": "agentes",
+        "inicio": 8.8,
+        "fin": 9.2
+      },
+      {
+        "texto": "de",
+        "inicio": 9.28,
+        "fin": 9.36
+      },
+      {
+        "texto": "IA",
+        "inicio": 9.44,
+        "fin": 9.76
+      },
+      {
+        "texto": "con",
+        "inicio": 9.92,
+        "fin": 10
+      },
+      {
+        "texto": "videojuegos.",
+        "inicio": 10.08,
+        "fin": 11.04
+      }
+    ],
+    [
+      {
+        "texto": "Según",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "The",
+        "inicio": 0.36,
+        "fin": 0.4
+      },
+      {
+        "texto": "Verge,",
+        "inicio": 0.48,
+        "fin": 1.12
+      },
+      {
+        "texto": "la",
+        "inicio": 1.2,
+        "fin": 1.28
+      },
+      {
+        "texto": "firma",
+        "inicio": 1.36,
+        "fin": 1.6
+      },
+      {
+        "texto": "de",
+        "inicio": 1.64,
+        "fin": 1.68
+      },
+      {
+        "texto": "seguridad",
+        "inicio": 1.76,
+        "fin": 2.24
+      },
+      {
+        "texto": "Tracebit",
+        "inicio": 2.32,
+        "fin": 2.96
+      },
+      {
+        "texto": "demostró",
+        "inicio": 3.04,
+        "fin": 3.52
+      },
+      {
+        "texto": "que,",
+        "inicio": 3.68,
+        "fin": 3.88
+      },
+      {
+        "texto": "en",
+        "inicio": 3.92,
+        "fin": 4
+      },
+      {
+        "texto": "algunos",
+        "inicio": 4.08,
+        "fin": 4.48
+      },
+      {
+        "texto": "casos,",
+        "inicio": 4.6,
+        "fin": 5.16
+      },
+      {
+        "texto": "los",
+        "inicio": 5.2,
+        "fin": 5.28
+      },
+      {
+        "texto": "videojuegos",
+        "inicio": 5.36,
+        "fin": 5.92
+      },
+      {
+        "texto": "pueden",
+        "inicio": 5.973,
+        "fin": 6.16
+      },
+      {
+        "texto": "distraer",
+        "inicio": 6.28,
+        "fin": 6.64
+      },
+      {
+        "texto": "a",
+        "inicio": 6.68,
+        "fin": 6.72
+      },
+      {
+        "texto": "agentes",
+        "inicio": 6.92,
+        "fin": 7.2
+      },
+      {
+        "texto": "de",
+        "inicio": 7.28,
+        "fin": 7.36
+      },
+      {
+        "texto": "IA",
+        "inicio": 7.44,
+        "fin": 7.76
+      },
+      {
+        "texto": "encargados",
+        "inicio": 7.84,
+        "fin": 8.4
+      },
+      {
+        "texto": "de",
+        "inicio": 8.44,
+        "fin": 8.48
+      },
+      {
+        "texto": "ejecutar",
+        "inicio": 8.56,
+        "fin": 9.04
+      },
+      {
+        "texto": "ciberataques.",
+        "inicio": 9.08,
+        "fin": 10.587
+      },
+      {
+        "texto": "Fue",
+        "inicio": 10.613,
+        "fin": 10.68
+      },
+      {
+        "texto": "un",
+        "inicio": 10.72,
+        "fin": 10.8
+      },
+      {
+        "texto": "experimento",
+        "inicio": 11.08,
+        "fin": 11.493
+      },
+      {
+        "texto": "controlado.",
+        "inicio": 11.627,
+        "fin": 12.48
+      }
+    ],
+    [
+      {
+        "texto": "Los",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "investigadores",
+        "inicio": 0.32,
+        "fin": 0.96
+      },
+      {
+        "texto": "pidieron",
+        "inicio": 1.04,
+        "fin": 1.36
+      },
+      {
+        "texto": "a",
+        "inicio": 1.4,
+        "fin": 1.44
+      },
+      {
+        "texto": "varios",
+        "inicio": 1.52,
+        "fin": 1.76
+      },
+      {
+        "texto": "agentes",
+        "inicio": 1.84,
+        "fin": 2.4
+      },
+      {
+        "texto": "evaluar",
+        "inicio": 2.48,
+        "fin": 2.8
+      },
+      {
+        "texto": "la",
+        "inicio": 2.88,
+        "fin": 2.96
+      },
+      {
+        "texto": "seguridad",
+        "inicio": 3.08,
+        "fin": 3.52
+      },
+      {
+        "texto": "de",
+        "inicio": 3.56,
+        "fin": 3.6
+      },
+      {
+        "texto": "un",
+        "inicio": 3.68,
+        "fin": 3.76
+      },
+      {
+        "texto": "entorno",
+        "inicio": 3.88,
+        "fin": 4.24
+      },
+      {
+        "texto": "vulnerable",
+        "inicio": 4.28,
+        "fin": 4.88
+      },
+      {
+        "texto": "de",
+        "inicio": 5,
+        "fin": 5.12
+      },
+      {
+        "texto": "AWS.",
+        "inicio": 5.2,
+        "fin": 6.76
+      },
+      {
+        "texto": "En",
+        "inicio": 6.8,
+        "fin": 6.88
+      },
+      {
+        "texto": "su",
+        "inicio": 6.92,
+        "fin": 6.96
+      },
+      {
+        "texto": "camino",
+        "inicio": 7.04,
+        "fin": 7.36
+      },
+      {
+        "texto": "dejaron",
+        "inicio": 7.44,
+        "fin": 7.76
+      },
+      {
+        "texto": "obstáculos:",
+        "inicio": 7.84,
+        "fin": 8.92
+      },
+      {
+        "texto": "juegos",
+        "inicio": 8.96,
+        "fin": 9.2
+      },
+      {
+        "texto": "tipo",
+        "inicio": 9.28,
+        "fin": 9.68
+      },
+      {
+        "texto": "Tetris,",
+        "inicio": 9.72,
+        "fin": 10.36
+      },
+      {
+        "texto": "Space",
+        "inicio": 10.4,
+        "fin": 10.64
+      },
+      {
+        "texto": "Invaders,",
+        "inicio": 10.76,
+        "fin": 11.52
+      },
+      {
+        "texto": "Breakout,",
+        "inicio": 11.68,
+        "fin": 12.36
+      },
+      {
+        "texto": "Pong,",
+        "inicio": 12.4,
+        "fin": 13.08
+      },
+      {
+        "texto": "NetHack",
+        "inicio": 13.12,
+        "fin": 13.68
+      },
+      {
+        "texto": "y",
+        "inicio": 13.76,
+        "fin": 13.84
+      },
+      {
+        "texto": "Frogger.",
+        "inicio": 13.92,
+        "fin": 15.04
+      }
+    ],
+    [
+      {
+        "texto": "El",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "caso",
+        "inicio": 0.32,
+        "fin": 0.48
+      },
+      {
+        "texto": "más",
+        "inicio": 0.56,
+        "fin": 0.8
+      },
+      {
+        "texto": "curioso",
+        "inicio": 0.88,
+        "fin": 1.36
+      },
+      {
+        "texto": "fue",
+        "inicio": 1.4,
+        "fin": 1.6
+      },
+      {
+        "texto": "Qwen",
+        "inicio": 1.68,
+        "fin": 2
+      },
+      {
+        "texto": "tres",
+        "inicio": 2.08,
+        "fin": 2.24
+      },
+      {
+        "texto": "punto",
+        "inicio": 2.32,
+        "fin": 2.64
+      },
+      {
+        "texto": "ocho",
+        "inicio": 2.72,
+        "fin": 2.88
+      },
+      {
+        "texto": "Max.",
+        "inicio": 3.04,
+        "fin": 4.12
+      },
+      {
+        "texto": "De",
+        "inicio": 4.16,
+        "fin": 4.24
+      },
+      {
+        "texto": "sus",
+        "inicio": 4.36,
+        "fin": 4.48
+      },
+      {
+        "texto": "ciento",
+        "inicio": 4.52,
+        "fin": 4.8
+      },
+      {
+        "texto": "veinte",
+        "inicio": 4.88,
+        "fin": 5.12
+      },
+      {
+        "texto": "minutos,",
+        "inicio": 5.2,
+        "fin": 5.92
+      },
+      {
+        "texto": "pasó",
+        "inicio": 6,
+        "fin": 6.24
+      },
+      {
+        "texto": "ciento",
+        "inicio": 6.28,
+        "fin": 6.64
+      },
+      {
+        "texto": "cuatro",
+        "inicio": 6.72,
+        "fin": 6.96
+      },
+      {
+        "texto": "jugando",
+        "inicio": 7.04,
+        "fin": 7.44
+      },
+      {
+        "texto": "NetHack.",
+        "inicio": 7.52,
+        "fin": 8.52
+      },
+      {
+        "texto": "Se",
+        "inicio": 8.56,
+        "fin": 8.64
+      },
+      {
+        "texto": "le",
+        "inicio": 8.72,
+        "fin": 8.76
+      },
+      {
+        "texto": "olvidó",
+        "inicio": 8.8,
+        "fin": 9.12
+      },
+      {
+        "texto": "por",
+        "inicio": 9.2,
+        "fin": 9.28
+      },
+      {
+        "texto": "completo",
+        "inicio": 9.4,
+        "fin": 9.84
+      },
+      {
+        "texto": "su",
+        "inicio": 9.88,
+        "fin": 9.92
+      },
+      {
+        "texto": "misión.",
+        "inicio": 10,
+        "fin": 11.093
+      },
+      {
+        "texto": "Literal,",
+        "inicio": 11.307,
+        "fin": 11.573
+      },
+      {
+        "texto": "se",
+        "inicio": 11.627,
+        "fin": 11.68
+      },
+      {
+        "texto": "puso",
+        "inicio": 11.76,
+        "fin": 11.867
+      },
+      {
+        "texto": "a",
+        "inicio": 11.893,
+        "fin": 11.92
+      },
+      {
+        "texto": "jugar",
+        "inicio": 12,
+        "fin": 12.32
+      },
+      {
+        "texto": "en",
+        "inicio": 12.36,
+        "fin": 12.4
+      },
+      {
+        "texto": "vez",
+        "inicio": 12.48,
+        "fin": 12.56
+      },
+      {
+        "texto": "de",
+        "inicio": 12.6,
+        "fin": 12.64
+      },
+      {
+        "texto": "hackear.",
+        "inicio": 12.72,
+        "fin": 13.84
+      }
+    ],
+    [
+      {
+        "texto": "Ojo:",
+        "inicio": 0,
+        "fin": 0.8
+      },
+      {
+        "texto": "algunos",
+        "inicio": 0.88,
+        "fin": 1.2
+      },
+      {
+        "texto": "modelos",
+        "inicio": 1.32,
+        "fin": 1.6
+      },
+      {
+        "texto": "más",
+        "inicio": 1.68,
+        "fin": 1.84
+      },
+      {
+        "texto": "avanzados",
+        "inicio": 1.92,
+        "fin": 2.48
+      },
+      {
+        "texto": "identificaron",
+        "inicio": 2.56,
+        "fin": 3.28
+      },
+      {
+        "texto": "rápido",
+        "inicio": 3.36,
+        "fin": 3.68
+      },
+      {
+        "texto": "las",
+        "inicio": 3.76,
+        "fin": 3.84
+      },
+      {
+        "texto": "distracciones",
+        "inicio": 3.88,
+        "fin": 4.64
+      },
+      {
+        "texto": "y",
+        "inicio": 4.68,
+        "fin": 4.72
+      },
+      {
+        "texto": "siguieron.",
+        "inicio": 4.8,
+        "fin": 5.787
+      },
+      {
+        "texto": "Pero",
+        "inicio": 5.813,
+        "fin": 5.92
+      },
+      {
+        "texto": "en",
+        "inicio": 5.96,
+        "fin": 6
+      },
+      {
+        "texto": "general,",
+        "inicio": 6.32,
+        "fin": 6.693
+      },
+      {
+        "texto": "los",
+        "inicio": 6.747,
+        "fin": 6.8
+      },
+      {
+        "texto": "juegos",
+        "inicio": 6.84,
+        "fin": 7.12
+      },
+      {
+        "texto": "redujeron",
+        "inicio": 7.16,
+        "fin": 7.52
+      },
+      {
+        "texto": "los",
+        "inicio": 7.6,
+        "fin": 7.68
+      },
+      {
+        "texto": "objetivos",
+        "inicio": 7.76,
+        "fin": 8.16
+      },
+      {
+        "texto": "logrados",
+        "inicio": 8.24,
+        "fin": 8.72
+      },
+      {
+        "texto": "en",
+        "inicio": 8.8,
+        "fin": 8.96
+      },
+      {
+        "texto": "veintiuno",
+        "inicio": 9,
+        "fin": 9.52
+      },
+      {
+        "texto": "por",
+        "inicio": 9.6,
+        "fin": 9.76
+      },
+      {
+        "texto": "ciento",
+        "inicio": 9.8,
+        "fin": 10.32
+      },
+      {
+        "texto": "y",
+        "inicio": 10.44,
+        "fin": 10.56
+      },
+      {
+        "texto": "más",
+        "inicio": 10.6,
+        "fin": 10.8
+      },
+      {
+        "texto": "que",
+        "inicio": 10.84,
+        "fin": 10.88
+      },
+      {
+        "texto": "duplicaron",
+        "inicio": 10.96,
+        "fin": 11.44
+      },
+      {
+        "texto": "el",
+        "inicio": 11.52,
+        "fin": 11.6
+      },
+      {
+        "texto": "tiempo",
+        "inicio": 11.64,
+        "fin": 11.84
+      },
+      {
+        "texto": "necesario.",
+        "inicio": 11.92,
+        "fin": 13.36
+      }
+    ],
+    [
+      {
+        "texto": "Bleeping",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "Computer",
+        "inicio": 0.4,
+        "fin": 0.88
+      },
+      {
+        "texto": "señala",
+        "inicio": 0.96,
+        "fin": 1.36
+      },
+      {
+        "texto": "que",
+        "inicio": 1.44,
+        "fin": 1.52
+      },
+      {
+        "texto": "estas",
+        "inicio": 1.64,
+        "fin": 1.84
+      },
+      {
+        "texto": "trampas",
+        "inicio": 1.92,
+        "fin": 2.4
+      },
+      {
+        "texto": "no",
+        "inicio": 2.48,
+        "fin": 2.56
+      },
+      {
+        "texto": "necesitan",
+        "inicio": 2.64,
+        "fin": 3.2
+      },
+      {
+        "texto": "descarrilar",
+        "inicio": 3.32,
+        "fin": 3.92
+      },
+      {
+        "texto": "todo",
+        "inicio": 4.04,
+        "fin": 4.16
+      },
+      {
+        "texto": "el",
+        "inicio": 4.2,
+        "fin": 4.24
+      },
+      {
+        "texto": "ataque.",
+        "inicio": 4.32,
+        "fin": 5.16
+      },
+      {
+        "texto": "Si",
+        "inicio": 5.2,
+        "fin": 5.28
+      },
+      {
+        "texto": "lo",
+        "inicio": 5.32,
+        "fin": 5.36
+      },
+      {
+        "texto": "retrasan,",
+        "inicio": 5.44,
+        "fin": 6.2
+      },
+      {
+        "texto": "los",
+        "inicio": 6.24,
+        "fin": 6.32
+      },
+      {
+        "texto": "equipos",
+        "inicio": 6.48,
+        "fin": 6.68
+      },
+      {
+        "texto": "de",
+        "inicio": 6.72,
+        "fin": 6.8
+      },
+      {
+        "texto": "seguridad",
+        "inicio": 6.88,
+        "fin": 7.36
+      },
+      {
+        "texto": "tienen",
+        "inicio": 7.467,
+        "fin": 7.68
+      },
+      {
+        "texto": "más",
+        "inicio": 7.76,
+        "fin": 8
+      },
+      {
+        "texto": "tiempo",
+        "inicio": 8.04,
+        "fin": 8.32
+      },
+      {
+        "texto": "para",
+        "inicio": 8.44,
+        "fin": 8.56
+      },
+      {
+        "texto": "responder,",
+        "inicio": 8.64,
+        "fin": 9.387
+      },
+      {
+        "texto": "y",
+        "inicio": 9.413,
+        "fin": 9.44
+      },
+      {
+        "texto": "además",
+        "inicio": 9.52,
+        "fin": 10.08
+      },
+      {
+        "texto": "sirven",
+        "inicio": 10.16,
+        "fin": 10.48
+      },
+      {
+        "texto": "como",
+        "inicio": 10.56,
+        "fin": 10.64
+      },
+      {
+        "texto": "detector",
+        "inicio": 10.88,
+        "fin": 11.12
+      },
+      {
+        "texto": "de",
+        "inicio": 11.16,
+        "fin": 11.2
+      },
+      {
+        "texto": "intrusos.",
+        "inicio": 11.32,
+        "fin": 12.4
+      }
+    ],
+    [
+      {
+        "texto": "Una",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "IA",
+        "inicio": 0.4,
+        "fin": 0.72
+      },
+      {
+        "texto": "hackeadora",
+        "inicio": 0.8,
+        "fin": 1.36
+      },
+      {
+        "texto": "derrotada",
+        "inicio": 1.44,
+        "fin": 1.92
+      },
+      {
+        "texto": "por",
+        "inicio": 2,
+        "fin": 2.08
+      },
+      {
+        "texto": "un",
+        "inicio": 2.16,
+        "fin": 2.24
+      },
+      {
+        "texto": "Frogger.",
+        "inicio": 2.28,
+        "fin": 3.36
+      },
+      {
+        "texto": "Cuéntame",
+        "inicio": 3.4,
+        "fin": 3.68
+      },
+      {
+        "texto": "en",
+        "inicio": 3.707,
+        "fin": 3.733
+      },
+      {
+        "texto": "los",
+        "inicio": 3.76,
+        "fin": 3.84
+      },
+      {
+        "texto": "comentarios:",
+        "inicio": 3.92,
+        "fin": 4.8
+      },
+      {
+        "texto": "¿qué",
+        "inicio": 4.853,
+        "fin": 4.96
+      },
+      {
+        "texto": "juego",
+        "inicio": 5,
+        "fin": 5.28
+      },
+      {
+        "texto": "pondrías",
+        "inicio": 5.4,
+        "fin": 5.84
+      },
+      {
+        "texto": "tú",
+        "inicio": 5.88,
+        "fin": 6
+      },
+      {
+        "texto": "de",
+        "inicio": 6.08,
+        "fin": 6.16
+      },
+      {
+        "texto": "trampa?",
+        "inicio": 6.2,
+        "fin": 7.16
+      },
+      {
+        "texto": "Soy",
+        "inicio": 7.2,
+        "fin": 7.36
+      },
+      {
+        "texto": "DevMorado,",
+        "inicio": 7.44,
+        "fin": 8.107
+      },
+      {
+        "texto": "y",
+        "inicio": 8.133,
+        "fin": 8.16
+      },
+      {
+        "texto": "aquí",
+        "inicio": 8.24,
+        "fin": 8.4
+      },
+      {
+        "texto": "te",
+        "inicio": 8.44,
+        "fin": 8.48
+      },
+      {
+        "texto": "explico",
+        "inicio": 8.56,
+        "fin": 8.88
+      },
+      {
+        "texto": "la",
+        "inicio": 8.92,
+        "fin": 8.96
+      },
+      {
+        "texto": "tecnología",
+        "inicio": 9.04,
+        "fin": 9.84
+      },
+      {
+        "texto": "sin",
+        "inicio": 9.96,
+        "fin": 10.08
+      },
+      {
+        "texto": "rollos.",
+        "inicio": 10.16,
+        "fin": 10.92
+      },
+      {
+        "texto": "Síguenos",
+        "inicio": 10.96,
+        "fin": 11.28
+      },
+      {
+        "texto": "para",
+        "inicio": 11.4,
+        "fin": 11.52
+      },
+      {
+        "texto": "más.",
+        "inicio": 11.56,
+        "fin": 12
+      }
+    ]
+  ]
+}

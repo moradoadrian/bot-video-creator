@@ -1,0 +1,164 @@
+{
+  "slug": "duplican-la-vram-de-una-gtx-970-con-una-plancha",
+  "tema": "Duplican la VRAM de una GTX 970 con una plancha",
+  "gancho": {
+    "titulo": "¡Duplicó su GPU con una plancha!",
+    "narracion": "Compró una tarjeta gráfica de treinta dólares y la modificó con una plancha de ropa. Sí, la de la camisa. Resultado: memoria duplicada.",
+    "visual": {
+      "tipo": "suma",
+      "partes": [
+        {
+          "texto": "GTX 970 usada",
+          "detalle": "Unos 30 dólares",
+          "icono": "pantalla",
+          "clave": "tarjeta gráfica"
+        },
+        {
+          "texto": "Plancha de ropa",
+          "detalle": "Superficie calefactora",
+          "icono": "rayo",
+          "clave": "plancha de ropa"
+        }
+      ],
+      "resultado": {
+        "texto": "Memoria duplicada",
+        "detalle": "De 4 a 8 GB",
+        "icono": "check",
+        "clave": "memoria duplicada"
+      }
+    }
+  },
+  "cierre": {
+    "titulo": "¿Te atreverías?",
+    "narracion": "Un clásico revivido con una plancha. Dime en los comentarios: ¿te atreverías a soldar memoria en tu tarjeta vieja? Soy DevMorado, y aquí te explico la tecnología sin rollos. Síguenos para más noticias."
+  },
+  "descripcion": "Según Xataka, un modder de Reddit duplicó la VRAM de una GTX 970 de segunda mano usando una plancha para la ropa, una estación de aire caliente y chips nuevos. Te cuento cómo lo hizo y qué resultados obtuvo.",
+  "hashtags": [
+    "#gtx970",
+    "#nvidia",
+    "#modding",
+    "#hardware",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué pasó?",
+      "narracion": "Según Xataka, un usuario de Reddit, Think286, convirtió una GeForce GTX 970 de segunda mano en una GPU con ocho gigas de VRAM. Usó una estación de aire caliente y, además, una plancha para la ropa.",
+      "visual": {
+        "tipo": "titular",
+        "medio": "Xataka",
+        "titular": "Un modder duplica la VRAM de su GeForce GTX 970 de 30 dólares con una plancha",
+        "clave": "Xataka",
+        "subrayar": "duplica la VRAM",
+        "claveSubrayar": "ocho gigas"
+      }
+    },
+    {
+      "titulo": "La tarjeta donante",
+      "narracion": "Era una Asus Strix GTX 970 usada. Dato curioso: en dos mil quince Nvidia reconoció que sus cuatro gigas se dividían en tres punto cinco rápidos y quinientos doce megas lentos. Por eso hubo demanda colectiva.",
+      "visual": {
+        "tipo": "versus",
+        "lados": [
+          {
+            "texto": "3.5 GB",
+            "detalle": "A plena velocidad",
+            "icono": "rayo",
+            "clave": "tres punto cinco"
+          },
+          {
+            "texto": "512 MB",
+            "detalle": "Más lentos",
+            "icono": "reloj",
+            "clave": "quinientos doce megas"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "Por eso hubo demanda",
+        "resaltar": "demanda"
+      }
+    },
+    {
+      "titulo": "El truco de la plancha",
+      "narracion": "Puso la plancha boca abajo bajo la placa para mantenerla a unos ciento veinte grados, y con el aire caliente a cuatrocientos grados quitó los chips originales. Ojo: él avisa que la plancha acumula mucho calor.",
+      "visual": {
+        "tipo": "flujo",
+        "pasos": [
+          {
+            "texto": "Plancha",
+            "detalle": "Placa a 120 °C",
+            "icono": "rayo",
+            "clave": "ciento veinte grados"
+          },
+          {
+            "texto": "Aire caliente",
+            "detalle": "400 °C",
+            "icono": "engrane",
+            "clave": "cuatrocientos grados"
+          },
+          {
+            "texto": "Chips fuera",
+            "detalle": "Ocho de 512 MB",
+            "icono": "capas",
+            "clave": "chips originales"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Firmware intacto",
+      "narracion": "Puso ocho chips Samsung de un giga y no modificó el firmware: la VBIOS ya traía un perfil de ocho gigas. Solo cambió una resistencia. Resultado: GPU-Z detectó ocho mil ciento noventa y dos megas. El firmware ya lo traía.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          {
+            "src": "noticias/duplican-la-vram-de-una-gtx-970-con-una-plancha/foto-1.jpg",
+            "texto": "GTX 970 modificada",
+            "detalle": "Ahora con 8 GB",
+            "foco": {
+              "x": 50,
+              "y": 45,
+              "zoom": 1.35,
+              "etiqueta": "Memoria nueva"
+            }
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "El firmware ya lo traía",
+        "resaltar": "firmware"
+      }
+    },
+    {
+      "titulo": "¿Y el rendimiento?",
+      "narracion": "En Unigine Superposition sacó mil cuatrocientos veintinueve puntos, contra unos ochocientos de la original, según él. En juegos depende del título. Y ahora va por una GTX 980 Ti: de seis a doce gigas.",
+      "visual": {
+        "tipo": "grafica",
+        "titulo": "Unigine Superposition 8K",
+        "unidad": "puntos",
+        "barras": [
+          {
+            "etiqueta": "Modificada",
+            "valor": 1429,
+            "clave": "mil cuatrocientos veintinueve"
+          },
+          {
+            "etiqueta": "Original",
+            "valor": 800,
+            "clave": "ochocientos"
+          }
+        ],
+        "destacar": 0
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 13 dic 2026",
+  "portada": {
+    "titulo": "VRAM duplicada con plancha",
+    "frase": "Una GTX 970 de 30 dólares"
+  }
+}

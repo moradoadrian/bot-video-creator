@@ -1,0 +1,1296 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    8.59,
+    13.24,
+    16.51,
+    14.45,
+    11.96,
+    13.4,
+    11.47,
+    7
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "Laravel",
+        "inicio": 0,
+        "fin": 0.48
+      },
+      {
+        "texto": "ya",
+        "inicio": 0.56,
+        "fin": 0.72
+      },
+      {
+        "texto": "no",
+        "inicio": 0.8,
+        "fin": 0.96
+      },
+      {
+        "texto": "es",
+        "inicio": 1.04,
+        "fin": 1.2
+      },
+      {
+        "texto": "solo",
+        "inicio": 1.24,
+        "fin": 1.44
+      },
+      {
+        "texto": "PHP.",
+        "inicio": 1.52,
+        "fin": 2.08
+      },
+      {
+        "texto": "Su",
+        "inicio": 2.48,
+        "fin": 2.56
+      },
+      {
+        "texto": "creador",
+        "inicio": 2.64,
+        "fin": 2.96
+      },
+      {
+        "texto": "lo",
+        "inicio": 3.04,
+        "fin": 3.12
+      },
+      {
+        "texto": "rehízo",
+        "inicio": 3.2,
+        "fin": 3.52
+      },
+      {
+        "texto": "en",
+        "inicio": 3.56,
+        "fin": 3.6
+      },
+      {
+        "texto": "Rust,",
+        "inicio": 3.68,
+        "fin": 4.32
+      },
+      {
+        "texto": "y",
+        "inicio": 4.36,
+        "fin": 4.4
+      },
+      {
+        "texto": "según",
+        "inicio": 4.56,
+        "fin": 4.8
+      },
+      {
+        "texto": "sus",
+        "inicio": 4.92,
+        "fin": 5.04
+      },
+      {
+        "texto": "propias",
+        "inicio": 5.12,
+        "fin": 5.36
+      },
+      {
+        "texto": "pruebas",
+        "inicio": 5.44,
+        "fin": 5.76
+      },
+      {
+        "texto": "aguanta",
+        "inicio": 5.84,
+        "fin": 6.24
+      },
+      {
+        "texto": "dieciocho",
+        "inicio": 6.32,
+        "fin": 6.96
+      },
+      {
+        "texto": "veces",
+        "inicio": 7.04,
+        "fin": 7.36
+      },
+      {
+        "texto": "más",
+        "inicio": 7.52,
+        "fin": 7.68
+      },
+      {
+        "texto": "peticiones.",
+        "inicio": 7.76,
+        "fin": 8.56
+      }
+    ],
+    [
+      {
+        "texto": "Se",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "llama",
+        "inicio": 0.2,
+        "fin": 0.56
+      },
+      {
+        "texto": "Laravel",
+        "inicio": 0.64,
+        "fin": 1.12
+      },
+      {
+        "texto": "Rust,",
+        "inicio": 1.2,
+        "fin": 1.92
+      },
+      {
+        "texto": "es",
+        "inicio": 2,
+        "fin": 2.08
+      },
+      {
+        "texto": "de",
+        "inicio": 2.12,
+        "fin": 2.16
+      },
+      {
+        "texto": "código",
+        "inicio": 2.2,
+        "fin": 2.4
+      },
+      {
+        "texto": "abierto",
+        "inicio": 2.48,
+        "fin": 3.04
+      },
+      {
+        "texto": "y",
+        "inicio": 3.08,
+        "fin": 3.12
+      },
+      {
+        "texto": "salió",
+        "inicio": 3.2,
+        "fin": 3.44
+      },
+      {
+        "texto": "en",
+        "inicio": 3.52,
+        "fin": 3.6
+      },
+      {
+        "texto": "beta",
+        "inicio": 3.76,
+        "fin": 3.92
+      },
+      {
+        "texto": "el",
+        "inicio": 4,
+        "fin": 4.16
+      },
+      {
+        "texto": "primero",
+        "inicio": 4.28,
+        "fin": 4.56
+      },
+      {
+        "texto": "de",
+        "inicio": 4.64,
+        "fin": 4.72
+      },
+      {
+        "texto": "diciembre.",
+        "inicio": 4.76,
+        "fin": 5.867
+      },
+      {
+        "texto": "Lo",
+        "inicio": 5.893,
+        "fin": 5.92
+      },
+      {
+        "texto": "hizo",
+        "inicio": 6,
+        "fin": 6.32
+      },
+      {
+        "texto": "Taylor",
+        "inicio": 6.52,
+        "fin": 6.72
+      },
+      {
+        "texto": "Otwell,",
+        "inicio": 6.8,
+        "fin": 7.413
+      },
+      {
+        "texto": "el",
+        "inicio": 7.467,
+        "fin": 7.52
+      },
+      {
+        "texto": "creador",
+        "inicio": 7.6,
+        "fin": 7.84
+      },
+      {
+        "texto": "de",
+        "inicio": 7.92,
+        "fin": 8
+      },
+      {
+        "texto": "Laravel,",
+        "inicio": 8.04,
+        "fin": 8.613
+      },
+      {
+        "texto": "en",
+        "inicio": 8.667,
+        "fin": 8.72
+      },
+      {
+        "texto": "solo",
+        "inicio": 8.76,
+        "fin": 9.2
+      },
+      {
+        "texto": "dos",
+        "inicio": 9.32,
+        "fin": 9.44
+      },
+      {
+        "texto": "meses",
+        "inicio": 9.56,
+        "fin": 9.92
+      },
+      {
+        "texto": "y",
+        "inicio": 10,
+        "fin": 10.08
+      },
+      {
+        "texto": "con",
+        "inicio": 10.2,
+        "fin": 10.32
+      },
+      {
+        "texto": "mucha",
+        "inicio": 10.36,
+        "fin": 10.56
+      },
+      {
+        "texto": "ayuda",
+        "inicio": 10.64,
+        "fin": 10.96
+      },
+      {
+        "texto": "de",
+        "inicio": 11,
+        "fin": 11.04
+      },
+      {
+        "texto": "agentes",
+        "inicio": 11.2,
+        "fin": 11.44
+      },
+      {
+        "texto": "de",
+        "inicio": 11.48,
+        "fin": 11.52
+      },
+      {
+        "texto": "inteligencia",
+        "inicio": 11.6,
+        "fin": 12.08
+      },
+      {
+        "texto": "artificial.",
+        "inicio": 12.16,
+        "fin": 13.28
+      }
+    ],
+    [
+      {
+        "texto": "En",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "la",
+        "inicio": 0.16,
+        "fin": 0.24
+      },
+      {
+        "texto": "prueba,",
+        "inicio": 0.28,
+        "fin": 0.88
+      },
+      {
+        "texto": "Laravel",
+        "inicio": 0.96,
+        "fin": 1.28
+      },
+      {
+        "texto": "con",
+        "inicio": 1.36,
+        "fin": 1.52
+      },
+      {
+        "texto": "PHP",
+        "inicio": 1.56,
+        "fin": 2.16
+      },
+      {
+        "texto": "llegó",
+        "inicio": 2.24,
+        "fin": 2.48
+      },
+      {
+        "texto": "a",
+        "inicio": 2.52,
+        "fin": 2.56
+      },
+      {
+        "texto": "noventa",
+        "inicio": 2.64,
+        "fin": 3.04
+      },
+      {
+        "texto": "y",
+        "inicio": 3.12,
+        "fin": 3.2
+      },
+      {
+        "texto": "siete",
+        "inicio": 3.24,
+        "fin": 3.52
+      },
+      {
+        "texto": "peticiones",
+        "inicio": 3.6,
+        "fin": 4.08
+      },
+      {
+        "texto": "por",
+        "inicio": 4.16,
+        "fin": 4.24
+      },
+      {
+        "texto": "segundo.",
+        "inicio": 4.36,
+        "fin": 5.32
+      },
+      {
+        "texto": "Rails,",
+        "inicio": 5.36,
+        "fin": 5.88
+      },
+      {
+        "texto": "a",
+        "inicio": 5.92,
+        "fin": 5.96
+      },
+      {
+        "texto": "doscientas",
+        "inicio": 6,
+        "fin": 6.48
+      },
+      {
+        "texto": "cincuenta",
+        "inicio": 6.52,
+        "fin": 6.88
+      },
+      {
+        "texto": "y",
+        "inicio": 6.96,
+        "fin": 7.253
+      },
+      {
+        "texto": "tres.",
+        "inicio": 7.547,
+        "fin": 7.867
+      },
+      {
+        "texto": "¿Y",
+        "inicio": 7.893,
+        "fin": 7.96
+      },
+      {
+        "texto": "Laravel",
+        "inicio": 8,
+        "fin": 8.32
+      },
+      {
+        "texto": "Rust?",
+        "inicio": 8.4,
+        "fin": 9.24
+      },
+      {
+        "texto": "A",
+        "inicio": 9.28,
+        "fin": 9.44
+      },
+      {
+        "texto": "mil",
+        "inicio": 9.52,
+        "fin": 9.68
+      },
+      {
+        "texto": "setecientas",
+        "inicio": 9.76,
+        "fin": 10.48
+      },
+      {
+        "texto": "setenta",
+        "inicio": 10.56,
+        "fin": 10.8
+      },
+      {
+        "texto": "y",
+        "inicio": 10.96,
+        "fin": 10.987
+      },
+      {
+        "texto": "cuatro.",
+        "inicio": 11.013,
+        "fin": 12
+      },
+      {
+        "texto": "Ojo:",
+        "inicio": 12.08,
+        "fin": 12.68
+      },
+      {
+        "texto": "la",
+        "inicio": 12.72,
+        "fin": 12.8
+      },
+      {
+        "texto": "prueba",
+        "inicio": 12.88,
+        "fin": 13.12
+      },
+      {
+        "texto": "la",
+        "inicio": 13.16,
+        "fin": 13.2
+      },
+      {
+        "texto": "hizo",
+        "inicio": 13.28,
+        "fin": 13.44
+      },
+      {
+        "texto": "el",
+        "inicio": 13.52,
+        "fin": 13.6
+      },
+      {
+        "texto": "propio",
+        "inicio": 13.72,
+        "fin": 13.92
+      },
+      {
+        "texto": "Laravel,",
+        "inicio": 14,
+        "fin": 14.507
+      },
+      {
+        "texto": "con",
+        "inicio": 14.533,
+        "fin": 14.56
+      },
+      {
+        "texto": "una",
+        "inicio": 14.64,
+        "fin": 14.8
+      },
+      {
+        "texto": "app",
+        "inicio": 14.96,
+        "fin": 15.12
+      },
+      {
+        "texto": "muy",
+        "inicio": 15.2,
+        "fin": 15.36
+      },
+      {
+        "texto": "sencilla.",
+        "inicio": 15.4,
+        "fin": 16.56
+      }
+    ],
+    [
+      {
+        "texto": "Si",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "ya",
+        "inicio": 0.16,
+        "fin": 0.24
+      },
+      {
+        "texto": "usas",
+        "inicio": 0.32,
+        "fin": 0.56
+      },
+      {
+        "texto": "Laravel,",
+        "inicio": 0.6,
+        "fin": 1.08
+      },
+      {
+        "texto": "te",
+        "inicio": 1.12,
+        "fin": 1.2
+      },
+      {
+        "texto": "va",
+        "inicio": 1.24,
+        "fin": 1.28
+      },
+      {
+        "texto": "a",
+        "inicio": 1.32,
+        "fin": 1.36
+      },
+      {
+        "texto": "sonar:",
+        "inicio": 1.44,
+        "fin": 2.28
+      },
+      {
+        "texto": "rutas,",
+        "inicio": 2.32,
+        "fin": 2.96
+      },
+      {
+        "texto": "modelos,",
+        "inicio": 3.04,
+        "fin": 3.72
+      },
+      {
+        "texto": "validación",
+        "inicio": 3.76,
+        "fin": 4.48
+      },
+      {
+        "texto": "y",
+        "inicio": 4.56,
+        "fin": 4.72
+      },
+      {
+        "texto": "colas,",
+        "inicio": 4.84,
+        "fin": 5.4
+      },
+      {
+        "texto": "todo",
+        "inicio": 5.44,
+        "fin": 5.6
+      },
+      {
+        "texto": "incluido.",
+        "inicio": 5.68,
+        "fin": 6.827
+      },
+      {
+        "texto": "La",
+        "inicio": 6.853,
+        "fin": 6.88
+      },
+      {
+        "texto": "diferencia",
+        "inicio": 6.92,
+        "fin": 7.52
+      },
+      {
+        "texto": "es",
+        "inicio": 7.6,
+        "fin": 7.68
+      },
+      {
+        "texto": "que",
+        "inicio": 7.76,
+        "fin": 7.84
+      },
+      {
+        "texto": "Rust",
+        "inicio": 7.92,
+        "fin": 8.24
+      },
+      {
+        "texto": "revisa",
+        "inicio": 8.32,
+        "fin": 8.8
+      },
+      {
+        "texto": "todo",
+        "inicio": 9,
+        "fin": 9.2
+      },
+      {
+        "texto": "antes",
+        "inicio": 9.28,
+        "fin": 9.52
+      },
+      {
+        "texto": "de",
+        "inicio": 9.6,
+        "fin": 9.68
+      },
+      {
+        "texto": "correr.",
+        "inicio": 9.76,
+        "fin": 10.6
+      },
+      {
+        "texto": "Si",
+        "inicio": 10.64,
+        "fin": 10.68
+      },
+      {
+        "texto": "escribes",
+        "inicio": 10.72,
+        "fin": 11.12
+      },
+      {
+        "texto": "mal",
+        "inicio": 11.2,
+        "fin": 11.28
+      },
+      {
+        "texto": "el",
+        "inicio": 11.32,
+        "fin": 11.36
+      },
+      {
+        "texto": "nombre",
+        "inicio": 11.44,
+        "fin": 11.68
+      },
+      {
+        "texto": "de",
+        "inicio": 11.72,
+        "fin": 11.76
+      },
+      {
+        "texto": "una",
+        "inicio": 11.84,
+        "fin": 11.92
+      },
+      {
+        "texto": "columna,",
+        "inicio": 12.12,
+        "fin": 12.6
+      },
+      {
+        "texto": "ni",
+        "inicio": 12.64,
+        "fin": 12.8
+      },
+      {
+        "texto": "siquiera",
+        "inicio": 12.84,
+        "fin": 13.28
+      },
+      {
+        "texto": "compila.",
+        "inicio": 13.4,
+        "fin": 14.48
+      }
+    ],
+    [
+      {
+        "texto": "Para",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "probarlo,",
+        "inicio": 0.32,
+        "fin": 0.96
+      },
+      {
+        "texto": "instalas",
+        "inicio": 1.08,
+        "fin": 1.44
+      },
+      {
+        "texto": "la",
+        "inicio": 1.48,
+        "fin": 1.52
+      },
+      {
+        "texto": "nueva",
+        "inicio": 1.56,
+        "fin": 1.76
+      },
+      {
+        "texto": "herramienta",
+        "inicio": 1.813,
+        "fin": 2.293
+      },
+      {
+        "texto": "de",
+        "inicio": 2.347,
+        "fin": 2.4
+      },
+      {
+        "texto": "Laravel",
+        "inicio": 2.44,
+        "fin": 2.88
+      },
+      {
+        "texto": "y",
+        "inicio": 2.96,
+        "fin": 3.04
+      },
+      {
+        "texto": "creas",
+        "inicio": 3.12,
+        "fin": 3.36
+      },
+      {
+        "texto": "tu",
+        "inicio": 3.44,
+        "fin": 3.52
+      },
+      {
+        "texto": "app",
+        "inicio": 3.64,
+        "fin": 3.76
+      },
+      {
+        "texto": "con",
+        "inicio": 3.92,
+        "fin": 4.08
+      },
+      {
+        "texto": "laravel",
+        "inicio": 4.16,
+        "fin": 4.56
+      },
+      {
+        "texto": "new,",
+        "inicio": 4.64,
+        "fin": 5.067
+      },
+      {
+        "texto": "más",
+        "inicio": 5.093,
+        "fin": 5.2
+      },
+      {
+        "texto": "la",
+        "inicio": 5.28,
+        "fin": 5.36
+      },
+      {
+        "texto": "opción",
+        "inicio": 5.44,
+        "fin": 5.84
+      },
+      {
+        "texto": "rust.",
+        "inicio": 5.92,
+        "fin": 6.88
+      },
+      {
+        "texto": "Descarga",
+        "inicio": 6.96,
+        "fin": 7.28
+      },
+      {
+        "texto": "todo,",
+        "inicio": 7.6,
+        "fin": 8.027
+      },
+      {
+        "texto": "compila,",
+        "inicio": 8.133,
+        "fin": 8.827
+      },
+      {
+        "texto": "y",
+        "inicio": 8.853,
+        "fin": 8.88
+      },
+      {
+        "texto": "en",
+        "inicio": 8.92,
+        "fin": 8.96
+      },
+      {
+        "texto": "unos",
+        "inicio": 9.04,
+        "fin": 9.2
+      },
+      {
+        "texto": "minutos",
+        "inicio": 9.28,
+        "fin": 9.68
+      },
+      {
+        "texto": "ya",
+        "inicio": 9.76,
+        "fin": 9.92
+      },
+      {
+        "texto": "tienes",
+        "inicio": 9.96,
+        "fin": 10.16
+      },
+      {
+        "texto": "tu",
+        "inicio": 10.24,
+        "fin": 10.32
+      },
+      {
+        "texto": "proyecto",
+        "inicio": 10.4,
+        "fin": 10.72
+      },
+      {
+        "texto": "corriendo.",
+        "inicio": 10.8,
+        "fin": 12
+      }
+    ],
+    [
+      {
+        "texto": "Pero",
+        "inicio": 0,
+        "fin": 0.4
+      },
+      {
+        "texto": "tiene",
+        "inicio": 0.48,
+        "fin": 0.64
+      },
+      {
+        "texto": "su",
+        "inicio": 0.72,
+        "fin": 0.8
+      },
+      {
+        "texto": "precio:",
+        "inicio": 0.88,
+        "fin": 1.92
+      },
+      {
+        "texto": "compilar",
+        "inicio": 2,
+        "fin": 2.24
+      },
+      {
+        "texto": "en",
+        "inicio": 2.28,
+        "fin": 2.32
+      },
+      {
+        "texto": "la",
+        "inicio": 2.4,
+        "fin": 2.48
+      },
+      {
+        "texto": "nube",
+        "inicio": 2.52,
+        "fin": 2.72
+      },
+      {
+        "texto": "de",
+        "inicio": 2.76,
+        "fin": 2.8
+      },
+      {
+        "texto": "Laravel",
+        "inicio": 2.88,
+        "fin": 3.36
+      },
+      {
+        "texto": "tarda",
+        "inicio": 3.4,
+        "fin": 3.6
+      },
+      {
+        "texto": "unos",
+        "inicio": 3.68,
+        "fin": 4.08
+      },
+      {
+        "texto": "tres",
+        "inicio": 4.2,
+        "fin": 4.32
+      },
+      {
+        "texto": "minutos,",
+        "inicio": 4.44,
+        "fin": 5.253
+      },
+      {
+        "texto": "contra",
+        "inicio": 5.387,
+        "fin": 5.52
+      },
+      {
+        "texto": "veintisiete",
+        "inicio": 5.56,
+        "fin": 6.16
+      },
+      {
+        "texto": "segundos",
+        "inicio": 6.24,
+        "fin": 6.72
+      },
+      {
+        "texto": "con",
+        "inicio": 6.8,
+        "fin": 6.88
+      },
+      {
+        "texto": "PHP.",
+        "inicio": 6.92,
+        "fin": 8.16
+      },
+      {
+        "texto": "Y",
+        "inicio": 8.24,
+        "fin": 8.32
+      },
+      {
+        "texto": "todavía",
+        "inicio": 8.4,
+        "fin": 8.72
+      },
+      {
+        "texto": "es",
+        "inicio": 8.76,
+        "fin": 8.8
+      },
+      {
+        "texto": "beta:",
+        "inicio": 8.88,
+        "fin": 9.56
+      },
+      {
+        "texto": "la",
+        "inicio": 9.6,
+        "fin": 9.68
+      },
+      {
+        "texto": "versión",
+        "inicio": 9.76,
+        "fin": 9.92
+      },
+      {
+        "texto": "estable",
+        "inicio": 10,
+        "fin": 10.4
+      },
+      {
+        "texto": "la",
+        "inicio": 10.48,
+        "fin": 10.52
+      },
+      {
+        "texto": "esperan",
+        "inicio": 10.56,
+        "fin": 10.88
+      },
+      {
+        "texto": "en",
+        "inicio": 10.96,
+        "fin": 11
+      },
+      {
+        "texto": "unas",
+        "inicio": 11.04,
+        "fin": 11.36
+      },
+      {
+        "texto": "seis",
+        "inicio": 11.48,
+        "fin": 11.76
+      },
+      {
+        "texto": "a",
+        "inicio": 11.84,
+        "fin": 11.88
+      },
+      {
+        "texto": "ocho",
+        "inicio": 11.92,
+        "fin": 12.08
+      },
+      {
+        "texto": "semanas.",
+        "inicio": 12.16,
+        "fin": 13.44
+      }
+    ],
+    [
+      {
+        "texto": "¿Entonces",
+        "inicio": 0,
+        "fin": 0.64
+      },
+      {
+        "texto": "PHP",
+        "inicio": 0.8,
+        "fin": 1.28
+      },
+      {
+        "texto": "se",
+        "inicio": 1.36,
+        "fin": 1.44
+      },
+      {
+        "texto": "muere?",
+        "inicio": 1.48,
+        "fin": 2.32
+      },
+      {
+        "texto": "No.",
+        "inicio": 2.48,
+        "fin": 3.28
+      },
+      {
+        "texto": "Taylor",
+        "inicio": 3.44,
+        "fin": 3.6
+      },
+      {
+        "texto": "lo",
+        "inicio": 3.64,
+        "fin": 3.68
+      },
+      {
+        "texto": "dejó",
+        "inicio": 3.76,
+        "fin": 4
+      },
+      {
+        "texto": "claro",
+        "inicio": 4.12,
+        "fin": 4.28
+      },
+      {
+        "texto": "en",
+        "inicio": 4.32,
+        "fin": 4.4
+      },
+      {
+        "texto": "una",
+        "inicio": 4.48,
+        "fin": 4.56
+      },
+      {
+        "texto": "carta",
+        "inicio": 4.64,
+        "fin": 4.827
+      },
+      {
+        "texto": "a",
+        "inicio": 4.853,
+        "fin": 4.88
+      },
+      {
+        "texto": "la",
+        "inicio": 4.92,
+        "fin": 4.96
+      },
+      {
+        "texto": "comunidad:",
+        "inicio": 5.04,
+        "fin": 5.92
+      },
+      {
+        "texto": "Laravel",
+        "inicio": 6,
+        "fin": 6.32
+      },
+      {
+        "texto": "PHP",
+        "inicio": 6.4,
+        "fin": 7.04
+      },
+      {
+        "texto": "no",
+        "inicio": 7.12,
+        "fin": 7.28
+      },
+      {
+        "texto": "se",
+        "inicio": 7.36,
+        "fin": 7.44
+      },
+      {
+        "texto": "va",
+        "inicio": 7.52,
+        "fin": 7.6
+      },
+      {
+        "texto": "a",
+        "inicio": 7.64,
+        "fin": 7.68
+      },
+      {
+        "texto": "ningún",
+        "inicio": 7.84,
+        "fin": 8.16
+      },
+      {
+        "texto": "lado",
+        "inicio": 8.2,
+        "fin": 8.64
+      },
+      {
+        "texto": "y",
+        "inicio": 8.68,
+        "fin": 8.72
+      },
+      {
+        "texto": "seguirá",
+        "inicio": 8.8,
+        "fin": 9.12
+      },
+      {
+        "texto": "con",
+        "inicio": 9.16,
+        "fin": 9.2
+      },
+      {
+        "texto": "versiones",
+        "inicio": 9.36,
+        "fin": 9.6
+      },
+      {
+        "texto": "nuevas",
+        "inicio": 9.68,
+        "fin": 10.08
+      },
+      {
+        "texto": "cada",
+        "inicio": 10.16,
+        "fin": 10.4
+      },
+      {
+        "texto": "semana.",
+        "inicio": 10.48,
+        "fin": 11.52
+      }
+    ],
+    [
+      {
+        "texto": "¿Tú",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "te",
+        "inicio": 0.12,
+        "fin": 0.16
+      },
+      {
+        "texto": "cambiarías",
+        "inicio": 0.24,
+        "fin": 0.64
+      },
+      {
+        "texto": "a",
+        "inicio": 0.68,
+        "fin": 0.72
+      },
+      {
+        "texto": "Rust,",
+        "inicio": 0.8,
+        "fin": 1.44
+      },
+      {
+        "texto": "o",
+        "inicio": 1.52,
+        "fin": 1.6
+      },
+      {
+        "texto": "te",
+        "inicio": 1.76,
+        "fin": 1.84
+      },
+      {
+        "texto": "quedas",
+        "inicio": 1.92,
+        "fin": 2.08
+      },
+      {
+        "texto": "con",
+        "inicio": 2.16,
+        "fin": 2.24
+      },
+      {
+        "texto": "PHP?",
+        "inicio": 2.32,
+        "fin": 3.28
+      },
+      {
+        "texto": "Cuéntame",
+        "inicio": 3.32,
+        "fin": 3.6
+      },
+      {
+        "texto": "en",
+        "inicio": 3.627,
+        "fin": 3.653
+      },
+      {
+        "texto": "los",
+        "inicio": 3.68,
+        "fin": 3.76
+      },
+      {
+        "texto": "comentarios",
+        "inicio": 3.84,
+        "fin": 4.4
+      },
+      {
+        "texto": "y",
+        "inicio": 4.48,
+        "fin": 4.56
+      },
+      {
+        "texto": "sígueme",
+        "inicio": 4.64,
+        "fin": 4.96
+      },
+      {
+        "texto": "en",
+        "inicio": 5.04,
+        "fin": 5.12
+      },
+      {
+        "texto": "DevMorado",
+        "inicio": 5.24,
+        "fin": 5.76
+      },
+      {
+        "texto": "para",
+        "inicio": 5.88,
+        "fin": 6
+      },
+      {
+        "texto": "más",
+        "inicio": 6.08,
+        "fin": 6.24
+      },
+      {
+        "texto": "noticias.",
+        "inicio": 6.32,
+        "fin": 7.04
+      }
+    ]
+  ]
+}

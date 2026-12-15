@@ -48,6 +48,7 @@ import { FPS as FPS_VIDEO } from './bloques';
 const fijar01 = (x: number) => Math.min(1, Math.max(0, x));
 import { agruparPalabras, esClave, esPalabraFuerte, indiceActual, palabrasClave } from './subtitulos';
 import { VisualVista } from './components/Visual';
+import { Gala } from './components/Gala';
 import { conRelleno, golpesDeCamara, reencuadre, zoomCamara } from './camara';
 import { BarridoLuz, DestelloCorte, Polvo, PostProceso } from './components/Produccion';
 import { BANCO, sonidosDeImpacto, sonidosDeVisual } from './sonidosNoticia';
@@ -787,10 +788,15 @@ const BloqueVista: React.FC<{
   const voz = { audio, palabras, personaje };
   const visual = (v: Visual, top: number, alto: number) => {
     // El recorrido ocupa todo el ancho: es un mundo por el que viaja su propia cámara
-    const ancho = v.tipo === 'recorrido' ? 1080 : 885;
+    const todoAncho = v.tipo === 'recorrido' || v.tipo === 'gala';
+    const ancho = todoAncho ? 1080 : 885;
     return (
-    <div style={{ position: 'absolute', top, left: v.tipo === 'recorrido' ? 0 : 50, width: ancho, height: alto }}>
-      <VisualVista visual={v} narracion={b.narracion} duracionSeg={duracionSeg} palabras={palabras} paleta={paleta} acento={acento} ancho={ancho} alto={alto} />
+    <div style={{ position: 'absolute', top, left: todoAncho ? 0 : 50, width: ancho, height: alto }}>
+      {v.tipo === 'gala' ? (
+        <Gala visual={v} narracion={b.narracion} duracionSeg={duracionSeg} palabras={palabras} completo={b.tipo === 'gancho'} />
+      ) : (
+        <VisualVista visual={v} narracion={b.narracion} duracionSeg={duracionSeg} palabras={palabras} paleta={paleta} acento={acento} ancho={ancho} alto={alto} />
+      )}
       {sonidos &&
         (dinamico ? (
           // Noticias: cada escena suena a lo que hace (notificación, alerta, barra que crece…)
@@ -818,6 +824,9 @@ const BloqueVista: React.FC<{
   })();
   const velo = impacto ? pesoImpacto(frame / fps, impacto.desde, impacto.hasta) : 0;
 
+  // La gala llena la pantalla: sin las capas de símbolos de código
+  const esGala = b.tipo !== 'cierre' && b.visual?.tipo === 'gala';
+
   const conCamara = (momentos: number[], escenario: React.ReactNode, tamPersonaje: number, dy = 0, gestos: Gesto[] = []) => {
     // Al salir del golpe de texto la cámara ya está en otra toma, como si hubiera un corte
     const base = golpesDeCamara([...momentos, ...(impacto ? [impacto.hasta - 0.15] : [])], duracionSeg);
@@ -835,12 +844,12 @@ const BloqueVista: React.FC<{
             opacity: llega * (1 - sale * 0.7),
           }}
         />
-        <FondoCercano camara={mov} semilla={semilla} colores={paleta} />
+        {!esGala && <FondoCercano camara={mov} semilla={semilla} colores={paleta} />}
         <Camara duracionSeg={duracionSeg} golpes={golpes} dinamico={dinamico} velo={velo}>
           <AbsoluteFill style={transicionContenido}>{escenario}</AbsoluteFill>
           {dinamico && <BarridoLuz en={golpes} />}
         </Camara>
-        <PrimerPlano camara={mov} semilla={semilla} colores={paleta} />
+        {!esGala && <PrimerPlano camara={mov} semilla={semilla} colores={paleta} />}
         {impacto && (
           <>
             <TextoCinetico frase={impacto.frase} tiempos={impacto.ts} desde={impacto.desde} hasta={impacto.hasta} resaltar={impacto.resaltar} acento={acento} />
@@ -982,6 +991,7 @@ const BloqueVista: React.FC<{
     return conCamara(
       momentos,
       <>
+        {b.visual?.tipo === 'gala' && visual(b.visual, 0, 1920)}
         <div style={{ position: 'absolute', top: 205, left: 70, right: 160, display: 'flex', alignItems: 'center', gap: 24 }}>
           <div
             style={{
@@ -1028,7 +1038,7 @@ const BloqueVista: React.FC<{
           <Ventana activa={!!plano?.viaja}>
             <Editor e={b} duracionSeg={duracionSeg} acento={acento} paleta={paleta} archivo={b.archivo ?? archivo} sonidos={sonidos} animacion={animacion} ritmo={ritmo} activa={lineaActiva} escena={escena} />
           </Ventana>
-        ) : b.visual ? (
+        ) : b.visual && b.visual.tipo !== 'gala' ? (
           b.visual.tipo === 'recorrido' ? visual(b.visual, 350, 940) : visual(b.visual, 390, 900)
         ) : null}
       </>,
@@ -1054,6 +1064,7 @@ const BloqueVista: React.FC<{
     return conCamara(
       momentos,
       <>
+        {b.visual?.tipo === 'gala' && visual(b.visual, 0, 1920)}
         {/* Pattern Interrupt visual en los primeros 18 cuadros del gancho */}
         {esVs && (
           <AbsoluteFill style={{ pointerEvents: 'none', overflow: 'hidden' }}>
@@ -1126,7 +1137,7 @@ const BloqueVista: React.FC<{
             <CodigoTecleado codigo={conCodigo} duracionSeg={duracionSeg} acento={acento} sonidos={sonidos} lenguaje={lenguajeDeArchivo(b.archivo ?? archivo)} />
           )}
         </div>
-        {b.visual && visual(b.visual, 790, 480)}
+        {b.visual && b.visual.tipo !== 'gala' && visual(b.visual, 790, 480)}
         {/* Momento estelar en 3D: el logo se arma bajo el título (si el gancho no trae diagrama) */}
         {!b.visual && (
           <div style={{ position: 'absolute', left: 380, top: 950, width: 540, height: 320 }}>

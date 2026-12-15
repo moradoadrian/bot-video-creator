@@ -27,6 +27,11 @@ Para usar otra voz en el canal de programación, agrega `ELEVENLABS_VOICE_ID_COD
 
 Edita tu marca por canal: `config/marca.json` (fiestas) y `config/marca-codigo.json` (programación).
 
+## Panel (la forma fácil)
+
+Doble clic en `Estudio.cmd`, o `npm run panel`. Abre http://127.0.0.1:4400: pegas un enlace o un tema, editas el guion con vista previa, y generas voz y video con botones.
+Solo funciona en tu computadora (usa tus llaves de `.env`). El código está en `panel/` (React) y `scripts/panel.ts`.
+
 ## Uso diario
 
 Fiestas:

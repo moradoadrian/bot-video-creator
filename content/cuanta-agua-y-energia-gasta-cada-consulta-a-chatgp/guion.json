@@ -1,0 +1,163 @@
+{
+  "slug": "cuanta-agua-y-energia-gasta-cada-consulta-a-chatgp",
+  "tema": "Cuánta agua y energía gasta cada consulta a ChatGPT: el estudio de OpenAI",
+  "gancho": {
+    "titulo": "¿Cuánta agua gasta ChatGPT?",
+    "narracion": "Cada vez que le preguntas algo a ChatGPT, se gasta agua y electricidad. OpenAI acaba de publicar cuánto. Y la respuesta depende de quién pregunte.",
+    "visual": {
+      "tipo": "titular",
+      "medio": "Xataka",
+      "titular": "OpenAI midió cuánta energía y agua consume cada consulta a ChatGPT",
+      "resumen": "La respuesta depende en gran medida de quién pregunte.",
+      "clave": "ChatGPT",
+      "subrayar": "cuánta energía y agua",
+      "claveSubrayar": "agua y electricidad"
+    }
+  },
+  "cierre": {
+    "titulo": "¿Te importa este gasto?",
+    "narracion": "Ahora sabes que no todas las consultas pesan igual. Dime en los comentarios: ¿la IA debería informar así su consumo? Soy DevMorado, y aquí te explico la tecnología sin rollos. Síguenos."
+  },
+  "descripcion": "Según Xataka, OpenAI publicó un estudio con cuánta agua y electricidad consume cada consulta a ChatGPT, y revela que los usuarios más exigentes gastan muchísimo más. Te cuento las cifras y lo que el informe deja fuera.",
+  "hashtags": [
+    "#openai",
+    "#chatgpt",
+    "#inteligenciaartificial",
+    "#medioambiente",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "El estudio",
+      "narracion": "Antes solo había un comentario de Sam Altman: una quinceava parte de una cucharadita de agua. Ahora, según Xataka, OpenAI publicó un informe con peticiones reales de ChatGPT y Codex de julio.",
+      "visual": {
+        "tipo": "versus",
+        "lados": [
+          {
+            "texto": "Antes",
+            "detalle": "Un comentario de Altman",
+            "icono": "usuario",
+            "clave": "un comentario"
+          },
+          {
+            "texto": "Ahora",
+            "detalle": "Informe con datos reales",
+            "icono": "lista",
+            "clave": "informe"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "El agua escondida",
+      "narracion": "En la consulta típica, casi toda el agua va a las centrales que generan la electricidad: cero punto noventa y un mililitros. Dentro del centro de datos, solo cero punto cero cero dos. Se va en la luz.",
+      "visual": {
+        "tipo": "grafica",
+        "titulo": "Agua por consulta típica",
+        "unidad": "ml",
+        "barras": [
+          {
+            "etiqueta": "Centrales",
+            "valor": 0.91,
+            "clave": "cero punto noventa y un"
+          },
+          {
+            "etiqueta": "Centro datos",
+            "valor": 0.002,
+            "clave": "cero punto cero cero dos"
+          }
+        ],
+        "destacar": 0
+      },
+      "impacto": {
+        "frase": "Se va en la luz",
+        "resaltar": "luz"
+      }
+    },
+    {
+      "titulo": "Los power users",
+      "narracion": "Una consulta del percentil noventa, como programación compleja, usa unas quinientas veces más agua en el centro de datos que una típica. La electricidad media es casi nueve veces la mediana.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          {
+            "src": "noticias/cuanta-agua-y-energia-gasta-cada-consulta-a-chatgp/foto-1.jpg",
+            "texto": "Power users",
+            "detalle": "Tareas muy exigentes",
+            "foco": {
+              "x": 50,
+              "y": 45,
+              "zoom": 1.35,
+              "etiqueta": "Consumo extremo"
+            }
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "quinientas veces más agua",
+        "resaltar": "quinientas"
+      }
+    },
+    {
+      "titulo": "¿Mejora o no?",
+      "narracion": "Según OpenAI, de marzo a julio la electricidad media por consulta bajó veintisiete por ciento y el agua dentro de las instalaciones, cuarenta y nueve. Pero Shaolei Ren advierte: si todo es más eficiente, la gente lo usa más.",
+      "visual": {
+        "tipo": "cifra",
+        "valor": 49,
+        "decimales": 0,
+        "prefijo": "-",
+        "sufijo": " %",
+        "texto": "Agua en instalaciones",
+        "detalle": "De marzo a julio, según OpenAI",
+        "maximo": 100,
+        "clave": "cuarenta y nueve"
+      }
+    },
+    {
+      "titulo": "Lo que falta",
+      "narracion": "Ojo con las limitaciones: los datos cubren solo un mes, y las cifras de agua de la red son solo de centros en Estados Unidos. Tampoco incluyen el entrenamiento de modelos. Faltan piezas del rompecabezas.",
+      "visual": {
+        "tipo": "verificar",
+        "items": [
+          {
+            "texto": "Datos de un mes",
+            "detalle": "Julio de 2026",
+            "icono": "reloj",
+            "clave": "los datos cubren",
+            "veredicto": "confirmado",
+            "claveVeredicto": "solo un mes"
+          },
+          {
+            "texto": "Agua de red global",
+            "detalle": "Solo centros de EEUU",
+            "icono": "servidor",
+            "clave": "agua de la red",
+            "veredicto": "confirmado",
+            "claveVeredicto": "Estados Unidos"
+          },
+          {
+            "texto": "Entrenamiento incluido",
+            "detalle": "Fuera de cifras principales",
+            "icono": "engrane",
+            "clave": "Tampoco incluyen",
+            "veredicto": "falso",
+            "claveVeredicto": "el entrenamiento"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "Faltan piezas",
+        "resaltar": "piezas"
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 10 dic 2026",
+  "portada": {
+    "titulo": "¿Cuánta agua gasta ChatGPT?",
+    "frase": "OpenAI por fin da las cifras"
+  }
+}

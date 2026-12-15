@@ -1,0 +1,152 @@
+{
+  "slug": "caida-de-whatsapp-como-seguir-usando-tu-instinct",
+  "tema": "Caída de WhatsApp: cómo seguir usando tu Instinct",
+  "gancho": {
+    "titulo": "¿Se cayó WhatsApp? Tu IA sigue",
+    "narracion": "Se cayó WhatsApp y con él tus chats con tu agente de inteligencia artificial. Pero no te asustes: Instinct no depende solo de WhatsApp.",
+    "visual": {
+      "tipo": "versus",
+      "lados": [
+        {
+          "texto": "WhatsApp",
+          "detalle": "Caído en algunos países",
+          "icono": "alerta",
+          "clave": "Se cayó WhatsApp"
+        },
+        {
+          "texto": "Instinct",
+          "detalle": "Sigue disponible",
+          "icono": "check",
+          "clave": "no depende"
+        }
+      ]
+    }
+  },
+  "cierre": {
+    "titulo": "¿Cuál canal usarías?",
+    "narracion": "Una caída y ya te das cuenta de lo importante de no depender de una sola app. Cuéntame en los comentarios: ¿cuál canal usarías de respaldo? Síguenos para más noticias de tecnología sin rollos."
+  },
+  "descripcion": "Según Xataka, hoy hubo una caída de WhatsApp que afecta a algunos usuarios y también a los agentes de IA como Instinct. Te cuento cómo seguir usándolo con otros canales.",
+  "hashtags": [
+    "#whatsapp",
+    "#instinct",
+    "#inteligenciaartificial",
+    "#caidawhatsapp",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué pasó?",
+      "narracion": "Según Xataka, hoy hubo una caída de WhatsApp que todavía afecta a algunos países y usuarios. Y no solo se van tus chats: también las conversaciones con agentes de inteligencia artificial, sobre todo Instinct.",
+      "visual": {
+        "tipo": "titular",
+        "medio": "Xataka",
+        "titular": "Si se cae WhatsApp no se cae tu Instinct: todas las maneras de seguir usando el agente",
+        "clave": "Xataka",
+        "subrayar": "no se cae tu Instinct",
+        "claveSubrayar": "agentes de inteligencia artificial"
+      }
+    },
+    {
+      "titulo": "Un gigante con riesgos",
+      "narracion": "Instinct llegó a mucha gente por WhatsApp, que usan más de tres mil millones de personas. Gran mercado, sí, pero con dos riesgos: que la app se caiga o que Meta saque a Instinct de ahí.",
+      "visual": {
+        "tipo": "cifra",
+        "valor": 3000,
+        "decimales": 0,
+        "sufijo": " M",
+        "texto": "Usuarios de WhatsApp",
+        "detalle": "Más de tres mil millones, según Xataka",
+        "clave": "tres mil millones"
+      },
+      "impacto": {
+        "frase": "dos riesgos",
+        "resaltar": "riesgos"
+      }
+    },
+    {
+      "titulo": "El caso de Europa",
+      "narracion": "En Europa, lo de Meta no pasará por ahora: la Comisión Europea la obligó a mantener WhatsApp abierto a asistentes de IA rivales mientras investiga si abusa de su posición dominante. Contra la caída, solo queda buscar otro canal.",
+      "visual": {
+        "tipo": "flujo",
+        "pasos": [
+          {
+            "texto": "Comisión Europea",
+            "detalle": "Investiga a Meta",
+            "icono": "escudo",
+            "clave": "Comisión Europea"
+          },
+          {
+            "texto": "WhatsApp abierto",
+            "detalle": "A IA rivales",
+            "icono": "check",
+            "clave": "abierto"
+          }
+        ],
+        "final": {
+          "texto": "Otro canal",
+          "detalle": "Contra las caídas",
+          "icono": "antena",
+          "clave": "otro canal"
+        }
+      }
+    },
+    {
+      "titulo": "Un solo cerebro",
+      "narracion": "Instinct tiene una única memoria de tu cuenta, uses el canal que uses: Signal, Telegram o la app. Recuerda todo, aunque solo responde por el canal donde le preguntaste.",
+      "visual": {
+        "tipo": "red",
+        "centro": {
+          "texto": "Instinct",
+          "detalle": "Una sola memoria",
+          "icono": "base-datos",
+          "clave": "única memoria"
+        },
+        "nodos": [
+          {
+            "texto": "Signal",
+            "icono": "candado",
+            "clave": "Signal"
+          },
+          {
+            "texto": "Telegram",
+            "icono": "avion",
+            "clave": "Telegram"
+          },
+          {
+            "texto": "App de Instinct",
+            "icono": "pantalla",
+            "clave": "la app"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "donde le preguntaste",
+        "resaltar": "preguntaste"
+      }
+    },
+    {
+      "titulo": "Cómo añadir canales",
+      "narracion": "Todo se centraliza en el espacio de trabajo, la sección principal de tu cuenta. Ahí puedes enlazar otro canal aparte de WhatsApp con un par de toques. Así una incidencia no te deja sin tu agente.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          {
+            "src": "noticias/caida-de-whatsapp-como-seguir-usando-tu-instinct/foto-1.jpg",
+            "texto": "Espacio de trabajo",
+            "detalle": "Enlaza otro canal"
+          }
+        ]
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 14 dic 2026",
+  "portada": {
+    "titulo": "Se cayó WhatsApp",
+    "frase": "Tu Instinct sigue funcionando"
+  }
+}

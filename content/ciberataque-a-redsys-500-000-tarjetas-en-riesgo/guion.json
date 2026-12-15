@@ -1,0 +1,179 @@
+{
+  "slug": "ciberataque-a-redsys-500-000-tarjetas-en-riesgo",
+  "tema": "Ciberataque a Redsys: 500.000 tarjetas en riesgo",
+  "gancho": {
+    "titulo": "¡Hackean a Redsys en España!",
+    "narracion": "Una empresa que procesa pagos de los grandes bancos españoles acaba de admitir un ciberataque. Y hay quinientas mil tarjetas potencialmente comprometidas.",
+    "visual": {
+      "tipo": "titular",
+      "medio": "Xataka",
+      "titular": "Redsys confirma un ciberataque con 500.000 tarjetas potencialmente afectadas en España",
+      "clave": "ciberataque",
+      "subrayar": "500.000 tarjetas",
+      "claveSubrayar": "quinientas mil tarjetas"
+    }
+  },
+  "cierre": {
+    "titulo": "¿Te avisaron a tiempo?",
+    "narracion": "Dos semanas es mucho tiempo para enterarte. Cuéntame en los comentarios: ¿crees que las empresas deben avisar antes? Aquí te explico la tecnología sin rollos. Síguenos para más noticias."
+  },
+  "descripcion": "Según Xataka, Redsys confirmó un ciberataque con unas 500.000 tarjetas potencialmente afectadas en España, aunque otras fuentes hablan de más. Te cuento qué se sabe y qué recomienda la empresa.",
+  "hashtags": [
+    "#redsys",
+    "#ciberseguridad",
+    "#ciberataque",
+    "#tarjetas",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué pasó?",
+      "narracion": "Según Xataka, Redsys reconoció este lunes un ataque de finales de noviembre, durante el Cyber Monday. Lo neutralizó el treinta de noviembre, pero lo reveló el catorce de diciembre: dos semanas después.",
+      "visual": {
+        "tipo": "timeline",
+        "titulo": "Cronología del ataque",
+        "hitos": [
+          {
+            "fecha": "Finales nov",
+            "texto": "Ciberataque",
+            "detalle": "Coincide con el Cyber Monday",
+            "clave": "Cyber Monday"
+          },
+          {
+            "fecha": "30 nov",
+            "texto": "Detectado y neutralizado",
+            "clave": "treinta de noviembre"
+          },
+          {
+            "fecha": "14 dic",
+            "texto": "Redsys lo hace público",
+            "clave": "catorce de diciembre"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "dos semanas después",
+        "resaltar": "semanas"
+      }
+    },
+    {
+      "titulo": "¿Quién es Redsys?",
+      "narracion": "Redsys no es un banco: es una empresa participada por las propias entidades financieras. Según un informe del Banco Central Europeo, todos los grandes bancos españoles le externalizan la emisión y el procesamiento de tarjetas.",
+      "visual": {
+        "tipo": "red",
+        "centro": {
+          "texto": "Redsys",
+          "detalle": "Procesa pagos",
+          "icono": "servidor",
+          "clave": "Redsys"
+        },
+        "nodos": [
+          {
+            "texto": "Bancos españoles",
+            "detalle": "Grandes entidades",
+            "icono": "torre",
+            "clave": "grandes bancos"
+          },
+          {
+            "texto": "Emisión de tarjetas",
+            "icono": "formulario",
+            "clave": "emisión"
+          },
+          {
+            "texto": "Procesamiento",
+            "icono": "engrane",
+            "clave": "procesamiento"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Cuántas tarjetas",
+      "narracion": "Redsys habla de unas quinientas mil tarjetas, menos del cero punto treinta y cuatro por ciento de su sistema. Pero fuentes bancarias, según El Confidencial, manejan entre dos y tres millones. Ojo, las cifras no cuadran.",
+      "visual": {
+        "tipo": "versus",
+        "lados": [
+          {
+            "texto": "Versión de Redsys",
+            "detalle": "500 mil tarjetas",
+            "icono": "escudo",
+            "clave": "quinientas mil"
+          },
+          {
+            "texto": "Fuentes bancarias",
+            "detalle": "2 a 3 millones",
+            "icono": "alerta",
+            "clave": "dos y tres millones"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "las cifras no cuadran",
+        "resaltar": "cifras"
+      }
+    },
+    {
+      "titulo": "Qué pagos y datos",
+      "narracion": "Redsys dice que solo afectó compras online a mano. Los datáfonos y Bizum, según la empresa, quedaron fuera. Redsys niega que los nombres de titulares se expusieran, pero El Confidencial apunta a CVV y caducidad.",
+      "visual": {
+        "tipo": "verificar",
+        "items": [
+          {
+            "texto": "Compras online a mano",
+            "icono": "carrito",
+            "clave": "compras online",
+            "veredicto": "sin-pruebas",
+            "claveVeredicto": "a mano"
+          },
+          {
+            "texto": "Datáfonos y Bizum",
+            "icono": "escudo",
+            "clave": "datáfonos y Bizum",
+            "veredicto": "sin-pruebas",
+            "claveVeredicto": "quedaron fuera"
+          },
+          {
+            "texto": "Nombres de titulares",
+            "icono": "usuario",
+            "clave": "nombres de titulares",
+            "veredicto": "sin-pruebas",
+            "claveVeredicto": "se expusieran"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "¿Qué hacer?",
+      "narracion": "Redsys recomienda activar notificaciones de movimientos, avisar a tu banco de cualquier cargo raro y no hacer caso a mensajes que pidan datos o códigos. Si tu banco avisa que tu tarjeta está comprometida, sigue sus indicaciones.",
+      "visual": {
+        "tipo": "celular",
+        "app": "Tu banco",
+        "notificaciones": [
+          {
+            "titulo": "Activa notificaciones",
+            "texto": "Recibe aviso de cada movimiento",
+            "clave": "notificaciones de movimientos"
+          },
+          {
+            "titulo": "Cargo sospechoso",
+            "texto": "Avísale de inmediato a tu banco",
+            "clave": "cargo raro"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "sigue sus indicaciones",
+        "resaltar": "indicaciones"
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 14 dic 2026",
+  "portada": {
+    "titulo": "Hackean a Redsys",
+    "frase": "500 mil tarjetas en riesgo"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "ponle-la-cola-al-burro",
+  "tema": "Ponle la cola al burro",
+  "gancho": {
+    "titulo": "Juego baratísimo para tu fiesta",
+    "narracion": "¿Quieres un juego baratísimo que haga reír a todos los niños? Te enseño a armar tu Ponle la cola al burro en cinco pasos."
+  },
+  "cierre": {
+    "titulo": "Guárdalo y cuéntame",
+    "narracion": "Guarda este video para tu próxima fiesta y dime en los comentarios: ¿de qué temática harías tu burro, de dinosaurios o del espacio? Compártelo con esa mamá que siempre anda buscando ideas."
+  },
+  "descripcion": "Arma en casa el clásico Ponle la cola al burro con materiales baratos y de forma segura para los peques. Una idea fácil para tu próxima fiesta infantil.",
+  "hashtags": [
+    "#fiestasinfantiles",
+    "#juegosparafiestas",
+    "#cumpleañosinfantiles",
+    "#ideasparacumpleaños",
+    "#maternidadmexico"
+  ],
+  "canal": "fiestas",
+  "escenas": [
+    {
+      "titulo": "1. Dibuja el burro grande",
+      "narracion": "Pega dos cartulinas o usa un pliego de papel kraft y dibuja un burro grande, de cuerpo completo. Entre más grande, más fácil para los peques. Píntalo con colores bien vivos.",
+      "icono": "estrella"
+    },
+    {
+      "titulo": "2. Colas con nombre",
+      "narracion": "Recorta una cola de fieltro o papel por invitado y escribe su nombre atrás. Así nadie se confunde y todos ven quién quedó más cerquita. Ponles un pedacito de cinta de papel en la punta.",
+      "icono": "regalo"
+    },
+    {
+      "titulo": "3. Venda suave y segura",
+      "narracion": "Usa un antifaz de tela o una bufanda suave, nunca apretada. Si algún niño se pone nervioso, déjalo jugar con los ojos cerrados, sin venda. Un adulto cuida el recorrido.",
+      "icono": "gorro"
+    },
+    {
+      "titulo": "4. Marca la salida",
+      "narracion": "Marca en el piso un punto de salida a dos o tres pasos del burro, y gíralo despacito una sola vez. Con los más chiquitos, acércalos más y ayúdalos de la mano.",
+      "icono": "estrella"
+    },
+    {
+      "titulo": "5. Premio para todos",
+      "narracion": "Gana quien quede más cerca, pero regala un detallito a todos: stickers, lápices de colores o un dulcecito suave. Con menores de tres años, evita globos y dulces duros.",
+      "icono": "dulce"
+    }
+  ]
+}

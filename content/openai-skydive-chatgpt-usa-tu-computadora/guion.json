@@ -1,0 +1,80 @@
+{
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "slug": "openai-skydive-chatgpt-usa-tu-computadora",
+  "tema": "Skydive: ChatGPT ahora usa tu computadora en tiempo real con tu voz",
+  "etiqueta": "Noticia IA",
+  "portada": { "titulo": "ChatGPT ya usa tu compu", "frase": "Se llama Skydive" },
+  "gancho": {
+    "titulo": "¡ChatGPT ya usa tu computadora!",
+    "narracion": "OpenAI acaba de lanzar Skydive. Le hablas a ChatGPT, y él usa tu computadora por ti, en tiempo real.",
+    "visual": { "tipo": "imagen", "imagenes": [
+      { "src": "skydive/presentacion.mp4", "texto": "Skydive", "detalle": "Video oficial de OpenAI", "insignia": "VIDEO OFICIAL" }
+    ] }
+  },
+  "escenas": [
+    {
+      "titulo": "¿Qué es Skydive?",
+      "narracion": "Es una función nueva de la app de ChatGPT para Mac. Le escribes o le hablas, y hace clic, escribe y se mueve entre tus apps, mientras tú lo ves trabajar.",
+      "visual": { "tipo": "imagen", "imagenes": [
+        { "src": "skydive/skydive-chatgpt-entry-point.png", "texto": "Open Skydive", "detalle": "App de ChatGPT para Mac" },
+        { "src": "skydive/escucha.mp4", "texto": "Te escucha", "detalle": "Video oficial", "clave": "le hablas", "insignia": "VIDEO OFICIAL", "x": 50 }
+      ] }
+    },
+    {
+      "titulo": "¿Por qué es tan rápido?",
+      "narracion": "Antes, la IA iba paso a paso: pedía una captura de pantalla, la analizaba y daba un clic. Skydive recibe video en vivo de tu pantalla y tu voz al mismo tiempo, así que ve, escucha y actúa sin detenerse.",
+      "visual": { "tipo": "versus", "lados": [
+        { "texto": "Antes", "detalle": "Captura por captura", "icono": "imagen", "clave": "Antes" },
+        { "texto": "Skydive", "detalle": "Video y voz en vivo", "icono": "rayo", "clave": "video en vivo" }
+      ] },
+      "impacto": { "frase": "sin detenerse", "resaltar": "detenerse" }
+    },
+    {
+      "titulo": "17 veces más rápido",
+      "narracion": "OpenAI dice que responde hasta diecisiete veces más rápido que antes. En esta prueba de clics, la versión anterior logró doce por minuto, y Skydive, más de trescientos.",
+      "visual": { "tipo": "imagen", "imagenes": [
+        { "src": "skydive/velocidad.mp4", "texto": "Clics por minuto", "detalle": "Prueba oficial de OpenAI", "insignia": "PRUEBA OFICIAL", "desdeSeg": 50 }
+      ] }
+    },
+    {
+      "titulo": "También programa",
+      "narracion": "Y sí, también sirve para programar. En el video oficial lo vemos editar el código de una animación, mientras la vista previa cambia en vivo.",
+      "visual": { "tipo": "imagen", "imagenes": [
+        { "src": "skydive/codigo.mp4", "texto": "Editando código", "detalle": "Video oficial", "insignia": "VIDEO OFICIAL", "x": 50 }
+      ] }
+    },
+    {
+      "titulo": "Tú mandas",
+      "narracion": "Lo puedes interrumpir hablando o moviendo el mouse, y hasta te señala en pantalla dónde dar clic, como un tutor. Para detenerlo, presionas Escape dos veces.",
+      "visual": { "tipo": "imagen", "imagenes": [
+        { "src": "skydive/photoshop.mp4", "texto": "Te señala dónde", "detalle": "Demo oficial", "insignia": "VIDEO OFICIAL" }
+      ] }
+    },
+    {
+      "titulo": "¿Y tu privacidad?",
+      "narracion": "OpenAI asegura que no guarda el video de tu pantalla ni tu audio. Pero si sus filtros detectan algo riesgoso, puede conservar una transcripción. Y antes de enviar un mensaje o borrar un archivo, hace una pausa para que lo revises.",
+      "visual": { "tipo": "tarjetas", "items": [
+        { "texto": "No guarda video", "detalle": "Ni el audio", "icono": "candado", "clave": "no guarda" },
+        { "texto": "Si hay riesgo", "detalle": "Guarda transcripción", "icono": "alerta", "clave": "riesgoso" },
+        { "texto": "Pausa antes", "detalle": "De enviar o borrar", "icono": "reloj", "clave": "hace una pausa" }
+      ] }
+    },
+    {
+      "titulo": "¿Quién lo puede usar?",
+      "narracion": "Por ahora, solo en Mac: para usuarios Pro fuera de Europa, Suiza y Reino Unido, y para Business Premium en todo el mundo. Windows llegará pronto, pero sin fecha.",
+      "visual": { "tipo": "tarjetas", "items": [
+        { "texto": "Solo Mac", "detalle": "App de ChatGPT", "icono": "pantalla", "clave": "solo en Mac" },
+        { "texto": "Pro", "detalle": "Fuera de Europa, Suiza y UK", "icono": "usuario", "clave": "Pro" },
+        { "texto": "Business Premium", "detalle": "En todo el mundo", "icono": "nube", "clave": "Business" },
+        { "texto": "Windows", "detalle": "Pronto, sin fecha", "icono": "reloj", "clave": "Windows" }
+      ] }
+    }
+  ],
+  "cierre": {
+    "titulo": "¿Lo dejarías?",
+    "narracion": "¿Tú dejarías que una IA use tu computadora? Te leo en los comentarios, y sígueme en DevMorado para más noticias de tecnología."
+  },
+  "descripcion": "OpenAI lanzó Skydive en la app de ChatGPT para Mac: le hablas o le escribes y usa tu computadora en tiempo real, con video en vivo de la pantalla en lugar de capturas. Según OpenAI responde hasta 17 veces más rápido que su función anterior. Por ahora para Pro (fuera de Europa, Suiza y Reino Unido) y Business Premium; Windows llegará pronto. Fuente y videos: OpenAI (openai.com/index/meet-skydive).",
+  "hashtags": ["#chatgpt", "#openai", "#inteligenciaartificial", "#skydive", "#tecnologia", "#noticiastech", "#DevMorado"]
+}

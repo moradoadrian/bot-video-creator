@@ -1,0 +1,1183 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    9.48,
+    12.75,
+    14.45,
+    15.57,
+    12.59,
+    11,
+    13.4
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "¿Te",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "escribe",
+        "inicio": 0.16,
+        "fin": 0.48
+      },
+      {
+        "texto": "un",
+        "inicio": 0.52,
+        "fin": 0.56
+      },
+      {
+        "texto": "desconocido",
+        "inicio": 0.64,
+        "fin": 1.28
+      },
+      {
+        "texto": "ofreciéndote",
+        "inicio": 1.36,
+        "fin": 1.92
+      },
+      {
+        "texto": "dinero",
+        "inicio": 2,
+        "fin": 2.24
+      },
+      {
+        "texto": "fácil?",
+        "inicio": 2.32,
+        "fin": 3
+      },
+      {
+        "texto": "Ahora",
+        "inicio": 3.28,
+        "fin": 3.52
+      },
+      {
+        "texto": "WhatsApp",
+        "inicio": 3.76,
+        "fin": 4
+      },
+      {
+        "texto": "pausa",
+        "inicio": 4.16,
+        "fin": 4.4
+      },
+      {
+        "texto": "la",
+        "inicio": 4.48,
+        "fin": 4.56
+      },
+      {
+        "texto": "conversación",
+        "inicio": 4.64,
+        "fin": 5.28
+      },
+      {
+        "texto": "y",
+        "inicio": 5.36,
+        "fin": 5.4
+      },
+      {
+        "texto": "te",
+        "inicio": 5.44,
+        "fin": 5.52
+      },
+      {
+        "texto": "avisa",
+        "inicio": 5.6,
+        "fin": 5.92
+      },
+      {
+        "texto": "antes",
+        "inicio": 6.08,
+        "fin": 6.4
+      },
+      {
+        "texto": "de",
+        "inicio": 6.44,
+        "fin": 6.48
+      },
+      {
+        "texto": "que",
+        "inicio": 6.52,
+        "fin": 6.56
+      },
+      {
+        "texto": "caigas.",
+        "inicio": 6.64,
+        "fin": 7.28
+      },
+      {
+        "texto": "Se",
+        "inicio": 7.44,
+        "fin": 7.6
+      },
+      {
+        "texto": "llama",
+        "inicio": 7.64,
+        "fin": 7.92
+      },
+      {
+        "texto": "Alerta",
+        "inicio": 8.08,
+        "fin": 8.56
+      },
+      {
+        "texto": "de",
+        "inicio": 8.64,
+        "fin": 8.68
+      },
+      {
+        "texto": "estafas.",
+        "inicio": 8.72,
+        "fin": 9.44
+      }
+    ],
+    [
+      {
+        "texto": "Según",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "Xataka,",
+        "inicio": 0.4,
+        "fin": 1.12
+      },
+      {
+        "texto": "Meta",
+        "inicio": 1.2,
+        "fin": 1.44
+      },
+      {
+        "texto": "empezó",
+        "inicio": 1.52,
+        "fin": 1.787
+      },
+      {
+        "texto": "a",
+        "inicio": 1.813,
+        "fin": 1.84
+      },
+      {
+        "texto": "desplegar",
+        "inicio": 1.92,
+        "fin": 2.4
+      },
+      {
+        "texto": "Alerta",
+        "inicio": 2.48,
+        "fin": 2.88
+      },
+      {
+        "texto": "de",
+        "inicio": 2.92,
+        "fin": 2.96
+      },
+      {
+        "texto": "estafas",
+        "inicio": 3.08,
+        "fin": 3.44
+      },
+      {
+        "texto": "en",
+        "inicio": 3.52,
+        "fin": 3.6
+      },
+      {
+        "texto": "WhatsApp.",
+        "inicio": 3.68,
+        "fin": 4.8
+      },
+      {
+        "texto": "Si",
+        "inicio": 4.84,
+        "fin": 4.88
+      },
+      {
+        "texto": "alguien",
+        "inicio": 4.96,
+        "fin": 5.2
+      },
+      {
+        "texto": "que",
+        "inicio": 5.28,
+        "fin": 5.36
+      },
+      {
+        "texto": "no",
+        "inicio": 5.44,
+        "fin": 5.6
+      },
+      {
+        "texto": "tienes",
+        "inicio": 5.68,
+        "fin": 5.84
+      },
+      {
+        "texto": "en",
+        "inicio": 5.88,
+        "fin": 5.92
+      },
+      {
+        "texto": "tus",
+        "inicio": 6,
+        "fin": 6.08
+      },
+      {
+        "texto": "contactos",
+        "inicio": 6.16,
+        "fin": 6.72
+      },
+      {
+        "texto": "te",
+        "inicio": 6.8,
+        "fin": 6.88
+      },
+      {
+        "texto": "manda",
+        "inicio": 7.04,
+        "fin": 7.2
+      },
+      {
+        "texto": "algo",
+        "inicio": 7.32,
+        "fin": 7.44
+      },
+      {
+        "texto": "que",
+        "inicio": 7.52,
+        "fin": 7.6
+      },
+      {
+        "texto": "parece",
+        "inicio": 7.72,
+        "fin": 7.92
+      },
+      {
+        "texto": "fraude,",
+        "inicio": 8,
+        "fin": 8.72
+      },
+      {
+        "texto": "la",
+        "inicio": 8.76,
+        "fin": 8.8
+      },
+      {
+        "texto": "app",
+        "inicio": 8.88,
+        "fin": 9.2
+      },
+      {
+        "texto": "pausa",
+        "inicio": 9.28,
+        "fin": 9.52
+      },
+      {
+        "texto": "la",
+        "inicio": 9.56,
+        "fin": 9.6
+      },
+      {
+        "texto": "conversación",
+        "inicio": 9.68,
+        "fin": 10.4
+      },
+      {
+        "texto": "y",
+        "inicio": 10.44,
+        "fin": 10.48
+      },
+      {
+        "texto": "te",
+        "inicio": 10.56,
+        "fin": 10.64
+      },
+      {
+        "texto": "muestra",
+        "inicio": 10.68,
+        "fin": 11.04
+      },
+      {
+        "texto": "datos",
+        "inicio": 11.24,
+        "fin": 11.44
+      },
+      {
+        "texto": "para",
+        "inicio": 11.52,
+        "fin": 11.6
+      },
+      {
+        "texto": "decidir.",
+        "inicio": 11.72,
+        "fin": 12.8
+      }
+    ],
+    [
+      {
+        "texto": "La",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "app",
+        "inicio": 0.16,
+        "fin": 0.4
+      },
+      {
+        "texto": "te",
+        "inicio": 0.44,
+        "fin": 0.48
+      },
+      {
+        "texto": "enseña,",
+        "inicio": 0.68,
+        "fin": 1.227
+      },
+      {
+        "texto": "por",
+        "inicio": 1.253,
+        "fin": 1.28
+      },
+      {
+        "texto": "ejemplo,",
+        "inicio": 1.36,
+        "fin": 2.2
+      },
+      {
+        "texto": "desde",
+        "inicio": 2.24,
+        "fin": 2.48
+      },
+      {
+        "texto": "dónde",
+        "inicio": 2.52,
+        "fin": 2.72
+      },
+      {
+        "texto": "escribe",
+        "inicio": 2.8,
+        "fin": 3.2
+      },
+      {
+        "texto": "esa",
+        "inicio": 3.28,
+        "fin": 3.44
+      },
+      {
+        "texto": "persona",
+        "inicio": 3.52,
+        "fin": 4.08
+      },
+      {
+        "texto": "y",
+        "inicio": 4.16,
+        "fin": 4.32
+      },
+      {
+        "texto": "qué",
+        "inicio": 4.4,
+        "fin": 4.48
+      },
+      {
+        "texto": "grupos",
+        "inicio": 4.56,
+        "fin": 4.88
+      },
+      {
+        "texto": "tienen",
+        "inicio": 4.96,
+        "fin": 5.2
+      },
+      {
+        "texto": "en",
+        "inicio": 5.24,
+        "fin": 5.28
+      },
+      {
+        "texto": "común.",
+        "inicio": 5.36,
+        "fin": 6.453
+      },
+      {
+        "texto": "Después",
+        "inicio": 6.507,
+        "fin": 6.96
+      },
+      {
+        "texto": "puedes",
+        "inicio": 7.013,
+        "fin": 7.28
+      },
+      {
+        "texto": "bloquear",
+        "inicio": 7.4,
+        "fin": 7.84
+      },
+      {
+        "texto": "y",
+        "inicio": 7.88,
+        "fin": 7.92
+      },
+      {
+        "texto": "denunciar,",
+        "inicio": 8.04,
+        "fin": 9
+      },
+      {
+        "texto": "o",
+        "inicio": 9.04,
+        "fin": 9.2
+      },
+      {
+        "texto": "seguir",
+        "inicio": 9.28,
+        "fin": 9.44
+      },
+      {
+        "texto": "la",
+        "inicio": 9.52,
+        "fin": 9.6
+      },
+      {
+        "texto": "conversación",
+        "inicio": 9.68,
+        "fin": 10.24
+      },
+      {
+        "texto": "si",
+        "inicio": 10.28,
+        "fin": 10.32
+      },
+      {
+        "texto": "te",
+        "inicio": 10.4,
+        "fin": 10.48
+      },
+      {
+        "texto": "parece",
+        "inicio": 10.6,
+        "fin": 10.8
+      },
+      {
+        "texto": "confiable.",
+        "inicio": 10.92,
+        "fin": 11.867
+      },
+      {
+        "texto": "La",
+        "inicio": 11.893,
+        "fin": 11.92
+      },
+      {
+        "texto": "decisión",
+        "inicio": 12,
+        "fin": 12.64
+      },
+      {
+        "texto": "sigue",
+        "inicio": 12.72,
+        "fin": 12.96
+      },
+      {
+        "texto": "siendo",
+        "inicio": 13.04,
+        "fin": 13.28
+      },
+      {
+        "texto": "tuya.",
+        "inicio": 13.36,
+        "fin": 14.48
+      }
+    ],
+    [
+      {
+        "texto": "WhatsApp",
+        "inicio": 0,
+        "fin": 0.48
+      },
+      {
+        "texto": "usa",
+        "inicio": 0.56,
+        "fin": 0.8
+      },
+      {
+        "texto": "cifrado",
+        "inicio": 0.84,
+        "fin": 1.28
+      },
+      {
+        "texto": "de",
+        "inicio": 1.32,
+        "fin": 1.36
+      },
+      {
+        "texto": "extremo",
+        "inicio": 1.44,
+        "fin": 1.96
+      },
+      {
+        "texto": "a",
+        "inicio": 2,
+        "fin": 2.04
+      },
+      {
+        "texto": "extremo,",
+        "inicio": 2.08,
+        "fin": 2.88
+      },
+      {
+        "texto": "pero",
+        "inicio": 3,
+        "fin": 3.28
+      },
+      {
+        "texto": "según",
+        "inicio": 3.36,
+        "fin": 3.6
+      },
+      {
+        "texto": "Meta,",
+        "inicio": 3.68,
+        "fin": 4.32
+      },
+      {
+        "texto": "un",
+        "inicio": 4.4,
+        "fin": 4.48
+      },
+      {
+        "texto": "modelo",
+        "inicio": 4.64,
+        "fin": 4.8
+      },
+      {
+        "texto": "de",
+        "inicio": 4.84,
+        "fin": 4.88
+      },
+      {
+        "texto": "inteligencia",
+        "inicio": 4.96,
+        "fin": 5.44
+      },
+      {
+        "texto": "artificial",
+        "inicio": 5.52,
+        "fin": 6.16
+      },
+      {
+        "texto": "analiza",
+        "inicio": 6.28,
+        "fin": 6.64
+      },
+      {
+        "texto": "los",
+        "inicio": 6.72,
+        "fin": 6.8
+      },
+      {
+        "texto": "mensajes",
+        "inicio": 6.92,
+        "fin": 7.28
+      },
+      {
+        "texto": "localmente,",
+        "inicio": 7.36,
+        "fin": 8.373
+      },
+      {
+        "texto": "en",
+        "inicio": 8.427,
+        "fin": 8.48
+      },
+      {
+        "texto": "tu",
+        "inicio": 8.52,
+        "fin": 8.56
+      },
+      {
+        "texto": "celular,",
+        "inicio": 8.64,
+        "fin": 9.4
+      },
+      {
+        "texto": "justo",
+        "inicio": 9.44,
+        "fin": 9.8
+      },
+      {
+        "texto": "antes",
+        "inicio": 9.84,
+        "fin": 10.08
+      },
+      {
+        "texto": "de",
+        "inicio": 10.12,
+        "fin": 10.16
+      },
+      {
+        "texto": "mostrártelos.",
+        "inicio": 10.24,
+        "fin": 11.56
+      },
+      {
+        "texto": "La",
+        "inicio": 11.6,
+        "fin": 11.68
+      },
+      {
+        "texto": "IA",
+        "inicio": 11.84,
+        "fin": 12.08
+      },
+      {
+        "texto": "solo",
+        "inicio": 12.16,
+        "fin": 12.32
+      },
+      {
+        "texto": "avisa:",
+        "inicio": 12.4,
+        "fin": 13.28
+      },
+      {
+        "texto": "no",
+        "inicio": 13.36,
+        "fin": 13.44
+      },
+      {
+        "texto": "envía",
+        "inicio": 13.52,
+        "fin": 13.76
+      },
+      {
+        "texto": "denuncias",
+        "inicio": 13.84,
+        "fin": 14.32
+      },
+      {
+        "texto": "por",
+        "inicio": 14.36,
+        "fin": 14.4
+      },
+      {
+        "texto": "su",
+        "inicio": 14.48,
+        "fin": 14.56
+      },
+      {
+        "texto": "cuenta.",
+        "inicio": 14.6,
+        "fin": 15.6
+      }
+    ],
+    [
+      {
+        "texto": "Es",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "opcional",
+        "inicio": 0.28,
+        "fin": 0.8
+      },
+      {
+        "texto": "y",
+        "inicio": 0.88,
+        "fin": 0.96
+      },
+      {
+        "texto": "llega",
+        "inicio": 1.04,
+        "fin": 1.36
+      },
+      {
+        "texto": "poco",
+        "inicio": 1.4,
+        "fin": 1.6
+      },
+      {
+        "texto": "a",
+        "inicio": 1.68,
+        "fin": 1.76
+      },
+      {
+        "texto": "poco.",
+        "inicio": 1.8,
+        "fin": 2.52
+      },
+      {
+        "texto": "Tendrás",
+        "inicio": 2.56,
+        "fin": 2.8
+      },
+      {
+        "texto": "que",
+        "inicio": 2.88,
+        "fin": 2.96
+      },
+      {
+        "texto": "prenderla",
+        "inicio": 3.04,
+        "fin": 3.44
+      },
+      {
+        "texto": "tú:",
+        "inicio": 3.52,
+        "fin": 4.2
+      },
+      {
+        "texto": "entra",
+        "inicio": 4.24,
+        "fin": 4.48
+      },
+      {
+        "texto": "a",
+        "inicio": 4.52,
+        "fin": 4.56
+      },
+      {
+        "texto": "Configuración,",
+        "inicio": 4.72,
+        "fin": 5.64
+      },
+      {
+        "texto": "luego",
+        "inicio": 5.68,
+        "fin": 6
+      },
+      {
+        "texto": "Cuenta",
+        "inicio": 6.04,
+        "fin": 6.64
+      },
+      {
+        "texto": "y",
+        "inicio": 6.72,
+        "fin": 6.76
+      },
+      {
+        "texto": "después",
+        "inicio": 6.8,
+        "fin": 7.36
+      },
+      {
+        "texto": "Alerta",
+        "inicio": 7.44,
+        "fin": 7.84
+      },
+      {
+        "texto": "de",
+        "inicio": 7.88,
+        "fin": 7.92
+      },
+      {
+        "texto": "estafas.",
+        "inicio": 8.04,
+        "fin": 9.08
+      },
+      {
+        "texto": "Si",
+        "inicio": 9.12,
+        "fin": 9.2
+      },
+      {
+        "texto": "aún",
+        "inicio": 9.24,
+        "fin": 9.32
+      },
+      {
+        "texto": "no",
+        "inicio": 9.36,
+        "fin": 9.44
+      },
+      {
+        "texto": "te",
+        "inicio": 9.48,
+        "fin": 9.52
+      },
+      {
+        "texto": "aparece,",
+        "inicio": 9.6,
+        "fin": 10.32
+      },
+      {
+        "texto": "todavía",
+        "inicio": 10.4,
+        "fin": 10.72
+      },
+      {
+        "texto": "no",
+        "inicio": 10.76,
+        "fin": 10.8
+      },
+      {
+        "texto": "te",
+        "inicio": 10.88,
+        "fin": 10.96
+      },
+      {
+        "texto": "llega",
+        "inicio": 11.013,
+        "fin": 11.147
+      },
+      {
+        "texto": "el",
+        "inicio": 11.173,
+        "fin": 11.2
+      },
+      {
+        "texto": "despliegue.",
+        "inicio": 11.32,
+        "fin": 12.64
+      }
+    ],
+    [
+      {
+        "texto": "Aquí",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "viene",
+        "inicio": 0.32,
+        "fin": 0.48
+      },
+      {
+        "texto": "lo",
+        "inicio": 0.56,
+        "fin": 0.64
+      },
+      {
+        "texto": "malo:",
+        "inicio": 0.72,
+        "fin": 1.36
+      },
+      {
+        "texto": "el",
+        "inicio": 1.44,
+        "fin": 1.52
+      },
+      {
+        "texto": "despliegue",
+        "inicio": 1.64,
+        "fin": 2.16
+      },
+      {
+        "texto": "empieza",
+        "inicio": 2.24,
+        "fin": 2.56
+      },
+      {
+        "texto": "en",
+        "inicio": 2.64,
+        "fin": 2.72
+      },
+      {
+        "texto": "países",
+        "inicio": 2.8,
+        "fin": 3.12
+      },
+      {
+        "texto": "de",
+        "inicio": 3.16,
+        "fin": 3.2
+      },
+      {
+        "texto": "habla",
+        "inicio": 3.28,
+        "fin": 3.44
+      },
+      {
+        "texto": "inglesa.",
+        "inicio": 3.64,
+        "fin": 4.533
+      },
+      {
+        "texto": "Meta",
+        "inicio": 4.667,
+        "fin": 4.8
+      },
+      {
+        "texto": "dice",
+        "inicio": 4.92,
+        "fin": 5.04
+      },
+      {
+        "texto": "que",
+        "inicio": 5.12,
+        "fin": 5.2
+      },
+      {
+        "texto": "trabaja",
+        "inicio": 5.24,
+        "fin": 5.6
+      },
+      {
+        "texto": "para",
+        "inicio": 5.68,
+        "fin": 5.76
+      },
+      {
+        "texto": "llevarla",
+        "inicio": 5.84,
+        "fin": 6.24
+      },
+      {
+        "texto": "a",
+        "inicio": 6.32,
+        "fin": 6.4
+      },
+      {
+        "texto": "más",
+        "inicio": 6.44,
+        "fin": 6.56
+      },
+      {
+        "texto": "idiomas",
+        "inicio": 6.64,
+        "fin": 7.04
+      },
+      {
+        "texto": "el",
+        "inicio": 7.08,
+        "fin": 7.12
+      },
+      {
+        "texto": "año",
+        "inicio": 7.2,
+        "fin": 7.36
+      },
+      {
+        "texto": "que",
+        "inicio": 7.4,
+        "fin": 7.44
+      },
+      {
+        "texto": "viene,",
+        "inicio": 7.52,
+        "fin": 8.04
+      },
+      {
+        "texto": "pero",
+        "inicio": 8.08,
+        "fin": 8.4
+      },
+      {
+        "texto": "no",
+        "inicio": 8.48,
+        "fin": 8.56
+      },
+      {
+        "texto": "ha",
+        "inicio": 8.6,
+        "fin": 8.64
+      },
+      {
+        "texto": "dado",
+        "inicio": 8.68,
+        "fin": 8.96
+      },
+      {
+        "texto": "fecha",
+        "inicio": 9.12,
+        "fin": 9.28
+      },
+      {
+        "texto": "para",
+        "inicio": 9.36,
+        "fin": 9.44
+      },
+      {
+        "texto": "países",
+        "inicio": 9.52,
+        "fin": 9.84
+      },
+      {
+        "texto": "como",
+        "inicio": 9.92,
+        "fin": 10
+      },
+      {
+        "texto": "el",
+        "inicio": 10.04,
+        "fin": 10.08
+      },
+      {
+        "texto": "nuestro.",
+        "inicio": 10.16,
+        "fin": 11.04
+      }
+    ],
+    [
+      {
+        "texto": "Mientras",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "llega,",
+        "inicio": 0.4,
+        "fin": 0.92
+      },
+      {
+        "texto": "no",
+        "inicio": 0.96,
+        "fin": 1.04
+      },
+      {
+        "texto": "respondas",
+        "inicio": 1.12,
+        "fin": 1.6
+      },
+      {
+        "texto": "ofertas",
+        "inicio": 1.68,
+        "fin": 2.08
+      },
+      {
+        "texto": "raras,",
+        "inicio": 2.2,
+        "fin": 2.68
+      },
+      {
+        "texto": "bloquea",
+        "inicio": 2.72,
+        "fin": 3.013
+      },
+      {
+        "texto": "el",
+        "inicio": 3.067,
+        "fin": 3.12
+      },
+      {
+        "texto": "número",
+        "inicio": 3.16,
+        "fin": 3.52
+      },
+      {
+        "texto": "y",
+        "inicio": 3.6,
+        "fin": 3.64
+      },
+      {
+        "texto": "activa",
+        "inicio": 3.68,
+        "fin": 4.04
+      },
+      {
+        "texto": "la",
+        "inicio": 4.08,
+        "fin": 4.16
+      },
+      {
+        "texto": "verificación",
+        "inicio": 4.24,
+        "fin": 4.8
+      },
+      {
+        "texto": "en",
+        "inicio": 4.88,
+        "fin": 4.96
+      },
+      {
+        "texto": "dos",
+        "inicio": 5.08,
+        "fin": 5.2
+      },
+      {
+        "texto": "pasos.",
+        "inicio": 5.32,
+        "fin": 6.267
+      },
+      {
+        "texto": "Dime",
+        "inicio": 6.293,
+        "fin": 6.4
+      },
+      {
+        "texto": "en",
+        "inicio": 6.427,
+        "fin": 6.453
+      },
+      {
+        "texto": "los",
+        "inicio": 6.48,
+        "fin": 6.56
+      },
+      {
+        "texto": "comentarios:",
+        "inicio": 6.64,
+        "fin": 7.54
+      },
+      {
+        "texto": "¿la",
+        "inicio": 7.56,
+        "fin": 7.6
+      },
+      {
+        "texto": "activarías?",
+        "inicio": 7.72,
+        "fin": 8.92
+      },
+      {
+        "texto": "Soy",
+        "inicio": 8.96,
+        "fin": 9.12
+      },
+      {
+        "texto": "DevMorado,",
+        "inicio": 9.2,
+        "fin": 9.88
+      },
+      {
+        "texto": "y",
+        "inicio": 9.92,
+        "fin": 9.96
+      },
+      {
+        "texto": "aquí",
+        "inicio": 10,
+        "fin": 10.12
+      },
+      {
+        "texto": "te",
+        "inicio": 10.16,
+        "fin": 10.2
+      },
+      {
+        "texto": "explico",
+        "inicio": 10.24,
+        "fin": 10.56
+      },
+      {
+        "texto": "la",
+        "inicio": 10.64,
+        "fin": 10.72
+      },
+      {
+        "texto": "tecnología",
+        "inicio": 10.76,
+        "fin": 11.52
+      },
+      {
+        "texto": "sin",
+        "inicio": 11.64,
+        "fin": 11.76
+      },
+      {
+        "texto": "rollos.",
+        "inicio": 11.84,
+        "fin": 12.6
+      },
+      {
+        "texto": "Síguenos.",
+        "inicio": 12.64,
+        "fin": 13.44
+      }
+    ]
+  ]
+}

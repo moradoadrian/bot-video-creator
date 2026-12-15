@@ -1,0 +1,1143 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    8.67,
+    12.43,
+    12.83,
+    14.03,
+    10.19,
+    13.79,
+    13.64
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "Tesla",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "dice",
+        "inicio": 0.44,
+        "fin": 0.56
+      },
+      {
+        "texto": "que",
+        "inicio": 0.64,
+        "fin": 0.72
+      },
+      {
+        "texto": "la",
+        "inicio": 0.8,
+        "fin": 0.88
+      },
+      {
+        "texto": "UE",
+        "inicio": 1.04,
+        "fin": 1.52
+      },
+      {
+        "texto": "aprobó",
+        "inicio": 1.6,
+        "fin": 1.92
+      },
+      {
+        "texto": "su",
+        "inicio": 2,
+        "fin": 2.16
+      },
+      {
+        "texto": "FSD",
+        "inicio": 2.24,
+        "fin": 2.96
+      },
+      {
+        "texto": "en",
+        "inicio": 3.08,
+        "fin": 3.2
+      },
+      {
+        "texto": "toda",
+        "inicio": 3.28,
+        "fin": 3.44
+      },
+      {
+        "texto": "Europa.",
+        "inicio": 3.52,
+        "fin": 4.32
+      },
+      {
+        "texto": "Pero",
+        "inicio": 4.36,
+        "fin": 4.56
+      },
+      {
+        "texto": "ojo:",
+        "inicio": 4.64,
+        "fin": 5.28
+      },
+      {
+        "texto": "por",
+        "inicio": 5.36,
+        "fin": 5.44
+      },
+      {
+        "texto": "ahora",
+        "inicio": 5.52,
+        "fin": 5.92
+      },
+      {
+        "texto": "solo",
+        "inicio": 5.96,
+        "fin": 6.24
+      },
+      {
+        "texto": "lo",
+        "inicio": 6.32,
+        "fin": 6.4
+      },
+      {
+        "texto": "dice",
+        "inicio": 6.48,
+        "fin": 6.64
+      },
+      {
+        "texto": "Tesla.",
+        "inicio": 6.8,
+        "fin": 7.6
+      },
+      {
+        "texto": "¿Y",
+        "inicio": 7.627,
+        "fin": 7.68
+      },
+      {
+        "texto": "México?",
+        "inicio": 7.76,
+        "fin": 8.64
+      }
+    ],
+    [
+      {
+        "texto": "Según",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "Xataka,",
+        "inicio": 0.36,
+        "fin": 1.04
+      },
+      {
+        "texto": "la",
+        "inicio": 1.12,
+        "fin": 1.2
+      },
+      {
+        "texto": "cuenta",
+        "inicio": 1.28,
+        "fin": 1.52
+      },
+      {
+        "texto": "de",
+        "inicio": 1.56,
+        "fin": 1.6
+      },
+      {
+        "texto": "Tesla",
+        "inicio": 1.68,
+        "fin": 2
+      },
+      {
+        "texto": "para",
+        "inicio": 2.08,
+        "fin": 2.16
+      },
+      {
+        "texto": "Europa,",
+        "inicio": 2.24,
+        "fin": 2.8
+      },
+      {
+        "texto": "Oriente",
+        "inicio": 2.84,
+        "fin": 3.2
+      },
+      {
+        "texto": "Medio",
+        "inicio": 3.28,
+        "fin": 3.6
+      },
+      {
+        "texto": "y",
+        "inicio": 3.68,
+        "fin": 3.76
+      },
+      {
+        "texto": "África",
+        "inicio": 3.84,
+        "fin": 4.48
+      },
+      {
+        "texto": "publicó",
+        "inicio": 4.56,
+        "fin": 4.92
+      },
+      {
+        "texto": "en",
+        "inicio": 4.96,
+        "fin": 5.12
+      },
+      {
+        "texto": "X",
+        "inicio": 5.36,
+        "fin": 5.52
+      },
+      {
+        "texto": "que",
+        "inicio": 5.56,
+        "fin": 5.6
+      },
+      {
+        "texto": "los",
+        "inicio": 5.68,
+        "fin": 5.84
+      },
+      {
+        "texto": "países",
+        "inicio": 5.92,
+        "fin": 6.24
+      },
+      {
+        "texto": "de",
+        "inicio": 6.28,
+        "fin": 6.32
+      },
+      {
+        "texto": "la",
+        "inicio": 6.4,
+        "fin": 6.56
+      },
+      {
+        "texto": "UE",
+        "inicio": 6.64,
+        "fin": 7.2
+      },
+      {
+        "texto": "votaron",
+        "inicio": 7.28,
+        "fin": 7.6
+      },
+      {
+        "texto": "a",
+        "inicio": 7.68,
+        "fin": 7.76
+      },
+      {
+        "texto": "favor",
+        "inicio": 7.96,
+        "fin": 8.16
+      },
+      {
+        "texto": "de",
+        "inicio": 8.2,
+        "fin": 8.24
+      },
+      {
+        "texto": "aprobar",
+        "inicio": 8.36,
+        "fin": 8.64
+      },
+      {
+        "texto": "su",
+        "inicio": 8.72,
+        "fin": 8.8
+      },
+      {
+        "texto": "sistema",
+        "inicio": 8.84,
+        "fin": 9.2
+      },
+      {
+        "texto": "de",
+        "inicio": 9.24,
+        "fin": 9.28
+      },
+      {
+        "texto": "asistencia",
+        "inicio": 9.36,
+        "fin": 9.84
+      },
+      {
+        "texto": "a",
+        "inicio": 9.867,
+        "fin": 9.893
+      },
+      {
+        "texto": "la",
+        "inicio": 9.92,
+        "fin": 10
+      },
+      {
+        "texto": "conducción",
+        "inicio": 10.08,
+        "fin": 10.64
+      },
+      {
+        "texto": "en",
+        "inicio": 10.76,
+        "fin": 10.88
+      },
+      {
+        "texto": "todo",
+        "inicio": 10.96,
+        "fin": 11.12
+      },
+      {
+        "texto": "el",
+        "inicio": 11.16,
+        "fin": 11.2
+      },
+      {
+        "texto": "continente.",
+        "inicio": 11.28,
+        "fin": 12.48
+      }
+    ],
+    [
+      {
+        "texto": "Se",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "necesitaba",
+        "inicio": 0.2,
+        "fin": 0.8
+      },
+      {
+        "texto": "mayoría",
+        "inicio": 0.92,
+        "fin": 1.28
+      },
+      {
+        "texto": "cualificada:",
+        "inicio": 1.32,
+        "fin": 2.587
+      },
+      {
+        "texto": "quince",
+        "inicio": 2.613,
+        "fin": 2.88
+      },
+      {
+        "texto": "de",
+        "inicio": 2.96,
+        "fin": 3
+      },
+      {
+        "texto": "los",
+        "inicio": 3.04,
+        "fin": 3.2
+      },
+      {
+        "texto": "veintisiete",
+        "inicio": 3.24,
+        "fin": 3.76
+      },
+      {
+        "texto": "países,",
+        "inicio": 3.84,
+        "fin": 4.507
+      },
+      {
+        "texto": "que",
+        "inicio": 4.533,
+        "fin": 4.56
+      },
+      {
+        "texto": "sumen",
+        "inicio": 4.64,
+        "fin": 4.88
+      },
+      {
+        "texto": "al",
+        "inicio": 4.96,
+        "fin": 5.04
+      },
+      {
+        "texto": "menos",
+        "inicio": 5.16,
+        "fin": 5.44
+      },
+      {
+        "texto": "el",
+        "inicio": 5.52,
+        "fin": 5.6
+      },
+      {
+        "texto": "sesenta",
+        "inicio": 5.72,
+        "fin": 6.08
+      },
+      {
+        "texto": "y",
+        "inicio": 6.16,
+        "fin": 6.24
+      },
+      {
+        "texto": "cinco",
+        "inicio": 6.36,
+        "fin": 6.56
+      },
+      {
+        "texto": "por",
+        "inicio": 6.64,
+        "fin": 6.72
+      },
+      {
+        "texto": "ciento",
+        "inicio": 6.8,
+        "fin": 7.04
+      },
+      {
+        "texto": "de",
+        "inicio": 7.08,
+        "fin": 7.12
+      },
+      {
+        "texto": "la",
+        "inicio": 7.2,
+        "fin": 7.28
+      },
+      {
+        "texto": "población.",
+        "inicio": 7.32,
+        "fin": 8.613
+      },
+      {
+        "texto": "Doce",
+        "inicio": 8.667,
+        "fin": 8.88
+      },
+      {
+        "texto": "ya",
+        "inicio": 8.96,
+        "fin": 9.04
+      },
+      {
+        "texto": "lo",
+        "inicio": 9.08,
+        "fin": 9.12
+      },
+      {
+        "texto": "permitían,",
+        "inicio": 9.2,
+        "fin": 9.973
+      },
+      {
+        "texto": "con",
+        "inicio": 10.027,
+        "fin": 10.08
+      },
+      {
+        "texto": "cerca",
+        "inicio": 10.16,
+        "fin": 10.32
+      },
+      {
+        "texto": "del",
+        "inicio": 10.4,
+        "fin": 10.48
+      },
+      {
+        "texto": "veintiocho",
+        "inicio": 10.52,
+        "fin": 11.04
+      },
+      {
+        "texto": "punto",
+        "inicio": 11.08,
+        "fin": 11.36
+      },
+      {
+        "texto": "siete",
+        "inicio": 11.4,
+        "fin": 11.6
+      },
+      {
+        "texto": "por",
+        "inicio": 11.68,
+        "fin": 11.76
+      },
+      {
+        "texto": "ciento.",
+        "inicio": 11.84,
+        "fin": 12.88
+      }
+    ],
+    [
+      {
+        "texto": "Falta",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "que",
+        "inicio": 0.36,
+        "fin": 0.4
+      },
+      {
+        "texto": "la",
+        "inicio": 0.48,
+        "fin": 0.52
+      },
+      {
+        "texto": "Comisión",
+        "inicio": 0.56,
+        "fin": 0.96
+      },
+      {
+        "texto": "Europea",
+        "inicio": 1.2,
+        "fin": 1.52
+      },
+      {
+        "texto": "publique",
+        "inicio": 1.6,
+        "fin": 1.92
+      },
+      {
+        "texto": "la",
+        "inicio": 1.96,
+        "fin": 2
+      },
+      {
+        "texto": "decisión",
+        "inicio": 2.08,
+        "fin": 2.48
+      },
+      {
+        "texto": "formal,",
+        "inicio": 2.56,
+        "fin": 3.24
+      },
+      {
+        "texto": "y",
+        "inicio": 3.28,
+        "fin": 3.44
+      },
+      {
+        "texto": "Tesla",
+        "inicio": 3.6,
+        "fin": 3.76
+      },
+      {
+        "texto": "dice",
+        "inicio": 3.92,
+        "fin": 4.08
+      },
+      {
+        "texto": "que",
+        "inicio": 4.16,
+        "fin": 4.24
+      },
+      {
+        "texto": "entonces",
+        "inicio": 4.4,
+        "fin": 4.96
+      },
+      {
+        "texto": "empezará",
+        "inicio": 5.04,
+        "fin": 5.44
+      },
+      {
+        "texto": "el",
+        "inicio": 5.48,
+        "fin": 5.52
+      },
+      {
+        "texto": "despliegue.",
+        "inicio": 5.64,
+        "fin": 6.84
+      },
+      {
+        "texto": "Además",
+        "inicio": 6.88,
+        "fin": 7.36
+      },
+      {
+        "texto": "sigue",
+        "inicio": 7.44,
+        "fin": 7.68
+      },
+      {
+        "texto": "siendo",
+        "inicio": 7.72,
+        "fin": 8
+      },
+      {
+        "texto": "supervisado:",
+        "inicio": 8.08,
+        "fin": 9.08
+      },
+      {
+        "texto": "el",
+        "inicio": 9.12,
+        "fin": 9.2
+      },
+      {
+        "texto": "conductor",
+        "inicio": 9.28,
+        "fin": 9.68
+      },
+      {
+        "texto": "mantiene",
+        "inicio": 9.72,
+        "fin": 10.16
+      },
+      {
+        "texto": "la",
+        "inicio": 10.24,
+        "fin": 10.32
+      },
+      {
+        "texto": "responsabilidad",
+        "inicio": 10.52,
+        "fin": 11.28
+      },
+      {
+        "texto": "y",
+        "inicio": 11.36,
+        "fin": 11.4
+      },
+      {
+        "texto": "debe",
+        "inicio": 11.44,
+        "fin": 11.6
+      },
+      {
+        "texto": "estar",
+        "inicio": 11.68,
+        "fin": 11.92
+      },
+      {
+        "texto": "atento",
+        "inicio": 12,
+        "fin": 12.56
+      },
+      {
+        "texto": "todo",
+        "inicio": 12.68,
+        "fin": 12.8
+      },
+      {
+        "texto": "el",
+        "inicio": 12.88,
+        "fin": 12.96
+      },
+      {
+        "texto": "tiempo.",
+        "inicio": 13,
+        "fin": 14.08
+      }
+    ],
+    [
+      {
+        "texto": "La",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "espera",
+        "inicio": 0.24,
+        "fin": 0.48
+      },
+      {
+        "texto": "fue",
+        "inicio": 0.52,
+        "fin": 0.64
+      },
+      {
+        "texto": "larga:",
+        "inicio": 0.72,
+        "fin": 1.52
+      },
+      {
+        "texto": "la",
+        "inicio": 1.6,
+        "fin": 1.68
+      },
+      {
+        "texto": "votación",
+        "inicio": 1.733,
+        "fin": 2.08
+      },
+      {
+        "texto": "se",
+        "inicio": 2.12,
+        "fin": 2.16
+      },
+      {
+        "texto": "esperaba",
+        "inicio": 2.28,
+        "fin": 2.56
+      },
+      {
+        "texto": "en",
+        "inicio": 2.6,
+        "fin": 2.64
+      },
+      {
+        "texto": "octubre,",
+        "inicio": 2.76,
+        "fin": 3.44
+      },
+      {
+        "texto": "pasó",
+        "inicio": 3.56,
+        "fin": 3.72
+      },
+      {
+        "texto": "al",
+        "inicio": 3.76,
+        "fin": 3.84
+      },
+      {
+        "texto": "primero",
+        "inicio": 3.92,
+        "fin": 4.24
+      },
+      {
+        "texto": "de",
+        "inicio": 4.32,
+        "fin": 4.4
+      },
+      {
+        "texto": "diciembre",
+        "inicio": 4.44,
+        "fin": 5.04
+      },
+      {
+        "texto": "y",
+        "inicio": 5.12,
+        "fin": 5.2
+      },
+      {
+        "texto": "acabó",
+        "inicio": 5.28,
+        "fin": 5.56
+      },
+      {
+        "texto": "el",
+        "inicio": 5.6,
+        "fin": 5.76
+      },
+      {
+        "texto": "quince.",
+        "inicio": 5.8,
+        "fin": 6.76
+      },
+      {
+        "texto": "Musk",
+        "inicio": 6.8,
+        "fin": 7.12
+      },
+      {
+        "texto": "había",
+        "inicio": 7.2,
+        "fin": 7.36
+      },
+      {
+        "texto": "dicho",
+        "inicio": 7.4,
+        "fin": 7.6
+      },
+      {
+        "texto": "que",
+        "inicio": 7.68,
+        "fin": 7.72
+      },
+      {
+        "texto": "esperaba",
+        "inicio": 7.76,
+        "fin": 8.16
+      },
+      {
+        "texto": "la",
+        "inicio": 8.2,
+        "fin": 8.24
+      },
+      {
+        "texto": "aprobación",
+        "inicio": 8.28,
+        "fin": 8.88
+      },
+      {
+        "texto": "este",
+        "inicio": 8.96,
+        "fin": 9.2
+      },
+      {
+        "texto": "mes.",
+        "inicio": 9.28,
+        "fin": 10.24
+      }
+    ],
+    [
+      {
+        "texto": "¿Y",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "México?",
+        "inicio": 0.16,
+        "fin": 1.12
+      },
+      {
+        "texto": "La",
+        "inicio": 1.16,
+        "fin": 1.2
+      },
+      {
+        "texto": "nota",
+        "inicio": 1.28,
+        "fin": 1.44
+      },
+      {
+        "texto": "de",
+        "inicio": 1.48,
+        "fin": 1.52
+      },
+      {
+        "texto": "Xataka",
+        "inicio": 1.6,
+        "fin": 2.08
+      },
+      {
+        "texto": "habla",
+        "inicio": 2.16,
+        "fin": 2.32
+      },
+      {
+        "texto": "de",
+        "inicio": 2.4,
+        "fin": 2.44
+      },
+      {
+        "texto": "Europa",
+        "inicio": 2.48,
+        "fin": 2.96
+      },
+      {
+        "texto": "y",
+        "inicio": 3.04,
+        "fin": 3.12
+      },
+      {
+        "texto": "no",
+        "inicio": 3.2,
+        "fin": 3.28
+      },
+      {
+        "texto": "dice",
+        "inicio": 3.44,
+        "fin": 3.6
+      },
+      {
+        "texto": "nada",
+        "inicio": 3.68,
+        "fin": 3.92
+      },
+      {
+        "texto": "sobre",
+        "inicio": 3.96,
+        "fin": 4.16
+      },
+      {
+        "texto": "México",
+        "inicio": 4.24,
+        "fin": 4.64
+      },
+      {
+        "texto": "ni",
+        "inicio": 4.72,
+        "fin": 4.8
+      },
+      {
+        "texto": "Latinoamérica.",
+        "inicio": 4.88,
+        "fin": 6
+      },
+      {
+        "texto": "Por",
+        "inicio": 6.08,
+        "fin": 6.16
+      },
+      {
+        "texto": "ahora",
+        "inicio": 6.24,
+        "fin": 6.56
+      },
+      {
+        "texto": "no",
+        "inicio": 6.72,
+        "fin": 6.8
+      },
+      {
+        "texto": "hay",
+        "inicio": 6.88,
+        "fin": 6.96
+      },
+      {
+        "texto": "fecha",
+        "inicio": 7.04,
+        "fin": 7.36
+      },
+      {
+        "texto": "ni",
+        "inicio": 7.44,
+        "fin": 7.48
+      },
+      {
+        "texto": "anuncio",
+        "inicio": 7.52,
+        "fin": 7.92
+      },
+      {
+        "texto": "para",
+        "inicio": 8,
+        "fin": 8.08
+      },
+      {
+        "texto": "acá.",
+        "inicio": 8.16,
+        "fin": 8.88
+      },
+      {
+        "texto": "Allá,",
+        "inicio": 8.96,
+        "fin": 9.333
+      },
+      {
+        "texto": "además,",
+        "inicio": 9.387,
+        "fin": 9.893
+      },
+      {
+        "texto": "ya",
+        "inicio": 9.947,
+        "fin": 10
+      },
+      {
+        "texto": "no",
+        "inicio": 10.04,
+        "fin": 10.08
+      },
+      {
+        "texto": "se",
+        "inicio": 10.12,
+        "fin": 10.16
+      },
+      {
+        "texto": "llama",
+        "inicio": 10.24,
+        "fin": 10.56
+      },
+      {
+        "texto": "FSD,",
+        "inicio": 10.72,
+        "fin": 11.48
+      },
+      {
+        "texto": "sino",
+        "inicio": 11.52,
+        "fin": 11.92
+      },
+      {
+        "texto": "Tesla",
+        "inicio": 12.12,
+        "fin": 12.32
+      },
+      {
+        "texto": "Assisted",
+        "inicio": 12.4,
+        "fin": 12.88
+      },
+      {
+        "texto": "Driving.",
+        "inicio": 13.32,
+        "fin": 13.84
+      }
+    ],
+    [
+      {
+        "texto": "Por",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "ahora",
+        "inicio": 0.16,
+        "fin": 0.48
+      },
+      {
+        "texto": "Tesla",
+        "inicio": 0.64,
+        "fin": 0.8
+      },
+      {
+        "texto": "anuncia,",
+        "inicio": 0.88,
+        "fin": 1.68
+      },
+      {
+        "texto": "Europa",
+        "inicio": 1.76,
+        "fin": 2.24
+      },
+      {
+        "texto": "falta",
+        "inicio": 2.32,
+        "fin": 2.56
+      },
+      {
+        "texto": "que",
+        "inicio": 2.6,
+        "fin": 2.64
+      },
+      {
+        "texto": "confirme",
+        "inicio": 2.72,
+        "fin": 3.44
+      },
+      {
+        "texto": "y",
+        "inicio": 3.52,
+        "fin": 3.6
+      },
+      {
+        "texto": "México",
+        "inicio": 3.64,
+        "fin": 4.16
+      },
+      {
+        "texto": "sigue",
+        "inicio": 4.24,
+        "fin": 4.48
+      },
+      {
+        "texto": "sin",
+        "inicio": 4.56,
+        "fin": 4.64
+      },
+      {
+        "texto": "noticias.",
+        "inicio": 4.76,
+        "fin": 5.88
+      },
+      {
+        "texto": "Dime",
+        "inicio": 5.92,
+        "fin": 6.08
+      },
+      {
+        "texto": "en",
+        "inicio": 6.107,
+        "fin": 6.133
+      },
+      {
+        "texto": "los",
+        "inicio": 6.16,
+        "fin": 6.24
+      },
+      {
+        "texto": "comentarios:",
+        "inicio": 6.32,
+        "fin": 7.3
+      },
+      {
+        "texto": "¿te",
+        "inicio": 7.32,
+        "fin": 7.36
+      },
+      {
+        "texto": "subirías",
+        "inicio": 7.44,
+        "fin": 7.92
+      },
+      {
+        "texto": "a",
+        "inicio": 7.96,
+        "fin": 8
+      },
+      {
+        "texto": "un",
+        "inicio": 8.08,
+        "fin": 8.16
+      },
+      {
+        "texto": "coche",
+        "inicio": 8.24,
+        "fin": 8.48
+      },
+      {
+        "texto": "con",
+        "inicio": 8.56,
+        "fin": 8.64
+      },
+      {
+        "texto": "este",
+        "inicio": 8.72,
+        "fin": 8.88
+      },
+      {
+        "texto": "sistema?",
+        "inicio": 8.96,
+        "fin": 9.96
+      },
+      {
+        "texto": "Soy",
+        "inicio": 10,
+        "fin": 10.16
+      },
+      {
+        "texto": "DevMorado,",
+        "inicio": 10.28,
+        "fin": 11.08
+      },
+      {
+        "texto": "síguenos",
+        "inicio": 11.12,
+        "fin": 11.52
+      },
+      {
+        "texto": "para",
+        "inicio": 11.64,
+        "fin": 11.76
+      },
+      {
+        "texto": "más",
+        "inicio": 11.8,
+        "fin": 11.92
+      },
+      {
+        "texto": "tecnología",
+        "inicio": 12,
+        "fin": 12.64
+      },
+      {
+        "texto": "sin",
+        "inicio": 12.76,
+        "fin": 12.88
+      },
+      {
+        "texto": "rollos.",
+        "inicio": 12.96,
+        "fin": 13.68
+      }
+    ]
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "slug": "tesla-fsd-aprobado-en-toda-la-ue-llega-a-mexico",
+  "tema": "Tesla FSD aprobado en toda la UE: ¿llega a México?",
+  "gancho": {
+    "titulo": "¿Tesla FSD en toda Europa?",
+    "narracion": "Tesla dice que la UE aprobó su FSD en toda Europa. Pero ojo: por ahora solo lo dice Tesla. ¿Y México?",
+    "visual": {
+      "tipo": "versus",
+      "lados": [
+        {
+          "texto": "Tesla",
+          "detalle": "Anuncia aprobación",
+          "icono": "rayo",
+          "clave": "aprobó"
+        },
+        {
+          "texto": "Confirmación",
+          "detalle": "Solo Tesla, por ahora",
+          "icono": "alerta",
+          "clave": "solo lo dice Tesla"
+        }
+      ]
+    }
+  },
+  "cierre": {
+    "titulo": "¿Te subirías?",
+    "narracion": "Por ahora Tesla anuncia, Europa falta que confirme y México sigue sin noticias. Dime en los comentarios: ¿te subirías a un coche con este sistema? Soy DevMorado, síguenos para más tecnología sin rollos."
+  },
+  "descripcion": "Según Xataka, Tesla anunció que los países de la UE votaron a favor de aprobar su sistema FSD supervisado en toda Europa, aunque falta la decisión formal de la Comisión. Te cuento qué falta y qué se sabe de México.",
+  "hashtags": [
+    "#tesla",
+    "#fsd",
+    "#conduccionautonoma",
+    "#europa",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué pasó?",
+      "narracion": "Según Xataka, la cuenta de Tesla para Europa, Oriente Medio y África publicó en X que los países de la UE votaron a favor de aprobar su sistema de asistencia a la conducción en todo el continente.",
+      "visual": {
+        "tipo": "titular",
+        "medio": "Xataka",
+        "titular": "Tesla anuncia que la UE ha aprobado el FSD en toda Europa",
+        "resumen": "Que lo veamos en acción en España pronto es otra historia",
+        "clave": "Xataka",
+        "subrayar": "aprobado el FSD",
+        "claveSubrayar": "votaron a favor"
+      }
+    },
+    {
+      "titulo": "¿Qué se votaba?",
+      "narracion": "Se necesitaba mayoría cualificada: quince de los veintisiete países, que sumen al menos el sesenta y cinco por ciento de la población. Doce ya lo permitían, con cerca del veintiocho punto siete por ciento.",
+      "visual": {
+        "tipo": "cifra",
+        "valor": 15,
+        "decimales": 0,
+        "prefijo": "",
+        "sufijo": " de 27",
+        "texto": "Países necesarios",
+        "detalle": "Y al menos 65% de la población",
+        "maximo": 27,
+        "clave": "quince"
+      }
+    },
+    {
+      "titulo": "Aprobado no es instalado",
+      "narracion": "Falta que la Comisión Europea publique la decisión formal, y Tesla dice que entonces empezará el despliegue. Además sigue siendo supervisado: el conductor mantiene la responsabilidad y debe estar atento todo el tiempo.",
+      "visual": {
+        "tipo": "recorrido",
+        "pasos": [
+          {
+            "texto": "Decisión formal",
+            "detalle": "Comisión Europea",
+            "icono": "lista",
+            "clave": "Comisión Europea"
+          },
+          {
+            "texto": "Despliegue",
+            "detalle": "Empieza después",
+            "icono": "nube",
+            "clave": "despliegue"
+          },
+          {
+            "texto": "Tú supervisas",
+            "detalle": "Tú eres responsable",
+            "icono": "usuario",
+            "clave": "conductor mantiene la responsabilidad"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "estar atento todo el tiempo",
+        "resaltar": "atento"
+      }
+    },
+    {
+      "titulo": "Una espera larga",
+      "narracion": "La espera fue larga: la votación se esperaba en octubre, pasó al primero de diciembre y acabó el quince. Musk había dicho que esperaba la aprobación este mes.",
+      "visual": {
+        "tipo": "timeline",
+        "titulo": "Fecha de la votación",
+        "hitos": [
+          {
+            "fecha": "Octubre",
+            "texto": "Fecha esperada",
+            "clave": "octubre"
+          },
+          {
+            "fecha": "1 dic",
+            "texto": "Se aplaza",
+            "clave": "primero de diciembre"
+          },
+          {
+            "fecha": "15 dic",
+            "texto": "Votación",
+            "clave": "quince"
+          }
+        ],
+        "destacar": 2
+      }
+    },
+    {
+      "titulo": "¿Y México?",
+      "narracion": "¿Y México? La nota de Xataka habla de Europa y no dice nada sobre México ni Latinoamérica. Por ahora no hay fecha ni anuncio para acá. Allá, además, ya no se llama FSD, sino Tesla Assisted Driving.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          {
+            "src": "noticias/tesla-fsd-aprobado-en-toda-la-ue-llega-a-mexico/foto-2.jpg",
+            "texto": "Tesla en Europa",
+            "detalle": "Sin anuncio para México"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "no hay fecha ni anuncio",
+        "resaltar": "fecha"
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 15 dic 2026",
+  "portada": {
+    "titulo": "Tesla FSD llega a Europa",
+    "frase": "¿Y México cuándo?"
+  }
+}

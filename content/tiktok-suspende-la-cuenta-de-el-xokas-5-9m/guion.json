@@ -1,0 +1,170 @@
+{
+  "slug": "tiktok-suspende-la-cuenta-de-el-xokas-5-9m",
+  "tema": "TikTok suspende la cuenta de El Xokas, con 5.9 millones de seguidores",
+  "gancho": {
+    "titulo": "¡TikTok borra a El Xokas!",
+    "narracion": "TikTok acaba de suspender la cuenta de El Xokas, un streamer con casi seis millones de seguidores. Y lo más raro: nadie ha dicho por qué.",
+    "visual": {
+      "tipo": "titular",
+      "medio": "Xataka",
+      "titular": "TikTok suspende la cuenta de El Xokas, con 5,9 millones de seguidores",
+      "resumen": "Quien visita @elxokas ve: No se pudo encontrar esta cuenta",
+      "clave": "TikTok",
+      "subrayar": "suspende la cuenta",
+      "claveSubrayar": "suspender la cuenta"
+    }
+  },
+  "cierre": {
+    "titulo": "¿Tú qué opinas?",
+    "narracion": "Dime en los comentarios: ¿crees que fue por la polémica o por otra cosa? Soy DevMorado, y aquí te explico la tecnología sin rollos. Síguenos para no perderte lo que sigue."
+  },
+  "descripcion": "Según Xataka, TikTok suspendió la cuenta de El Xokas, que tenía alrededor de 5.9 millones de seguidores. Ni la plataforma ni el streamer han explicado los motivos. Te cuento lo que se sabe y lo que no.",
+  "hashtags": [
+    "#tiktok",
+    "#elxokas",
+    "#streamer",
+    "#redessociales",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué pasó?",
+      "narracion": "Según Xataka, desde hoy quien intente entrar a la cuenta @elxokas se topa con el mensaje: no se pudo encontrar esta cuenta. El streamer gallego tenía alrededor de cinco punto nueve millones de seguidores.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          {
+            "src": "noticias/tiktok-suspende-la-cuenta-de-el-xokas-5-9m/foto-1.png",
+            "texto": "Cuenta no encontrada",
+            "detalle": "@elxokas en TikTok",
+            "foco": {
+              "x": 50,
+              "y": 45,
+              "zoom": 1.3,
+              "etiqueta": "@elxokas"
+            }
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "no se pudo encontrar",
+        "resaltar": "encontrar"
+      }
+    },
+    {
+      "titulo": "Casi seis millones",
+      "narracion": "Eran cinco punto nueve millones de seguidores, y en la cuenta mostraba sobre todo clips de sus directos. Ojo: Xataka aclara que ni TikTok ni el propio Xokas han explicado los motivos de la suspensión.",
+      "visual": {
+        "tipo": "cifra",
+        "valor": 5.9,
+        "decimales": 1,
+        "sufijo": " M",
+        "texto": "Seguidores en TikTok",
+        "detalle": "Cifra aproximada, según Xataka",
+        "clave": "cinco punto nueve millones"
+      }
+    },
+    {
+      "titulo": "La polémica previa",
+      "narracion": "La suspensión llega tras una de sus mayores polémicas. Después de las elecciones del veintinueve de noviembre, atacó en un directo a la actriz Ester Expósito, y Mbappé, su pareja, la defendió en X.",
+      "visual": {
+        "tipo": "cascada",
+        "fichas": [
+          {
+            "texto": "Elecciones",
+            "detalle": "29 de noviembre",
+            "icono": "lista",
+            "clave": "veintinueve de noviembre"
+          },
+          {
+            "texto": "Ataque en directo",
+            "detalle": "Contra Ester Expósito",
+            "icono": "alerta",
+            "clave": "atacó"
+          },
+          {
+            "texto": "Mbappé responde",
+            "detalle": "La defendió en X",
+            "icono": "escudo",
+            "clave": "defendió"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "No es la primera",
+      "narracion": "Según Xataka, ya había tenido otros choques que le costaron negocios: en julio, Burger King terminó su colaboración y retiró su menú personalizado. Luego vino el choque con Expósito tras las elecciones, y ahora la suspensión de su cuenta.",
+      "visual": {
+        "tipo": "timeline",
+        "titulo": "Sus polémicas",
+        "hitos": [
+          {
+            "fecha": "Julio",
+            "texto": "Burger King rompe con él",
+            "detalle": "Retiró su menú personalizado",
+            "clave": "julio"
+          },
+          {
+            "fecha": "Noviembre",
+            "texto": "Choque con Ester Expósito",
+            "detalle": "Tras las elecciones",
+            "clave": "Expósito"
+          },
+          {
+            "fecha": "9 dic 2026",
+            "texto": "Suspenden su cuenta",
+            "detalle": "Sin motivo oficial",
+            "clave": "suspensión"
+          }
+        ],
+        "destacar": 2
+      }
+    },
+    {
+      "titulo": "¿Qué sigue?",
+      "narracion": "No está confirmado que el veto tenga que ver con esa pelea. Tampoco se sabe cuánto durará ni si recuperará la cuenta. Por ahora sigue activo en Twitch, YouTube e Instagram.",
+      "visual": {
+        "tipo": "verificar",
+        "items": [
+          {
+            "texto": "Ligado a la polémica",
+            "detalle": "No confirmado",
+            "icono": "alerta",
+            "clave": "No está",
+            "veredicto": "sin-pruebas",
+            "claveVeredicto": "confirmado"
+          },
+          {
+            "texto": "Duración del veto",
+            "detalle": "Se desconoce",
+            "icono": "reloj",
+            "clave": "Tampoco",
+            "veredicto": "sin-pruebas",
+            "claveVeredicto": "se sabe"
+          },
+          {
+            "texto": "Sigue en Twitch",
+            "detalle": "4.5 millones",
+            "icono": "check",
+            "clave": "Por ahora",
+            "veredicto": "confirmado",
+            "claveVeredicto": "sigue activo"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "YouTube e Instagram",
+        "resaltar": "Instagram"
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 9 dic 2026",
+  "portada": {
+    "titulo": "TikTok suspende a El Xokas",
+    "frase": "5.9 millones y sin explicación"
+  }
+}

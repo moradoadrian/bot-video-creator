@@ -1,0 +1,1213 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    7.71,
+    12.51,
+    15.39,
+    16.27,
+    11.31,
+    13.95,
+    13.71
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "¿Tu",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "compu",
+        "inicio": 0.24,
+        "fin": 0.48
+      },
+      {
+        "texto": "falla",
+        "inicio": 0.56,
+        "fin": 0.88
+      },
+      {
+        "texto": "y",
+        "inicio": 0.96,
+        "fin": 1.04
+      },
+      {
+        "texto": "la",
+        "inicio": 1.12,
+        "fin": 1.2
+      },
+      {
+        "texto": "reinicias?",
+        "inicio": 1.28,
+        "fin": 2.12
+      },
+      {
+        "texto": "La",
+        "inicio": 2.4,
+        "fin": 2.48
+      },
+      {
+        "texto": "NASA",
+        "inicio": 2.64,
+        "fin": 2.8
+      },
+      {
+        "texto": "hizo",
+        "inicio": 2.84,
+        "fin": 3.04
+      },
+      {
+        "texto": "lo",
+        "inicio": 3.12,
+        "fin": 3.2
+      },
+      {
+        "texto": "mismo",
+        "inicio": 3.307,
+        "fin": 3.52
+      },
+      {
+        "texto": "con",
+        "inicio": 3.6,
+        "fin": 3.68
+      },
+      {
+        "texto": "la",
+        "inicio": 3.72,
+        "fin": 3.76
+      },
+      {
+        "texto": "Voyager",
+        "inicio": 3.84,
+        "fin": 4.24
+      },
+      {
+        "texto": "1,",
+        "inicio": 4.4,
+        "fin": 4.96
+      },
+      {
+        "texto": "a",
+        "inicio": 5,
+        "fin": 5.04
+      },
+      {
+        "texto": "más",
+        "inicio": 5.2,
+        "fin": 5.36
+      },
+      {
+        "texto": "de",
+        "inicio": 5.44,
+        "fin": 5.52
+      },
+      {
+        "texto": "un",
+        "inicio": 5.6,
+        "fin": 5.68
+      },
+      {
+        "texto": "día",
+        "inicio": 5.76,
+        "fin": 5.92
+      },
+      {
+        "texto": "luz.",
+        "inicio": 5.96,
+        "fin": 6.44
+      },
+      {
+        "texto": "Y",
+        "inicio": 6.64,
+        "fin": 6.72
+      },
+      {
+        "texto": "funcionó.",
+        "inicio": 6.8,
+        "fin": 7.68
+      }
+    ],
+    [
+      {
+        "texto": "Según",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "Ars",
+        "inicio": 0.4,
+        "fin": 0.64
+      },
+      {
+        "texto": "Technica,",
+        "inicio": 0.72,
+        "fin": 1.44
+      },
+      {
+        "texto": "el",
+        "inicio": 1.52,
+        "fin": 1.6
+      },
+      {
+        "texto": "catorce",
+        "inicio": 1.64,
+        "fin": 1.96
+      },
+      {
+        "texto": "de",
+        "inicio": 2,
+        "fin": 2.08
+      },
+      {
+        "texto": "noviembre",
+        "inicio": 2.16,
+        "fin": 2.72
+      },
+      {
+        "texto": "la",
+        "inicio": 2.8,
+        "fin": 2.88
+      },
+      {
+        "texto": "Voyager",
+        "inicio": 2.96,
+        "fin": 3.36
+      },
+      {
+        "texto": "1",
+        "inicio": 3.52,
+        "fin": 3.76
+      },
+      {
+        "texto": "dejó",
+        "inicio": 3.84,
+        "fin": 4
+      },
+      {
+        "texto": "de",
+        "inicio": 4.08,
+        "fin": 4.16
+      },
+      {
+        "texto": "mandar",
+        "inicio": 4.28,
+        "fin": 4.48
+      },
+      {
+        "texto": "datos",
+        "inicio": 4.64,
+        "fin": 4.8
+      },
+      {
+        "texto": "científicos",
+        "inicio": 4.96,
+        "fin": 5.52
+      },
+      {
+        "texto": "y",
+        "inicio": 5.6,
+        "fin": 5.64
+      },
+      {
+        "texto": "de",
+        "inicio": 5.68,
+        "fin": 5.72
+      },
+      {
+        "texto": "ingeniería.",
+        "inicio": 5.76,
+        "fin": 6.96
+      },
+      {
+        "texto": "Seguía",
+        "inicio": 7.04,
+        "fin": 7.2
+      },
+      {
+        "texto": "enviando",
+        "inicio": 7.28,
+        "fin": 7.6
+      },
+      {
+        "texto": "su",
+        "inicio": 7.64,
+        "fin": 7.68
+      },
+      {
+        "texto": "señal",
+        "inicio": 7.76,
+        "fin": 8
+      },
+      {
+        "texto": "de",
+        "inicio": 8.04,
+        "fin": 8.08
+      },
+      {
+        "texto": "radio,",
+        "inicio": 8.16,
+        "fin": 8.64
+      },
+      {
+        "texto": "pero",
+        "inicio": 8.72,
+        "fin": 8.96
+      },
+      {
+        "texto": "ya",
+        "inicio": 9,
+        "fin": 9.04
+      },
+      {
+        "texto": "no",
+        "inicio": 9.12,
+        "fin": 9.2
+      },
+      {
+        "texto": "transmitía",
+        "inicio": 9.32,
+        "fin": 9.68
+      },
+      {
+        "texto": "información",
+        "inicio": 9.84,
+        "fin": 10.32
+      },
+      {
+        "texto": "útil",
+        "inicio": 10.4,
+        "fin": 10.64
+      },
+      {
+        "texto": "a",
+        "inicio": 10.72,
+        "fin": 10.773
+      },
+      {
+        "texto": "las",
+        "inicio": 10.827,
+        "fin": 10.88
+      },
+      {
+        "texto": "antenas",
+        "inicio": 11,
+        "fin": 11.28
+      },
+      {
+        "texto": "en",
+        "inicio": 11.36,
+        "fin": 11.44
+      },
+      {
+        "texto": "tierra.",
+        "inicio": 11.48,
+        "fin": 12.56
+      }
+    ],
+    [
+      {
+        "texto": "Tras",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "el",
+        "inicio": 0.24,
+        "fin": 0.32
+      },
+      {
+        "texto": "corte",
+        "inicio": 0.36,
+        "fin": 0.64
+      },
+      {
+        "texto": "del",
+        "inicio": 0.72,
+        "fin": 0.8
+      },
+      {
+        "texto": "catorce",
+        "inicio": 0.84,
+        "fin": 1.2
+      },
+      {
+        "texto": "de",
+        "inicio": 1.28,
+        "fin": 1.32
+      },
+      {
+        "texto": "noviembre,",
+        "inicio": 1.36,
+        "fin": 2.2
+      },
+      {
+        "texto": "el",
+        "inicio": 2.24,
+        "fin": 2.28
+      },
+      {
+        "texto": "equipo",
+        "inicio": 2.32,
+        "fin": 2.64
+      },
+      {
+        "texto": "reinició",
+        "inicio": 2.72,
+        "fin": 3.24
+      },
+      {
+        "texto": "el",
+        "inicio": 3.28,
+        "fin": 3.36
+      },
+      {
+        "texto": "subsistema",
+        "inicio": 3.48,
+        "fin": 4
+      },
+      {
+        "texto": "de",
+        "inicio": 4.04,
+        "fin": 4.08
+      },
+      {
+        "texto": "datos",
+        "inicio": 4.16,
+        "fin": 4.4
+      },
+      {
+        "texto": "de",
+        "inicio": 4.48,
+        "fin": 4.56
+      },
+      {
+        "texto": "vuelo,",
+        "inicio": 4.6,
+        "fin": 5.32
+      },
+      {
+        "texto": "una",
+        "inicio": 5.36,
+        "fin": 5.52
+      },
+      {
+        "texto": "computadora",
+        "inicio": 5.68,
+        "fin": 6.08
+      },
+      {
+        "texto": "a",
+        "inicio": 6.12,
+        "fin": 6.16
+      },
+      {
+        "texto": "bordo",
+        "inicio": 6.24,
+        "fin": 6.56
+      },
+      {
+        "texto": "que",
+        "inicio": 6.6,
+        "fin": 6.64
+      },
+      {
+        "texto": "empaqueta",
+        "inicio": 6.72,
+        "fin": 7.2
+      },
+      {
+        "texto": "la",
+        "inicio": 7.227,
+        "fin": 7.253
+      },
+      {
+        "texto": "información.",
+        "inicio": 7.28,
+        "fin": 8.747
+      },
+      {
+        "texto": "El",
+        "inicio": 8.773,
+        "fin": 8.8
+      },
+      {
+        "texto": "jueves",
+        "inicio": 8.88,
+        "fin": 9.12
+      },
+      {
+        "texto": "por",
+        "inicio": 9.2,
+        "fin": 9.28
+      },
+      {
+        "texto": "la",
+        "inicio": 9.32,
+        "fin": 9.36
+      },
+      {
+        "texto": "noche",
+        "inicio": 9.44,
+        "fin": 9.84
+      },
+      {
+        "texto": "la",
+        "inicio": 9.92,
+        "fin": 10
+      },
+      {
+        "texto": "NASA",
+        "inicio": 10.08,
+        "fin": 10.4
+      },
+      {
+        "texto": "anunció",
+        "inicio": 10.44,
+        "fin": 10.8
+      },
+      {
+        "texto": "que",
+        "inicio": 10.88,
+        "fin": 10.96
+      },
+      {
+        "texto": "restauró",
+        "inicio": 11.08,
+        "fin": 11.48
+      },
+      {
+        "texto": "la",
+        "inicio": 11.52,
+        "fin": 11.6
+      },
+      {
+        "texto": "comunicación.",
+        "inicio": 11.68,
+        "fin": 12.92
+      },
+      {
+        "texto": "Apagar",
+        "inicio": 12.96,
+        "fin": 13.36
+      },
+      {
+        "texto": "y",
+        "inicio": 13.4,
+        "fin": 13.44
+      },
+      {
+        "texto": "prender",
+        "inicio": 13.52,
+        "fin": 14.08
+      },
+      {
+        "texto": "funciona.",
+        "inicio": 14.2,
+        "fin": 15.44
+      }
+    ],
+    [
+      {
+        "texto": "El",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "equipo",
+        "inicio": 0.16,
+        "fin": 0.48
+      },
+      {
+        "texto": "consultó",
+        "inicio": 0.68,
+        "fin": 0.96
+      },
+      {
+        "texto": "documentos",
+        "inicio": 1.2,
+        "fin": 1.52
+      },
+      {
+        "texto": "viejos,",
+        "inicio": 1.6,
+        "fin": 2.32
+      },
+      {
+        "texto": "incluso",
+        "inicio": 2.4,
+        "fin": 2.88
+      },
+      {
+        "texto": "de",
+        "inicio": 2.96,
+        "fin": 3.04
+      },
+      {
+        "texto": "mil",
+        "inicio": 3.12,
+        "fin": 3.28
+      },
+      {
+        "texto": "novecientos",
+        "inicio": 3.32,
+        "fin": 3.92
+      },
+      {
+        "texto": "ochenta",
+        "inicio": 4,
+        "fin": 4.32
+      },
+      {
+        "texto": "y",
+        "inicio": 4.36,
+        "fin": 4.4
+      },
+      {
+        "texto": "uno.",
+        "inicio": 4.48,
+        "fin": 5.413
+      },
+      {
+        "texto": "Hubo",
+        "inicio": 5.467,
+        "fin": 5.6
+      },
+      {
+        "texto": "cortes",
+        "inicio": 5.64,
+        "fin": 5.92
+      },
+      {
+        "texto": "parecidos",
+        "inicio": 6.04,
+        "fin": 6.48
+      },
+      {
+        "texto": "ese",
+        "inicio": 6.6,
+        "fin": 6.72
+      },
+      {
+        "texto": "año",
+        "inicio": 6.8,
+        "fin": 7.12
+      },
+      {
+        "texto": "y",
+        "inicio": 7.16,
+        "fin": 7.2
+      },
+      {
+        "texto": "en",
+        "inicio": 7.28,
+        "fin": 7.36
+      },
+      {
+        "texto": "dos",
+        "inicio": 7.44,
+        "fin": 7.52
+      },
+      {
+        "texto": "mil",
+        "inicio": 7.56,
+        "fin": 7.6
+      },
+      {
+        "texto": "veintitrés,",
+        "inicio": 7.68,
+        "fin": 8.533
+      },
+      {
+        "texto": "con",
+        "inicio": 8.587,
+        "fin": 8.64
+      },
+      {
+        "texto": "causas",
+        "inicio": 8.68,
+        "fin": 8.96
+      },
+      {
+        "texto": "distintas.",
+        "inicio": 9.08,
+        "fin": 10.36
+      },
+      {
+        "texto": "Ahora",
+        "inicio": 10.4,
+        "fin": 10.72
+      },
+      {
+        "texto": "corrigieron",
+        "inicio": 10.76,
+        "fin": 11.2
+      },
+      {
+        "texto": "una",
+        "inicio": 11.28,
+        "fin": 11.44
+      },
+      {
+        "texto": "lista",
+        "inicio": 11.6,
+        "fin": 11.76
+      },
+      {
+        "texto": "de",
+        "inicio": 11.8,
+        "fin": 11.84
+      },
+      {
+        "texto": "ajustes",
+        "inicio": 11.92,
+        "fin": 12.32
+      },
+      {
+        "texto": "que",
+        "inicio": 12.4,
+        "fin": 12.48
+      },
+      {
+        "texto": "se",
+        "inicio": 12.507,
+        "fin": 12.533
+      },
+      {
+        "texto": "había",
+        "inicio": 12.56,
+        "fin": 12.72
+      },
+      {
+        "texto": "configurado",
+        "inicio": 12.8,
+        "fin": 13.36
+      },
+      {
+        "texto": "mal.",
+        "inicio": 13.72,
+        "fin": 14.12
+      },
+      {
+        "texto": "Todavía",
+        "inicio": 14.16,
+        "fin": 14.48
+      },
+      {
+        "texto": "investigan",
+        "inicio": 14.64,
+        "fin": 15.04
+      },
+      {
+        "texto": "por",
+        "inicio": 15.12,
+        "fin": 15.2
+      },
+      {
+        "texto": "qué.",
+        "inicio": 15.72,
+        "fin": 16.32
+      }
+    ],
+    [
+      {
+        "texto": "La",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "nave",
+        "inicio": 0.2,
+        "fin": 0.4
+      },
+      {
+        "texto": "está",
+        "inicio": 0.48,
+        "fin": 0.72
+      },
+      {
+        "texto": "tan",
+        "inicio": 0.8,
+        "fin": 1.04
+      },
+      {
+        "texto": "lejos",
+        "inicio": 1.16,
+        "fin": 1.52
+      },
+      {
+        "texto": "que",
+        "inicio": 1.6,
+        "fin": 1.68
+      },
+      {
+        "texto": "una",
+        "inicio": 1.76,
+        "fin": 1.84
+      },
+      {
+        "texto": "señal",
+        "inicio": 1.92,
+        "fin": 2.32
+      },
+      {
+        "texto": "tarda",
+        "inicio": 2.36,
+        "fin": 2.64
+      },
+      {
+        "texto": "más",
+        "inicio": 2.68,
+        "fin": 2.8
+      },
+      {
+        "texto": "de",
+        "inicio": 2.88,
+        "fin": 2.96
+      },
+      {
+        "texto": "veinticuatro",
+        "inicio": 3,
+        "fin": 3.76
+      },
+      {
+        "texto": "horas",
+        "inicio": 3.84,
+        "fin": 4.08
+      },
+      {
+        "texto": "en",
+        "inicio": 4.12,
+        "fin": 4.16
+      },
+      {
+        "texto": "llegar,",
+        "inicio": 4.24,
+        "fin": 4.92
+      },
+      {
+        "texto": "y",
+        "inicio": 4.96,
+        "fin": 5
+      },
+      {
+        "texto": "otro",
+        "inicio": 5.04,
+        "fin": 5.28
+      },
+      {
+        "texto": "día",
+        "inicio": 5.4,
+        "fin": 5.52
+      },
+      {
+        "texto": "completo",
+        "inicio": 5.64,
+        "fin": 6.04
+      },
+      {
+        "texto": "en",
+        "inicio": 6.08,
+        "fin": 6.16
+      },
+      {
+        "texto": "regresar.",
+        "inicio": 6.24,
+        "fin": 7.4
+      },
+      {
+        "texto": "Imagina",
+        "inicio": 7.44,
+        "fin": 7.84
+      },
+      {
+        "texto": "mandar",
+        "inicio": 7.92,
+        "fin": 8.08
+      },
+      {
+        "texto": "un",
+        "inicio": 8.12,
+        "fin": 8.16
+      },
+      {
+        "texto": "mensaje",
+        "inicio": 8.24,
+        "fin": 8.72
+      },
+      {
+        "texto": "y",
+        "inicio": 8.8,
+        "fin": 8.84
+      },
+      {
+        "texto": "esperar",
+        "inicio": 8.88,
+        "fin": 9.44
+      },
+      {
+        "texto": "dos",
+        "inicio": 9.56,
+        "fin": 9.68
+      },
+      {
+        "texto": "días",
+        "inicio": 9.72,
+        "fin": 9.92
+      },
+      {
+        "texto": "la",
+        "inicio": 10,
+        "fin": 10.08
+      },
+      {
+        "texto": "respuesta.",
+        "inicio": 10.68,
+        "fin": 11.36
+      }
+    ],
+    [
+      {
+        "texto": "Por",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "ahora",
+        "inicio": 0.2,
+        "fin": 0.48
+      },
+      {
+        "texto": "la",
+        "inicio": 0.56,
+        "fin": 0.64
+      },
+      {
+        "texto": "NASA",
+        "inicio": 0.72,
+        "fin": 0.96
+      },
+      {
+        "texto": "mantiene",
+        "inicio": 1,
+        "fin": 1.36
+      },
+      {
+        "texto": "la",
+        "inicio": 1.44,
+        "fin": 1.52
+      },
+      {
+        "texto": "nave",
+        "inicio": 1.56,
+        "fin": 1.76
+      },
+      {
+        "texto": "en",
+        "inicio": 1.84,
+        "fin": 1.92
+      },
+      {
+        "texto": "modo",
+        "inicio": 2.04,
+        "fin": 2.16
+      },
+      {
+        "texto": "operacional,",
+        "inicio": 2.28,
+        "fin": 3.2
+      },
+      {
+        "texto": "que",
+        "inicio": 3.28,
+        "fin": 3.36
+      },
+      {
+        "texto": "no",
+        "inicio": 3.4,
+        "fin": 3.44
+      },
+      {
+        "texto": "devuelve",
+        "inicio": 3.52,
+        "fin": 3.84
+      },
+      {
+        "texto": "datos",
+        "inicio": 3.96,
+        "fin": 4.08
+      },
+      {
+        "texto": "científicos,",
+        "inicio": 4.2,
+        "fin": 5
+      },
+      {
+        "texto": "mientras",
+        "inicio": 5.04,
+        "fin": 5.36
+      },
+      {
+        "texto": "sigue",
+        "inicio": 5.44,
+        "fin": 5.56
+      },
+      {
+        "texto": "investigando.",
+        "inicio": 5.6,
+        "fin": 7.08
+      },
+      {
+        "texto": "La",
+        "inicio": 7.12,
+        "fin": 7.2
+      },
+      {
+        "texto": "Voyager",
+        "inicio": 7.24,
+        "fin": 7.68
+      },
+      {
+        "texto": "1",
+        "inicio": 7.76,
+        "fin": 8.08
+      },
+      {
+        "texto": "salió",
+        "inicio": 8.12,
+        "fin": 8.347
+      },
+      {
+        "texto": "al",
+        "inicio": 8.373,
+        "fin": 8.4
+      },
+      {
+        "texto": "espacio",
+        "inicio": 8.48,
+        "fin": 8.8
+      },
+      {
+        "texto": "interestelar",
+        "inicio": 9.04,
+        "fin": 9.52
+      },
+      {
+        "texto": "en",
+        "inicio": 9.6,
+        "fin": 9.68
+      },
+      {
+        "texto": "agosto",
+        "inicio": 9.76,
+        "fin": 10.16
+      },
+      {
+        "texto": "de",
+        "inicio": 10.24,
+        "fin": 10.32
+      },
+      {
+        "texto": "dos",
+        "inicio": 10.4,
+        "fin": 10.48
+      },
+      {
+        "texto": "mil",
+        "inicio": 10.56,
+        "fin": 10.8
+      },
+      {
+        "texto": "doce,",
+        "inicio": 10.88,
+        "fin": 11.387
+      },
+      {
+        "texto": "y",
+        "inicio": 11.413,
+        "fin": 11.44
+      },
+      {
+        "texto": "tiene",
+        "inicio": 11.52,
+        "fin": 11.76
+      },
+      {
+        "texto": "casi",
+        "inicio": 11.8,
+        "fin": 12.08
+      },
+      {
+        "texto": "cincuenta",
+        "inicio": 12.12,
+        "fin": 12.88
+      },
+      {
+        "texto": "años.",
+        "inicio": 12.96,
+        "fin": 14
+      }
+    ],
+    [
+      {
+        "texto": "Una",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "nave",
+        "inicio": 0.24,
+        "fin": 0.48
+      },
+      {
+        "texto": "de",
+        "inicio": 0.56,
+        "fin": 0.64
+      },
+      {
+        "texto": "casi",
+        "inicio": 0.68,
+        "fin": 0.96
+      },
+      {
+        "texto": "cincuenta",
+        "inicio": 1,
+        "fin": 1.68
+      },
+      {
+        "texto": "años,",
+        "inicio": 1.76,
+        "fin": 2.44
+      },
+      {
+        "texto": "rescatada",
+        "inicio": 2.48,
+        "fin": 2.96
+      },
+      {
+        "texto": "con",
+        "inicio": 3.04,
+        "fin": 3.12
+      },
+      {
+        "texto": "manuales",
+        "inicio": 3.2,
+        "fin": 3.52
+      },
+      {
+        "texto": "viejos.",
+        "inicio": 3.6,
+        "fin": 4.76
+      },
+      {
+        "texto": "Dime",
+        "inicio": 4.8,
+        "fin": 4.88
+      },
+      {
+        "texto": "en",
+        "inicio": 4.92,
+        "fin": 4.96
+      },
+      {
+        "texto": "los",
+        "inicio": 5.04,
+        "fin": 5.12
+      },
+      {
+        "texto": "comentarios:",
+        "inicio": 5.16,
+        "fin": 6.18
+      },
+      {
+        "texto": "¿crees",
+        "inicio": 6.2,
+        "fin": 6.4
+      },
+      {
+        "texto": "que",
+        "inicio": 6.44,
+        "fin": 6.48
+      },
+      {
+        "texto": "la",
+        "inicio": 6.56,
+        "fin": 6.64
+      },
+      {
+        "texto": "Voyager",
+        "inicio": 6.68,
+        "fin": 7.12
+      },
+      {
+        "texto": "1",
+        "inicio": 7.2,
+        "fin": 7.44
+      },
+      {
+        "texto": "aguante",
+        "inicio": 7.52,
+        "fin": 7.92
+      },
+      {
+        "texto": "otra",
+        "inicio": 8,
+        "fin": 8.16
+      },
+      {
+        "texto": "década?",
+        "inicio": 8.2,
+        "fin": 9.4
+      },
+      {
+        "texto": "Soy",
+        "inicio": 9.44,
+        "fin": 9.52
+      },
+      {
+        "texto": "DevMorado,",
+        "inicio": 9.6,
+        "fin": 10.28
+      },
+      {
+        "texto": "y",
+        "inicio": 10.32,
+        "fin": 10.36
+      },
+      {
+        "texto": "te",
+        "inicio": 10.4,
+        "fin": 10.44
+      },
+      {
+        "texto": "explico",
+        "inicio": 10.48,
+        "fin": 10.8
+      },
+      {
+        "texto": "la",
+        "inicio": 10.84,
+        "fin": 10.88
+      },
+      {
+        "texto": "tecnología",
+        "inicio": 10.96,
+        "fin": 11.76
+      },
+      {
+        "texto": "sin",
+        "inicio": 11.88,
+        "fin": 12
+      },
+      {
+        "texto": "rollos.",
+        "inicio": 12.08,
+        "fin": 12.84
+      },
+      {
+        "texto": "Síguenos.",
+        "inicio": 12.88,
+        "fin": 13.76
+      }
+    ]
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "slug": "laravel-rust-18-veces-mas-rapido-que-php",
+  "tema": "Laravel Rust: Laravel rehecho en Rust, 18 veces más rápido según sus pruebas",
+  "etiqueta": "Noticia tech",
+  "portada": {
+    "titulo": "Laravel ahora en Rust",
+    "frase": "¿Adiós a PHP?"
+  },
+  "gancho": {
+    "titulo": "¡Laravel ahora en Rust!",
+    "narracion": "Laravel ya no es solo PHP. Su creador lo rehízo en Rust, y según sus propias pruebas aguanta dieciocho veces más peticiones.",
+    "visual": {
+      "tipo": "imagen",
+      "imagenes": [
+        {
+          "src": "laravel-rust/pagina-oficial.png",
+          "texto": "Laravel en Rust",
+          "detalle": "Página oficial"
+        },
+        {
+          "src": "laravel-rust/benchmark.png",
+          "texto": "18 veces más",
+          "detalle": "Blog oficial de Laravel",
+          "clave": "dieciocho"
+        }
+      ]
+    }
+  },
+  "escenas": [
+    {
+      "titulo": "¿Qué es Laravel Rust?",
+      "narracion": "Se llama Laravel Rust, es de código abierto y salió en beta el primero de diciembre. Lo hizo Taylor Otwell, el creador de Laravel, en solo dos meses y con mucha ayuda de agentes de inteligencia artificial.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          {
+            "src": "laravel-rust/anuncio.png",
+            "texto": "Laravel Rust",
+            "detalle": "Beta · 1 dic 2026"
+          },
+          {
+            "src": "laravel-rust/taylor.png",
+            "texto": "Taylor Otwell",
+            "detalle": "Creador de Laravel",
+            "clave": "Taylor Otwell"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "¿Qué tan rápido es?",
+      "narracion": "En la prueba, Laravel con PHP llegó a noventa y siete peticiones por segundo. Rails, a doscientas cincuenta y tres. ¿Y Laravel Rust? A mil setecientas setenta y cuatro. Ojo: la prueba la hizo el propio Laravel, con una app muy sencilla.",
+      "visual": {
+        "tipo": "grafica",
+        "titulo": "Peticiones por segundo",
+        "barras": [
+          {
+            "etiqueta": "Laravel PHP",
+            "valor": 97,
+            "clave": "noventa y siete"
+          },
+          {
+            "etiqueta": "Rails",
+            "valor": 253,
+            "clave": "doscientas cincuenta"
+          },
+          {
+            "etiqueta": "Laravel Rust",
+            "valor": 1774,
+            "clave": "mil setecientas"
+          }
+        ],
+        "destacar": 2
+      }
+    },
+    {
+      "titulo": "Se siente como Laravel",
+      "narracion": "Si ya usas Laravel, te va a sonar: rutas, modelos, validación y colas, todo incluido. La diferencia es que Rust revisa todo antes de correr. Si escribes mal el nombre de una columna, ni siquiera compila.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          {
+            "src": "laravel-rust/zed-codebase.webp",
+            "texto": "Código real",
+            "detalle": "Captura: Flavio Copes"
+          },
+          {
+            "src": "laravel-rust/codigo.png",
+            "texto": "Validación con tipos",
+            "detalle": "Captura: Flavio Copes",
+            "clave": "validación"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "ni siquiera compila",
+        "resaltar": "compila"
+      }
+    },
+    {
+      "titulo": "¿Cómo lo pruebo?",
+      "narracion": "Para probarlo, instalas la nueva herramienta de Laravel y creas tu app con laravel new, más la opción rust. Descarga todo, compila, y en unos minutos ya tienes tu proyecto corriendo.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          {
+            "src": "laravel-rust/install-cli.webp",
+            "texto": "laravel new",
+            "detalle": "Captura: Flavio Copes"
+          },
+          {
+            "src": "laravel-rust/welcome-page.webp",
+            "texto": "Tu app corriendo",
+            "detalle": "Captura: Flavio Copes",
+            "clave": "proyecto corriendo"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Lo que debes saber",
+      "narracion": "Pero tiene su precio: compilar en la nube de Laravel tarda unos tres minutos, contra veintisiete segundos con PHP. Y todavía es beta: la versión estable la esperan en unas seis a ocho semanas.",
+      "visual": {
+        "tipo": "grafica",
+        "titulo": "Compilar en Laravel Cloud",
+        "unidad": "seg",
+        "barras": [
+          {
+            "etiqueta": "Laravel Rust",
+            "valor": 181,
+            "clave": "tres minutos"
+          },
+          {
+            "etiqueta": "Laravel PHP",
+            "valor": 27,
+            "clave": "veintisiete segundos"
+          }
+        ],
+        "destacar": 0
+      }
+    },
+    {
+      "titulo": "¿Y PHP se muere?",
+      "narracion": "¿Entonces PHP se muere? No. Taylor lo dejó claro en una carta a la comunidad: Laravel PHP no se va a ningún lado y seguirá con versiones nuevas cada semana.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          {
+            "src": "laravel-rust/carta.png",
+            "texto": "Laravel PHP sigue",
+            "detalle": "Carta de Taylor Otwell"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "no se va",
+        "resaltar": "va"
+      }
+    }
+  ],
+  "cierre": {
+    "titulo": "¿PHP o Rust?",
+    "narracion": "¿Tú te cambiarías a Rust, o te quedas con PHP? Cuéntame en los comentarios y sígueme en DevMorado para más noticias."
+  },
+  "descripcion": "Laravel lanzó la beta de Laravel Rust: su framework rehecho en Rust. Según su propio benchmark, aguanta 18 veces más peticiones que Laravel PHP. Te cuento qué cambia, qué cuesta y por qué PHP no se va. Fuentes: laravel.com/blog. Capturas: Flavio Copes (flaviocopes.com).",
+  "hashtags": [
+    "#laravel",
+    "#rust",
+    "#php",
+    "#programacion",
+    "#backend",
+    "#desarrolloweb",
+    "#noticiastech",
+    "#DevMorado"
+  ]
+}
