@@ -223,6 +223,22 @@
       "slug": "tesla-fsd-aprobado-en-toda-la-ue-llega-a-mexico",
       "fecha": "2026-12-15 09:00:17",
       "estado": "ok"
+    },
+    {
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "titulo": "Gemini’s computer use is now free on Mac",
+      "tema": "Gemini ahora controla tu Mac gratis",
+      "slug": "gemini-ahora-controla-tu-mac-gratis",
+      "fecha": "2026-12-15 18:00:23",
+      "estado": "ok"
+    },
+    {
+      "link": "https://www.theverge.com/tech/1057430/nvidia-chip-theft-california",
+      "titulo": "Over $200 million of stolen Nvidia chips recovered from cargo heist",
+      "tema": "Recuperan $200 millones en chips Nvidia robados",
+      "slug": "recuperan-200-millones-en-chips-nvidia-robados",
+      "fecha": "2026-12-16 09:00:26",
+      "estado": "ok"
     }
   ]
 }

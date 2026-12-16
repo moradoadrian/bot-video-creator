@@ -1,0 +1,1138 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    9.33,
+    12.93,
+    12.59,
+    13.24,
+    13.71,
+    11.55,
+    11.73
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "Un",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "tráiler",
+        "inicio": 0.2,
+        "fin": 0.56
+      },
+      {
+        "texto": "lleno",
+        "inicio": 0.64,
+        "fin": 0.96
+      },
+      {
+        "texto": "de",
+        "inicio": 1,
+        "fin": 1.04
+      },
+      {
+        "texto": "chips",
+        "inicio": 1.12,
+        "fin": 1.36
+      },
+      {
+        "texto": "de",
+        "inicio": 1.44,
+        "fin": 1.48
+      },
+      {
+        "texto": "Nvidia,",
+        "inicio": 1.52,
+        "fin": 2.24
+      },
+      {
+        "texto": "robado",
+        "inicio": 2.32,
+        "fin": 2.8
+      },
+      {
+        "texto": "en",
+        "inicio": 2.92,
+        "fin": 3.04
+      },
+      {
+        "texto": "plena",
+        "inicio": 3.08,
+        "fin": 3.36
+      },
+      {
+        "texto": "carretera.",
+        "inicio": 3.44,
+        "fin": 4.16
+      },
+      {
+        "texto": "La",
+        "inicio": 4.4,
+        "fin": 4.48
+      },
+      {
+        "texto": "policía",
+        "inicio": 4.56,
+        "fin": 4.88
+      },
+      {
+        "texto": "recuperó",
+        "inicio": 4.96,
+        "fin": 5.44
+      },
+      {
+        "texto": "dos",
+        "inicio": 5.56,
+        "fin": 5.68
+      },
+      {
+        "texto": "cargamentos",
+        "inicio": 5.76,
+        "fin": 6.32
+      },
+      {
+        "texto": "que",
+        "inicio": 6.4,
+        "fin": 6.44
+      },
+      {
+        "texto": "valen",
+        "inicio": 6.48,
+        "fin": 6.8
+      },
+      {
+        "texto": "más",
+        "inicio": 6.84,
+        "fin": 6.96
+      },
+      {
+        "texto": "de",
+        "inicio": 7.04,
+        "fin": 7.12
+      },
+      {
+        "texto": "doscientos",
+        "inicio": 7.28,
+        "fin": 7.84
+      },
+      {
+        "texto": "millones",
+        "inicio": 7.92,
+        "fin": 8.4
+      },
+      {
+        "texto": "de",
+        "inicio": 8.48,
+        "fin": 8.56
+      },
+      {
+        "texto": "dólares.",
+        "inicio": 8.6,
+        "fin": 9.28
+      }
+    ],
+    [
+      {
+        "texto": "Según",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "The",
+        "inicio": 0.4,
+        "fin": 0.48
+      },
+      {
+        "texto": "Verge,",
+        "inicio": 0.52,
+        "fin": 1.04
+      },
+      {
+        "texto": "la",
+        "inicio": 1.12,
+        "fin": 1.2
+      },
+      {
+        "texto": "policía",
+        "inicio": 1.24,
+        "fin": 1.6
+      },
+      {
+        "texto": "de",
+        "inicio": 1.68,
+        "fin": 1.76
+      },
+      {
+        "texto": "Fontana,",
+        "inicio": 1.92,
+        "fin": 2.4
+      },
+      {
+        "texto": "California,",
+        "inicio": 2.72,
+        "fin": 3.36
+      },
+      {
+        "texto": "persiguió",
+        "inicio": 3.44,
+        "fin": 3.84
+      },
+      {
+        "texto": "un",
+        "inicio": 3.92,
+        "fin": 4
+      },
+      {
+        "texto": "tráiler",
+        "inicio": 4.04,
+        "fin": 4.32
+      },
+      {
+        "texto": "robado",
+        "inicio": 4.4,
+        "fin": 4.88
+      },
+      {
+        "texto": "lleno",
+        "inicio": 4.96,
+        "fin": 5.2
+      },
+      {
+        "texto": "de",
+        "inicio": 5.28,
+        "fin": 5.36
+      },
+      {
+        "texto": "chips",
+        "inicio": 5.4,
+        "fin": 5.6
+      },
+      {
+        "texto": "de",
+        "inicio": 5.64,
+        "fin": 5.68
+      },
+      {
+        "texto": "Nvidia",
+        "inicio": 5.76,
+        "fin": 6.32
+      },
+      {
+        "texto": "mientras",
+        "inicio": 6.427,
+        "fin": 6.64
+      },
+      {
+        "texto": "el",
+        "inicio": 6.68,
+        "fin": 6.72
+      },
+      {
+        "texto": "conductor",
+        "inicio": 6.8,
+        "fin": 7.28
+      },
+      {
+        "texto": "huía",
+        "inicio": 7.36,
+        "fin": 7.76
+      },
+      {
+        "texto": "por",
+        "inicio": 7.8,
+        "fin": 7.84
+      },
+      {
+        "texto": "la",
+        "inicio": 7.92,
+        "fin": 7.96
+      },
+      {
+        "texto": "autopista.",
+        "inicio": 8,
+        "fin": 9.28
+      },
+      {
+        "texto": "Después",
+        "inicio": 9.36,
+        "fin": 9.76
+      },
+      {
+        "texto": "encontró",
+        "inicio": 9.84,
+        "fin": 10.12
+      },
+      {
+        "texto": "un",
+        "inicio": 10.16,
+        "fin": 10.24
+      },
+      {
+        "texto": "segundo",
+        "inicio": 10.36,
+        "fin": 10.72
+      },
+      {
+        "texto": "camión",
+        "inicio": 10.8,
+        "fin": 11.04
+      },
+      {
+        "texto": "robado",
+        "inicio": 11.16,
+        "fin": 11.36
+      },
+      {
+        "texto": "en",
+        "inicio": 11.44,
+        "fin": 11.6
+      },
+      {
+        "texto": "Palmdale.",
+        "inicio": 11.68,
+        "fin": 12.96
+      }
+    ],
+    [
+      {
+        "texto": "Los",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "agentes",
+        "inicio": 0.24,
+        "fin": 0.56
+      },
+      {
+        "texto": "respondieron",
+        "inicio": 0.64,
+        "fin": 1.2
+      },
+      {
+        "texto": "el",
+        "inicio": 1.28,
+        "fin": 1.36
+      },
+      {
+        "texto": "nueve",
+        "inicio": 1.4,
+        "fin": 1.6
+      },
+      {
+        "texto": "de",
+        "inicio": 1.68,
+        "fin": 1.76
+      },
+      {
+        "texto": "diciembre",
+        "inicio": 1.8,
+        "fin": 2.4
+      },
+      {
+        "texto": "a",
+        "inicio": 2.48,
+        "fin": 2.52
+      },
+      {
+        "texto": "un",
+        "inicio": 2.56,
+        "fin": 2.64
+      },
+      {
+        "texto": "reporte",
+        "inicio": 2.72,
+        "fin": 3.12
+      },
+      {
+        "texto": "de",
+        "inicio": 3.16,
+        "fin": 3.2
+      },
+      {
+        "texto": "camión",
+        "inicio": 3.28,
+        "fin": 3.52
+      },
+      {
+        "texto": "robado",
+        "inicio": 3.6,
+        "fin": 4.16
+      },
+      {
+        "texto": "y",
+        "inicio": 4.2,
+        "fin": 4.24
+      },
+      {
+        "texto": "arrestaron",
+        "inicio": 4.28,
+        "fin": 4.72
+      },
+      {
+        "texto": "al",
+        "inicio": 4.8,
+        "fin": 4.88
+      },
+      {
+        "texto": "conductor,",
+        "inicio": 4.96,
+        "fin": 5.56
+      },
+      {
+        "texto": "de",
+        "inicio": 5.6,
+        "fin": 5.68
+      },
+      {
+        "texto": "veinticinco",
+        "inicio": 5.733,
+        "fin": 6.24
+      },
+      {
+        "texto": "años.",
+        "inicio": 6.32,
+        "fin": 7.307
+      },
+      {
+        "texto": "Luego",
+        "inicio": 7.333,
+        "fin": 7.68
+      },
+      {
+        "texto": "siguieron",
+        "inicio": 7.76,
+        "fin": 8.08
+      },
+      {
+        "texto": "a",
+        "inicio": 8.16,
+        "fin": 8.24
+      },
+      {
+        "texto": "dos",
+        "inicio": 8.32,
+        "fin": 8.4
+      },
+      {
+        "texto": "vehículos",
+        "inicio": 8.48,
+        "fin": 8.88
+      },
+      {
+        "texto": "sospechosos",
+        "inicio": 8.933,
+        "fin": 9.68
+      },
+      {
+        "texto": "y",
+        "inicio": 9.72,
+        "fin": 9.76
+      },
+      {
+        "texto": "detuvieron",
+        "inicio": 9.88,
+        "fin": 10.24
+      },
+      {
+        "texto": "a",
+        "inicio": 10.32,
+        "fin": 10.36
+      },
+      {
+        "texto": "un",
+        "inicio": 10.4,
+        "fin": 10.48
+      },
+      {
+        "texto": "hombre",
+        "inicio": 10.52,
+        "fin": 10.72
+      },
+      {
+        "texto": "de",
+        "inicio": 10.8,
+        "fin": 10.88
+      },
+      {
+        "texto": "treinta",
+        "inicio": 10.96,
+        "fin": 11.2
+      },
+      {
+        "texto": "y",
+        "inicio": 11.24,
+        "fin": 11.28
+      },
+      {
+        "texto": "seis.",
+        "inicio": 11.36,
+        "fin": 12.64
+      }
+    ],
+    [
+      {
+        "texto": "Según",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "The",
+        "inicio": 0.4,
+        "fin": 0.48
+      },
+      {
+        "texto": "New",
+        "inicio": 0.56,
+        "fin": 0.64
+      },
+      {
+        "texto": "York",
+        "inicio": 0.76,
+        "fin": 0.88
+      },
+      {
+        "texto": "Times,",
+        "inicio": 0.96,
+        "fin": 1.6
+      },
+      {
+        "texto": "citando",
+        "inicio": 1.72,
+        "fin": 2
+      },
+      {
+        "texto": "registros",
+        "inicio": 2.2,
+        "fin": 2.48
+      },
+      {
+        "texto": "de",
+        "inicio": 2.52,
+        "fin": 2.56
+      },
+      {
+        "texto": "la",
+        "inicio": 2.64,
+        "fin": 2.68
+      },
+      {
+        "texto": "corte,",
+        "inicio": 2.72,
+        "fin": 3.52
+      },
+      {
+        "texto": "ambos",
+        "inicio": 3.64,
+        "fin": 3.84
+      },
+      {
+        "texto": "enfrentan",
+        "inicio": 3.92,
+        "fin": 4.4
+      },
+      {
+        "texto": "cargos",
+        "inicio": 4.48,
+        "fin": 4.8
+      },
+      {
+        "texto": "por",
+        "inicio": 4.88,
+        "fin": 4.96
+      },
+      {
+        "texto": "robo",
+        "inicio": 5.04,
+        "fin": 5.2
+      },
+      {
+        "texto": "mayor",
+        "inicio": 5.28,
+        "fin": 5.76
+      },
+      {
+        "texto": "y",
+        "inicio": 5.84,
+        "fin": 5.92
+      },
+      {
+        "texto": "por",
+        "inicio": 6,
+        "fin": 6.08
+      },
+      {
+        "texto": "tomar,",
+        "inicio": 6.16,
+        "fin": 6.76
+      },
+      {
+        "texto": "dañar",
+        "inicio": 6.8,
+        "fin": 7.28
+      },
+      {
+        "texto": "o",
+        "inicio": 7.32,
+        "fin": 7.36
+      },
+      {
+        "texto": "destruir",
+        "inicio": 7.48,
+        "fin": 8
+      },
+      {
+        "texto": "propiedad",
+        "inicio": 8.12,
+        "fin": 8.56
+      },
+      {
+        "texto": "que",
+        "inicio": 8.6,
+        "fin": 8.64
+      },
+      {
+        "texto": "supera",
+        "inicio": 8.72,
+        "fin": 9.04
+      },
+      {
+        "texto": "los",
+        "inicio": 9.16,
+        "fin": 9.28
+      },
+      {
+        "texto": "tres",
+        "inicio": 9.36,
+        "fin": 9.6
+      },
+      {
+        "texto": "millones",
+        "inicio": 9.68,
+        "fin": 10.08
+      },
+      {
+        "texto": "de",
+        "inicio": 10.12,
+        "fin": 10.16
+      },
+      {
+        "texto": "dólares.",
+        "inicio": 10.2,
+        "fin": 11.28
+      },
+      {
+        "texto": "Son",
+        "inicio": 11.36,
+        "fin": 11.44
+      },
+      {
+        "texto": "cargos",
+        "inicio": 11.48,
+        "fin": 11.84
+      },
+      {
+        "texto": "pesados.",
+        "inicio": 11.96,
+        "fin": 13.28
+      }
+    ],
+    [
+      {
+        "texto": "Un",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "sargento",
+        "inicio": 0.2,
+        "fin": 0.72
+      },
+      {
+        "texto": "dijo",
+        "inicio": 0.76,
+        "fin": 0.96
+      },
+      {
+        "texto": "a",
+        "inicio": 1.04,
+        "fin": 1.12
+      },
+      {
+        "texto": "KABC",
+        "inicio": 1.2,
+        "fin": 1.92
+      },
+      {
+        "texto": "que",
+        "inicio": 2,
+        "fin": 2.08
+      },
+      {
+        "texto": "un",
+        "inicio": 2.12,
+        "fin": 2.16
+      },
+      {
+        "texto": "grupo",
+        "inicio": 2.24,
+        "fin": 2.48
+      },
+      {
+        "texto": "especial",
+        "inicio": 2.56,
+        "fin": 3.04
+      },
+      {
+        "texto": "contra",
+        "inicio": 3.2,
+        "fin": 3.36
+      },
+      {
+        "texto": "robos",
+        "inicio": 3.44,
+        "fin": 3.6
+      },
+      {
+        "texto": "de",
+        "inicio": 3.68,
+        "fin": 3.76
+      },
+      {
+        "texto": "carga",
+        "inicio": 3.84,
+        "fin": 4.24
+      },
+      {
+        "texto": "evitó",
+        "inicio": 4.32,
+        "fin": 4.68
+      },
+      {
+        "texto": "que",
+        "inicio": 4.72,
+        "fin": 4.8
+      },
+      {
+        "texto": "se",
+        "inicio": 4.88,
+        "fin": 4.96
+      },
+      {
+        "texto": "robara",
+        "inicio": 5.04,
+        "fin": 5.36
+      },
+      {
+        "texto": "un",
+        "inicio": 5.44,
+        "fin": 5.6
+      },
+      {
+        "texto": "tercer",
+        "inicio": 5.72,
+        "fin": 6
+      },
+      {
+        "texto": "cargamento.",
+        "inicio": 6.08,
+        "fin": 7.4
+      },
+      {
+        "texto": "Ojo:",
+        "inicio": 7.44,
+        "fin": 8.2
+      },
+      {
+        "texto": "los",
+        "inicio": 8.24,
+        "fin": 8.32
+      },
+      {
+        "texto": "reportes",
+        "inicio": 8.4,
+        "fin": 8.96
+      },
+      {
+        "texto": "no",
+        "inicio": 9.04,
+        "fin": 9.12
+      },
+      {
+        "texto": "especificaron",
+        "inicio": 9.2,
+        "fin": 10.08
+      },
+      {
+        "texto": "qué",
+        "inicio": 10.16,
+        "fin": 10.24
+      },
+      {
+        "texto": "chips",
+        "inicio": 10.32,
+        "fin": 10.64
+      },
+      {
+        "texto": "iban",
+        "inicio": 10.72,
+        "fin": 10.88
+      },
+      {
+        "texto": "en",
+        "inicio": 10.92,
+        "fin": 10.96
+      },
+      {
+        "texto": "los",
+        "inicio": 11.04,
+        "fin": 11.12
+      },
+      {
+        "texto": "camiones",
+        "inicio": 11.24,
+        "fin": 11.76
+      },
+      {
+        "texto": "ni",
+        "inicio": 11.84,
+        "fin": 11.92
+      },
+      {
+        "texto": "de",
+        "inicio": 12,
+        "fin": 12.08
+      },
+      {
+        "texto": "dónde",
+        "inicio": 12.12,
+        "fin": 12.32
+      },
+      {
+        "texto": "los",
+        "inicio": 12.4,
+        "fin": 12.48
+      },
+      {
+        "texto": "robaron.",
+        "inicio": 12.56,
+        "fin": 13.76
+      }
+    ],
+    [
+      {
+        "texto": "Los",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "chips",
+        "inicio": 0.24,
+        "fin": 0.4
+      },
+      {
+        "texto": "de",
+        "inicio": 0.48,
+        "fin": 0.52
+      },
+      {
+        "texto": "Nvidia",
+        "inicio": 0.56,
+        "fin": 1.04
+      },
+      {
+        "texto": "son",
+        "inicio": 1.2,
+        "fin": 1.36
+      },
+      {
+        "texto": "muy",
+        "inicio": 1.4,
+        "fin": 1.52
+      },
+      {
+        "texto": "codiciados",
+        "inicio": 1.6,
+        "fin": 2.24
+      },
+      {
+        "texto": "porque",
+        "inicio": 2.32,
+        "fin": 2.56
+      },
+      {
+        "texto": "sirven",
+        "inicio": 2.6,
+        "fin": 2.88
+      },
+      {
+        "texto": "para",
+        "inicio": 2.96,
+        "fin": 3.04
+      },
+      {
+        "texto": "la",
+        "inicio": 3.08,
+        "fin": 3.12
+      },
+      {
+        "texto": "inteligencia",
+        "inicio": 3.2,
+        "fin": 3.68
+      },
+      {
+        "texto": "artificial,",
+        "inicio": 3.76,
+        "fin": 4.667
+      },
+      {
+        "texto": "y",
+        "inicio": 4.693,
+        "fin": 4.72
+      },
+      {
+        "texto": "por",
+        "inicio": 4.8,
+        "fin": 4.88
+      },
+      {
+        "texto": "eso",
+        "inicio": 4.96,
+        "fin": 5.28
+      },
+      {
+        "texto": "un",
+        "inicio": 5.36,
+        "fin": 5.44
+      },
+      {
+        "texto": "camión",
+        "inicio": 5.52,
+        "fin": 5.84
+      },
+      {
+        "texto": "lleno",
+        "inicio": 5.92,
+        "fin": 6.32
+      },
+      {
+        "texto": "vale",
+        "inicio": 6.4,
+        "fin": 6.64
+      },
+      {
+        "texto": "una",
+        "inicio": 6.76,
+        "fin": 6.88
+      },
+      {
+        "texto": "fortuna.",
+        "inicio": 7.08,
+        "fin": 8.213
+      },
+      {
+        "texto": "Por",
+        "inicio": 8.267,
+        "fin": 8.32
+      },
+      {
+        "texto": "ahora,",
+        "inicio": 8.4,
+        "fin": 8.853
+      },
+      {
+        "texto": "la",
+        "inicio": 8.907,
+        "fin": 8.96
+      },
+      {
+        "texto": "policía",
+        "inicio": 9.067,
+        "fin": 9.44
+      },
+      {
+        "texto": "ya",
+        "inicio": 9.52,
+        "fin": 9.6
+      },
+      {
+        "texto": "recuperó",
+        "inicio": 9.68,
+        "fin": 10.08
+      },
+      {
+        "texto": "los",
+        "inicio": 10.16,
+        "fin": 10.24
+      },
+      {
+        "texto": "dos",
+        "inicio": 10.32,
+        "fin": 10.4
+      },
+      {
+        "texto": "cargamentos.",
+        "inicio": 10.44,
+        "fin": 11.6
+      }
+    ],
+    [
+      {
+        "texto": "Un",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "robo",
+        "inicio": 0.24,
+        "fin": 0.48
+      },
+      {
+        "texto": "de",
+        "inicio": 0.56,
+        "fin": 0.64
+      },
+      {
+        "texto": "película,",
+        "inicio": 0.76,
+        "fin": 1.573
+      },
+      {
+        "texto": "pero",
+        "inicio": 1.627,
+        "fin": 1.72
+      },
+      {
+        "texto": "con",
+        "inicio": 1.76,
+        "fin": 1.92
+      },
+      {
+        "texto": "chips",
+        "inicio": 1.96,
+        "fin": 2.16
+      },
+      {
+        "texto": "de",
+        "inicio": 2.2,
+        "fin": 2.24
+      },
+      {
+        "texto": "inteligencia",
+        "inicio": 2.32,
+        "fin": 2.8
+      },
+      {
+        "texto": "artificial.",
+        "inicio": 2.88,
+        "fin": 4.107
+      },
+      {
+        "texto": "Cuéntame",
+        "inicio": 4.133,
+        "fin": 4.32
+      },
+      {
+        "texto": "en",
+        "inicio": 4.4,
+        "fin": 4.44
+      },
+      {
+        "texto": "los",
+        "inicio": 4.48,
+        "fin": 4.56
+      },
+      {
+        "texto": "comentarios:",
+        "inicio": 4.64,
+        "fin": 5.547
+      },
+      {
+        "texto": "¿qué",
+        "inicio": 5.573,
+        "fin": 5.76
+      },
+      {
+        "texto": "crees",
+        "inicio": 5.84,
+        "fin": 6
+      },
+      {
+        "texto": "que",
+        "inicio": 6.08,
+        "fin": 6.16
+      },
+      {
+        "texto": "querían",
+        "inicio": 6.24,
+        "fin": 6.4
+      },
+      {
+        "texto": "hacer",
+        "inicio": 6.48,
+        "fin": 6.72
+      },
+      {
+        "texto": "con",
+        "inicio": 6.8,
+        "fin": 6.88
+      },
+      {
+        "texto": "ellos?",
+        "inicio": 6.92,
+        "fin": 8.08
+      },
+      {
+        "texto": "Sigue",
+        "inicio": 8.16,
+        "fin": 8.32
+      },
+      {
+        "texto": "el",
+        "inicio": 8.36,
+        "fin": 8.4
+      },
+      {
+        "texto": "canal",
+        "inicio": 8.52,
+        "fin": 8.72
+      },
+      {
+        "texto": "para",
+        "inicio": 8.8,
+        "fin": 9.04
+      },
+      {
+        "texto": "más",
+        "inicio": 9.08,
+        "fin": 9.2
+      },
+      {
+        "texto": "noticias",
+        "inicio": 9.32,
+        "fin": 9.6
+      },
+      {
+        "texto": "de",
+        "inicio": 9.68,
+        "fin": 9.76
+      },
+      {
+        "texto": "tecnología",
+        "inicio": 9.8,
+        "fin": 10.56
+      },
+      {
+        "texto": "sin",
+        "inicio": 10.68,
+        "fin": 10.8
+      },
+      {
+        "texto": "rollos.",
+        "inicio": 10.88,
+        "fin": 11.76
+      }
+    ]
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "slug": "recuperan-200-millones-en-chips-nvidia-robados",
+  "tema": "Recuperan más de 200 millones de dólares en chips Nvidia robados en California",
+  "gancho": {
+    "titulo": "¡Robaron chips por 200 millones!",
+    "narracion": "Un tráiler lleno de chips de Nvidia, robado en plena carretera. La policía recuperó dos cargamentos que valen más de doscientos millones de dólares.",
+    "visual": {
+      "tipo": "cifra",
+      "valor": 200,
+      "decimales": 0,
+      "prefijo": "$",
+      "sufijo": " M",
+      "texto": "Valor en chips",
+      "detalle": "Precio de venta al público",
+      "clave": "doscientos millones"
+    }
+  },
+  "cierre": {
+    "titulo": "¿Te lo imaginabas?",
+    "narracion": "Un robo de película, pero con chips de inteligencia artificial. Cuéntame en los comentarios: ¿qué crees que querían hacer con ellos? Sigue el canal para más noticias de tecnología sin rollos."
+  },
+  "descripcion": "Según The Verge, la policía de Fontana, California, recuperó dos camiones robados con chips de Nvidia que valen más de doscientos millones de dólares. Hay dos detenidos y varias preguntas sin respuesta.",
+  "hashtags": [
+    "#nvidia",
+    "#chips",
+    "#robo",
+    "#california",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué pasó?",
+      "narracion": "Según The Verge, la policía de Fontana, California, persiguió un tráiler robado lleno de chips de Nvidia mientras el conductor huía por la autopista. Después encontró un segundo camión robado en Palmdale.",
+      "visual": {
+        "tipo": "titular",
+        "medio": "The Verge",
+        "titular": "Recuperan más de 200 millones de dólares en chips Nvidia robados de un camión",
+        "resumen": "La policía de Fontana localizó dos camiones robados en California.",
+        "clave": "The Verge",
+        "subrayar": "chips Nvidia robados",
+        "claveSubrayar": "chips de Nvidia"
+      }
+    },
+    {
+      "titulo": "Los detenidos",
+      "narracion": "Los agentes respondieron el nueve de diciembre a un reporte de camión robado y arrestaron al conductor, de veinticinco años. Luego siguieron a dos vehículos sospechosos y detuvieron a un hombre de treinta y seis.",
+      "visual": {
+        "tipo": "recorrido",
+        "pasos": [
+          {
+            "texto": "Reporte de robo",
+            "detalle": "9 de diciembre",
+            "icono": "alerta",
+            "clave": "nueve de diciembre"
+          },
+          {
+            "texto": "Arresto del conductor",
+            "detalle": "25 años",
+            "icono": "usuario",
+            "clave": "veinticinco años"
+          },
+          {
+            "texto": "Segundo arresto",
+            "detalle": "36 años",
+            "icono": "escudo",
+            "clave": "treinta y seis"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Los cargos",
+      "narracion": "Según The New York Times, citando registros de la corte, ambos enfrentan cargos por robo mayor y por tomar, dañar o destruir propiedad que supera los tres millones de dólares. Son cargos pesados.",
+      "visual": {
+        "tipo": "cifra",
+        "valor": 3,
+        "decimales": 0,
+        "prefijo": "$",
+        "sufijo": " M",
+        "texto": "Daño a propiedad",
+        "detalle": "Cargo por más de esta cantidad",
+        "clave": "tres millones"
+      },
+      "impacto": {
+        "frase": "Son cargos pesados",
+        "resaltar": "pesados"
+      }
+    },
+    {
+      "titulo": "Lo que no se sabe",
+      "narracion": "Un sargento dijo a KABC que un grupo especial contra robos de carga evitó que se robara un tercer cargamento. Ojo: los reportes no especificaron qué chips iban en los camiones ni de dónde los robaron.",
+      "visual": {
+        "tipo": "verificar",
+        "items": [
+          {
+            "texto": "Tercer robo evitado",
+            "detalle": "Dijo la policía",
+            "icono": "check",
+            "clave": "un tercer cargamento",
+            "veredicto": "confirmado",
+            "claveVeredicto": "un tercer cargamento"
+          },
+          {
+            "texto": "Qué chips eran",
+            "detalle": "No especificado",
+            "icono": "base-datos",
+            "clave": "qué chips iban",
+            "veredicto": "sin-pruebas",
+            "claveVeredicto": "qué chips iban"
+          },
+          {
+            "texto": "Origen del robo",
+            "detalle": "No especificado",
+            "icono": "alerta",
+            "clave": "de dónde los robaron",
+            "veredicto": "sin-pruebas",
+            "claveVeredicto": "de dónde los robaron"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Chips en la mira",
+      "narracion": "Los chips de Nvidia son muy codiciados porque sirven para la inteligencia artificial, y por eso un camión lleno vale una fortuna. Por ahora, la policía ya recuperó los dos cargamentos.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          {
+            "src": "noticias/recuperan-200-millones-en-chips-nvidia-robados/foto-1.webp",
+            "texto": "Chips Nvidia",
+            "detalle": "Carga recuperada"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "vale una fortuna",
+        "resaltar": "fortuna"
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 16 dic 2026",
+  "portada": {
+    "titulo": "Chips Nvidia robados",
+    "frase": "Recuperan más de 200 millones"
+  }
+}

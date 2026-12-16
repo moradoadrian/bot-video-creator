@@ -1,0 +1,192 @@
+{
+  "slug": "gemini-ahora-controla-tu-mac-gratis",
+  "tema": "Gemini ahora controla tu Mac gratis: el uso de computadora llega sin suscripción",
+  "gancho": {
+    "titulo": "¡Gemini ya maneja tu Mac!",
+    "narracion": "Imagina que una inteligencia artificial hace por ti las tareas aburridas de tu Mac. Pues Google acaba de poner esa función gratis, sin suscripción.",
+    "visual": {
+      "tipo": "versus",
+      "lados": [
+        {
+          "texto": "Antes",
+          "detalle": "Solo con suscripción",
+          "icono": "candado",
+          "clave": "inteligencia artificial"
+        },
+        {
+          "texto": "Ahora",
+          "detalle": "Gratis en Mac",
+          "icono": "check",
+          "clave": "gratis"
+        }
+      ]
+    }
+  },
+  "cierre": {
+    "titulo": "¿Se lo dejarías a Gemini?",
+    "narracion": "Las inteligencias artificiales ya quieren usar tu compu por ti. Dime en los comentarios: ¿le delegarías tus tareas aburridas? Soy DevMorado, aquí te explico la tecnología sin rollos. Síguenos para más."
+  },
+  "descripcion": "Según The Verge, Google hizo gratis el uso de computadora de Gemini en la app de macOS, en inglés y en algunos países. Te explico qué puede hacer y qué más trae la actualización.",
+  "hashtags": [
+    "#gemini",
+    "#google",
+    "#mac",
+    "#inteligenciaartificial",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué pasó?",
+      "narracion": "Según The Verge, Google habilitó gratis el uso de computadora en la app de Gemini para macOS. Antes solo era para quienes pagaban los planes AI Plus, Pro y Ultra, desde su lanzamiento el mes pasado.",
+      "visual": {
+        "tipo": "titular",
+        "medio": "The Verge",
+        "titular": "El uso de computadora de Gemini ahora es gratis en Mac",
+        "clave": "The Verge",
+        "subrayar": "gratis en Mac",
+        "claveSubrayar": "gratis"
+      }
+    },
+    {
+      "titulo": "¿Cómo funciona?",
+      "narracion": "Gemini trabaja en una ventana en segundo plano, y tú puedes ver una vista previa en vivo desde el chat. Así le delegas tareas repetitivas mientras sigues con lo tuyo.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          {
+            "src": "noticias/gemini-ahora-controla-tu-mac-gratis/foto-1.webp",
+            "texto": "Gemini en macOS",
+            "detalle": "Vista previa en vivo"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "mientras sigues con lo tuyo",
+        "resaltar": "tuyo"
+      }
+    },
+    {
+      "titulo": "¿Qué puede hacer?",
+      "narracion": "Google da ejemplos: sacar datos de un PDF para llenar formularios web, comparar cotizaciones de envío, editar fotos en lote o preparar borradores de ventas a partir de una carpeta de fotos.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          {
+            "texto": "Llenar formularios",
+            "detalle": "Datos desde un PDF",
+            "icono": "formulario",
+            "clave": "PDF"
+          },
+          {
+            "texto": "Cotizar envíos",
+            "detalle": "Comparar precios",
+            "icono": "carrito",
+            "clave": "cotizaciones"
+          },
+          {
+            "texto": "Editar fotos",
+            "detalle": "En lote",
+            "icono": "imagen",
+            "clave": "editar fotos"
+          },
+          {
+            "texto": "Borradores de venta",
+            "detalle": "Desde una carpeta",
+            "icono": "lista",
+            "clave": "borradores"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "¿Quién la tiene?",
+      "narracion": "Ojo: por ahora está en inglés, para cuentas personales de Google de mayores de dieciocho años en Estados Unidos, India, Japón y Corea. La fuente no menciona México todavía.",
+      "visual": {
+        "tipo": "mapa3d",
+        "titulo": "Dónde está disponible",
+        "puntos": [
+          {
+            "nombre": "Estados Unidos",
+            "lat": 38.9,
+            "lon": -77,
+            "detalle": "Disponible en inglés",
+            "clave": "Estados Unidos"
+          },
+          {
+            "nombre": "India",
+            "lat": 28.6,
+            "lon": 77.2,
+            "detalle": "Disponible en inglés",
+            "clave": "India"
+          },
+          {
+            "nombre": "Japón",
+            "lat": 35.7,
+            "lon": 139.7,
+            "detalle": "Disponible en inglés",
+            "clave": "Japón"
+          },
+          {
+            "nombre": "Corea",
+            "lat": 37.6,
+            "lon": 127,
+            "detalle": "Disponible en inglés",
+            "clave": "Corea"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "no menciona México",
+        "resaltar": "México"
+      }
+    },
+    {
+      "titulo": "Más novedades",
+      "narracion": "La actualización también conecta Gemini con Mail, Notas, Recordatorios, Calendario y Mensajes de Apple. Y un dato más: ayer OpenAI anunció Skydive, su propia mejora de uso de computadora para ChatGPT en Mac.",
+      "visual": {
+        "tipo": "red",
+        "centro": {
+          "texto": "Gemini en Mac",
+          "icono": "pantalla",
+          "clave": "Gemini"
+        },
+        "nodos": [
+          {
+            "texto": "Mail",
+            "icono": "formulario",
+            "clave": "Mail"
+          },
+          {
+            "texto": "Notas",
+            "icono": "lista",
+            "clave": "Notas"
+          },
+          {
+            "texto": "Recordatorios",
+            "icono": "reloj",
+            "clave": "Recordatorios"
+          },
+          {
+            "texto": "Calendario",
+            "icono": "check",
+            "clave": "Calendario"
+          },
+          {
+            "texto": "Mensajes",
+            "icono": "usuario",
+            "clave": "Mensajes"
+          }
+        ]
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 15 dic 2026",
+  "portada": {
+    "titulo": "Gemini controla tu Mac",
+    "frase": "Y ahora es gratis"
+  }
+}
