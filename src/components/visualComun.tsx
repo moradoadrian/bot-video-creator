@@ -6,15 +6,15 @@ import { ItemVisual } from '../types';
 
 export type Ctx = { frame: number; fps: number; t: number };
 
-/** 0 antes del segundo `desde`; luego un resorte firme hacia 1. */
-export const entrada = ({ frame, fps }: Ctx, desde: number, rigido = 190) => {
+/** 0 antes del segundo `desde`; luego un resorte editorial firme sin rebote excesivo. */
+export const entrada = ({ frame, fps }: Ctx, desde: number, rigido = 210) => {
   const f0 = Math.round(desde * fps);
-  return frame < f0 ? 0 : spring({ frame: frame - f0, fps, config: { damping: 16, stiffness: rigido } });
+  return frame < f0 ? 0 : spring({ frame: frame - f0, fps, config: { damping: 19, stiffness: rigido, mass: 0.86 } });
 };
 
-export const pop = (s: number, dy = 26): React.CSSProperties => ({
-  opacity: Math.min(1, s * 1.5),
-  transform: `translateY(${(1 - s) * dy}px) scale(${0.9 + 0.1 * s})`,
+export const pop = (s: number, dy = 24): React.CSSProperties => ({
+  opacity: Math.min(1, s * 1.6),
+  transform: `translateY(${(1 - s) * dy}px) scale(${0.93 + 0.07 * s})`,
 });
 
 export const fijar = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
@@ -27,30 +27,35 @@ export const Textos: React.FC<{ item: ItemVisual; tam: number; centro?: boolean;
   tenue = TENUE,
 }) => (
   <div style={{ display: 'flex', flexDirection: 'column', gap: 6, textAlign: centro ? 'center' : 'left', minWidth: 0 }}>
-    <div style={{ fontFamily: TITULO, fontWeight: 800, fontSize: tam, lineHeight: 1.04, color, textWrap: 'balance' }}>{item.texto}</div>
+    <div style={{ fontFamily: TITULO, fontWeight: 800, fontSize: tam, lineHeight: 1.02, letterSpacing: '-0.024em', color, textWrap: 'balance' }}>
+      {item.texto}
+    </div>
     {item.detalle && (
-      <div style={{ fontFamily: TEXTO, fontWeight: 600, fontSize: tam * 0.6, lineHeight: 1.24, color: tenue }}>{item.detalle}</div>
+      <div style={{ fontFamily: TEXTO, fontWeight: 600, fontSize: tam * 0.58, lineHeight: 1.24, letterSpacing: '-0.008em', color: tenue }}>
+        {item.detalle}
+      </div>
     )}
   </div>
 );
 
-/** Superficie Dark Glass con iluminación de borde superior y halo ambiental del color de acento. */
-export const panelGlass = (color: string, activa = true, radio = 30): React.CSSProperties => ({
-  background: 'linear-gradient(165deg, rgba(26, 22, 52, 0.86) 0%, rgba(14, 12, 30, 0.92) 100%)',
-  backdropFilter: 'blur(18px)',
-  WebkitBackdropFilter: 'blur(18px)',
+/** Superficie Dark Glass de estudio con luz direccional superior (estilo Linear/Apple) y sombras de contacto. */
+export const panelGlass = (color: string, activa = true, radio = 28): React.CSSProperties => ({
+  background: 'linear-gradient(168deg, rgba(28, 24, 56, 0.84) 0%, rgba(12, 10, 26, 0.94) 100%)',
+  backdropFilter: 'blur(20px)',
+  WebkitBackdropFilter: 'blur(20px)',
   borderRadius: radio,
-  border: `1.5px solid ${activa ? `${color}88` : 'rgba(244, 241, 255, 0.13)'}`,
+  border: `1px solid ${activa ? `${color}55` : 'rgba(244, 241, 255, 0.10)'}`,
+  borderTop: `1.5px solid ${activa ? `${color}AA` : 'rgba(244, 241, 255, 0.22)'}`,
   boxShadow: activa
-    ? `inset 0 1px 0 rgba(244, 241, 255, 0.24), 0 24px 56px rgba(0, 0, 0, 0.56), 0 0 38px ${color}2B`
-    : `inset 0 1px 0 rgba(244, 241, 255, 0.14), 0 16px 38px rgba(0, 0, 0, 0.42)`,
+    ? `inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 4px 12px rgba(0, 0, 0, 0.42), 0 28px 64px rgba(0, 0, 0, 0.60), 0 0 42px ${color}24`
+    : `inset 0 1px 0 rgba(244, 241, 255, 0.14), 0 4px 10px rgba(0, 0, 0, 0.32), 0 18px 40px rgba(0, 0, 0, 0.44)`,
 });
 
-/** Silueta discreta para tarjetas que aún no aparecen, evitando vacíos bruscos en pantalla. */
-export const siluetaGlass = (radio = 30): React.CSSProperties => ({
-  background: 'rgba(14, 12, 30, 0.30)',
+/** Silueta fantasma ultra-discreta para ranuras aún vacías (sin borde punteado de wireframe). */
+export const siluetaGlass = (radio = 28): React.CSSProperties => ({
+  background: 'linear-gradient(168deg, rgba(24, 20, 48, 0.18) 0%, rgba(12, 10, 26, 0.10) 100%)',
   borderRadius: radio,
-  border: '1.5px dashed rgba(244, 241, 255, 0.11)',
+  border: '1px solid rgba(244, 241, 255, 0.045)',
 });
 
 export const tarjeta = (color: string, activa: boolean): React.CSSProperties => panelGlass(color, activa, 30);

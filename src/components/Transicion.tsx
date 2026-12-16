@@ -51,7 +51,9 @@ export const Transicion: React.FC<{
   textoHacia: string;
   antes: number;
   despues: number;
-}> = ({ desde, hacia, colorDesde, colorHacia, textoDesde, textoHacia, antes, despues }) => {
+  /** En noticias dinámicas evita anillos y láseres centrales para no competir con el corte de pantalla completa. */
+  sutil?: boolean;
+}> = ({ desde, hacia, colorDesde, colorHacia, textoDesde, textoHacia, antes, despues, sutil = false }) => {
   const frame = useCurrentFrame();
 
   /** Forma, caja y color en el frame f (puede ser fraccionario, para la estela). */
@@ -83,13 +85,13 @@ export const Transicion: React.FC<{
   const destelloCentro = Math.max(0, 1 - Math.abs(frame - antes) / 5);
   const estela = [0.9, 1.8, 2.7, 3.6, 4.5].map((k, i) => ({
     ...estado(Math.max(0, frame - k)),
-    o: [0.22, 0.15, 0.1, 0.06, 0.03][i],
+    o: (sutil ? 0.55 : 1) * [0.22, 0.15, 0.1, 0.06, 0.03][i],
   }));
 
   return (
     <AbsoluteFill style={{ pointerEvents: 'none', opacity: desvanece }}>
-      {/* Pulso de luz radial + haz horizontal sutil justo en el corte */}
-      {destelloCentro > 0 && (
+      {/* Pulso de luz radial + haz horizontal sutil justo en el corte (solo cuando manda esta transición) */}
+      {!sutil && destelloCentro > 0 && (
         <>
           <div
             style={{
@@ -121,7 +123,7 @@ export const Transicion: React.FC<{
       )}
 
       <svg width={1080} height={1920} style={{ position: 'absolute', inset: 0 }}>
-        {frame >= antes && anillo < 1 && (
+        {!sutil && frame >= antes && anillo < 1 && (
           <>
             <circle
               cx={cx}

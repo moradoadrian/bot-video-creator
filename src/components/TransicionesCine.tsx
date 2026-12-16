@@ -1,6 +1,4 @@
 import type { TransitionPresentation, TransitionPresentationComponentProps } from '@remotion/transitions';
-import { slide } from '@remotion/transitions/slide';
-import { wipe } from '@remotion/transitions/wipe';
 import React from 'react';
 import { AbsoluteFill, interpolate, random, useCurrentFrame, useVideoConfig } from 'remotion';
 import { TipoCorteCine, tipoCorteCine } from '../transicionesCine';
@@ -9,7 +7,7 @@ const fijar = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
 
 /**
  * Presentación personalizada para `@remotion/transitions`:
- * Zoom óptico sutil con desenfoque cinematográfico (100% CSS, compatible con cualquier Chromium).
+ * Zoom óptico cinematográfico con pico de desenfoque en el punto medio del corte.
  */
 const ZoomCrossfadeComponent: React.FC<TransitionPresentationComponentProps<Record<string, never>>> = ({
   children,
@@ -17,22 +15,124 @@ const ZoomCrossfadeComponent: React.FC<TransitionPresentationComponentProps<Reco
   presentationProgress,
 }) => {
   const entrando = presentationDirection === 'entering';
+  const pico = Math.sin(Math.PI * presentationProgress);
   const scale = entrando
-    ? interpolate(presentationProgress, [0, 1], [1.06, 1], fijar)
-    : interpolate(presentationProgress, [0, 1], [1, 0.94], fijar);
+    ? interpolate(presentationProgress, [0, 1], [1.11, 1], fijar)
+    : interpolate(presentationProgress, [0, 1], [1, 0.92], fijar);
   const opacity = entrando
-    ? interpolate(presentationProgress, [0, 0.72], [0, 1], fijar)
-    : interpolate(presentationProgress, [0.22, 1], [1, 0], fijar);
-  const blur = entrando
-    ? interpolate(presentationProgress, [0, 0.75], [5, 0], fijar)
-    : interpolate(presentationProgress, [0.2, 1], [0, 5], fijar);
+    ? interpolate(presentationProgress, [0, 0.65], [0, 1], fijar)
+    : interpolate(presentationProgress, [0.25, 1], [1, 0], fijar);
+  const blur = pico * 6.5;
 
   return (
     <AbsoluteFill
       style={{
         opacity,
         transform: `scale(${scale.toFixed(4)})`,
-        filter: blur > 0.1 ? `blur(${blur.toFixed(2)}px)` : undefined,
+        filter: blur > 0.15 ? `blur(${blur.toFixed(2)}px)` : undefined,
+      }}
+    >
+      {children}
+    </AbsoluteFill>
+  );
+};
+
+/**
+ * Whip-pan editorial (horizontal o vertical) con motion blur óptico en el pico de velocidad
+ * y profundidad de escala (la toma saliente retrocede mientras la entrante aterriza firme).
+ */
+const WhipSlideComponent: React.FC<TransitionPresentationComponentProps<{ eje: 'x' | 'y' }>> = ({
+  children,
+  presentationDirection,
+  presentationProgress,
+  passedProps,
+}) => {
+  const entrando = presentationDirection === 'entering';
+  const pico = Math.sin(Math.PI * presentationProgress);
+  const blur = pico * 8;
+
+  if (passedProps.eje === 'x') {
+    const tx = entrando
+      ? interpolate(presentationProgress, [0, 1], [100, 0], fijar)
+      : interpolate(presentationProgress, [0, 1], [0, -28], fijar);
+    const scale = entrando
+      ? interpolate(presentationProgress, [0, 1], [1.04, 1], fijar)
+      : interpolate(presentationProgress, [0, 1], [1, 0.94], fijar);
+    const opacity = entrando
+      ? interpolate(presentationProgress, [0, 0.25], [0.25, 1], fijar)
+      : interpolate(presentationProgress, [0.15, 1], [1, 0], fijar);
+    return (
+      <AbsoluteFill
+        style={{
+          opacity,
+          transform: `translateX(${tx.toFixed(2)}%) scale(${scale.toFixed(4)})`,
+          filter: blur > 0.15 ? `blur(${blur.toFixed(2)}px)` : undefined,
+        }}
+      >
+        {children}
+      </AbsoluteFill>
+    );
+  }
+
+  const ty = entrando
+    ? interpolate(presentationProgress, [0, 1], [100, 0], fijar)
+    : interpolate(presentationProgress, [0, 1], [0, -24], fijar);
+  const scale = entrando
+    ? interpolate(presentationProgress, [0, 1], [1.03, 1], fijar)
+    : interpolate(presentationProgress, [0, 1], [1, 0.95], fijar);
+  const opacity = entrando
+    ? interpolate(presentationProgress, [0, 0.28], [0.25, 1], fijar)
+    : interpolate(presentationProgress, [0.18, 1], [1, 0], fijar);
+  return (
+    <AbsoluteFill
+      style={{
+        opacity,
+        transform: `translateY(${ty.toFixed(2)}%) scale(${scale.toFixed(4)})`,
+        filter: blur > 0.15 ? `blur(${blur.toFixed(2)}px)` : undefined,
+      }}
+    >
+      {children}
+    </AbsoluteFill>
+  );
+};
+
+/**
+ * Corte diagonal geométrico (clip-path) estilo editorial: la nueva escena barre en diagonal
+ * desde abajo-izquierda mientras la anterior se retrae suavemente con desenfoque sutil.
+ */
+const DiagonalRevealComponent: React.FC<TransitionPresentationComponentProps<Record<string, never>>> = ({
+  children,
+  presentationDirection,
+  presentationProgress,
+}) => {
+  const entrando = presentationDirection === 'entering';
+  if (!entrando) {
+    const scale = interpolate(presentationProgress, [0, 1], [1, 0.95], fijar);
+    const opacity = interpolate(presentationProgress, [0.35, 1], [1, 0], fijar);
+    const blur = interpolate(presentationProgress, [0, 1], [0, 4], fijar);
+    return (
+      <AbsoluteFill
+        style={{
+          opacity,
+          transform: `scale(${scale.toFixed(4)})`,
+          filter: blur > 0.15 ? `blur(${blur.toFixed(2)}px)` : undefined,
+        }}
+      >
+        {children}
+      </AbsoluteFill>
+    );
+  }
+
+  // Avance diagonal de esquina inferior-izquierda a superior-derecha (0..220%)
+  const d = interpolate(presentationProgress, [0, 1], [-12, 132], fijar);
+  const p1 = `${Math.min(100, Math.max(0, d)).toFixed(1)}% 0%`;
+  const p2 = `${Math.min(100, Math.max(0, d + 28)).toFixed(1)}% 100%`;
+  const scale = interpolate(presentationProgress, [0, 1], [1.03, 1], fijar);
+  return (
+    <AbsoluteFill
+      style={{
+        clipPath: presentationProgress >= 0.99 ? undefined : `polygon(0% 0%, ${p1}, ${p2}, 0% 100%)`,
+        transform: `scale(${scale.toFixed(4)})`,
       }}
     >
       {children}
@@ -45,12 +145,22 @@ export const zoomCrossfade = (): TransitionPresentation<Record<string, never>> =
   props: {},
 });
 
+export const whipSlide = (eje: 'x' | 'y'): TransitionPresentation<{ eje: 'x' | 'y' }> => ({
+  component: WhipSlideComponent,
+  props: { eje },
+});
+
+export const diagonalReveal = (): TransitionPresentation<Record<string, never>> => ({
+  component: DiagonalRevealComponent,
+  props: {},
+});
+
 /** Devuelve la presentación de `@remotion/transitions` correspondiente al corte indicado. */
 export const presentacionCorte = (indiceCorte: number, totalCortes: number): TransitionPresentation<any> => {
   const tipo: TipoCorteCine = tipoCorteCine(indiceCorte, totalCortes);
-  if (tipo === 'slide-right') return slide({ direction: 'from-right' });
-  if (tipo === 'wipe-diag') return wipe({ direction: 'from-bottom-left' });
-  if (tipo === 'slide-up') return slide({ direction: 'from-bottom' });
+  if (tipo === 'slide-right') return whipSlide('x');
+  if (tipo === 'wipe-diag') return diagonalReveal();
+  if (tipo === 'slide-up') return whipSlide('y');
   return zoomCrossfade();
 };
 

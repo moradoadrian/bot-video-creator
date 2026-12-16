@@ -11,7 +11,7 @@ import * as THREE from 'three';
 
 const extruir = (puntos: [number, number][]) => {
   const forma = new THREE.Shape(puntos.map(([x, y]) => new THREE.Vector2(x, y)));
-  const g = new THREE.ExtrudeGeometry(forma, { depth: 0.45, bevelEnabled: true, bevelThickness: 0.08, bevelSize: 0.06, bevelSegments: 3 });
+  const g = new THREE.ExtrudeGeometry(forma, { depth: 0.48, bevelEnabled: true, bevelThickness: 0.09, bevelSize: 0.065, bevelSegments: 5 });
   g.center();
   return g;
 };
@@ -41,7 +41,16 @@ const Pieza: React.FC<{ geometria: THREE.BufferGeometry; color: string; brillo: 
   escala = [1, 1, 1],
 }) => (
   <mesh geometry={geometria} position={posicion} rotation={giro} scale={escala}>
-    <meshStandardMaterial color={color} emissive={brillo} emissiveIntensity={0.28} metalness={0.48} roughness={0.22} />
+    <meshPhysicalMaterial
+      color={color}
+      emissive={brillo}
+      emissiveIntensity={0.22}
+      metalness={0.78}
+      roughness={0.16}
+      clearcoat={1}
+      clearcoatRoughness={0.12}
+      reflectivity={0.95}
+    />
   </mesh>
 );
 

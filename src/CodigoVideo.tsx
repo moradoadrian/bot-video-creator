@@ -1,16 +1,18 @@
 import '@fontsource/bricolage-grotesque/700.css';
 import '@fontsource/bricolage-grotesque/800.css';
+import '@fontsource/instrument-serif/400-italic.css';
 import '@fontsource/jetbrains-mono/500.css';
 import '@fontsource/jetbrains-mono/700.css';
 import '@fontsource/plus-jakarta-sans/600.css';
 import '@fontsource/plus-jakarta-sans/700.css';
 import '@fontsource/plus-jakarta-sans/800.css';
 import { noise2D } from '@remotion/noise';
-import { TransitionSeries, springTiming } from '@remotion/transitions';
+import { TransitionSeries, linearTiming } from '@remotion/transitions';
 import React from 'react';
 import {
   AbsoluteFill,
   Audio,
+  Easing,
   Sequence,
   interpolate,
   random,
@@ -21,7 +23,6 @@ import {
 } from 'remotion';
 import { framesPorBloque, trozos } from './FiestaVideo';
 import { EditorDepurador } from './components/EditorDepurador';
-import { Confeti } from './components/Confeti';
 import { Personaje, RetratoHero } from './components/Personaje';
 import { LineaCodigo, SINTAXIS, lenguajeDeArchivo } from './components/Resaltado';
 import { LogoMarca, buscarMarca } from './components/IconosCodigo';
@@ -50,12 +51,12 @@ import { agruparPalabras, esClave, esPalabraFuerte, indiceActual, palabrasClave 
 import { VisualVista } from './components/Visual';
 import { Gala } from './components/Gala';
 import { conRelleno, golpesDeCamara, reencuadre, zoomCamara } from './camara';
-import { BarridoLuz, DestelloCorte, Polvo, PostProceso } from './components/Produccion';
-import { BANCO, sonidosDeImpacto, sonidosDeVisual } from './sonidosNoticia';
+import { BarridoLuz, Polvo, PostProceso } from './components/Produccion';
+import { BANCO, sonidosDeImpacto, sonidosDeVisual, tramosDeVoz, volumenAmbienteSidechain } from './sonidosNoticia';
 import { duracionTecleo, iniciosDeLinea, lineaDelCursor, momentosDeTecla, visiblesPorLinea } from './tecleo';
 import { clavesDe, momentosClave, tiemposFrase, ventanaImpacto } from './momentos';
 import { TextoCinetico, pesoImpacto } from './components/TextoCinetico';
-import { EDITOR, FONDO, MONO, SIN_LIGADURAS, TENUE, TEXTO, TINTA, TITULO, segAFrames } from './temaCodigo';
+import { ATMOSFERAS, ClimaFondo, EDITORIAL, FONDO, MONO, SIN_LIGADURAS, TABULAR, TENUE, TEXTO, TINTA, TITULO, segAFrames } from './temaCodigo';
 import { CodigoProps, ConfigPersonaje, EscenaCodigo, Palabra, Visual } from './types';
 
 type Bloque =
@@ -63,71 +64,188 @@ type Bloque =
   | { tipo: 'cierre'; titulo: string; narracion: string }
   | ({ tipo: 'escena'; numero: number } & EscenaCodigo);
 
-const SIMBOLOS = ['{ }', '=>', '( )', '[ ]', '</>', '===', '//', '#'];
+/** Etiquetas de código discretas para las teclas/nodos flotantes del fondo lejano. */
+const FICHAS_DEV: { texto: string; x: number; y: number; vel: number; escala: number }[] = [
+  { texto: '</>', x: 84, y: 240, vel: 14, escala: 1.05 },
+  { texto: '=>', x: 890, y: 310, vel: 18, escala: 0.95 },
+  { texto: '{ }', x: 920, y: 760, vel: 15, escala: 1.0 },
+  { texto: 'fn()', x: 64, y: 840, vel: 16, escala: 0.92 },
+  { texto: '[ ]', x: 880, y: 1240, vel: 13, escala: 0.96 },
+  { texto: '>_', x: 96, y: 1480, vel: 17, escala: 1.0 },
+  { texto: '&&', x: 860, y: 1660, vel: 14, escala: 0.9 },
+];
+
+/** Elige el clima cromático sutil del fondo según el contenido del video, conservando la identidad @devmorado. */
+const climaDeEscenas = (escenas: EscenaCodigo[]): ClimaFondo => {
+  const esAlerta = escenas.some(
+    (e) =>
+      (e.visual?.tipo === 'alerta' && e.visual.nivel === 'peligro') ||
+      (e.visual?.tipo === 'red' && !!e.visual.falla) ||
+      e.visual?.tipo === 'cascada',
+  );
+  if (esAlerta) return 'crimson';
+  const esOpenData = escenas.some(
+    (e) => e.visual?.tipo === 'repo' || e.visual?.tipo === 'terminal' || e.visual?.tipo === 'escala' || e.visual?.tipo === 'diff',
+  );
+  if (esOpenData) return 'emerald';
+  const esTechEspacial = escenas.some(
+    (e) => e.visual?.tipo === 'mapa3d' || e.visual?.tipo === 'chat-ia' || e.visual?.tipo === 'dispositivo3d' || e.visual?.tipo === 'tendencia',
+  );
+  if (esTechEspacial) return 'obsidian';
+  return 'indigo';
+};
 
 /**
- * Fondo vivo pero discreto: manchas suaves de color, cuadrícula de puntos con foco radial
- * (spotlight) y símbolos de código muy tenues desenfocados en profundidad.
+ * Fondo de estudio vivo pero sobrio: lavado cenital volumétrico, manchas suaves de color,
+ * cuadrícula de puntos con foco radial (spotlight) y símbolos muy tenues en profundidad.
  */
-const Fondo: React.FC<{ colores: string[] }> = ({ colores }) => {
+const Fondo: React.FC<{ colores: string[]; clima: ClimaFondo }> = ({ colores, clima }) => {
   const frame = useCurrentFrame();
   const { fps, width, height } = useVideoConfig();
   const t = frame / fps;
+  const atm = ATMOSFERAS[clima];
   const manchas = [0, 1, 2].map((i) => ({
-    color: colores[i % colores.length],
+    color: i === 0 ? atm.halo : colores[i % colores.length],
     x: width * (0.2 + 0.6 * ((i * 0.37) % 1)) + noise2D(`mancha-x-${i}`, t * 0.09, i * 1.7) * 260,
     y: height * (0.15 + 0.35 * i) + noise2D(`mancha-y-${i}`, i * 2.3, t * 0.08) * 210,
   }));
-  const mascaraPuntos = 'radial-gradient(ellipse 74% 56% at 50% 44%, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0.42) 55%, transparent 92%)';
+  const mascaraPuntos = 'radial-gradient(ellipse 74% 56% at 50% 42%, rgba(0,0,0,0.92) 0%, rgba(0,0,0,0.36) 56%, transparent 92%)';
   return (
-    <AbsoluteFill style={{ background: FONDO, overflow: 'hidden' }}>
+    <AbsoluteFill
+      style={{
+        background: `radial-gradient(ellipse 98% 46% at 50% -4%, ${atm.cenit} 0%, ${atm.base} 58%, #070612 100%)`,
+        overflow: 'hidden',
+      }}
+    >
+      {/* Haz cenital de estudio muy sutil para dar profundidad de escenario */}
+      <div
+        style={{
+          position: 'absolute',
+          left: '14%',
+          top: -120,
+          width: '72%',
+          height: 620,
+          background: `radial-gradient(ellipse at 50% 0%, ${atm.halo}24 0%, transparent 72%)`,
+          filter: 'blur(24px)',
+          pointerEvents: 'none',
+        }}
+      />
       {manchas.map((m, i) => (
         <div
           key={i}
           style={{
             position: 'absolute',
-            left: m.x - 520,
-            top: m.y - 520,
-            width: 1040,
-            height: 1040,
-            background: `radial-gradient(circle, ${m.color}22 0%, ${m.color}0A 42%, transparent 68%)`,
+            left: m.x - 540,
+            top: m.y - 540,
+            width: 1080,
+            height: 1080,
+            background: `radial-gradient(circle, ${m.color}1E 0%, ${m.color}08 42%, transparent 68%)`,
           }}
         />
       ))}
       <AbsoluteFill
         style={{
-          backgroundImage: 'radial-gradient(rgba(244,241,255,0.085) 1.8px, transparent 1.8px)',
+          backgroundImage: 'radial-gradient(rgba(244,241,255,0.075) 1.6px, transparent 1.6px)',
           backgroundSize: '44px 44px',
           backgroundPosition: `${(t * 10) % 44}px ${(t * -14) % 44}px`,
           maskImage: mascaraPuntos,
           WebkitMaskImage: mascaraPuntos,
         }}
       />
-      {SIMBOLOS.map((s, i) => {
-        const r = (k: string) => random(`simbolo-${i}-${k}`);
-        const vel = 18 + r('v') * 24;
-        const y = height + 150 - ((r('y') * (height + 300) + t * vel) % (height + 300));
-        return (
-          <div
-            key={i}
-            style={{
-              position: 'absolute',
-              left: r('x') * (width - 180) + Math.sin(t * 0.45 + i) * 20,
-              top: y,
-              fontFamily: MONO,
-              fontWeight: 700,
-              fontSize: 42 + r('t') * 48,
-              color: TINTA,
-              opacity: 0.026 + r('o') * 0.024,
-              filter: 'blur(1.2px)',
-              transform: `rotate(${(r('r') - 0.5) * 20 + Math.sin(t * 0.4 + i) * 4}deg)`,
-              whiteSpace: 'pre',
-            }}
-          >
-            {s}
-          </div>
-        );
-      })}
+      {/* Motivos de programación sutiles al fondo: ramas git con commits, teclas de sintaxis y mini bloques */}
+      <svg
+        width={width}
+        height={height}
+        viewBox="0 0 1080 1920"
+        style={{ position: 'absolute', inset: 0, pointerEvents: 'none' }}
+      >
+        {/* Rama Git sutil en el borde derecho */}
+        <g opacity={0.14}>
+          <path d="M982 140 V1780" stroke={TINTA} strokeWidth={1.3} strokeOpacity={0.35} strokeDasharray="6 10" />
+          <path
+            d="M982 340 C982 405, 924 410, 924 475 V790 C924 855, 982 860, 982 925"
+            fill="none"
+            stroke={colores[0] ?? TINTA}
+            strokeWidth={1.6}
+            strokeOpacity={0.75}
+          />
+          <path
+            d="M982 1080 C982 1140, 932 1145, 932 1205 V1420 C932 1480, 982 1485, 982 1545"
+            fill="none"
+            stroke={colores[1] ?? TINTA}
+            strokeWidth={1.5}
+            strokeOpacity={0.65}
+          />
+          {[340, 620, 925, 1080, 1545].map((cy, idx) => (
+            <circle key={idx} cx={982} cy={cy} r={4.5} fill={atm.base} stroke={TINTA} strokeWidth={1.5} strokeOpacity={0.7} />
+          ))}
+          {[475, 650, 790].map((cy, idx) => (
+            <circle key={idx} cx={924} cy={cy} r={4.5} fill={atm.base} stroke={colores[0] ?? TINTA} strokeWidth={1.7} />
+          ))}
+          {[1205, 1340].map((cy, idx) => (
+            <circle key={idx} cx={932} cy={cy} r={4} fill={atm.base} stroke={colores[1] ?? TINTA} strokeWidth={1.6} />
+          ))}
+          {/* Pulso viajando por la rama principal */}
+          <circle cx={982} cy={140 + ((t * 52) % 1640)} r={3.6} fill={colores[0] ?? TINTA} opacity={0.85} />
+        </g>
+
+        {/* Rama Git complementaria en el borde izquierdo */}
+        <g opacity={0.11}>
+          <path d="M58 260 V1680" stroke={TINTA} strokeWidth={1.2} strokeOpacity={0.32} strokeDasharray="5 12" />
+          <path
+            d="M58 520 C58 580, 108 585, 108 645 V880 C108 940, 58 945, 58 1005"
+            fill="none"
+            stroke={colores[2] ?? TINTA}
+            strokeWidth={1.5}
+            strokeOpacity={0.7}
+          />
+          {[520, 1005, 1380].map((cy, idx) => (
+            <circle key={idx} cx={58} cy={cy} r={4} fill={atm.base} stroke={TINTA} strokeWidth={1.4} strokeOpacity={0.65} />
+          ))}
+          {[645, 810].map((cy, idx) => (
+            <circle key={idx} cx={108} cy={cy} r={4} fill={atm.base} stroke={colores[2] ?? TINTA} strokeWidth={1.6} />
+          ))}
+        </g>
+
+        {/* Fichas/teclas minimalistas de sintaxis flotando hacia arriba con profundidad */}
+        {FICHAS_DEV.map((f, i) => {
+          const y = height + 110 - ((f.y + t * f.vel) % (height + 220));
+          const x = f.x + Math.sin(t * 0.42 + i * 1.5) * 16;
+          const rot = Math.sin(t * 0.35 + i * 1.9) * 5 + (i % 2 === 0 ? -4 : 4);
+          const col = colores[i % colores.length];
+          const w = 84 * f.escala;
+          const h = 50 * f.escala;
+          return (
+            <g key={i} transform={`translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${rot.toFixed(2)})`} opacity={0.14}>
+              <rect
+                x={-w / 2}
+                y={-h / 2}
+                width={w}
+                height={h}
+                rx={13}
+                fill={col}
+                fillOpacity={0.07}
+                stroke={col}
+                strokeOpacity={0.55}
+                strokeWidth={1.2}
+              />
+              <text
+                x={0}
+                y={1}
+                textAnchor="middle"
+                dominantBaseline="central"
+                fill={TINTA}
+                fillOpacity={0.85}
+                fontFamily={MONO}
+                fontWeight={700}
+                fontSize={Math.round(21 * f.escala)}
+              >
+                {f.texto}
+              </text>
+            </g>
+          );
+        })}
+      </svg>
     </AbsoluteFill>
   );
 };
@@ -176,99 +294,111 @@ const Subtitulo: React.FC<{
   /** Poses del personaje animado en este bloque. */
   gestos: Gesto[];
   semilla: string;
-  /** 0–1: mientras el golpe de texto está en pantalla, el globo se oculta para no repetir la frase. */
+  /** 0–1: mientras el golpe de texto está en pantalla, el subtítulo se oculta para no repetir la frase. */
   ocultar?: number;
-}> = ({ texto, duracionSeg, acento, claves, audio, palabras, personaje, tamPersonaje, gestos, semilla, ocultar = 0 }) => {
+  /** Oculta el avatar circular cuando ya hay retrato protagonista en pantalla (p. ej. cierre). */
+  ocultarAvatar?: boolean;
+}> = ({ texto, duracionSeg, acento, claves, audio, palabras, personaje, tamPersonaje, gestos, semilla, ocultar = 0, ocultarAvatar = false }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const t = frame / fps;
   const frase = palabras?.length ? porPalabras(palabras, t) : porLongitud(texto, duracionSeg, t);
   const activa = indiceActual(frase.palabras, (p) => p.inicio, t);
-  // Entrada firme tipo editorial (sin giro caricaturesco)
-  const pop = spring({ frame: Math.max(0, t - frase.inicio) * fps, fps, config: { damping: 17, stiffness: 260 } });
+  const pop = spring({ frame: Math.max(0, t - frase.inicio) * fps, fps, config: { damping: 19, stiffness: 260, mass: 0.85 } });
+  const sombraTexto = '0 4px 18px rgba(0, 0, 0, 0.94), 0 1px 4px rgba(0, 0, 0, 0.98)';
+
   return (
-    <div style={{ position: 'absolute', top: 1335, left: 60, right: 155, height: 220, display: 'flex', alignItems: 'center', gap: 38 }}>
-      {/* Por defecto, la foto de la marca; con "animado": true, el personaje en SVG con poses */}
-      {personaje?.animado === true ? (
-        <PersonajeAnimado audio={audio} tam={tamPersonaje} acento={acento} gestos={limpiarGestos(gestos, duracionSeg)} semilla={semilla} />
-      ) : (
-        <Personaje config={personaje} audio={audio} tam={tamPersonaje} acento={acento} />
-      )}
+    <>
+      {/* Degradado ambiental muy suave en la base para máxima legibilidad sin caja rígida */}
       <div
         style={{
-          position: 'relative',
-          flex: '0 1 auto',
-          minWidth: 0,
+          position: 'absolute',
+          left: 0,
+          right: 0,
+          bottom: 0,
+          height: 620,
+          pointerEvents: 'none',
+          background: 'linear-gradient(180deg, transparent 0%, rgba(7, 6, 18, 0.36) 44%, rgba(7, 6, 18, 0.72) 100%)',
+          opacity: 1 - ocultar,
+        }}
+      />
+      <div
+        style={{
+          position: 'absolute',
+          top: 1335,
+          left: ocultarAvatar ? 76 : 60,
+          right: 150,
+          height: 220,
           display: 'flex',
           alignItems: 'center',
-          background: 'rgba(14, 12, 30, 0.84)',
-          backdropFilter: 'blur(16px)',
-          WebkitBackdropFilter: 'blur(16px)',
-          border: '1.5px solid rgba(244, 241, 255, 0.14)',
-          borderRadius: 24,
-          padding: '18px 26px 18px 30px',
-          boxShadow: `inset 0 1px 0 rgba(244, 241, 255, 0.2), 0 18px 42px rgba(0, 0, 0, 0.52), 0 0 28px ${acento}22`,
-          transform: `translateY(${(1 - pop) * 14}px) scale(${0.95 + pop * 0.05})`,
-          opacity: (1 - ocultar) * Math.min(1, pop * 2.2),
+          justifyContent: ocultarAvatar ? 'center' : 'flex-start',
+          gap: 34,
         }}
       >
-        {/* Barra lateral de acento que enlaza el subtítulo con el personaje */}
+        {!ocultarAvatar &&
+          (personaje?.animado === true ? (
+            <PersonajeAnimado audio={audio} tam={tamPersonaje} acento={acento} gestos={limpiarGestos(gestos, duracionSeg)} semilla={semilla} />
+          ) : (
+            <Personaje config={personaje} audio={audio} tam={tamPersonaje} acento={acento} />
+          ))}
         <div
           style={{
-            position: 'absolute',
-            left: 11,
-            top: 16,
-            bottom: 16,
-            width: 5,
-            borderRadius: 3,
-            background: acento,
-            boxShadow: `0 0 12px ${acento}99`,
-          }}
-        />
-        <div
-          style={{
+            position: 'relative',
+            flex: ocultarAvatar ? '0 1 820px' : '1 1 auto',
+            minWidth: 0,
             display: 'flex',
             flexWrap: 'wrap',
             alignItems: 'center',
-            columnGap: 10,
-            rowGap: 6,
-            fontFamily: TITULO,
-            fontWeight: 700,
-            fontSize: 46,
-            lineHeight: 1.18,
-            letterSpacing: '-0.01em',
+            justifyContent: ocultarAvatar ? 'center' : 'flex-start',
+            columnGap: 6,
+            rowGap: 8,
+            fontFamily: TEXTO,
+            fontWeight: 800,
+            fontSize: 50,
+            lineHeight: 1.16,
+            letterSpacing: '-0.02em',
+            transform: `translateY(${(1 - pop) * 14}px)`,
+            opacity: (1 - ocultar) * Math.min(1, pop * 2.2),
           }}
         >
           {frase.palabras.map((p, i) => {
             const esActiva = i === activa && t >= p.inicio;
             const yaDicha = i < activa;
-            const s = esActiva ? spring({ frame: Math.max(0, (t - p.inicio) * fps), fps, config: { damping: 14, stiffness: 280 } }) : 1;
+            const s = esActiva ? spring({ frame: Math.max(0, (t - p.inicio) * fps), fps, config: { damping: 16, stiffness: 300, mass: 0.75 } }) : 1;
             const clave = esClave(p.texto, claves);
             const fuerte = esPalabraFuerte(p.texto);
             const colorFuerte = acento === '#FF7A8A' ? '#FFB454' : '#FF7A8A';
             const colorDest = clave ? acento : fuerte ? colorFuerte : acento;
             const resaltaSolida = esActiva && (clave || fuerte);
+            // Padding constante en todas las palabras: cero saltos horizontales al moverse la píldora
             return (
               <span
                 key={i}
                 style={{
                   display: 'inline-block',
-                  padding: esActiva ? '2px 11px' : '2px 2px',
-                  borderRadius: 11,
-                  background: esActiva ? (resaltaSolida ? colorDest : `${acento}2B`) : 'transparent',
-                  border: esActiva && !resaltaSolida ? `1px solid ${acento}66` : '1px solid transparent',
-                  boxShadow: resaltaSolida ? `0 0 20px ${colorDest}77` : 'none',
+                  padding: '4px 12px',
+                  margin: '0 -3px',
+                  borderRadius: 14,
+                  background: esActiva ? (resaltaSolida ? colorDest : `${acento}2E`) : 'transparent',
+                  border: esActiva && !resaltaSolida ? `1px solid ${acento}77` : '1px solid transparent',
+                  boxShadow: esActiva
+                    ? resaltaSolida
+                      ? `0 8px 26px ${colorDest}66, 0 2px 10px rgba(0, 0, 0, 0.55)`
+                      : `0 6px 20px ${acento}33, 0 4px 14px rgba(0, 0, 0, 0.65)`
+                    : 'none',
                   color: esActiva
                     ? resaltaSolida
-                      ? FONDO
-                      : TINTA
+                      ? '#0E0C1E'
+                      : '#FFFFFF'
                     : yaDicha
                       ? clave || fuerte
                         ? colorDest
                         : TINTA
-                      : TENUE,
-                  fontWeight: esActiva || clave || fuerte ? 800 : 700,
-                  transform: esActiva ? `scale(${(fuerte ? 0.96 + 0.12 * s : 0.96 + 0.09 * s).toFixed(3)})` : 'none',
+                      : 'rgba(244, 241, 255, 0.52)',
+                  textShadow: resaltaSolida ? 'none' : sombraTexto,
+                  transform: esActiva
+                    ? `translateY(${(-2 * s).toFixed(1)}px) scale(${(resaltaSolida ? 0.98 + 0.08 * s : 0.99 + 0.04 * s).toFixed(3)})`
+                    : 'none',
                 }}
               >
                 {p.texto}
@@ -277,7 +407,7 @@ const Subtitulo: React.FC<{
           })}
         </div>
       </div>
-    </div>
+    </>
   );
 };
 
@@ -340,48 +470,88 @@ const palabraFuerte = (palabras: string[]) => {
 };
 
 /**
- * Revelación editorial por palabras (masked slide-up): cada palabra emerge desde abajo con un
- * frenado limpio y firme, en orden de lectura. La palabra fuerte destaca con el color de acento
- * y un brillo suave; luego se dibuja la barra luminosa inferior sin ondeos ni giros bruscos.
+ * Elige qué palabra adopta el contraste editorial en serif itálica (Instrument Serif):
+ * si la palabra fuerte es alfabética (sin números/siglas cortas), ella misma lleva el serif itálico;
+ * si la palabra fuerte es un número o sigla (p. ej. "2026" o "3D"), la palabra alfabética más larga
+ * aporta el contraste editorial en tinta clara mientras el número queda en geométrica bold.
  */
-const TituloPorPalabras: React.FC<{ texto: string; acento: string; style: React.CSSProperties; sinRaya?: boolean; conRaya?: boolean }> = ({ texto, acento, style, sinRaya, conRaya = true }) => {
+const indiceEditorial = (palabras: string[], fuerte: number): number => {
+  const esAlfabetica = (p: string) => {
+    const letras = p.replace(/[^\p{L}]/gu, '');
+    return letras.length >= 4 && !/\d/.test(p) && !/^[A-Z0-9]{2,4}$/.test(p.replace(/[^A-Za-z0-9]/g, ''));
+  };
+  if (fuerte >= 0 && esAlfabetica(palabras[fuerte])) return fuerte;
+  let mejor = -1;
+  palabras.forEach((p, i) => {
+    if (i !== fuerte && esAlfabetica(p) && p.replace(/[^\p{L}]/gu, '').length >= 5) {
+      if (mejor < 0 || p.length > palabras[mejor].length) mejor = i;
+    }
+  });
+  return mejor;
+};
+
+const easeExpoOut = (x: number) => (x >= 1 ? 1 : x <= 0 ? 0 : 1 - 2 ** (-10 * x));
+
+/**
+ * Revelación editorial por palabras (masked slide-up con desaceleración Expo Out):
+ * combina Bricolage Grotesque compacta con acento en serif itálica (Instrument Serif)
+ * cuando `editorial` está activo (noticias tech).
+ */
+const TituloPorPalabras: React.FC<{
+  texto: string;
+  acento: string;
+  style: React.CSSProperties;
+  sinRaya?: boolean;
+  conRaya?: boolean;
+  editorial?: boolean;
+}> = ({ texto, acento, style, sinRaya, conRaya = true, editorial = false }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const palabras = texto.split(/\s+/).filter(Boolean);
   const fuerte = palabraFuerte(palabras);
+  const serifIdx = editorial ? indiceEditorial(palabras, fuerte) : -1;
   // Adelantado: la primera palabra ya aparece desde el cuadro 0
   const ADELANTO = 5;
-  const RETRASO = 2.4;
+  const RETRASO = 2.2;
+  const DUR_PALABRA = 14;
   const tFin = Math.round(palabras.length * RETRASO) + 2;
-  const raya = spring({ frame: Math.max(0, frame - tFin), fps, config: { damping: 20, stiffness: 170 } });
+  const raya = easeExpoOut((frame - tFin) / 14);
   return (
-    <div style={style}>
+    <div style={{ letterSpacing: '-0.035em', ...style }}>
       {palabras.map((p, i) => {
         const f = frame + ADELANTO - i * RETRASO;
-        const s = f < 0 ? 0 : spring({ frame: f, fps, config: { damping: 18, stiffness: 230 } });
+        const s = f < 0 ? 0 : easeExpoOut(f / DUR_PALABRA);
         const falta = 1 - s;
         const esFuerte = i === fuerte;
-        // Micro-pulso sutil al asentarse la palabra destacada
-        const golpe = esFuerte && f > 0 ? Math.exp(-Math.max(0, f - 6) / 6) * Math.max(0, Math.sin(Math.min(f, 16) / 3)) * 0.06 : 0;
+        const esSerif = i === serifIdx;
+        const golpe = esFuerte && f > 0 ? Math.exp(-Math.max(0, f - 5) / 6) * Math.max(0, Math.sin(Math.min(f, 15) / 3)) * 0.045 : 0;
         return (
           <React.Fragment key={i}>
             <span
               style={{
                 display: 'inline-block',
                 overflow: 'hidden',
-                verticalAlign: 'top',
-                paddingTop: '0.08em',
-                paddingBottom: '0.16em',
-                marginTop: '-0.08em',
-                marginBottom: '-0.16em',
+                verticalAlign: 'baseline',
+                paddingTop: '0.1em',
+                paddingBottom: '0.18em',
+                paddingRight: esSerif ? '0.08em' : undefined,
+                marginTop: '-0.1em',
+                marginBottom: '-0.18em',
+                marginRight: esSerif ? '-0.06em' : undefined,
               }}
             >
               <span
                 style={{
                   display: 'inline-block',
-                  opacity: Math.min(1, s * 2.2),
+                  opacity: Math.min(1, s * 2.4),
+                  fontFamily: esSerif ? EDITORIAL : undefined,
+                  fontStyle: esSerif ? 'italic' : undefined,
+                  fontWeight: esSerif ? 400 : undefined,
+                  fontSize: esSerif ? '1.16em' : undefined,
+                  letterSpacing: esSerif ? '-0.01em' : undefined,
+                  ...(esFuerte && /\d/.test(p) ? TABULAR : {}),
                   color: esFuerte ? acento : undefined,
-                  textShadow: esFuerte ? `0 0 28px ${acento}44` : 'none',
+                  textShadow: esFuerte ? `0 0 32px ${acento}4D` : 'none',
                   transform: `translateY(${falta * 108}%) scale(${1 + golpe})`,
                   transformOrigin: 'left bottom',
                 }}
@@ -400,7 +570,7 @@ const TituloPorPalabras: React.FC<{ texto: string; acento: string; style: React.
             width: 320 * raya,
             borderRadius: 7,
             background: `linear-gradient(90deg, ${acento}CC, ${acento})`,
-            boxShadow: `0 0 20px ${acento}55`,
+            boxShadow: `0 0 22px ${acento}55`,
             marginTop: 22,
             opacity: sinRaya ? 0 : 1,
           }}
@@ -597,9 +767,22 @@ const Editor: React.FC<{
   const VERDE = SINTAXIS.cadena;
   const lenguaje = lenguajeDeArchivo(archivo);
   const logoLenguaje = buscarMarca(lenguaje);
+  // Spotlight estilo Fireship: atenúa suavemente las líneas que no se están explicando
+  const hayFoco = (Boolean(e.resaltar?.length) && t >= tResaltar) || (activa !== undefined && activa > 0);
+  const pesoFocoLinea =
+    activa !== undefined && activa > 0
+      ? 1
+      : Boolean(e.resaltar?.length) && t >= tResaltar
+        ? fijar01((t - tResaltar) / 0.28)
+        : 0;
+  // Centrado vertical automático en escenas cortas sin viaje de cámara para evitar aire muerto abajo
+  const altoEd = 66 + 48 + lineas.length * LH;
+  const altoCon = salida.length > 0 ? 86 + Math.min(salida.length, MAX_SALIDA_VISIBLE) * 46 : 0;
+  const altoTotal = altoEd + (altoCon ? SEPARACION_FILA + altoCon : 0);
+  const topEditor = !escena?.viaja && !animacion ? Math.round(Math.max(355, Math.min(500, 345 + (920 - altoTotal) / 2))) : 400;
 
   return (
-    <div style={{ position: 'absolute', top: 400, left: 50, width: 885, display: 'flex', flexDirection: 'column', gap: SEPARACION_FILA, ...columnaEscenario(escena) }}>
+    <div style={{ position: 'absolute', top: topEditor, left: 50, width: 885, display: 'flex', flexDirection: 'column', gap: SEPARACION_FILA, ...columnaEscenario(escena) }}>
       {sonidos && (
         <>
           <Efectos en={momentosDeTecla(lineas, inicio, durTecleo)} archivo="tecla.wav" volumen={0.1} frames={6} />
@@ -610,22 +793,32 @@ const Editor: React.FC<{
       )}
       <div
         style={{
-          background: 'linear-gradient(165deg, rgba(24, 20, 48, 0.90) 0%, rgba(14, 12, 30, 0.95) 100%)',
+          background: 'linear-gradient(168deg, rgba(26, 22, 54, 0.92) 0%, rgba(11, 10, 26, 0.97) 100%)',
           borderRadius: 26,
-          border: '1.5px solid rgba(244,241,255,0.14)',
+          border: '1px solid rgba(244,241,255,0.11)',
+          borderTop: '1.5px solid rgba(244,241,255,0.24)',
           overflow: 'hidden',
           boxShadow: escena
-            ? `inset 0 1px 0 rgba(244,241,255,0.22), 0 ${30 * escena.pesoEditor}px 60px rgba(0,0,0,${0.32 + 0.22 * escena.pesoEditor}), 0 0 32px ${acento}1C`
-            : `inset 0 1px 0 rgba(244,241,255,0.2), 0 22px 48px rgba(0,0,0,0.5)`,
+            ? `inset 0 1px 0 rgba(255,255,255,0.20), 0 4px 12px rgba(0,0,0,0.4), 0 ${32 * escena.pesoEditor}px 64px rgba(0,0,0,${0.34 + 0.24 * escena.pesoEditor}), 0 0 36px ${acento}1A`
+            : `inset 0 1px 0 rgba(255,255,255,0.20), 0 4px 12px rgba(0,0,0,0.38), 0 24px 52px rgba(0,0,0,0.54)`,
           ...(escena ? panel3D(escena.pesoEditor, -1, escena.entraEditor, escena.viaja) : {}),
         }}
       >
-        <div style={{ display: 'flex', alignItems: 'center', gap: 12, padding: '20px 26px', borderBottom: '2px solid rgba(244,241,255,0.08)' }}>
-          {['#FF7A8A', '#FFB454', '#7FD1B9'].map((c) => (
-            <div key={c} style={{ width: 18, height: 18, borderRadius: 9, background: c }} />
+        <div
+          style={{
+            display: 'flex',
+            alignItems: 'center',
+            gap: 11,
+            padding: '18px 26px',
+            background: 'rgba(8, 7, 20, 0.45)',
+            borderBottom: '1px solid rgba(244,241,255,0.08)',
+          }}
+        >
+          {['#FF5F56', '#FFBD2E', '#27C93F'].map((c) => (
+            <div key={c} style={{ width: 15, height: 15, borderRadius: 9, background: c, opacity: 0.9 }} />
           ))}
-          <div style={{ marginLeft: 14, display: 'inline-flex', alignItems: 'center', gap: 10, fontFamily: MONO, fontWeight: 500, fontSize: 26, color: TENUE }}>
-            {logoLenguaje && <LogoMarca icono={logoLenguaje} color={acento} size={24} />}
+          <div style={{ marginLeft: 14, display: 'inline-flex', alignItems: 'center', gap: 10, fontFamily: MONO, fontWeight: 500, fontSize: 25, color: TENUE }}>
+            {logoLenguaje && <LogoMarca icono={logoLenguaje} color={acento} size={22} />}
             {archivo}
           </div>
         </div>
@@ -633,6 +826,8 @@ const Editor: React.FC<{
           {lineas.map((l, i) => {
             const empezo = t >= inicios[i];
             const resaltada = e.resaltar?.includes(i + 1) && t >= tResaltar;
+            const enFoco = resaltada || activa === i + 1;
+            const opLinea = hayFoco && !enFoco ? 1 - pesoFocoLinea * 0.62 : 1;
             return (
               <div
                 key={i}
@@ -645,12 +840,13 @@ const Editor: React.FC<{
                   fontSize: FS,
                   ...SIN_LIGADURAS,
                   whiteSpace: 'pre',
+                  opacity: opLinea,
                   background: resaltada
-                    ? `${acento}${Math.round(pulso * 0.35 * 255).toString(16).padStart(2, '0')}`
+                    ? `linear-gradient(90deg, ${acento}${Math.round((0.18 + pulso * 0.14) * 255).toString(16).padStart(2, '0')} 0%, ${acento}12 72%, transparent 100%)`
                     : activa === i + 1
-                      ? `${acento}1F`
+                      ? `linear-gradient(90deg, ${acento}24 0%, transparent 90%)`
                       : 'transparent',
-                  boxShadow: resaltada ? `inset 8px 0 0 ${acento}` : activa === i + 1 ? `inset 8px 0 0 ${acento}99` : 'none',
+                  boxShadow: resaltada ? `inset 5px 0 0 ${acento}` : activa === i + 1 ? `inset 5px 0 0 ${acento}AA` : 'none',
                 }}
               >
                 <span
@@ -658,7 +854,8 @@ const Editor: React.FC<{
                     width: 60,
                     textAlign: 'right',
                     paddingRight: 20,
-                    color: 'rgba(244,241,255,0.28)',
+                    color: enFoco ? acento : 'rgba(244,241,255,0.28)',
+                    ...TABULAR,
                     flex: '0 0 60px',
                     opacity: empezo ? 1 : 0,
                   }}
@@ -693,38 +890,54 @@ const Editor: React.FC<{
         <div
           style={{
             position: 'relative',
-            background: 'rgba(14,12,30,0.75)',
+            background: 'linear-gradient(180deg, rgba(13, 11, 28, 0.92) 0%, rgba(8, 7, 18, 0.96) 100%)',
             borderRadius: 22,
-            border: `2px ${exito ? 'solid' : 'dashed'} ${exito ? VERDE : `${VERDE}55`}`,
-            boxShadow: brillo ? `0 0 ${50 * brillo}px ${VERDE}` : 'none',
-            padding: '18px 26px 20px',
+            border: `1px solid ${exito ? `${VERDE}55` : 'rgba(244,241,255,0.11)'}`,
+            borderTop: `1.5px solid ${exito ? VERDE : 'rgba(244,241,255,0.22)'}`,
+            boxShadow: brillo
+              ? `inset 0 1px 0 rgba(255,255,255,0.2), 0 16px 40px rgba(0,0,0,0.5), 0 0 ${44 * brillo}px ${VERDE}66`
+              : 'inset 0 1px 0 rgba(244,241,255,0.14), 0 16px 38px rgba(0,0,0,0.46)',
+            padding: '16px 26px 20px',
             boxSizing: 'border-box',
+            overflow: 'hidden',
             ...(enFila ? { flex: 1, height: ALTO_ANIMACION } : {}),
             opacity: enFila
               ? interpolate(t, [finCodigo, finCodigo + 0.3], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' })
               : interpolate(t, [tSalida - 0.2, tSalida], [0, 1], { extrapolateRight: 'clamp' }),
           }}
         >
-          <div style={{ fontFamily: MONO, fontWeight: 700, fontSize: 22, letterSpacing: 2, color: TENUE, marginBottom: 8 }}>
-            CONSOLA
-          </div>
-          {exito && (
-            <div
-              style={{
-                position: 'absolute',
-                top: -26,
-                right: 26,
-                transform: `scale(${sExito * squash(t, tUltima + 0.25).sx}, ${sExito * squash(t, tUltima + 0.25).sy}) rotate(${(1 - sExito) * -90}deg)`,
-              }}
-            >
-              <Palomita color={VERDE} tinta={FONDO} tam={60} />
+          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 10 }}>
+            <div style={{ fontFamily: MONO, fontWeight: 700, fontSize: 21, letterSpacing: '0.14em', color: TENUE }}>
+              CONSOLA
             </div>
-          )}
+            {exito && (
+              <div
+                style={{
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: 8,
+                  padding: '4px 12px 4px 8px',
+                  borderRadius: 999,
+                  background: `${VERDE}1F`,
+                  border: `1px solid ${VERDE}66`,
+                  fontFamily: MONO,
+                  fontWeight: 700,
+                  fontSize: 19,
+                  color: VERDE,
+                  ...TABULAR,
+                  transform: `scale(${sExito * squash(t, tUltima + 0.25).sx}, ${sExito * squash(t, tUltima + 0.25).sy})`,
+                }}
+              >
+                <Palomita color={VERDE} tinta={FONDO} tam={22} />
+                OK
+              </div>
+            )}
+          </div>
           {!nuncaTermina && (
-            <Particulas desde={tUltima} x={anchoConsola - 26 - 30} y={4} colores={[VERDE, ...paleta]} semilla={`consola-${e.titulo}`} cantidad={30} />
+            <Particulas desde={tUltima} x={anchoConsola - 56} y={24} colores={[VERDE, ...paleta]} semilla={`consola-${e.titulo}`} cantidad={24} />
           )}
           {ultimas.map((l, i) => {
-            const s = spring({ frame: frame - segAFrames(tLinea(primera + i), fps), fps, config: { damping: 13, stiffness: 220 } });
+            const s = spring({ frame: frame - segAFrames(tLinea(primera + i), fps), fps, config: { damping: 16, stiffness: 230 } });
             return (
               <div
                 key={`${l}-${primera + i}`}
@@ -735,12 +948,13 @@ const Editor: React.FC<{
                   lineHeight: '46px',
                   color: l.startsWith('...') ? SINTAXIS.palabra : VERDE,
                   ...SIN_LIGADURAS,
+                  ...TABULAR,
                   whiteSpace: 'pre',
                   opacity: Math.min(1, s * 1.5),
-                  transform: `translateX(${(1 - s) * -40}px)`,
+                  transform: `translateX(${(1 - s) * -28}px)`,
                 }}
               >
-                <span style={{ color: TENUE }}>›</span> {l}
+                <span style={{ color: 'rgba(156,149,191,0.55)' }}>›</span> {l}
               </div>
             );
           })}
@@ -827,7 +1041,7 @@ const BloqueVista: React.FC<{
   // La gala llena la pantalla: sin las capas de símbolos de código
   const esGala = b.tipo !== 'cierre' && b.visual?.tipo === 'gala';
 
-  const conCamara = (momentos: number[], escenario: React.ReactNode, tamPersonaje: number, dy = 0, gestos: Gesto[] = []) => {
+  const conCamara = (momentos: number[], escenario: React.ReactNode, tamPersonaje: number, dy = 0, gestos: Gesto[] = [], ocultarAvatar = false) => {
     // Al salir del golpe de texto la cámara ya está en otra toma, como si hubiera un corte
     const base = golpesDeCamara([...momentos, ...(impacto ? [impacto.hasta - 0.15] : [])], duracionSeg);
     // En noticias nunca pasan más de ~3 s sin un cambio de toma
@@ -860,6 +1074,7 @@ const BloqueVista: React.FC<{
         )}
         <Subtitulo
           ocultar={velo}
+          ocultarAvatar={ocultarAvatar}
           texto={b.narracion}
           duracionSeg={duracionSeg}
           acento={acento}
@@ -1012,18 +1227,25 @@ const BloqueVista: React.FC<{
             {b.numero}/{total}
           </div>
           {dinamico ? (
-            // En noticias el título llega palabra por palabra, como el del gancho
-            <TituloPorPalabras conRaya={false} texto={b.titulo} acento={acento} style={{ fontFamily: TITULO, fontWeight: 800, fontSize: 70, lineHeight: 1.0, color: TINTA }} />
+            // En noticias el título llega palabra por palabra con contraste editorial serif itálico
+            <TituloPorPalabras
+              conRaya={false}
+              editorial
+              texto={b.titulo}
+              acento={acento}
+              style={{ fontFamily: TITULO, fontWeight: 800, fontSize: 70, lineHeight: 0.96, letterSpacing: '-0.032em', color: TINTA }}
+            />
           ) : (
             <div
               style={{
                 fontFamily: TITULO,
                 fontWeight: 800,
                 fontSize: 70,
-                lineHeight: 1.0,
+                lineHeight: 0.96,
+                letterSpacing: '-0.032em',
                 color: TINTA,
                 opacity: entra,
-                transform: `translateY(${(1 - entra) * 30}px)`,
+                transform: `translateY(${(1 - entra) * 26}px)`,
               }}
             >
               {b.titulo}
@@ -1129,9 +1351,10 @@ const BloqueVista: React.FC<{
           <EtiquetaGlitch texto={`// ${b.etiqueta ?? 'JavaScript desde cero'}`} color={acento} />
           <TituloPorPalabras
             sinRaya={frame >= durationInFrames - ANTES}
+            editorial={dinamico}
             texto={b.titulo}
             acento={acento}
-            style={{ fontFamily: TITULO, fontWeight: 800, fontSize: 112, lineHeight: 0.98, color: TINTA, textWrap: 'balance' }}
+            style={{ fontFamily: TITULO, fontWeight: 800, fontSize: 112, lineHeight: 0.94, letterSpacing: '-0.038em', color: TINTA, textWrap: 'balance' }}
           />
           {conCodigo && (
             <CodigoTecleado codigo={conCodigo} duracionSeg={duracionSeg} acento={acento} sonidos={sonidos} lenguaje={lenguajeDeArchivo(b.archivo ?? archivo)} />
@@ -1155,56 +1378,78 @@ const BloqueVista: React.FC<{
   const parpadeo = Math.floor(frame / 15) % 2 === 0;
   const T_BOTON = 0.5;
   const fBoton = frame - segAFrames(T_BOTON, fps);
-  const sBoton = fBoton < 0 ? 0 : spring({ frame: fBoton, fps, config: { damping: 9, stiffness: 190 } });
-  // Late como corazón: dos golpes cortos por segundo, luego reposo
-  const latido = fBoton < 0 ? 0 : Math.max(0, Math.sin((fBoton / fps) * Math.PI * 2 * 0.9)) ** 6 * 0.08;
-  const vaiven = Math.sin(frame / 5) * 14;
+  const sBoton = fBoton < 0 ? 0 : spring({ frame: fBoton, fps, config: { damping: 14, stiffness: 200 } });
+  const latido = fBoton < 0 ? 0 : Math.max(0, Math.sin((fBoton / fps) * Math.PI * 2 * 0.85)) ** 6 * 0.055;
+  const vaiven = Math.sin(frame / 6) * 10;
+  const conRetratoHero = Boolean(personaje && personaje.animado !== true);
   return conCamara(
     [T_BOTON],
     <>
-      <Confeti colores={paleta} cantidad={34} seed={`cierre-${b.titulo}`} intensidad={1.4} />
-      {/* El logo vuelve en 3D, con cubos en órbita, arriba a la derecha */}
-      <div style={{ position: 'absolute', left: 560, top: 140, width: 360, height: 280 }}>
-        <Logo3D ancho={360} alto={280} colores={[acento, ...paleta]} tinta={TINTA} desde={0.05} orbita tamano={0.72} />
+      {/* Aura editorial suave detrás del retrato y el CTA (reemplaza el confeti plano) */}
+      <div
+        style={{
+          position: 'absolute',
+          left: 440,
+          top: 760,
+          width: 620,
+          height: 620,
+          borderRadius: '50%',
+          background: `radial-gradient(circle, ${acento}2B 0%, ${paleta[1] ?? acento}12 45%, transparent 72%)`,
+          filter: 'blur(32px)',
+          pointerEvents: 'none',
+        }}
+      />
+      {/* El logo vuelve en 3D metálico-vidrio, con cubos en órbita, arriba a la derecha */}
+      <div style={{ position: 'absolute', left: 560, top: 145, width: 360, height: 270 }}>
+        <Logo3D ancho={360} alto={270} colores={[acento, ...paleta]} tinta={TINTA} desde={0.05} orbita tamano={0.74} />
       </div>
       {sonidos && <Efectos en={[T_BOTON]} archivo="pop.wav" volumen={0.4} frames={4} />}
       <div
         style={{
           position: 'absolute',
-          top: 420,
+          top: 395,
           left: 70,
-          right: 160,
+          display: 'inline-flex',
+          alignItems: 'center',
+          gap: 10,
+          padding: '10px 24px',
+          borderRadius: 999,
+          background: 'rgba(14, 12, 30, 0.72)',
+          border: `1px solid ${acento}55`,
+          borderTop: `1.5px solid ${acento}AA`,
+          boxShadow: `inset 0 1px 0 rgba(255,255,255,0.16), 0 10px 28px rgba(0,0,0,0.4)`,
           fontFamily: MONO,
           fontWeight: 700,
-          fontSize: 120,
+          fontSize: 38,
+          letterSpacing: '-0.01em',
           color: acento,
           opacity: entra,
-          transform: `scale(${0.85 + entra * 0.15})`,
-          transformOrigin: 'left center',
+          transform: `translateY(${(1 - entra) * 20}px)`,
         }}
       >
-        // sígueme
-        <span style={{ display: 'inline-block', width: 10, height: 110, background: parpadeo ? acento : 'transparent', marginLeft: 12, verticalAlign: 'middle' }} />
+        <span>// sígueme</span>
+        <span style={{ display: 'inline-block', width: 5, height: 36, borderRadius: 2, background: parpadeo ? acento : 'transparent' }} />
       </div>
       <div
         style={{
           position: 'absolute',
-          top: 640,
+          top: 525,
           left: 70,
           right: 160,
           fontFamily: TITULO,
           fontWeight: 800,
-          fontSize: 96,
-          lineHeight: 0.98,
+          fontSize: 98,
+          lineHeight: 0.94,
+          letterSpacing: '-0.036em',
           color: TINTA,
           opacity: entra,
-          transform: `translateY(${(1 - entra) * 50}px)`,
+          transform: `translateY(${(1 - entra) * 34}px)`,
           textWrap: 'balance',
         }}
       >
         {b.titulo}
       </div>
-      {personaje && personaje.animado !== true && (
+      {conRetratoHero && (
         <div style={{ position: 'absolute', left: 555, top: 855, width: 355, height: 415 }}>
           <RetratoHero config={personaje} acento={acento} ancho={355} alto={415} />
         </div>
@@ -1214,14 +1459,14 @@ const BloqueVista: React.FC<{
           position: 'absolute',
           top: 990,
           left: 70,
-          width: personaje && personaje.animado !== true ? 460 : undefined,
-          right: personaje && personaje.animado !== true ? undefined : 160,
+          width: conRetratoHero ? 460 : undefined,
+          right: conRetratoHero ? undefined : 160,
           display: 'flex',
           flexDirection: 'column',
-          gap: 22,
+          gap: 24,
         }}
       >
-        <div style={{ position: 'relative', display: 'flex', alignItems: 'center', gap: 20 }}>
+        <div style={{ position: 'relative', display: 'flex', alignItems: 'center', gap: 18 }}>
           <Sequence from={Math.max(0, Math.round(T_BOTON * fps))} durationInFrames={32} layout="none">
             <MicroLottie tipo="spark" size={160} style={{ position: 'absolute', left: 95, top: -35 }} />
           </Sequence>
@@ -1229,12 +1474,12 @@ const BloqueVista: React.FC<{
             style={{
               fontFamily: MONO,
               fontWeight: 700,
-              fontSize: 46,
-              color: FONDO,
-              background: acento,
+              fontSize: 44,
+              color: '#0E0C1E',
+              background: `linear-gradient(180deg, ${acento} 0%, ${acento}DD 100%)`,
               borderRadius: 999,
               padding: '18px 42px',
-              boxShadow: `0 16px 38px rgba(0,0,0,0.48), 0 0 34px ${acento}77`,
+              boxShadow: `inset 0 1.5px 0 rgba(255,255,255,0.48), 0 18px 40px rgba(0,0,0,0.5), 0 0 38px ${acento}66`,
               opacity: Math.min(1, sBoton * 2),
               transform: `scale(${sBoton * (1 + latido)})`,
               transformOrigin: 'left center',
@@ -1243,13 +1488,13 @@ const BloqueVista: React.FC<{
           >
             + Seguir
           </div>
-          <svg width={84} height={54} viewBox="0 0 110 60" style={{ opacity: sBoton, transform: `translateX(${vaiven * 0.7}px)`, flex: '0 0 auto' }}>
-            <path d="M104 30 H16 M38 8 L14 30 L38 52" fill="none" stroke={acento} strokeWidth="10" strokeLinecap="round" strokeLinejoin="round" />
+          <svg width={74} height={48} viewBox="0 0 110 60" style={{ opacity: sBoton * 0.85, transform: `translateX(${vaiven * 0.7}px)`, flex: '0 0 auto' }}>
+            <path d="M104 30 H16 M38 8 L14 30 L38 52" fill="none" stroke={acento} strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" />
           </svg>
         </div>
-        <div style={{ fontFamily: MONO, fontWeight: 500, fontSize: 38, color: TENUE, opacity: entra }}>
-          <div style={{ color: TINTA }}>{handle}</div>
-          {ctaSecundario && <div style={{ fontSize: 28, lineHeight: 1.25, marginTop: 10 }}>{ctaSecundario}</div>}
+        <div style={{ fontFamily: MONO, fontWeight: 500, fontSize: 36, color: TENUE, opacity: entra }}>
+          <div style={{ color: TINTA, fontWeight: 700 }}>{handle}</div>
+          {ctaSecundario && <div style={{ fontFamily: TEXTO, fontWeight: 600, fontSize: 28, lineHeight: 1.28, marginTop: 8 }}>{ctaSecundario}</div>}
         </div>
       </div>
     </>,
@@ -1260,6 +1505,7 @@ const BloqueVista: React.FC<{
       { t: T_BOTON, pose: 'celebra' },
       { t: Math.max(T_BOTON + 2.6, duracionSeg - 2.4), pose: 'saluda' },
     ],
+    conRetratoHero,
   );
 };
 
@@ -1327,18 +1573,22 @@ const archivoAmbiente = (escenas: EscenaCodigo[]) => {
   return esTechDinamico ? 'sfx/ambiente-pulso.wav' : 'sfx/ambiente.wav';
 };
 
-/** Cama ambiental tech muy sutil: baja debajo de la voz (ducking) y respira ligeramente en los cortes. */
-const Ambiente: React.FC<{ frames: number[]; conVoz: boolean; archivo: string }> = ({ frames, conVoz, archivo }) => {
+/** Cama ambiental tech con sidechain ducking real ligado a los tramos de voz y pausas naturales. */
+const Ambiente: React.FC<{
+  frames: number[];
+  duraciones: number[];
+  palabras?: (Palabra[] | undefined)[];
+  conVoz: boolean;
+  archivo: string;
+}> = ({ frames, duraciones, palabras, conVoz, archivo }) => {
   const { durationInFrames, fps } = useVideoConfig();
-  const cortes = frames.slice(0, -1).reduce<number[]>((acc, d) => [...acc, (acc[acc.length - 1] ?? 0) + d], []);
-  const volumenEn = (f: number) => {
-    const fadeIn = fijar01(f / (fps * 1.0));
-    const fadeOut = fijar01((durationInFrames - f) / (fps * 1.4));
-    // En la pausa breve alrededor de cada corte sube ligeramente el colchón ambiental
-    const enCorte = cortes.some((c) => Math.abs(f - c) < Math.round(fps * 0.35));
-    const base = conVoz ? (enCorte ? 0.1 : 0.055) : 0.08;
-    return base * fadeIn * fadeOut;
-  };
+  const durTotal = durationInFrames / fps;
+  const { tramos, cortesSeg } = React.useMemo(() => {
+    const iniciosSeg = frames.reduce<number[]>((acc, f) => [...acc, (acc[acc.length - 1] ?? 0) + f / fps], [0]).slice(0, frames.length);
+    const cortes = iniciosSeg.slice(1);
+    return { tramos: tramosDeVoz(iniciosSeg, duraciones, palabras), cortesSeg: cortes };
+  }, [frames, duraciones, palabras, fps]);
+  const volumenEn = (f: number) => volumenAmbienteSidechain(f / fps, durTotal, conVoz, tramos, cortesSeg);
   return <Audio src={staticFile(archivo)} loop volume={volumenEn} />;
 };
 
@@ -1351,14 +1601,23 @@ export const CodigoVideo: React.FC<CodigoProps> = ({ guion, timing, marca }) => 
   ];
   const frames = framesPorBloque(timing.duraciones);
   const archivo = `${guion.slug.split('-').slice(0, 3).join('-')}.js`;
-  // Noticias: ninguna escena trae código. Solo ellas llevan el acabado nuevo; los videos de código quedan igual
+  // Noticias: ninguna escena trae código. Solo ellas llevan el acabado dinámico completo
   const dinamico = !guion.escenas.some((e) => e.codigo);
+  const clima = climaDeEscenas(guion.escenas);
   const inicios = frames.reduce<number[]>((acc, f) => [...acc, (acc[acc.length - 1] ?? 0) + f], [0]);
 
   return (
     <AbsoluteFill>
-      {marca.sonidos && <Ambiente frames={frames} conVoz={timing.conAudio} archivo={archivoAmbiente(guion.escenas)} />}
-      <Fondo colores={marca.colores} />
+      {marca.sonidos && (
+        <Ambiente
+          frames={frames}
+          duraciones={timing.duraciones}
+          palabras={timing.palabras}
+          conVoz={timing.conAudio}
+          archivo={archivoAmbiente(guion.escenas)}
+        />
+      )}
+      <Fondo colores={marca.colores} clima={clima} />
       <Polvo colores={marca.colores} />
       {dinamico ? (
         <>
@@ -1398,7 +1657,7 @@ export const CodigoVideo: React.FC<CodigoProps> = ({ guion, timing, marca }) => 
                   {i < bloques.length - 1 && (
                     <TransitionSeries.Transition
                       presentation={presentacionCorte(i, bloques.length - 1)}
-                      timing={springTiming({ config: { damping: 200 }, durationInFrames: TRANS_CINE_FRAMES })}
+                      timing={linearTiming({ durationInFrames: TRANS_CINE_FRAMES, easing: Easing.bezier(0.76, 0, 0.24, 1) })}
                     />
                   )}
                 </React.Fragment>
@@ -1464,12 +1723,10 @@ export const CodigoVideo: React.FC<CodigoProps> = ({ guion, timing, marca }) => 
               textoHacia={b.tipo === 'escena' ? `${b.numero}/${guion.escenas.length}` : '+ Seguir'}
               antes={ANTES}
               despues={despues}
+              sutil={dinamico}
             />
-            {dinamico && (
-              <>
-                <LightLeakCine color={color(i)} colorSec={color(i - 1)} semilla={i} />
-                <DestelloCorte color={color(i)} antes={ANTES} />
-              </>
+            {dinamico && (i === 1 || i === bloques.length - 1) && (
+              <LightLeakCine color={color(i)} colorSec={color(i - 1)} semilla={i} />
             )}
             {marca.sonidos && !dinamico && <Audio src={staticFile('sfx/morph.wav')} volume={0.35} />}
             {marca.sonidos && dinamico && (

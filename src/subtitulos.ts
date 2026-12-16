@@ -50,8 +50,15 @@ export const indiceActual = <T>(elementos: T[], inicioDe: (e: T) => number, t: n
   return idx;
 };
 
-/** Palabras comunes que no vale la pena marcar aunque estén en el título. */
-const COMUNES = new Set(['cuando', 'donde', 'desde', 'hasta', 'entre', 'sobre', 'porque', 'para', 'como', 'cada', 'todo', 'todos', 'nada', 'esto', 'este', 'esta', 'tiene', 'hace', 'sirve', 'explicado', 'facil', 'parte', 'partes', 'primero', 'segundo', 'segundos', 'minuto']);
+/** Palabras comunes y conectores que no vale la pena marcar aunque aparezcan en títulos o claves. */
+const COMUNES = new Set([
+  'con', 'por', 'para', 'del', 'las', 'los', 'una', 'uno', 'unas', 'unos', 'que', 'sus', 'sin', 'mas', 'muy',
+  'pero', 'solo', 'asi', 'son', 'fue', 'ser', 'hay', 'eso', 'esa', 'ese', 'nos', 'les', 'era', 'dos', 'tres',
+  'cuando', 'donde', 'desde', 'hasta', 'entre', 'sobre', 'porque', 'como', 'cada', 'todo', 'todos', 'toda',
+  'todas', 'nada', 'esto', 'este', 'esta', 'estos', 'estas', 'tiene', 'tienen', 'hace', 'hacen', 'sirve',
+  'puede', 'pueden', 'ahora', 'aqui', 'tambien', 'cual', 'quien', 'algo', 'explicado', 'facil', 'parte',
+  'partes', 'primero', 'segundo', 'segundos', 'minuto', 'the', 'and', 'for', 'with', 'from', 'that', 'this',
+]);
 
 /**
  * Palabras que el subtítulo marca con el color de acento: los nombres del código
@@ -71,10 +78,11 @@ export const palabrasClave = (b: { titulo: string; codigo?: string; visual?: Vis
   return claves;
 };
 
-/** ¿La palabra dicha es clave? Tolera acentos, signos y el plural. */
+/** ¿La palabra dicha es clave? Tolera acentos, signos y el plural, pero ignora conectores comunes. */
 export const esClave = (palabra: string, claves: Set<string>) => {
   const w = normalizar(palabra);
-  return w.length > 0 && (claves.has(w) || (w.endsWith('s') && claves.has(w.slice(0, -1))));
+  if (!w || COMUNES.has(w)) return false;
+  return claves.has(w) || (w.endsWith('s') && claves.has(w.slice(0, -1)));
 };
 
 /**

@@ -1,0 +1,141 @@
+{
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "slug": "freefall-alternativa-gratis-openai-skydive",
+  "tema": "Freefall: la alternativa gratis y open source a OpenAI Skydive en GitHub",
+  "etiqueta": "Open Source · IA",
+  "portada": {
+    "titulo": "El Skydive gratis y Open Source",
+    "frase": "Hablas y la IA controla tu compu"
+  },
+  "gancho": {
+    "titulo": "¡El Skydive gratis de GitHub!",
+    "narracion": "¿Viste Skydive de OpenAI, donde le hablas a ChatGPT y usa tu computadora? Ya existe una alternativa gratis y open source: se llama Freefall y está explotando en GitHub.",
+    "visual": {
+      "tipo": "imagen",
+      "imagenes": [
+        {
+          "src": "freefall/demo.mp4",
+          "texto": "Freefall",
+          "detalle": "Hablas y hace clic por ti",
+          "insignia": "DEMO OFICIAL"
+        }
+      ]
+    }
+  },
+  "escenas": [
+    {
+      "titulo": "Más de 16 mil estrellas",
+      "narracion": "En pocos días superó las dieciséis mil setecientas estrellas en GitHub con licencia MIT. Funciona en Mac con Apple Silicon, y ya tiene versiones preliminares para Windows y Linux.",
+      "visual": {
+        "tipo": "repo",
+        "nombre": "walidboulanouar/freefall",
+        "descripcion": "Alternativa open source a OpenAI Skydive. Agente de voz y pantalla para macOS con cualquier modelo.",
+        "lenguaje": "Python",
+        "estrellas": 16718,
+        "tags": ["open-source", "mcp", "macos", "ai-agent"],
+        "clave": "GitHub"
+      }
+    },
+    {
+      "titulo": "Skydive vs Freefall",
+      "narracion": "¿Cuál es la diferencia? Skydive te obliga a pagar ChatGPT Pro y usar solo sus modelos. Con Freefall conectas el modelo que tú quieras: Claude, Gemini, OpenAI, o incluso uno local gratis con Ollama.",
+      "visual": {
+        "tipo": "versus",
+        "lados": [
+          {
+            "texto": "OpenAI Skydive",
+            "detalle": "Solo pago y modelos OpenAI",
+            "icono": "candado",
+            "clave": "Skydive te obliga"
+          },
+          {
+            "texto": "Freefall (MIT)",
+            "detalle": "Claude, Gemini u Ollama",
+            "icono": "rayo",
+            "clave": "Freefall conectas"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "local gratis con Ollama",
+        "resaltar": "gratis"
+      }
+    },
+    {
+      "titulo": "No te roba el mouse",
+      "narracion": "Lo mejor es su modo en segundo plano: le hablas, la gota naranja vuela a la app y hace clic por ti, mientras tú sigues usando tu mouse normalmente. Y si algo sale mal, presionas Escape dos veces y se detiene al instante.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          {
+            "src": "freefall/freefall-readme-hero-dark.png",
+            "texto": "Hablas y actúa",
+            "detalle": "Tu cursor sigue libre",
+            "insignia": "MODO FONDO"
+          },
+          {
+            "src": "freefall/freefall-app-popover-dark.png",
+            "texto": "Control total",
+            "detalle": "Dry-run, Fondo o Drive",
+            "clave": "Escape dos veces",
+            "insignia": "APP MACOS"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Hecho para devs",
+      "narracion": "Además, incluye comandos instantáneos sin gastar tokens, transcripción de voz local con Whisper, y un servidor MCP para que Claude Code, Cursor o Codex controlen tu pantalla con seguridad.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          {
+            "texto": "Comandos al instante",
+            "detalle": "En 1 ms y sin gastar API",
+            "icono": "rayo",
+            "clave": "instantáneos"
+          },
+          {
+            "texto": "Voz 100% local",
+            "detalle": "Con Whisper en tu Mac",
+            "icono": "candado",
+            "clave": "Whisper"
+          },
+          {
+            "texto": "Servidor MCP",
+            "detalle": "Conecta tus agentes",
+            "icono": "servidor",
+            "clave": "MCP"
+          }
+        ],
+        "etiquetas": {
+          "titulo": "Compatible con",
+          "lista": ["Claude Code", "Cursor", "Codex", "Ollama"],
+          "clave": "Claude Code"
+        }
+      }
+    },
+    {
+      "titulo": "Instálalo en 1 línea",
+      "narracion": "Probarlo toma segundos en tu terminal: corres su instalador oficial que verifica la firma de seguridad, revisas permisos con freefall doctor, y listo, ya puedes probarlo en modo seguro sin tocar nada real.",
+      "visual": {
+        "tipo": "terminal",
+        "clave": "instalador oficial",
+        "lineas": [
+          { "texto": "curl -fsSL freefall/install.sh|sh", "tipo": "comando" },
+          { "texto": "SHA-256 verificado · Freefall.app", "tipo": "ok" },
+          { "texto": "freefall doctor", "tipo": "comando" },
+          { "texto": "Permisos y modelos listos", "tipo": "ok" },
+          { "texto": "freefall run --dry-run", "tipo": "comando" }
+        ]
+      }
+    }
+  ],
+  "cierre": {
+    "titulo": "¿Skydive o Freefall?",
+    "narracion": "¿Prefieres el de OpenAI o esta versión open source con tu propio modelo? Te leo en los comentarios, y sígueme en DevMorado para más herramientas de programación e inteligencia artificial."
+  },
+  "descripcion": "Freefall (github.com/walidboulanouar/freefall) es la alternativa gratis y open source (licencia MIT) a OpenAI Skydive con más de 16,700 estrellas en GitHub. Le hablas y controla tu pantalla usando cualquier modelo: Claude, Gemini, OpenAI o modelos locales con Ollama. Incluye modo en segundo plano sin mover tu mouse, voz local con Whisper, servidor MCP para Claude Code/Cursor/Codex y confirmación antes de acciones sensibles.",
+  "hashtags": ["#opensource", "#github", "#inteligenciaartificial", "#programacion", "#skydive", "#freefall", "#DevMorado"]
+}

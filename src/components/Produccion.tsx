@@ -45,8 +45,8 @@ const Grano: React.FC = () => {
 };
 
 /**
- * Polvo de luz: motas desenfocadas de los colores de la marca a tres profundidades.
- * Las cercanas son grandes, tenues y rápidas; las lejanas, chicas y lentas.
+ * Polvo de luz de precisión: micro-destellos nítidos en plano lejano/medio y orbes bokeh muy
+ * suaves al frente, armonizados con la geometría arquitectónica del fondo.
  */
 export const Polvo: React.FC<{ colores: string[] }> = ({ colores }) => {
   const frame = useCurrentFrame();
@@ -54,14 +54,14 @@ export const Polvo: React.FC<{ colores: string[] }> = ({ colores }) => {
   const t = frame / fps;
   return (
     <AbsoluteFill style={{ pointerEvents: 'none' }}>
-      {Array.from({ length: 16 }, (_, i) => {
+      {Array.from({ length: 14 }, (_, i) => {
         const r = (k: string) => random(`polvo-${i}-${k}`);
-        const capa = i % 3; // 0 lejos, 2 cerca
-        const tam = [10, 22, 70][capa] * (0.7 + r('t') * 0.6);
-        const vel = [8, 18, 40][capa] * (0.6 + r('v') * 0.8);
-        const x = r('x') * width + Math.sin(t * 0.3 + i) * 40;
+        const capa = i % 3; // 0 micro-estrella lejana, 1 mota media, 2 bokeh suave cercano
+        const tam = [4.5, 11, 46][capa] * (0.7 + r('t') * 0.6);
+        const vel = [8, 16, 34][capa] * (0.6 + r('v') * 0.8);
+        const x = r('x') * width + Math.sin(t * 0.28 + i) * 34;
         const y = height + 100 - ((r('y') * (height + 200) + t * vel) % (height + 200));
-        const parpadeo = 0.6 + 0.4 * Math.sin(t * (1 + r('p') * 2) + i);
+        const parpadeo = 0.55 + 0.45 * Math.sin(t * (1.1 + r('p') * 1.8) + i);
         const color = colores[i % colores.length];
         return (
           <div
@@ -73,8 +73,8 @@ export const Polvo: React.FC<{ colores: string[] }> = ({ colores }) => {
               width: tam * 2,
               height: tam * 2,
               borderRadius: '50%',
-              background: `radial-gradient(circle, ${color} 0%, ${color}55 30%, transparent 70%)`,
-              opacity: [0.35, 0.22, 0.1][capa] * parpadeo,
+              background: `radial-gradient(circle, ${color} 0%, ${color}44 35%, transparent 72%)`,
+              opacity: [0.42, 0.22, 0.085][capa] * parpadeo,
             }}
           />
         );

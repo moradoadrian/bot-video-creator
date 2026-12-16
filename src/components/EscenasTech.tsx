@@ -11,7 +11,7 @@ import createGlobe, { type Arc, type Globe, type Marker } from 'cobe';
 import React, { useEffect, useLayoutEffect, useRef } from 'react';
 import { Sequence, continueRender, delayRender, interpolate } from 'remotion';
 import { siGithub } from 'simple-icons';
-import { EDITOR, FONDO, MONO, TENUE, TEXTO, TINTA, TITULO } from '../temaCodigo';
+import { EDITOR, FONDO, MONO, TABULAR, TENUE, TEXTO, TINTA, TITULO } from '../temaCodigo';
 import { Visual } from '../types';
 import { AnotacionMano } from './AnotacionMano';
 import { LogoMarca, buscarMarca } from './IconosCodigo';
@@ -258,7 +258,7 @@ export const Mapa3D: React.FC<Base & { v: Extract<Visual, { tipo: 'mapa3d' }> }>
               <MapPin size={32} color={acento} weight="duotone" />
             </div>
             <div style={{ display: 'flex', flexDirection: 'column', gap: 3, minWidth: 0 }}>
-              <div style={{ fontFamily: TITULO, fontWeight: 800, fontSize: 42, lineHeight: 1.02, color: TINTA }}>
+              <div style={{ fontFamily: TITULO, fontWeight: 800, fontSize: 42, lineHeight: 1.0, letterSpacing: '-0.025em', color: TINTA }}>
                 {puntoActual.nombre}
               </div>
               {puntoActual.detalle && (
@@ -277,6 +277,7 @@ export const Mapa3D: React.FC<Base & { v: Extract<Visual, { tipo: 'mapa3d' }> }>
               fontWeight: 700,
               fontSize: 20,
               color: acento,
+              ...TABULAR,
               whiteSpace: 'nowrap',
               flex: '0 0 auto',
             }}
@@ -582,6 +583,7 @@ export const RepoGitHub: React.FC<Base & { v: Extract<Visual, { tipo: 'repo' }> 
               fontFamily: MONO,
               fontWeight: 700,
               fontSize: 28,
+              ...TABULAR,
               transform: `scale(${clickPress})`,
               flex: '0 0 auto',
             }}

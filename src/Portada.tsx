@@ -1,4 +1,5 @@
 import '@fontsource/bricolage-grotesque/800.css';
+import '@fontsource/instrument-serif/400-italic.css';
 import '@fontsource/jetbrains-mono/500.css';
 import '@fontsource/jetbrains-mono/700.css';
 import '@fontsource/plus-jakarta-sans/600.css';
@@ -11,7 +12,7 @@ import { LogoMarca, buscarMarca } from './components/IconosCodigo';
 import { Personaje } from './components/Personaje';
 import { LineaCodigo, lenguajeDeArchivo } from './components/Resaltado';
 import { panelGlass } from './components/visualComun';
-import { EDITOR, FONDO, TENUE, TINTA } from './temaCodigo';
+import { EDITORIAL, EDITOR, FONDO, MONO, TABULAR, TENUE, TEXTO, TINTA, TITULO } from './temaCodigo';
 import { EscenaCodigo, GuionCodigo, Marca } from './types';
 
 export type PortadaProps = { guion: GuionCodigo; marca: Marca };
@@ -36,6 +37,19 @@ const elegirPalabraDestacada = (palabras: string[]): number => {
     if (palabras[i].replace(/[^\p{L}\p{N}]/gu, '').length >= 4) return i;
   }
   return palabras.length - 1;
+};
+
+/** Elige qué palabra usa Instrument Serif Italic en portadas editoriales tech. */
+const elegirPalabraEditorial = (palabras: string[], idxDest: number): number => {
+  const esAlfabetica = (p: string) => {
+    const l = p.replace(/[^\p{L}]/gu, '');
+    return l.length >= 4 && !/\d/.test(p) && !/^[A-Z0-9]{2,4}$/.test(p.replace(/[^A-Za-z0-9]/g, ''));
+  };
+  if (idxDest >= 0 && esAlfabetica(palabras[idxDest])) return idxDest;
+  for (let i = palabras.length - 1; i >= 0; i--) {
+    if (i !== idxDest && esAlfabetica(palabras[i])) return i;
+  }
+  return -1;
 };
 
 /**
@@ -76,21 +90,51 @@ export const Portada: React.FC<PortadaProps> = ({ guion, marca }) => {
 
   const palabras = titulo.trim().split(/\s+/);
   const idxDest = elegirPalabraDestacada(palabras);
-  const tamTitulo = titulo.length <= 14 ? 148 : titulo.length <= 24 ? 118 : titulo.length <= 36 ? 98 : 84;
+  const idxSerif = elegirPalabraEditorial(palabras, idxDest);
+  const tamTitulo = titulo.length <= 14 ? 148 : titulo.length <= 24 ? 122 : titulo.length <= 36 ? 100 : 86;
   const maxLinea = lineasCodigo.reduce((m, l) => Math.max(m, l.length), 1);
 
   return (
-    <AbsoluteFill style={{ background: FONDO, overflow: 'hidden' }}>
-      {/* Iluminación de estudio: resplandores morados y del acento */}
+    <AbsoluteFill
+      style={{
+        background: `radial-gradient(ellipse 95% 48% at 50% -4%, #241B4D 0%, ${FONDO} 56%, #070612 100%)`,
+        overflow: 'hidden',
+      }}
+    >
+      {/* Iluminación de estudio: lavado cenital + resplandores morados y del acento */}
       <AbsoluteFill
         style={{
           background: `
-            radial-gradient(ellipse 75% 55% at 22% 24%, ${acento}2A 0%, transparent 65%),
-            radial-gradient(ellipse 70% 55% at 88% 72%, ${acentoTer}28 0%, transparent 68%),
-            radial-gradient(ellipse 55% 40% at 50% 95%, ${acentoSec}18 0%, transparent 70%)
+            radial-gradient(ellipse 75% 55% at 22% 24%, ${acento}2E 0%, transparent 65%),
+            radial-gradient(ellipse 70% 55% at 88% 72%, ${acentoTer}2A 0%, transparent 68%),
+            radial-gradient(ellipse 55% 40% at 50% 95%, ${acentoSec}1A 0%, transparent 70%)
           `,
         }}
       />
+
+      {/* Símbolo arquitectónico gigante desenfocado al fondo cuando no hay foto a sangre */}
+      {!fotoGala && (
+        <div
+          style={{
+            position: 'absolute',
+            right: -60,
+            top: 230,
+            fontFamily: MONO,
+            fontWeight: 700,
+            fontSize: 440,
+            lineHeight: 0.85,
+            letterSpacing: '-0.06em',
+            color: acento,
+            opacity: 0.055,
+            filter: 'blur(2px)',
+            transform: 'rotate(-8deg)',
+            pointerEvents: 'none',
+            userSelect: 'none',
+          }}
+        >
+          {'</>'}
+        </div>
+      )}
 
       {/* Grilla de puntos con máscara radial tipo spotlight */}
       <AbsoluteFill
@@ -192,37 +236,51 @@ export const Portada: React.FC<PortadaProps> = ({ guion, marca }) => {
           )}
         </div>
 
-        {/* Título editorial con palabra destacada + subrayado neón hecho a mano */}
-        <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
+        {/* Título editorial híbrido: Bricolage Grotesque compacta + palabra clave en Instrument Serif Italic */}
+        <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
           <div
             style={{
-              fontFamily: '"Bricolage Grotesque", sans-serif',
+              fontFamily: TITULO,
               fontWeight: 800,
               fontSize: tamTitulo,
-              lineHeight: 0.98,
-              letterSpacing: -2.2,
+              lineHeight: 0.93,
+              letterSpacing: '-0.038em',
               color: TINTA,
               textWrap: 'balance',
               textShadow: '0 10px 30px rgba(0,0,0,0.45)',
             }}
           >
-            {palabras.map((p, i) => (
-              <React.Fragment key={i}>
-                {i > 0 ? ' ' : ''}
-                <span
-                  style={
-                    i === idxDest
-                      ? {
-                          color: acento,
-                          textShadow: `0 0 36px ${acento}55, 0 8px 24px rgba(0,0,0,0.45)`,
-                        }
-                      : undefined
-                  }
-                >
-                  {p}
-                </span>
-              </React.Fragment>
-            ))}
+            {palabras.map((p, i) => {
+              const esDest = i === idxDest;
+              const esSerif = i === idxSerif;
+              return (
+                <React.Fragment key={i}>
+                  {i > 0 ? ' ' : ''}
+                  <span
+                    style={{
+                      ...(esSerif
+                        ? {
+                            fontFamily: EDITORIAL,
+                            fontStyle: 'italic',
+                            fontWeight: 400,
+                            fontSize: '1.15em',
+                            letterSpacing: '-0.01em',
+                          }
+                        : {}),
+                      ...(esDest && /\d/.test(p) ? TABULAR : {}),
+                      ...(esDest
+                        ? {
+                            color: acento,
+                            textShadow: `0 0 38px ${acento}55, 0 8px 24px rgba(0,0,0,0.45)`,
+                          }
+                        : {}),
+                    }}
+                  >
+                    {p}
+                  </span>
+                </React.Fragment>
+              );
+            })}
           </div>
 
           <AnotacionMano
@@ -241,10 +299,11 @@ export const Portada: React.FC<PortadaProps> = ({ guion, marca }) => {
           <div
             style={{
               alignSelf: 'flex-start',
-              fontFamily: '"Plus Jakarta Sans", sans-serif',
+              fontFamily: TEXTO,
               fontWeight: 700,
-              fontSize: 52,
+              fontSize: 48,
               lineHeight: 1.12,
+              letterSpacing: '-0.02em',
               color: TINTA,
               padding: '18px 28px',
               ...panelGlass(acento, true, 22),
@@ -286,7 +345,7 @@ export const Portada: React.FC<PortadaProps> = ({ guion, marca }) => {
                   color: TENUE,
                 }}
               >
-                {primeraCodigo?.archivo ?? `${lenguaje}.code`}
+                {archivoCodigo ?? `${lenguaje}.code`}
               </span>
             </div>
             <div

@@ -11,7 +11,7 @@
  * mezcla quede pareja bajo la voz. Sin React: se puede probar.
  */
 import { tiemposTerminal, tiemposTitular } from './components/Escenas';
-import { Visual } from './types';
+import { Palabra, Visual } from './types';
 
 type Sonido = { archivos: string[]; volumen: number; dur: number };
 
@@ -124,4 +124,77 @@ export const sonidosDeImpacto = (frase: string, tiempos: number[], resaltar: str
     ...efectos(BANCO.palabra, tiempos.map((t, i) => (esClave(i) ? NaN : t)), fps),
     ...efectos(BANCO.palabraClave, tiempos.filter((_, i) => esClave(i)), fps),
   ];
+};
+
+const fijar01 = (x: number) => Math.min(1, Math.max(0, x));
+const suave = (x: number) => 0.5 - 0.5 * Math.cos(Math.PI * fijar01(x));
+
+/**
+ * Une palabras consecutivas en tramos continuos de habla (huecos < 0.24 s no disparan pumping).
+ * Devuelve intervalos globales [inicio, fin] en segundos para el compresor sidechain.
+ */
+export const tramosDeVoz = (
+  iniciosSeg: number[],
+  duraciones: number[],
+  palabrasPorBloque?: (Palabra[] | undefined)[],
+): [number, number][] => {
+  const tramos: [number, number][] = [];
+  iniciosSeg.forEach((inicioBloque, i) => {
+    const ps = palabrasPorBloque?.[i];
+    if (ps?.length) {
+      let a = inicioBloque + ps[0].inicio;
+      let b = inicioBloque + ps[0].fin;
+      for (let k = 1; k < ps.length; k++) {
+        const na = inicioBloque + ps[k].inicio;
+        const nb = inicioBloque + ps[k].fin;
+        if (na - b < 0.24) {
+          b = Math.max(b, nb);
+        } else {
+          tramos.push([a, b]);
+          a = na;
+          b = nb;
+        }
+      }
+      tramos.push([a, b]);
+    } else if (duraciones[i] > 0.15) {
+      tramos.push([inicioBloque + 0.04, inicioBloque + Math.max(0.08, duraciones[i] - 0.04)]);
+    }
+  });
+  return tramos;
+};
+
+/**
+ * Sidechain ducking determinista con lookahead (attack 80 ms, release 220 ms):
+ * baja la cama musical limpiamente bajo cada tramo hablado y la deja respirar en pausas y cortes.
+ */
+export const volumenAmbienteSidechain = (
+  t: number,
+  duracionTotal: number,
+  conVoz: boolean,
+  tramos: [number, number][],
+  cortesSeg: number[],
+): number => {
+  const fadeIn = suave(t / 0.8);
+  const fadeOut = suave((duracionTotal - t) / 1.2);
+  if (!conVoz) {
+    const enCorte = cortesSeg.some((c) => Math.abs(t - c) < 0.28);
+    return (enCorte ? 0.11 : 0.085) * fadeIn * fadeOut;
+  }
+  const ATTACK = 0.08;
+  const RELEASE = 0.22;
+  let hablando = 0;
+  for (const [a, b] of tramos) {
+    if (t >= a && t <= b) {
+      hablando = 1;
+      break;
+    }
+    if (t >= a - ATTACK && t < a) {
+      hablando = Math.max(hablando, suave((t - (a - ATTACK)) / ATTACK));
+    } else if (t > b && t <= b + RELEASE) {
+      hablando = Math.max(hablando, 1 - suave((t - b) / RELEASE));
+    }
+  }
+  const volBajo = 0.046;
+  const volPausa = 0.115;
+  return (volPausa - hablando * (volPausa - volBajo)) * fadeIn * fadeOut;
 };

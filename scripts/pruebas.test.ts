@@ -1326,5 +1326,32 @@ test('transiciones cine + light leaks + Lottie (Bloque 5): conserva frames exact
   }
 });
 
+test('sidechain ducking: baja bajo la voz real y respira en pausas y cortes sin pumping entre palabras seguidas', async () => {
+  const { tramosDeVoz, volumenAmbienteSidechain } = await import('../src/sonidosNoticia');
+  const tramos = tramosDeVoz(
+    [0, 5],
+    [4.5, 4.5],
+    [
+      [
+        { texto: 'Hola', inicio: 1.0, fin: 1.3 },
+        { texto: 'mundo', inicio: 1.38, fin: 1.8 },
+        { texto: 'pausa', inicio: 2.8, fin: 3.3 },
+      ],
+      undefined,
+    ],
+  );
+  // "Hola" y "mundo" se fusionan en un solo tramo (hueco 0.08 s < 0.24 s); "pausa" abre otro tramo
+  assert.equal(tramos.length, 3);
+  assert.deepEqual(tramos[0], [1.0, 1.8]);
+  const vHablando = volumenAmbienteSidechain(1.5, 10, true, tramos, [5]);
+  const vPausa = volumenAmbienteSidechain(2.35, 10, true, tramos, [5]);
+  const vInicio = volumenAmbienteSidechain(0, 10, true, tramos, [5]);
+  const vFin = volumenAmbienteSidechain(10, 10, true, tramos, [5]);
+  assert.ok(vHablando < 0.055, `debe atenuar bajo la voz: ${vHablando}`);
+  assert.ok(vPausa > 0.1, `debe subir en la pausa real: ${vPausa}`);
+  assert.equal(vInicio, 0);
+  assert.equal(vFin, 0);
+});
+
 
 
