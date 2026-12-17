@@ -14,7 +14,7 @@
 import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
-import { RAIZ, dirContenido, escribirJson, fetchConReintentos, requiereEnv, slugify } from './lib';
+import { RAIZ, dirContenido, escribirJson, fetchConReintentos, medidasImagen, requiereEnv, slugify } from './lib';
 
 type Config = { maxPorDia: number; porCorrida: number; horasAtras: number; feeds: { nombre: string; url: string }[] };
 type Noticia = { titulo: string; link: string; medio: string; fecha?: Date; resumen: string };
@@ -181,62 +181,7 @@ export const extraerRepoGithub = (url: string, html?: string): string | undefine
   return buscar(url) ?? (html ? buscar(html.match(/<article[\s\S]*<\/article>/i)?.[0] ?? html) : undefined);
 };
 
-/** Lee formato y dimensiones reales (px) directamente de un buffer PNG, JPEG o WebP sin dependencias. */
-export const medidasImagen = (buf: Buffer): { ext: 'png' | 'jpg' | 'webp'; ancho: number; alto: number } | null => {
-  if (buf.length < 24) return null;
-
-  // PNG: firma 8 bytes + IHDR width/height en bytes 16..23
-  if (buf[0] === 0x89 && buf[1] === 0x50 && buf[2] === 0x4e && buf[3] === 0x47) {
-    const ancho = buf.readUInt32BE(16);
-    const alto = buf.readUInt32BE(20);
-    return ancho > 0 && alto > 0 ? { ext: 'png', ancho, alto } : null;
-  }
-
-  // WebP: RIFF....WEBP + chunk VP8 / VP8L / VP8X
-  if (buf.toString('ascii', 0, 4) === 'RIFF' && buf.toString('ascii', 8, 12) === 'WEBP' && buf.length >= 30) {
-    const chunk = buf.toString('ascii', 12, 16);
-    if (chunk === 'VP8X') {
-      const ancho = 1 + buf.readUIntLE(24, 3);
-      const alto = 1 + buf.readUIntLE(27, 3);
-      return ancho > 0 && alto > 0 ? { ext: 'webp', ancho, alto } : null;
-    }
-    if (chunk === 'VP8 ' && buf[23] === 0x9d && buf[24] === 0x01 && buf[25] === 0x2a) {
-      const ancho = buf.readUInt16LE(26) & 0x3fff;
-      const alto = buf.readUInt16LE(28) & 0x3fff;
-      return ancho > 0 && alto > 0 ? { ext: 'webp', ancho, alto } : null;
-    }
-    if (chunk === 'VP8L' && buf[20] === 0x2f) {
-      const bits = buf.readUInt32LE(21);
-      const ancho = (bits & 0x3fff) + 1;
-      const alto = ((bits >> 14) & 0x3fff) + 1;
-      return ancho > 0 && alto > 0 ? { ext: 'webp', ancho, alto } : null;
-    }
-    return null;
-  }
-
-  // JPEG: 0xFF 0xD8 + búsqueda de marcador SOF0/SOF1/SOF2
-  if (buf[0] === 0xff && buf[1] === 0xd8) {
-    let i = 2;
-    while (i + 9 < buf.length) {
-      if (buf[i] !== 0xff) {
-        i++;
-        continue;
-      }
-      const marker = buf[i + 1];
-      if (marker === 0xd9 || marker === 0xda) break;
-      if (marker === 0xc0 || marker === 0xc1 || marker === 0xc2) {
-        const alto = buf.readUInt16BE(i + 5);
-        const ancho = buf.readUInt16BE(i + 7);
-        return ancho > 0 && alto > 0 ? { ext: 'jpg', ancho, alto } : null;
-      }
-      if (i + 3 >= buf.length) break;
-      const len = buf.readUInt16BE(i + 2);
-      if (len < 2) break;
-      i += 2 + len;
-    }
-  }
-  return null;
-};
+export { medidasImagen } from './lib';
 
 export const leerRepoGithub = async (ownerRepo: string): Promise<InfoRepoGithub | undefined> => {
   try {

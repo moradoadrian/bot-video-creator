@@ -166,3 +166,25 @@ export const momentosClave = (claves: string[], narracion: string, duracion: num
     return { t: final, ok: t !== null };
   });
 };
+
+/** Momentos en que aparece cada elemento de un visual, un poco antes de que la voz lo diga (igual que VisualVista). */
+export const tiemposDeVisual = (v: Visual, narracion: string, duracion: number, palabras?: Palabra[]) =>
+  momentosClave(clavesDe(v), narracion, duracion, palabras).map((m) => Math.max(0.05, m.t - 0.15));
+
+/**
+ * Cuándo cae el golpe de texto de una escena (noticias), o null si no se muestra:
+ * no se dice, o cae encima de un elemento del visual que está apareciendo (taparía lo que la voz señala).
+ */
+export const ventanaDeImpacto = (
+  b: { narracion: string; impacto?: { frase: string; resaltar?: string }; visual?: Visual },
+  duracion: number,
+  palabras?: Palabra[],
+) => {
+  if (!b.impacto) return null;
+  const ts = tiemposFrase(b.impacto.frase, b.narracion, duracion, palabras);
+  if (!ts) return null;
+  const { desde, hasta } = ventanaImpacto(ts, palabras);
+  if (b.visual && tiemposDeVisual(b.visual, b.narracion, duracion, palabras).some((m) => m > desde && m < hasta)) return null;
+  // Nunca encima de la salida hacia la escena siguiente
+  return { ...b.impacto, ts, desde, hasta: Math.min(hasta, duracion - 0.35) };
+};

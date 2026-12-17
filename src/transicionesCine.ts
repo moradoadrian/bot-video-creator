@@ -3,10 +3,46 @@
  * Mantener `TRANS_CINE_FRAMES` par asegura que cada transición esté centrada
  * exactamente en el frame del corte sin desplazar el audio ni cambiar la duración total.
  */
+import type { Maqueta } from './composicion';
+import type { TipoCorteCine } from './tematica';
+
+export type { TipoCorteCine };
+
 export const TRANS_CINE_FRAMES = 12;
 export const MITAD_TRANS = TRANS_CINE_FRAMES / 2;
 
-export type TipoCorteCine = 'zoom' | 'slide-right' | 'wipe-diag' | 'slide-up';
+/** El corte que mejor recibe a cada maqueta: a una foto se entra con zoom, a una lista como tarjeta, a un dato enfocando. */
+const CORTE_PARA: Partial<Record<Maqueta, TipoCorteCine>> = {
+  medio: 'zoom',
+  lista: 'tarjeta',
+  dato: 'desenfoque',
+};
+
+/**
+ * Plan de cortes de un video de noticias. `entrantes[k]` es la maqueta del bloque que entra en el corte k
+ * (null para el cierre). El primer corte usa el sello del tema; cada corte prefiere el que va con lo que entra,
+ * nunca repite el anterior y, si hace falta, sigue la rotación del tema.
+ */
+export const planDeCortes = (cortesTema: TipoCorteCine[], entrantes: (Maqueta | null)[]): TipoCorteCine[] => {
+  const plan: TipoCorteCine[] = [];
+  entrantes.forEach((m, k) => {
+    const previo = plan[k - 1];
+    const candidatos: TipoCorteCine[] = [
+      ...(k === 0 ? [cortesTema[0]] : []),
+      ...(m === null ? (['desenfoque', 'zoom'] as TipoCorteCine[]) : []),
+      ...(m && CORTE_PARA[m] ? [CORTE_PARA[m]!] : []),
+      ...cortesTema.slice(k % cortesTema.length),
+      ...cortesTema,
+      'zoom',
+      'desenfoque',
+    ];
+    // Sin repetir los dos cortes anteriores y, si se puede, uno que aún no se haya usado en el video
+    const recientes = plan.slice(-2);
+    const libres = candidatos.filter((c) => !recientes.includes(c));
+    plan.push(libres.find((c) => !plan.includes(c)) ?? libres[0] ?? candidatos.find((c) => c !== previo) ?? 'zoom');
+  });
+  return plan;
+};
 
 /**
  * Alterna transiciones limpias y editoriales entre bloques:

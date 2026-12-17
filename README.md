@@ -129,6 +129,40 @@ npm run render -- la-nina-del-pasillo
 
 > Revisa cada video antes de subirlo: el bot lo deja listo, pero en noticias un dato mal entendido cuesta credibilidad.
 
+### Diseño de los videos de noticias
+
+Los videos de noticias (los que no traen código) tienen su propio acabado. El canal código no cambia.
+
+- **Temática por noticia.** `src/tematica.ts` clasifica cada guion en IA, ciberseguridad, programación, videojuegos o tecnología con palabras clave. No usa Claude y no gasta nada. La temática decide:
+  - los dos colores del video (el morado siempre presente);
+  - los símbolos del fondo;
+  - el clima de la luz;
+  - la etiqueta del gancho;
+  - el estilo de los cortes.
+
+  Para forzarla, agrega `"tematica": "ia"` (o `ciberseguridad`, `programacion`, `videojuegos`, `tecnologia`) al `guion.json`.
+- **Maquetación por tipo de escena.** `src/composicion.ts` reparte el alto según el visual (dato, lista, foto, documento, diagrama). Los titulares son más grandes (hasta 92 px) y el visual empieza justo debajo, sin hueco muerto. Todo queda dentro de márgenes seguros: arriba la barra de progreso, abajo los subtítulos y la interfaz de TikTok.
+- **Fotos y clips protagonistas.** Las imágenes y los videos se encuadran sin deformarse y sin franjas, según su tamaño real. `prepararGuionCodigo` lo lee al renderizar; para los videos usa el ffprobe que trae Remotion. Detalles:
+  - los clips conservan su proporción exacta, sin recorte;
+  - cada foto entra con su propio efecto (obturador, franjas, enfoque o revelado) y los clips se encienden como una pantalla; fotos seguidas nunca repiten efecto (`efectosMedio.tsx`);
+  - la cámara se acerca al punto de interés, o recorre de arriba abajo las capturas verticales;
+  - cada foto tiene profundidad y su propio fondo desenfocado;
+  - el rótulo va debajo de la foto.
+- **Tarjetas.** El formato depende de cuántos puntos haya (`TarjetasNoticia.tsx`):
+  - 2 o 3 puntos alternan entre dos formatos según la escena: una lista numerada con una línea que se dibuja, o un mazo de tarjetas grandes donde cada punto cae encima del anterior;
+  - de 4 a 6 puntos forman un mosaico de piezas que se voltean al aparecer; la que se narra se ilumina y las anteriores bajan la luz;
+  - con `etiquetas` se usa el diseño de siempre.
+- **Subtítulos y presentador en una capa fija.** No se mueven con los cortes.
+  - Los subtítulos muestran de 2 a 4 palabras por pantalla y no cortan el renglón en un artículo o una preposición.
+  - DevMorado entra con el gancho, reacciona cuando aparece algo en pantalla y sale antes del cierre.
+  - Ambos se apartan en las frases de impacto.
+- **Cortes variados.** `planDeCortes` elige el corte según la temática y lo que entra: zoom, desenfoque, tarjeta, deslizar, barrido diagonal, glitch, iris, persianas, cubo 3D o barrido de luz. No repite ninguno de los dos cortes anteriores y prefiere los que aún no salieron en el video.
+- **Cierre de marca.** La pregunta del video aparece como comentario. Si es del tipo "¿A o B?", aparece como encuesta. También salen DevMorado, el botón Seguir, el @ y la frase `ctaNoticias` de `config/marca-codigo.json`.
+  - DevMorado sale de cuerpo completo si `personaje.cuerpo` apunta a una ilustración con fondo transparente (`public/devmorado-cuerpo.png`, generada con IA a partir del retrato); si no, sale el retrato.
+  - Entra desde la derecha con un salto, se mece de pie y celebra cuando aparece el botón. Solo se mueve y escala, nunca se deforma.
+
+Para revisar un video sin renderizarlo entero: `npm run fotos -- <slug>` (en PowerShell: `npx tsx --env-file-if-exists=.env scripts/fotos.ts <slug>`).
+
 ## Guion del canal código
 
 ```json
@@ -278,6 +312,10 @@ La portada siempre usa la foto. La imagen y sus coordenadas siguen ahí: si camb
 | `src/medidas.ts` | Tamaño del código en pantalla, compartido con los validadores |
 | `src/subtitulos.ts` | Convierte los tiempos de la voz en subtítulos palabra por palabra |
 | `src/components/` | Personaje, íconos SVG, confeti, resaltado de JavaScript y diagramas animados (`Visual.tsx`) |
+| `src/tematica.ts` | Temática de cada noticia y su estilo: colores, símbolos, clima y cortes |
+| `src/composicion.ts` | Márgenes seguros, maquetación por tipo de escena, encuadre de fotos y encuestas del cierre |
+| `src/components/noticia/` | Piezas de las noticias: encabezado, lista, foto protagonista, subtítulos y presentador, cierre |
+| `src/components/Titulares.tsx` | Titular palabra por palabra con entrada y salida |
 | `src/momentos.ts` | En qué segundo aparece cada elemento de un diagrama, según la voz |
 | `scripts/guion.ts` | Prompts por canal y llamada a Claude; valida con zod y verifica el código |
 | `scripts/voz.ts` | TTS por bloque (ElevenLabs u OpenAI) con tono y voz por canal, reintentos y reutilización |

@@ -1,0 +1,1256 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    8.36,
+    13.79,
+    14.21,
+    5.88,
+    17.95,
+    14.45,
+    11.47,
+    5.8
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "Si",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "tu",
+        "inicio": 0.24,
+        "fin": 0.32
+      },
+      {
+        "texto": "sitio",
+        "inicio": 0.4,
+        "fin": 0.64
+      },
+      {
+        "texto": "corre",
+        "inicio": 0.72,
+        "fin": 0.88
+      },
+      {
+        "texto": "en",
+        "inicio": 0.96,
+        "fin": 1.04
+      },
+      {
+        "texto": "PHP,",
+        "inicio": 1.08,
+        "fin": 1.84
+      },
+      {
+        "texto": "para",
+        "inicio": 1.92,
+        "fin": 2
+      },
+      {
+        "texto": "lo",
+        "inicio": 2.08,
+        "fin": 2.12
+      },
+      {
+        "texto": "que",
+        "inicio": 2.16,
+        "fin": 2.24
+      },
+      {
+        "texto": "estás",
+        "inicio": 2.28,
+        "fin": 2.48
+      },
+      {
+        "texto": "haciendo.",
+        "inicio": 2.533,
+        "fin": 2.96
+      },
+      {
+        "texto": "Acaban",
+        "inicio": 3.36,
+        "fin": 3.68
+      },
+      {
+        "texto": "de",
+        "inicio": 3.72,
+        "fin": 3.76
+      },
+      {
+        "texto": "salir",
+        "inicio": 3.84,
+        "fin": 4.08
+      },
+      {
+        "texto": "parches",
+        "inicio": 4.16,
+        "fin": 4.4
+      },
+      {
+        "texto": "de",
+        "inicio": 4.44,
+        "fin": 4.48
+      },
+      {
+        "texto": "seguridad",
+        "inicio": 4.56,
+        "fin": 4.96
+      },
+      {
+        "texto": "críticos,",
+        "inicio": 5.04,
+        "fin": 5.84
+      },
+      {
+        "texto": "y",
+        "inicio": 5.88,
+        "fin": 5.92
+      },
+      {
+        "texto": "afectan",
+        "inicio": 6,
+        "fin": 6.4
+      },
+      {
+        "texto": "a",
+        "inicio": 6.52,
+        "fin": 6.64
+      },
+      {
+        "texto": "todas",
+        "inicio": 6.72,
+        "fin": 6.96
+      },
+      {
+        "texto": "las",
+        "inicio": 7.04,
+        "fin": 7.12
+      },
+      {
+        "texto": "versiones",
+        "inicio": 7.28,
+        "fin": 7.52
+      },
+      {
+        "texto": "con",
+        "inicio": 7.6,
+        "fin": 7.68
+      },
+      {
+        "texto": "soporte.",
+        "inicio": 7.76,
+        "fin": 8.32
+      }
+    ],
+    [
+      {
+        "texto": "Ayer",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "el",
+        "inicio": 0.36,
+        "fin": 0.4
+      },
+      {
+        "texto": "equipo",
+        "inicio": 0.48,
+        "fin": 0.72
+      },
+      {
+        "texto": "de",
+        "inicio": 0.8,
+        "fin": 0.88
+      },
+      {
+        "texto": "seguridad",
+        "inicio": 0.96,
+        "fin": 1.36
+      },
+      {
+        "texto": "de",
+        "inicio": 1.44,
+        "fin": 1.52
+      },
+      {
+        "texto": "PHP",
+        "inicio": 1.56,
+        "fin": 2.16
+      },
+      {
+        "texto": "avisó",
+        "inicio": 2.24,
+        "fin": 2.6
+      },
+      {
+        "texto": "en",
+        "inicio": 2.64,
+        "fin": 2.72
+      },
+      {
+        "texto": "su",
+        "inicio": 2.8,
+        "fin": 2.88
+      },
+      {
+        "texto": "sitio",
+        "inicio": 2.96,
+        "fin": 3.12
+      },
+      {
+        "texto": "oficial:",
+        "inicio": 3.2,
+        "fin": 4.347
+      },
+      {
+        "texto": "hoy",
+        "inicio": 4.373,
+        "fin": 4.48
+      },
+      {
+        "texto": "jueves,",
+        "inicio": 4.56,
+        "fin": 5.2
+      },
+      {
+        "texto": "entre",
+        "inicio": 5.28,
+        "fin": 5.36
+      },
+      {
+        "texto": "las",
+        "inicio": 5.44,
+        "fin": 5.52
+      },
+      {
+        "texto": "catorce",
+        "inicio": 5.6,
+        "fin": 6.24
+      },
+      {
+        "texto": "y",
+        "inicio": 6.28,
+        "fin": 6.32
+      },
+      {
+        "texto": "las",
+        "inicio": 6.4,
+        "fin": 6.48
+      },
+      {
+        "texto": "catorce",
+        "inicio": 6.56,
+        "fin": 6.88
+      },
+      {
+        "texto": "treinta",
+        "inicio": 6.96,
+        "fin": 7.28
+      },
+      {
+        "texto": "UTC,",
+        "inicio": 7.36,
+        "fin": 8.12
+      },
+      {
+        "texto": "saldrían",
+        "inicio": 8.16,
+        "fin": 8.64
+      },
+      {
+        "texto": "parches",
+        "inicio": 8.68,
+        "fin": 9.04
+      },
+      {
+        "texto": "para",
+        "inicio": 9.12,
+        "fin": 9.44
+      },
+      {
+        "texto": "todas",
+        "inicio": 9.52,
+        "fin": 9.68
+      },
+      {
+        "texto": "las",
+        "inicio": 9.76,
+        "fin": 9.84
+      },
+      {
+        "texto": "versiones.",
+        "inicio": 9.92,
+        "fin": 10.98
+      },
+      {
+        "texto": "Y",
+        "inicio": 11,
+        "fin": 11.02
+      },
+      {
+        "texto": "la",
+        "inicio": 11.04,
+        "fin": 11.12
+      },
+      {
+        "texto": "gravedad",
+        "inicio": 11.2,
+        "fin": 11.68
+      },
+      {
+        "texto": "más",
+        "inicio": 11.72,
+        "fin": 11.92
+      },
+      {
+        "texto": "alta,",
+        "inicio": 12,
+        "fin": 12.68
+      },
+      {
+        "texto": "crítica.",
+        "inicio": 12.72,
+        "fin": 13.84
+      }
+    ],
+    [
+      {
+        "texto": "Y",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "ya",
+        "inicio": 0.16,
+        "fin": 0.32
+      },
+      {
+        "texto": "están",
+        "inicio": 0.44,
+        "fin": 0.64
+      },
+      {
+        "texto": "aquí.",
+        "inicio": 0.76,
+        "fin": 1.48
+      },
+      {
+        "texto": "Las",
+        "inicio": 1.52,
+        "fin": 1.6
+      },
+      {
+        "texto": "versiones",
+        "inicio": 1.76,
+        "fin": 2
+      },
+      {
+        "texto": "nuevas",
+        "inicio": 2.08,
+        "fin": 2.4
+      },
+      {
+        "texto": "son",
+        "inicio": 2.6,
+        "fin": 2.8
+      },
+      {
+        "texto": "ocho",
+        "inicio": 2.88,
+        "fin": 3.04
+      },
+      {
+        "texto": "punto",
+        "inicio": 3.2,
+        "fin": 3.44
+      },
+      {
+        "texto": "seis",
+        "inicio": 3.52,
+        "fin": 3.68
+      },
+      {
+        "texto": "punto",
+        "inicio": 3.76,
+        "fin": 4.08
+      },
+      {
+        "texto": "uno,",
+        "inicio": 4.16,
+        "fin": 4.76
+      },
+      {
+        "texto": "ocho",
+        "inicio": 4.8,
+        "fin": 4.96
+      },
+      {
+        "texto": "punto",
+        "inicio": 5.04,
+        "fin": 5.28
+      },
+      {
+        "texto": "cinco",
+        "inicio": 5.36,
+        "fin": 5.6
+      },
+      {
+        "texto": "punto",
+        "inicio": 5.68,
+        "fin": 5.92
+      },
+      {
+        "texto": "catorce,",
+        "inicio": 6,
+        "fin": 6.88
+      },
+      {
+        "texto": "ocho",
+        "inicio": 6.96,
+        "fin": 7.12
+      },
+      {
+        "texto": "punto",
+        "inicio": 7.2,
+        "fin": 7.44
+      },
+      {
+        "texto": "cuatro",
+        "inicio": 7.52,
+        "fin": 7.84
+      },
+      {
+        "texto": "punto",
+        "inicio": 7.88,
+        "fin": 8.08
+      },
+      {
+        "texto": "veintinueve,",
+        "inicio": 8.12,
+        "fin": 9.16
+      },
+      {
+        "texto": "ocho",
+        "inicio": 9.2,
+        "fin": 9.36
+      },
+      {
+        "texto": "punto",
+        "inicio": 9.44,
+        "fin": 9.76
+      },
+      {
+        "texto": "tres",
+        "inicio": 9.92,
+        "fin": 10.08
+      },
+      {
+        "texto": "punto",
+        "inicio": 10.12,
+        "fin": 10.32
+      },
+      {
+        "texto": "treinta",
+        "inicio": 10.4,
+        "fin": 10.64
+      },
+      {
+        "texto": "y",
+        "inicio": 10.68,
+        "fin": 10.72
+      },
+      {
+        "texto": "ocho",
+        "inicio": 10.8,
+        "fin": 11.28
+      },
+      {
+        "texto": "y",
+        "inicio": 11.36,
+        "fin": 11.6
+      },
+      {
+        "texto": "ocho",
+        "inicio": 11.68,
+        "fin": 11.92
+      },
+      {
+        "texto": "punto",
+        "inicio": 11.96,
+        "fin": 12.24
+      },
+      {
+        "texto": "dos",
+        "inicio": 12.4,
+        "fin": 12.56
+      },
+      {
+        "texto": "punto",
+        "inicio": 12.667,
+        "fin": 12.88
+      },
+      {
+        "texto": "treinta",
+        "inicio": 12.92,
+        "fin": 13.12
+      },
+      {
+        "texto": "y",
+        "inicio": 13.16,
+        "fin": 13.2
+      },
+      {
+        "texto": "siete.",
+        "inicio": 13.28,
+        "fin": 14.24
+      }
+    ],
+    [
+      {
+        "texto": "Solo",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "en",
+        "inicio": 0.28,
+        "fin": 0.32
+      },
+      {
+        "texto": "la",
+        "inicio": 0.4,
+        "fin": 0.48
+      },
+      {
+        "texto": "ocho",
+        "inicio": 0.56,
+        "fin": 0.72
+      },
+      {
+        "texto": "punto",
+        "inicio": 0.8,
+        "fin": 1.12
+      },
+      {
+        "texto": "seis",
+        "inicio": 1.2,
+        "fin": 1.44
+      },
+      {
+        "texto": "corrigieron",
+        "inicio": 1.52,
+        "fin": 2.16
+      },
+      {
+        "texto": "quince",
+        "inicio": 2.24,
+        "fin": 2.56
+      },
+      {
+        "texto": "fallos",
+        "inicio": 2.64,
+        "fin": 2.88
+      },
+      {
+        "texto": "de",
+        "inicio": 2.96,
+        "fin": 3
+      },
+      {
+        "texto": "seguridad,",
+        "inicio": 3.04,
+        "fin": 3.893
+      },
+      {
+        "texto": "con",
+        "inicio": 3.947,
+        "fin": 4
+      },
+      {
+        "texto": "su",
+        "inicio": 4.08,
+        "fin": 4.16
+      },
+      {
+        "texto": "propio",
+        "inicio": 4.28,
+        "fin": 4.44
+      },
+      {
+        "texto": "aviso",
+        "inicio": 4.48,
+        "fin": 4.8
+      },
+      {
+        "texto": "cada",
+        "inicio": 4.88,
+        "fin": 5.12
+      },
+      {
+        "texto": "uno.",
+        "inicio": 5.2,
+        "fin": 5.92
+      }
+    ],
+    [
+      {
+        "texto": "Hay",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "de",
+        "inicio": 0.24,
+        "fin": 0.32
+      },
+      {
+        "texto": "todo:",
+        "inicio": 0.4,
+        "fin": 1.04
+      },
+      {
+        "texto": "una",
+        "inicio": 1.12,
+        "fin": 1.2
+      },
+      {
+        "texto": "inyección",
+        "inicio": 1.28,
+        "fin": 1.76
+      },
+      {
+        "texto": "SQL",
+        "inicio": 2,
+        "fin": 2.64
+      },
+      {
+        "texto": "en",
+        "inicio": 2.72,
+        "fin": 2.8
+      },
+      {
+        "texto": "MySQL",
+        "inicio": 2.88,
+        "fin": 3.76
+      },
+      {
+        "texto": "con",
+        "inicio": 3.8,
+        "fin": 3.84
+      },
+      {
+        "texto": "el",
+        "inicio": 3.92,
+        "fin": 4
+      },
+      {
+        "texto": "juego",
+        "inicio": 4.08,
+        "fin": 4.24
+      },
+      {
+        "texto": "de",
+        "inicio": 4.32,
+        "fin": 4.4
+      },
+      {
+        "texto": "caracteres",
+        "inicio": 4.64,
+        "fin": 5.12
+      },
+      {
+        "texto": "gb",
+        "inicio": 5.2,
+        "fin": 5.6
+      },
+      {
+        "texto": "dieciocho",
+        "inicio": 5.72,
+        "fin": 6.08
+      },
+      {
+        "texto": "mil",
+        "inicio": 6.16,
+        "fin": 6.24
+      },
+      {
+        "texto": "treinta,",
+        "inicio": 6.4,
+        "fin": 7.32
+      },
+      {
+        "texto": "una",
+        "inicio": 7.36,
+        "fin": 7.44
+      },
+      {
+        "texto": "inyección",
+        "inicio": 7.52,
+        "fin": 7.92
+      },
+      {
+        "texto": "de",
+        "inicio": 7.96,
+        "fin": 8
+      },
+      {
+        "texto": "comandos",
+        "inicio": 8.12,
+        "fin": 8.56
+      },
+      {
+        "texto": "con",
+        "inicio": 8.64,
+        "fin": 8.72
+      },
+      {
+        "texto": "codificaciones",
+        "inicio": 8.8,
+        "fin": 9.44
+      },
+      {
+        "texto": "antiguas,",
+        "inicio": 9.56,
+        "fin": 10.44
+      },
+      {
+        "texto": "corrupción",
+        "inicio": 10.48,
+        "fin": 10.88
+      },
+      {
+        "texto": "de",
+        "inicio": 10.92,
+        "fin": 10.96
+      },
+      {
+        "texto": "memoria",
+        "inicio": 11.08,
+        "fin": 11.36
+      },
+      {
+        "texto": "en",
+        "inicio": 11.44,
+        "fin": 11.52
+      },
+      {
+        "texto": "el",
+        "inicio": 11.6,
+        "fin": 11.68
+      },
+      {
+        "texto": "módulo",
+        "inicio": 11.72,
+        "fin": 12
+      },
+      {
+        "texto": "de",
+        "inicio": 12.04,
+        "fin": 12.08
+      },
+      {
+        "texto": "Apache,",
+        "inicio": 12.52,
+        "fin": 12.987
+      },
+      {
+        "texto": "y",
+        "inicio": 13.013,
+        "fin": 13.04
+      },
+      {
+        "texto": "un",
+        "inicio": 13.12,
+        "fin": 13.36
+      },
+      {
+        "texto": "XSS",
+        "inicio": 13.6,
+        "fin": 14.48
+      },
+      {
+        "texto": "en",
+        "inicio": 14.52,
+        "fin": 14.56
+      },
+      {
+        "texto": "la",
+        "inicio": 14.64,
+        "fin": 14.72
+      },
+      {
+        "texto": "página",
+        "inicio": 14.76,
+        "fin": 15.04
+      },
+      {
+        "texto": "de",
+        "inicio": 15.12,
+        "fin": 15.16
+      },
+      {
+        "texto": "estado",
+        "inicio": 15.2,
+        "fin": 15.6
+      },
+      {
+        "texto": "de",
+        "inicio": 15.68,
+        "fin": 15.76
+      },
+      {
+        "texto": "PHP",
+        "inicio": 15.84,
+        "fin": 16.48
+      },
+      {
+        "texto": "FPM.",
+        "inicio": 16.64,
+        "fin": 17.92
+      }
+    ],
+    [
+      {
+        "texto": "Ojo,",
+        "inicio": 0,
+        "fin": 0.56
+      },
+      {
+        "texto": "sin",
+        "inicio": 0.64,
+        "fin": 0.88
+      },
+      {
+        "texto": "pánico:",
+        "inicio": 0.96,
+        "fin": 1.76
+      },
+      {
+        "texto": "los",
+        "inicio": 1.84,
+        "fin": 1.92
+      },
+      {
+        "texto": "fallos",
+        "inicio": 1.96,
+        "fin": 2.16
+      },
+      {
+        "texto": "críticos",
+        "inicio": 2.24,
+        "fin": 2.8
+      },
+      {
+        "texto": "solo",
+        "inicio": 2.88,
+        "fin": 3.12
+      },
+      {
+        "texto": "aplican",
+        "inicio": 3.2,
+        "fin": 3.52
+      },
+      {
+        "texto": "con",
+        "inicio": 3.6,
+        "fin": 3.68
+      },
+      {
+        "texto": "configuraciones",
+        "inicio": 3.76,
+        "fin": 4.56
+      },
+      {
+        "texto": "poco",
+        "inicio": 4.6,
+        "fin": 4.8
+      },
+      {
+        "texto": "comunes.",
+        "inicio": 4.88,
+        "fin": 5.787
+      },
+      {
+        "texto": "Aun",
+        "inicio": 5.813,
+        "fin": 5.92
+      },
+      {
+        "texto": "así,",
+        "inicio": 6,
+        "fin": 6.44
+      },
+      {
+        "texto": "revisa",
+        "inicio": 6.48,
+        "fin": 6.8
+      },
+      {
+        "texto": "tu",
+        "inicio": 6.84,
+        "fin": 6.88
+      },
+      {
+        "texto": "versión",
+        "inicio": 7,
+        "fin": 7.28
+      },
+      {
+        "texto": "con",
+        "inicio": 7.4,
+        "fin": 7.52
+      },
+      {
+        "texto": "php",
+        "inicio": 7.56,
+        "fin": 8.08
+      },
+      {
+        "texto": "guion",
+        "inicio": 8.16,
+        "fin": 8.4
+      },
+      {
+        "texto": "v,",
+        "inicio": 8.56,
+        "fin": 9.08
+      },
+      {
+        "texto": "y",
+        "inicio": 9.12,
+        "fin": 9.36
+      },
+      {
+        "texto": "si",
+        "inicio": 9.4,
+        "fin": 9.44
+      },
+      {
+        "texto": "es",
+        "inicio": 9.52,
+        "fin": 9.6
+      },
+      {
+        "texto": "menor,",
+        "inicio": 9.68,
+        "fin": 10.2
+      },
+      {
+        "texto": "actualiza",
+        "inicio": 10.24,
+        "fin": 10.64
+      },
+      {
+        "texto": "con",
+        "inicio": 10.72,
+        "fin": 10.8
+      },
+      {
+        "texto": "tu",
+        "inicio": 10.84,
+        "fin": 10.88
+      },
+      {
+        "texto": "gestor",
+        "inicio": 10.96,
+        "fin": 11.2
+      },
+      {
+        "texto": "de",
+        "inicio": 11.28,
+        "fin": 11.36
+      },
+      {
+        "texto": "paquetes,",
+        "inicio": 11.44,
+        "fin": 12.04
+      },
+      {
+        "texto": "tu",
+        "inicio": 12.08,
+        "fin": 12.16
+      },
+      {
+        "texto": "hosting",
+        "inicio": 12.32,
+        "fin": 12.72
+      },
+      {
+        "texto": "o",
+        "inicio": 12.8,
+        "fin": 12.88
+      },
+      {
+        "texto": "tu",
+        "inicio": 12.92,
+        "fin": 12.96
+      },
+      {
+        "texto": "imagen",
+        "inicio": 13.12,
+        "fin": 13.28
+      },
+      {
+        "texto": "de",
+        "inicio": 13.32,
+        "fin": 13.36
+      },
+      {
+        "texto": "Docker.",
+        "inicio": 13.44,
+        "fin": 14.48
+      }
+    ],
+    [
+      {
+        "texto": "Y",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "un",
+        "inicio": 0.12,
+        "fin": 0.16
+      },
+      {
+        "texto": "dato",
+        "inicio": 0.24,
+        "fin": 0.4
+      },
+      {
+        "texto": "más:",
+        "inicio": 0.48,
+        "fin": 1.12
+      },
+      {
+        "texto": "este",
+        "inicio": 1.2,
+        "fin": 1.6
+      },
+      {
+        "texto": "es",
+        "inicio": 1.68,
+        "fin": 1.76
+      },
+      {
+        "texto": "de",
+        "inicio": 1.8,
+        "fin": 1.84
+      },
+      {
+        "texto": "los",
+        "inicio": 1.96,
+        "fin": 2.08
+      },
+      {
+        "texto": "últimos",
+        "inicio": 2.16,
+        "fin": 2.56
+      },
+      {
+        "texto": "parches",
+        "inicio": 2.64,
+        "fin": 2.96
+      },
+      {
+        "texto": "para",
+        "inicio": 3.04,
+        "fin": 3.2
+      },
+      {
+        "texto": "PHP",
+        "inicio": 3.28,
+        "fin": 3.84
+      },
+      {
+        "texto": "ocho",
+        "inicio": 3.92,
+        "fin": 4.08
+      },
+      {
+        "texto": "punto",
+        "inicio": 4.16,
+        "fin": 4.4
+      },
+      {
+        "texto": "dos.",
+        "inicio": 4.48,
+        "fin": 5.32
+      },
+      {
+        "texto": "El",
+        "inicio": 5.36,
+        "fin": 5.44
+      },
+      {
+        "texto": "treinta",
+        "inicio": 5.48,
+        "fin": 5.68
+      },
+      {
+        "texto": "y",
+        "inicio": 5.76,
+        "fin": 5.8
+      },
+      {
+        "texto": "uno",
+        "inicio": 5.84,
+        "fin": 5.92
+      },
+      {
+        "texto": "de",
+        "inicio": 6,
+        "fin": 6.08
+      },
+      {
+        "texto": "diciembre",
+        "inicio": 6.16,
+        "fin": 6.56
+      },
+      {
+        "texto": "se",
+        "inicio": 6.64,
+        "fin": 6.72
+      },
+      {
+        "texto": "queda",
+        "inicio": 6.84,
+        "fin": 6.96
+      },
+      {
+        "texto": "sin",
+        "inicio": 7.08,
+        "fin": 7.2
+      },
+      {
+        "texto": "soporte",
+        "inicio": 7.32,
+        "fin": 7.68
+      },
+      {
+        "texto": "de",
+        "inicio": 7.76,
+        "fin": 7.84
+      },
+      {
+        "texto": "seguridad.",
+        "inicio": 7.92,
+        "fin": 8.933
+      },
+      {
+        "texto": "Si",
+        "inicio": 8.987,
+        "fin": 9.04
+      },
+      {
+        "texto": "sigues",
+        "inicio": 9.08,
+        "fin": 9.28
+      },
+      {
+        "texto": "ahí,",
+        "inicio": 9.36,
+        "fin": 9.88
+      },
+      {
+        "texto": "ya",
+        "inicio": 9.92,
+        "fin": 10.08
+      },
+      {
+        "texto": "toca",
+        "inicio": 10.12,
+        "fin": 10.32
+      },
+      {
+        "texto": "migrar.",
+        "inicio": 10.36,
+        "fin": 11.52
+      }
+    ],
+    [
+      {
+        "texto": "¿Ya",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "actualizaste",
+        "inicio": 0.32,
+        "fin": 0.8
+      },
+      {
+        "texto": "tus",
+        "inicio": 0.827,
+        "fin": 0.88
+      },
+      {
+        "texto": "servidores?",
+        "inicio": 1,
+        "fin": 1.92
+      },
+      {
+        "texto": "Compártelo",
+        "inicio": 2.04,
+        "fin": 2.4
+      },
+      {
+        "texto": "con",
+        "inicio": 2.48,
+        "fin": 2.56
+      },
+      {
+        "texto": "quien",
+        "inicio": 2.64,
+        "fin": 2.8
+      },
+      {
+        "texto": "tenga",
+        "inicio": 2.88,
+        "fin": 3.04
+      },
+      {
+        "texto": "un",
+        "inicio": 3.12,
+        "fin": 3.2
+      },
+      {
+        "texto": "sitio",
+        "inicio": 3.28,
+        "fin": 3.44
+      },
+      {
+        "texto": "en",
+        "inicio": 3.48,
+        "fin": 3.52
+      },
+      {
+        "texto": "PHP,",
+        "inicio": 3.56,
+        "fin": 4.28
+      },
+      {
+        "texto": "y",
+        "inicio": 4.32,
+        "fin": 4.48
+      },
+      {
+        "texto": "sígueme",
+        "inicio": 4.56,
+        "fin": 4.88
+      },
+      {
+        "texto": "en",
+        "inicio": 4.96,
+        "fin": 5.04
+      },
+      {
+        "texto": "DevMorado.",
+        "inicio": 5.16,
+        "fin": 5.84
+      }
+    ]
+  ]
+}

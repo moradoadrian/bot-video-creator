@@ -1,0 +1,1421 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    13.01,
+    11.96,
+    15.8,
+    13.17,
+    10.92,
+    13.95,
+    13.24,
+    7.16
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "Él",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "dibuja,",
+        "inicio": 0.16,
+        "fin": 0.64
+      },
+      {
+        "texto": "ella",
+        "inicio": 0.96,
+        "fin": 1.28
+      },
+      {
+        "texto": "apunta",
+        "inicio": 1.36,
+        "fin": 1.84
+      },
+      {
+        "texto": "con",
+        "inicio": 1.92,
+        "fin": 2
+      },
+      {
+        "texto": "el",
+        "inicio": 2.04,
+        "fin": 2.08
+      },
+      {
+        "texto": "celular,",
+        "inicio": 2.16,
+        "fin": 2.88
+      },
+      {
+        "texto": "y",
+        "inicio": 2.92,
+        "fin": 2.96
+      },
+      {
+        "texto": "la",
+        "inicio": 3.04,
+        "fin": 3.12
+      },
+      {
+        "texto": "IA",
+        "inicio": 3.28,
+        "fin": 3.6
+      },
+      {
+        "texto": "adivina",
+        "inicio": 3.76,
+        "fin": 4.16
+      },
+      {
+        "texto": "en",
+        "inicio": 4.2,
+        "fin": 4.24
+      },
+      {
+        "texto": "voz",
+        "inicio": 4.32,
+        "fin": 4.48
+      },
+      {
+        "texto": "alta",
+        "inicio": 4.56,
+        "fin": 4.8
+      },
+      {
+        "texto": "mientras",
+        "inicio": 4.84,
+        "fin": 5.12
+      },
+      {
+        "texto": "el",
+        "inicio": 5.2,
+        "fin": 5.24
+      },
+      {
+        "texto": "dibujo",
+        "inicio": 5.28,
+        "fin": 5.68
+      },
+      {
+        "texto": "todavía",
+        "inicio": 5.76,
+        "fin": 6.24
+      },
+      {
+        "texto": "se",
+        "inicio": 6.28,
+        "fin": 6.32
+      },
+      {
+        "texto": "está",
+        "inicio": 6.4,
+        "fin": 6.56
+      },
+      {
+        "texto": "haciendo.",
+        "inicio": 6.64,
+        "fin": 7.32
+      },
+      {
+        "texto": "Google",
+        "inicio": 7.6,
+        "fin": 7.84
+      },
+      {
+        "texto": "acaba",
+        "inicio": 7.92,
+        "fin": 8.16
+      },
+      {
+        "texto": "de",
+        "inicio": 8.2,
+        "fin": 8.24
+      },
+      {
+        "texto": "lanzar",
+        "inicio": 8.32,
+        "fin": 8.56
+      },
+      {
+        "texto": "una",
+        "inicio": 8.64,
+        "fin": 8.8
+      },
+      {
+        "texto": "IA",
+        "inicio": 8.88,
+        "fin": 9.28
+      },
+      {
+        "texto": "que",
+        "inicio": 9.36,
+        "fin": 9.52
+      },
+      {
+        "texto": "ve,",
+        "inicio": 9.64,
+        "fin": 10
+      },
+      {
+        "texto": "escucha",
+        "inicio": 10.12,
+        "fin": 10.56
+      },
+      {
+        "texto": "y",
+        "inicio": 10.72,
+        "fin": 10.8
+      },
+      {
+        "texto": "habla,",
+        "inicio": 10.92,
+        "fin": 11.44
+      },
+      {
+        "texto": "todo",
+        "inicio": 11.6,
+        "fin": 11.76
+      },
+      {
+        "texto": "al",
+        "inicio": 11.92,
+        "fin": 12.08
+      },
+      {
+        "texto": "mismo",
+        "inicio": 12.16,
+        "fin": 12.4
+      },
+      {
+        "texto": "tiempo.",
+        "inicio": 12.48,
+        "fin": 12.96
+      }
+    ],
+    [
+      {
+        "texto": "Son",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "dos",
+        "inicio": 0.32,
+        "fin": 0.48
+      },
+      {
+        "texto": "modelos.",
+        "inicio": 0.64,
+        "fin": 1.44
+      },
+      {
+        "texto": "Gemini",
+        "inicio": 1.56,
+        "fin": 1.84
+      },
+      {
+        "texto": "Live",
+        "inicio": 1.92,
+        "fin": 2.16
+      },
+      {
+        "texto": "Duplex",
+        "inicio": 2.28,
+        "fin": 2.64
+      },
+      {
+        "texto": "uno,",
+        "inicio": 2.8,
+        "fin": 3.36
+      },
+      {
+        "texto": "el",
+        "inicio": 3.44,
+        "fin": 3.52
+      },
+      {
+        "texto": "primero",
+        "inicio": 3.64,
+        "fin": 3.84
+      },
+      {
+        "texto": "de",
+        "inicio": 3.92,
+        "fin": 4
+      },
+      {
+        "texto": "Google",
+        "inicio": 4.16,
+        "fin": 4.32
+      },
+      {
+        "texto": "que",
+        "inicio": 4.36,
+        "fin": 4.4
+      },
+      {
+        "texto": "conversa",
+        "inicio": 4.48,
+        "fin": 4.84
+      },
+      {
+        "texto": "en",
+        "inicio": 4.88,
+        "fin": 5.04
+      },
+      {
+        "texto": "dúplex",
+        "inicio": 5.08,
+        "fin": 5.44
+      },
+      {
+        "texto": "completo.",
+        "inicio": 5.56,
+        "fin": 6.453
+      },
+      {
+        "texto": "Y",
+        "inicio": 6.507,
+        "fin": 6.56
+      },
+      {
+        "texto": "Gemini",
+        "inicio": 6.64,
+        "fin": 6.96
+      },
+      {
+        "texto": "Live",
+        "inicio": 7.04,
+        "fin": 7.36
+      },
+      {
+        "texto": "uno,",
+        "inicio": 7.44,
+        "fin": 8.027
+      },
+      {
+        "texto": "la",
+        "inicio": 8.053,
+        "fin": 8.08
+      },
+      {
+        "texto": "nueva",
+        "inicio": 8.16,
+        "fin": 8.4
+      },
+      {
+        "texto": "voz",
+        "inicio": 8.48,
+        "fin": 8.64
+      },
+      {
+        "texto": "para",
+        "inicio": 8.72,
+        "fin": 8.8
+      },
+      {
+        "texto": "el",
+        "inicio": 8.84,
+        "fin": 8.88
+      },
+      {
+        "texto": "día",
+        "inicio": 8.96,
+        "fin": 9.04
+      },
+      {
+        "texto": "a",
+        "inicio": 9.12,
+        "fin": 9.2
+      },
+      {
+        "texto": "día",
+        "inicio": 9.36,
+        "fin": 9.52
+      },
+      {
+        "texto": "y",
+        "inicio": 9.6,
+        "fin": 9.68
+      },
+      {
+        "texto": "para",
+        "inicio": 9.76,
+        "fin": 9.84
+      },
+      {
+        "texto": "agentes",
+        "inicio": 10,
+        "fin": 10.24
+      },
+      {
+        "texto": "de",
+        "inicio": 10.32,
+        "fin": 10.4
+      },
+      {
+        "texto": "voz",
+        "inicio": 10.48,
+        "fin": 10.613
+      },
+      {
+        "texto": "en",
+        "inicio": 10.667,
+        "fin": 10.72
+      },
+      {
+        "texto": "producción.",
+        "inicio": 10.84,
+        "fin": 12
+      }
+    ],
+    [
+      {
+        "texto": "Las",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "IA",
+        "inicio": 0.32,
+        "fin": 0.52
+      },
+      {
+        "texto": "de",
+        "inicio": 0.56,
+        "fin": 0.64
+      },
+      {
+        "texto": "voz",
+        "inicio": 0.72,
+        "fin": 0.84
+      },
+      {
+        "texto": "de",
+        "inicio": 0.88,
+        "fin": 0.96
+      },
+      {
+        "texto": "siempre",
+        "inicio": 1.04,
+        "fin": 1.52
+      },
+      {
+        "texto": "funcionan",
+        "inicio": 1.6,
+        "fin": 2
+      },
+      {
+        "texto": "como",
+        "inicio": 2.12,
+        "fin": 2.24
+      },
+      {
+        "texto": "walkie",
+        "inicio": 2.36,
+        "fin": 2.56
+      },
+      {
+        "texto": "talkie:",
+        "inicio": 2.64,
+        "fin": 3.44
+      },
+      {
+        "texto": "hablas",
+        "inicio": 3.52,
+        "fin": 3.76
+      },
+      {
+        "texto": "tú,",
+        "inicio": 3.84,
+        "fin": 4.4
+      },
+      {
+        "texto": "te",
+        "inicio": 4.48,
+        "fin": 4.56
+      },
+      {
+        "texto": "callas,",
+        "inicio": 4.72,
+        "fin": 5.28
+      },
+      {
+        "texto": "y",
+        "inicio": 5.32,
+        "fin": 5.36
+      },
+      {
+        "texto": "luego",
+        "inicio": 5.44,
+        "fin": 5.6
+      },
+      {
+        "texto": "responde.",
+        "inicio": 5.68,
+        "fin": 7.04
+      },
+      {
+        "texto": "Dúplex",
+        "inicio": 7.12,
+        "fin": 7.52
+      },
+      {
+        "texto": "completo",
+        "inicio": 7.64,
+        "fin": 8.24
+      },
+      {
+        "texto": "es",
+        "inicio": 8.32,
+        "fin": 8.4
+      },
+      {
+        "texto": "como",
+        "inicio": 8.52,
+        "fin": 8.64
+      },
+      {
+        "texto": "una",
+        "inicio": 8.72,
+        "fin": 8.8
+      },
+      {
+        "texto": "llamada",
+        "inicio": 8.88,
+        "fin": 9.2
+      },
+      {
+        "texto": "real:",
+        "inicio": 9.28,
+        "fin": 10.187
+      },
+      {
+        "texto": "puedes",
+        "inicio": 10.213,
+        "fin": 10.4
+      },
+      {
+        "texto": "interrumpirla,",
+        "inicio": 10.48,
+        "fin": 11.547
+      },
+      {
+        "texto": "pensar",
+        "inicio": 11.573,
+        "fin": 11.8
+      },
+      {
+        "texto": "en",
+        "inicio": 11.84,
+        "fin": 11.92
+      },
+      {
+        "texto": "voz",
+        "inicio": 12,
+        "fin": 12.12
+      },
+      {
+        "texto": "alta",
+        "inicio": 12.16,
+        "fin": 12.64
+      },
+      {
+        "texto": "o",
+        "inicio": 12.68,
+        "fin": 12.72
+      },
+      {
+        "texto": "decir",
+        "inicio": 12.8,
+        "fin": 13.36
+      },
+      {
+        "texto": "ajá,",
+        "inicio": 13.44,
+        "fin": 14.213
+      },
+      {
+        "texto": "y",
+        "inicio": 14.267,
+        "fin": 14.32
+      },
+      {
+        "texto": "no",
+        "inicio": 14.4,
+        "fin": 14.48
+      },
+      {
+        "texto": "se",
+        "inicio": 14.56,
+        "fin": 14.64
+      },
+      {
+        "texto": "detiene.",
+        "inicio": 14.76,
+        "fin": 15.84
+      }
+    ],
+    [
+      {
+        "texto": "Y",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "lo",
+        "inicio": 0.16,
+        "fin": 0.24
+      },
+      {
+        "texto": "más",
+        "inicio": 0.28,
+        "fin": 0.4
+      },
+      {
+        "texto": "impresionante:",
+        "inicio": 0.52,
+        "fin": 1.6
+      },
+      {
+        "texto": "sigue",
+        "inicio": 1.68,
+        "fin": 1.92
+      },
+      {
+        "texto": "mirando",
+        "inicio": 2,
+        "fin": 2.32
+      },
+      {
+        "texto": "tu",
+        "inicio": 2.4,
+        "fin": 2.48
+      },
+      {
+        "texto": "cámara",
+        "inicio": 2.52,
+        "fin": 2.88
+      },
+      {
+        "texto": "o",
+        "inicio": 2.92,
+        "fin": 2.96
+      },
+      {
+        "texto": "tu",
+        "inicio": 3.04,
+        "fin": 3.12
+      },
+      {
+        "texto": "pantalla",
+        "inicio": 3.16,
+        "fin": 3.68
+      },
+      {
+        "texto": "mientras",
+        "inicio": 3.72,
+        "fin": 4.08
+      },
+      {
+        "texto": "te",
+        "inicio": 4.16,
+        "fin": 4.24
+      },
+      {
+        "texto": "habla.",
+        "inicio": 4.32,
+        "fin": 5.067
+      },
+      {
+        "texto": "En",
+        "inicio": 5.093,
+        "fin": 5.12
+      },
+      {
+        "texto": "los",
+        "inicio": 5.2,
+        "fin": 5.28
+      },
+      {
+        "texto": "videos",
+        "inicio": 5.44,
+        "fin": 5.6
+      },
+      {
+        "texto": "oficiales",
+        "inicio": 5.64,
+        "fin": 6.24
+      },
+      {
+        "texto": "adivina",
+        "inicio": 6.32,
+        "fin": 6.72
+      },
+      {
+        "texto": "un",
+        "inicio": 6.8,
+        "fin": 6.88
+      },
+      {
+        "texto": "barco",
+        "inicio": 7,
+        "fin": 7.2
+      },
+      {
+        "texto": "mientras",
+        "inicio": 7.28,
+        "fin": 7.6
+      },
+      {
+        "texto": "lo",
+        "inicio": 7.64,
+        "fin": 7.68
+      },
+      {
+        "texto": "dibujan,",
+        "inicio": 7.72,
+        "fin": 8.507
+      },
+      {
+        "texto": "y",
+        "inicio": 8.533,
+        "fin": 8.56
+      },
+      {
+        "texto": "luego",
+        "inicio": 8.64,
+        "fin": 8.8
+      },
+      {
+        "texto": "el",
+        "inicio": 8.88,
+        "fin": 8.96
+      },
+      {
+        "texto": "árbol.",
+        "inicio": 9,
+        "fin": 9.707
+      },
+      {
+        "texto": "Hasta",
+        "inicio": 9.733,
+        "fin": 10
+      },
+      {
+        "texto": "puede",
+        "inicio": 10.053,
+        "fin": 10.16
+      },
+      {
+        "texto": "meterse",
+        "inicio": 10.24,
+        "fin": 10.6
+      },
+      {
+        "texto": "a",
+        "inicio": 10.64,
+        "fin": 10.72
+      },
+      {
+        "texto": "media",
+        "inicio": 10.84,
+        "fin": 10.96
+      },
+      {
+        "texto": "frase",
+        "inicio": 11.04,
+        "fin": 11.36
+      },
+      {
+        "texto": "para",
+        "inicio": 11.48,
+        "fin": 11.6
+      },
+      {
+        "texto": "corregirte",
+        "inicio": 11.64,
+        "fin": 12.08
+      },
+      {
+        "texto": "un",
+        "inicio": 12.16,
+        "fin": 12.2
+      },
+      {
+        "texto": "error.",
+        "inicio": 12.24,
+        "fin": 13.2
+      }
+    ],
+    [
+      {
+        "texto": "Gemini",
+        "inicio": 0,
+        "fin": 0.4
+      },
+      {
+        "texto": "Live",
+        "inicio": 0.56,
+        "fin": 0.72
+      },
+      {
+        "texto": "uno",
+        "inicio": 0.8,
+        "fin": 1.12
+      },
+      {
+        "texto": "habla",
+        "inicio": 1.2,
+        "fin": 1.44
+      },
+      {
+        "texto": "más",
+        "inicio": 1.48,
+        "fin": 1.6
+      },
+      {
+        "texto": "de",
+        "inicio": 1.68,
+        "fin": 1.76
+      },
+      {
+        "texto": "setenta",
+        "inicio": 1.92,
+        "fin": 2.32
+      },
+      {
+        "texto": "idiomas,",
+        "inicio": 2.44,
+        "fin": 3
+      },
+      {
+        "texto": "con",
+        "inicio": 3.04,
+        "fin": 3.2
+      },
+      {
+        "texto": "más",
+        "inicio": 3.24,
+        "fin": 3.36
+      },
+      {
+        "texto": "de",
+        "inicio": 3.44,
+        "fin": 3.52
+      },
+      {
+        "texto": "dos",
+        "inicio": 3.64,
+        "fin": 3.76
+      },
+      {
+        "texto": "mil",
+        "inicio": 3.84,
+        "fin": 4
+      },
+      {
+        "texto": "voces.",
+        "inicio": 4.08,
+        "fin": 5.32
+      },
+      {
+        "texto": "En",
+        "inicio": 5.36,
+        "fin": 5.44
+      },
+      {
+        "texto": "la",
+        "inicio": 5.48,
+        "fin": 5.52
+      },
+      {
+        "texto": "app",
+        "inicio": 5.6,
+        "fin": 5.68
+      },
+      {
+        "texto": "de",
+        "inicio": 5.76,
+        "fin": 5.84
+      },
+      {
+        "texto": "Gemini",
+        "inicio": 5.92,
+        "fin": 6.32
+      },
+      {
+        "texto": "ya",
+        "inicio": 6.4,
+        "fin": 6.48
+      },
+      {
+        "texto": "puede",
+        "inicio": 6.56,
+        "fin": 6.72
+      },
+      {
+        "texto": "hacer",
+        "inicio": 6.8,
+        "fin": 6.96
+      },
+      {
+        "texto": "tareas",
+        "inicio": 7,
+        "fin": 7.36
+      },
+      {
+        "texto": "mientras",
+        "inicio": 7.467,
+        "fin": 7.68
+      },
+      {
+        "texto": "platicas,",
+        "inicio": 7.72,
+        "fin": 8.453
+      },
+      {
+        "texto": "y",
+        "inicio": 8.507,
+        "fin": 8.56
+      },
+      {
+        "texto": "terminarlas",
+        "inicio": 8.76,
+        "fin": 9.36
+      },
+      {
+        "texto": "aunque",
+        "inicio": 9.4,
+        "fin": 9.68
+      },
+      {
+        "texto": "cuelgues.",
+        "inicio": 9.72,
+        "fin": 10.96
+      }
+    ],
+    [
+      {
+        "texto": "En",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "la",
+        "inicio": 0.16,
+        "fin": 0.24
+      },
+      {
+        "texto": "prueba",
+        "inicio": 0.28,
+        "fin": 0.48
+      },
+      {
+        "texto": "Tau",
+        "inicio": 0.64,
+        "fin": 0.8
+      },
+      {
+        "texto": "Bench",
+        "inicio": 0.88,
+        "fin": 1.2
+      },
+      {
+        "texto": "de",
+        "inicio": 1.24,
+        "fin": 1.28
+      },
+      {
+        "texto": "agentes",
+        "inicio": 1.36,
+        "fin": 1.68
+      },
+      {
+        "texto": "de",
+        "inicio": 1.72,
+        "fin": 1.76
+      },
+      {
+        "texto": "voz,",
+        "inicio": 1.84,
+        "fin": 2.24
+      },
+      {
+        "texto": "completó",
+        "inicio": 2.32,
+        "fin": 2.68
+      },
+      {
+        "texto": "el",
+        "inicio": 2.72,
+        "fin": 2.8
+      },
+      {
+        "texto": "ochenta",
+        "inicio": 2.88,
+        "fin": 3.2
+      },
+      {
+        "texto": "y",
+        "inicio": 3.28,
+        "fin": 3.32
+      },
+      {
+        "texto": "ocho",
+        "inicio": 3.36,
+        "fin": 3.52
+      },
+      {
+        "texto": "por",
+        "inicio": 3.6,
+        "fin": 3.76
+      },
+      {
+        "texto": "ciento",
+        "inicio": 3.8,
+        "fin": 4
+      },
+      {
+        "texto": "de",
+        "inicio": 4.08,
+        "fin": 4.12
+      },
+      {
+        "texto": "las",
+        "inicio": 4.16,
+        "fin": 4.32
+      },
+      {
+        "texto": "tareas,",
+        "inicio": 4.36,
+        "fin": 4.987
+      },
+      {
+        "texto": "contra",
+        "inicio": 5.093,
+        "fin": 5.2
+      },
+      {
+        "texto": "setenta",
+        "inicio": 5.32,
+        "fin": 5.6
+      },
+      {
+        "texto": "y",
+        "inicio": 5.64,
+        "fin": 5.68
+      },
+      {
+        "texto": "nueve",
+        "inicio": 5.76,
+        "fin": 6
+      },
+      {
+        "texto": "del",
+        "inicio": 6.08,
+        "fin": 6.16
+      },
+      {
+        "texto": "modelo",
+        "inicio": 6.32,
+        "fin": 6.48
+      },
+      {
+        "texto": "anterior.",
+        "inicio": 6.52,
+        "fin": 7.547
+      },
+      {
+        "texto": "Y",
+        "inicio": 7.573,
+        "fin": 7.6
+      },
+      {
+        "texto": "en",
+        "inicio": 7.64,
+        "fin": 7.68
+      },
+      {
+        "texto": "el",
+        "inicio": 7.76,
+        "fin": 7.84
+      },
+      {
+        "texto": "índice",
+        "inicio": 7.88,
+        "fin": 8.16
+      },
+      {
+        "texto": "de",
+        "inicio": 8.2,
+        "fin": 8.24
+      },
+      {
+        "texto": "voz",
+        "inicio": 8.32,
+        "fin": 8.52
+      },
+      {
+        "texto": "de",
+        "inicio": 8.56,
+        "fin": 8.64
+      },
+      {
+        "texto": "Artificial",
+        "inicio": 8.72,
+        "fin": 9.2
+      },
+      {
+        "texto": "Analysis,",
+        "inicio": 9.64,
+        "fin": 10.12
+      },
+      {
+        "texto": "Duplex",
+        "inicio": 10.16,
+        "fin": 10.56
+      },
+      {
+        "texto": "debuta",
+        "inicio": 10.6,
+        "fin": 10.933
+      },
+      {
+        "texto": "en",
+        "inicio": 10.987,
+        "fin": 11.04
+      },
+      {
+        "texto": "primer",
+        "inicio": 11.2,
+        "fin": 11.36
+      },
+      {
+        "texto": "lugar",
+        "inicio": 11.44,
+        "fin": 11.92
+      },
+      {
+        "texto": "y",
+        "inicio": 12,
+        "fin": 12.08
+      },
+      {
+        "texto": "Live",
+        "inicio": 12.2,
+        "fin": 12.32
+      },
+      {
+        "texto": "uno",
+        "inicio": 12.4,
+        "fin": 12.64
+      },
+      {
+        "texto": "en",
+        "inicio": 12.72,
+        "fin": 12.8
+      },
+      {
+        "texto": "tercero.",
+        "inicio": 12.92,
+        "fin": 14
+      }
+    ],
+    [
+      {
+        "texto": "Ya",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "puedes",
+        "inicio": 0.213,
+        "fin": 0.4
+      },
+      {
+        "texto": "probar",
+        "inicio": 0.48,
+        "fin": 0.72
+      },
+      {
+        "texto": "los",
+        "inicio": 0.84,
+        "fin": 0.96
+      },
+      {
+        "texto": "dos",
+        "inicio": 1.12,
+        "fin": 1.28
+      },
+      {
+        "texto": "en",
+        "inicio": 1.36,
+        "fin": 1.44
+      },
+      {
+        "texto": "Google",
+        "inicio": 1.52,
+        "fin": 1.84
+      },
+      {
+        "texto": "AI",
+        "inicio": 1.92,
+        "fin": 2.16
+      },
+      {
+        "texto": "Studio,",
+        "inicio": 2.24,
+        "fin": 2.76
+      },
+      {
+        "texto": "y",
+        "inicio": 2.8,
+        "fin": 2.88
+      },
+      {
+        "texto": "programar",
+        "inicio": 3.04,
+        "fin": 3.28
+      },
+      {
+        "texto": "con",
+        "inicio": 3.36,
+        "fin": 3.44
+      },
+      {
+        "texto": "ellos",
+        "inicio": 3.52,
+        "fin": 3.76
+      },
+      {
+        "texto": "en",
+        "inicio": 3.8,
+        "fin": 3.84
+      },
+      {
+        "texto": "la",
+        "inicio": 3.92,
+        "fin": 4
+      },
+      {
+        "texto": "API.",
+        "inicio": 4.04,
+        "fin": 4.92
+      },
+      {
+        "texto": "Ojo:",
+        "inicio": 4.96,
+        "fin": 5.6
+      },
+      {
+        "texto": "Duplex",
+        "inicio": 5.68,
+        "fin": 6
+      },
+      {
+        "texto": "por",
+        "inicio": 6.08,
+        "fin": 6.16
+      },
+      {
+        "texto": "ahora",
+        "inicio": 6.24,
+        "fin": 6.64
+      },
+      {
+        "texto": "está",
+        "inicio": 6.72,
+        "fin": 6.84
+      },
+      {
+        "texto": "optimizado",
+        "inicio": 6.88,
+        "fin": 7.44
+      },
+      {
+        "texto": "para",
+        "inicio": 7.52,
+        "fin": 7.6
+      },
+      {
+        "texto": "inglés.",
+        "inicio": 7.68,
+        "fin": 8.533
+      },
+      {
+        "texto": "Y",
+        "inicio": 8.587,
+        "fin": 8.64
+      },
+      {
+        "texto": "todo",
+        "inicio": 8.76,
+        "fin": 8.88
+      },
+      {
+        "texto": "el",
+        "inicio": 8.92,
+        "fin": 8.96
+      },
+      {
+        "texto": "audio",
+        "inicio": 9.04,
+        "fin": 9.2
+      },
+      {
+        "texto": "que",
+        "inicio": 9.28,
+        "fin": 9.36
+      },
+      {
+        "texto": "generan",
+        "inicio": 9.52,
+        "fin": 9.84
+      },
+      {
+        "texto": "lleva",
+        "inicio": 9.92,
+        "fin": 10.08
+      },
+      {
+        "texto": "una",
+        "inicio": 10.2,
+        "fin": 10.32
+      },
+      {
+        "texto": "marca",
+        "inicio": 10.48,
+        "fin": 10.64
+      },
+      {
+        "texto": "de",
+        "inicio": 10.68,
+        "fin": 10.72
+      },
+      {
+        "texto": "agua",
+        "inicio": 10.8,
+        "fin": 10.88
+      },
+      {
+        "texto": "invisible,",
+        "inicio": 10.96,
+        "fin": 11.88
+      },
+      {
+        "texto": "SynthID.",
+        "inicio": 11.92,
+        "fin": 13.28
+      }
+    ],
+    [
+      {
+        "texto": "¿Te",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "gustaría",
+        "inicio": 0.16,
+        "fin": 0.56
+      },
+      {
+        "texto": "hablar",
+        "inicio": 0.6,
+        "fin": 0.8
+      },
+      {
+        "texto": "con",
+        "inicio": 0.88,
+        "fin": 1.04
+      },
+      {
+        "texto": "una",
+        "inicio": 1.16,
+        "fin": 1.28
+      },
+      {
+        "texto": "IA",
+        "inicio": 1.44,
+        "fin": 1.84
+      },
+      {
+        "texto": "que",
+        "inicio": 1.88,
+        "fin": 1.92
+      },
+      {
+        "texto": "te",
+        "inicio": 2,
+        "fin": 2.08
+      },
+      {
+        "texto": "interrumpe",
+        "inicio": 2.16,
+        "fin": 2.64
+      },
+      {
+        "texto": "como",
+        "inicio": 2.72,
+        "fin": 2.88
+      },
+      {
+        "texto": "una",
+        "inicio": 2.96,
+        "fin": 3.04
+      },
+      {
+        "texto": "persona?",
+        "inicio": 3.12,
+        "fin": 4.08
+      },
+      {
+        "texto": "Te",
+        "inicio": 4.12,
+        "fin": 4.16
+      },
+      {
+        "texto": "leo",
+        "inicio": 4.24,
+        "fin": 4.32
+      },
+      {
+        "texto": "en",
+        "inicio": 4.36,
+        "fin": 4.4
+      },
+      {
+        "texto": "los",
+        "inicio": 4.48,
+        "fin": 4.56
+      },
+      {
+        "texto": "comentarios,",
+        "inicio": 4.6,
+        "fin": 5.44
+      },
+      {
+        "texto": "y",
+        "inicio": 5.56,
+        "fin": 5.68
+      },
+      {
+        "texto": "sígueme",
+        "inicio": 5.76,
+        "fin": 6.16
+      },
+      {
+        "texto": "en",
+        "inicio": 6.24,
+        "fin": 6.32
+      },
+      {
+        "texto": "DevMorado.",
+        "inicio": 6.4,
+        "fin": 7.2
+      }
+    ]
+  ]
+}

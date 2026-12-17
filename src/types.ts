@@ -1,3 +1,5 @@
+import type { Tematica } from './tematica';
+
 export const ICONOS = ['globo', 'pastel', 'regalo', 'estrella', 'gorro', 'pinata', 'vela', 'dulce'] as const;
 export type Icono = (typeof ICONOS)[number];
 
@@ -371,6 +373,8 @@ export type ImagenVisual = {
   x?: number;
   /** Solo clips: texto de la insignia (por defecto "DEMO REAL"), p. ej. "VIDEO OFICIAL". */
   insignia?: string;
+  /** Tamaño real en píxeles. No se escribe a mano: render.ts lo lee del archivo para encuadrar sin deformar. */
+  medidas?: { ancho: number; alto: number };
 };
 
 type Comun = {
@@ -393,6 +397,8 @@ export type GuionCodigo = Comun & {
   escenas: EscenaCodigo[];
   /** Opcional: por defecto la portada usa el título del gancho. */
   portada?: { titulo?: string; frase?: string };
+  /** Noticias: fija la temática visual; sin ella se detecta del contenido (src/tematica.ts). */
+  tematica?: Tematica;
 };
 export type GuionTerror = Comun & {
   canal: 'terror';
@@ -426,11 +432,15 @@ export type ConfigPersonaje = {
   boca: { x: number; y: number; ancho: number; alto: number };
   /** true: personaje animado en SVG con poses. false o sin poner (por defecto): la foto en un círculo. La portada siempre usa la foto. */
   animado?: boolean;
+  /** Ilustración de cuerpo completo con fondo transparente (en public/). Si está, el cierre de las noticias la usa en vez del retrato. */
+  cuerpo?: { imagen: string; ancho: number; alto: number };
 };
 
 export type Marca = {
   handle: string;
   ctaSecundario: string;
+  /** Frase bajo el usuario en el cierre de las noticias; sin ella se usa ctaSecundario. */
+  ctaNoticias?: string;
   colores: string[];
   personaje?: ConfigPersonaje;
   /** Tecleo y sonido de resultado en el editor. */

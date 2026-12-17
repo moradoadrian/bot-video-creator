@@ -1,0 +1,1208 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    9.33,
+    14.45,
+    12.28,
+    16.51,
+    13.01,
+    13.24,
+    10.11
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "La",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "Unión",
+        "inicio": 0.2,
+        "fin": 0.4
+      },
+      {
+        "texto": "Europea",
+        "inicio": 0.6,
+        "fin": 0.88
+      },
+      {
+        "texto": "multó",
+        "inicio": 0.96,
+        "fin": 1.28
+      },
+      {
+        "texto": "a",
+        "inicio": 1.333,
+        "fin": 1.387
+      },
+      {
+        "texto": "TikTok",
+        "inicio": 1.44,
+        "fin": 1.92
+      },
+      {
+        "texto": "con",
+        "inicio": 2.04,
+        "fin": 2.16
+      },
+      {
+        "texto": "mil",
+        "inicio": 2.24,
+        "fin": 2.4
+      },
+      {
+        "texto": "novecientos",
+        "inicio": 2.48,
+        "fin": 3.12
+      },
+      {
+        "texto": "diez",
+        "inicio": 3.28,
+        "fin": 3.52
+      },
+      {
+        "texto": "millones",
+        "inicio": 3.6,
+        "fin": 4
+      },
+      {
+        "texto": "de",
+        "inicio": 4.08,
+        "fin": 4.16
+      },
+      {
+        "texto": "euros.",
+        "inicio": 4.24,
+        "fin": 4.84
+      },
+      {
+        "texto": "¿El",
+        "inicio": 5.04,
+        "fin": 5.12
+      },
+      {
+        "texto": "motivo?",
+        "inicio": 5.2,
+        "fin": 5.88
+      },
+      {
+        "texto": "Dicen",
+        "inicio": 6.16,
+        "fin": 6.32
+      },
+      {
+        "texto": "que",
+        "inicio": 6.4,
+        "fin": 6.48
+      },
+      {
+        "texto": "su",
+        "inicio": 6.56,
+        "fin": 6.64
+      },
+      {
+        "texto": "app",
+        "inicio": 6.76,
+        "fin": 6.88
+      },
+      {
+        "texto": "funciona",
+        "inicio": 6.96,
+        "fin": 7.36
+      },
+      {
+        "texto": "como",
+        "inicio": 7.44,
+        "fin": 7.6
+      },
+      {
+        "texto": "una",
+        "inicio": 7.68,
+        "fin": 7.84
+      },
+      {
+        "texto": "máquina",
+        "inicio": 8,
+        "fin": 8.32
+      },
+      {
+        "texto": "tragaperras.",
+        "inicio": 8.4,
+        "fin": 9.28
+      }
+    ],
+    [
+      {
+        "texto": "Según",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "Xataka,",
+        "inicio": 0.36,
+        "fin": 1.12
+      },
+      {
+        "texto": "la",
+        "inicio": 1.16,
+        "fin": 1.2
+      },
+      {
+        "texto": "Comisión",
+        "inicio": 1.28,
+        "fin": 1.68
+      },
+      {
+        "texto": "Europea",
+        "inicio": 1.88,
+        "fin": 2.16
+      },
+      {
+        "texto": "multó",
+        "inicio": 2.24,
+        "fin": 2.56
+      },
+      {
+        "texto": "este",
+        "inicio": 2.68,
+        "fin": 2.8
+      },
+      {
+        "texto": "jueves",
+        "inicio": 2.88,
+        "fin": 3.2
+      },
+      {
+        "texto": "a",
+        "inicio": 3.28,
+        "fin": 3.36
+      },
+      {
+        "texto": "TikTok",
+        "inicio": 3.4,
+        "fin": 3.92
+      },
+      {
+        "texto": "por",
+        "inicio": 4.04,
+        "fin": 4.16
+      },
+      {
+        "texto": "no",
+        "inicio": 4.24,
+        "fin": 4.32
+      },
+      {
+        "texto": "considerar",
+        "inicio": 4.56,
+        "fin": 4.88
+      },
+      {
+        "texto": "el",
+        "inicio": 4.92,
+        "fin": 4.96
+      },
+      {
+        "texto": "impacto",
+        "inicio": 5.04,
+        "fin": 5.48
+      },
+      {
+        "texto": "perjudicial",
+        "inicio": 5.52,
+        "fin": 6.16
+      },
+      {
+        "texto": "de",
+        "inicio": 6.2,
+        "fin": 6.24
+      },
+      {
+        "texto": "su",
+        "inicio": 6.32,
+        "fin": 6.4
+      },
+      {
+        "texto": "diseño",
+        "inicio": 6.44,
+        "fin": 6.8
+      },
+      {
+        "texto": "adictivo,",
+        "inicio": 6.84,
+        "fin": 7.64
+      },
+      {
+        "texto": "sobre",
+        "inicio": 7.68,
+        "fin": 7.92
+      },
+      {
+        "texto": "todo",
+        "inicio": 8.08,
+        "fin": 8.24
+      },
+      {
+        "texto": "en",
+        "inicio": 8.32,
+        "fin": 8.4
+      },
+      {
+        "texto": "menores",
+        "inicio": 8.52,
+        "fin": 8.96
+      },
+      {
+        "texto": "y",
+        "inicio": 9,
+        "fin": 9.04
+      },
+      {
+        "texto": "adultos",
+        "inicio": 9.2,
+        "fin": 9.44
+      },
+      {
+        "texto": "vulnerables.",
+        "inicio": 9.52,
+        "fin": 10.933
+      },
+      {
+        "texto": "Es",
+        "inicio": 10.987,
+        "fin": 11.04
+      },
+      {
+        "texto": "la",
+        "inicio": 11.08,
+        "fin": 11.12
+      },
+      {
+        "texto": "multa",
+        "inicio": 11.24,
+        "fin": 11.6
+      },
+      {
+        "texto": "más",
+        "inicio": 11.64,
+        "fin": 11.92
+      },
+      {
+        "texto": "alta",
+        "inicio": 12,
+        "fin": 12.24
+      },
+      {
+        "texto": "bajo",
+        "inicio": 12.28,
+        "fin": 12.48
+      },
+      {
+        "texto": "la",
+        "inicio": 12.56,
+        "fin": 12.64
+      },
+      {
+        "texto": "Ley",
+        "inicio": 12.68,
+        "fin": 12.8
+      },
+      {
+        "texto": "de",
+        "inicio": 12.84,
+        "fin": 12.88
+      },
+      {
+        "texto": "Servicios",
+        "inicio": 12.96,
+        "fin": 13.36
+      },
+      {
+        "texto": "Digitales.",
+        "inicio": 13.52,
+        "fin": 14.48
+      }
+    ],
+    [
+      {
+        "texto": "Para",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "que",
+        "inicio": 0.2,
+        "fin": 0.24
+      },
+      {
+        "texto": "te",
+        "inicio": 0.32,
+        "fin": 0.4
+      },
+      {
+        "texto": "des",
+        "inicio": 0.48,
+        "fin": 0.56
+      },
+      {
+        "texto": "idea:",
+        "inicio": 0.64,
+        "fin": 1.32
+      },
+      {
+        "texto": "casi",
+        "inicio": 1.36,
+        "fin": 1.68
+      },
+      {
+        "texto": "cuadriplica",
+        "inicio": 1.76,
+        "fin": 2.48
+      },
+      {
+        "texto": "los",
+        "inicio": 2.56,
+        "fin": 2.72
+      },
+      {
+        "texto": "quinientos",
+        "inicio": 2.84,
+        "fin": 3.28
+      },
+      {
+        "texto": "cincuenta",
+        "inicio": 3.32,
+        "fin": 3.76
+      },
+      {
+        "texto": "millones",
+        "inicio": 3.84,
+        "fin": 4.16
+      },
+      {
+        "texto": "de",
+        "inicio": 4.2,
+        "fin": 4.24
+      },
+      {
+        "texto": "euros",
+        "inicio": 4.32,
+        "fin": 4.64
+      },
+      {
+        "texto": "que",
+        "inicio": 4.72,
+        "fin": 4.8
+      },
+      {
+        "texto": "Bruselas",
+        "inicio": 4.84,
+        "fin": 5.28
+      },
+      {
+        "texto": "impuso",
+        "inicio": 5.4,
+        "fin": 5.76
+      },
+      {
+        "texto": "a",
+        "inicio": 5.8,
+        "fin": 5.84
+      },
+      {
+        "texto": "AliExpress.",
+        "inicio": 5.92,
+        "fin": 7.227
+      },
+      {
+        "texto": "Y",
+        "inicio": 7.253,
+        "fin": 7.28
+      },
+      {
+        "texto": "supera",
+        "inicio": 7.36,
+        "fin": 7.6
+      },
+      {
+        "texto": "de",
+        "inicio": 7.68,
+        "fin": 7.84
+      },
+      {
+        "texto": "lejos",
+        "inicio": 7.96,
+        "fin": 8.24
+      },
+      {
+        "texto": "la",
+        "inicio": 8.32,
+        "fin": 8.4
+      },
+      {
+        "texto": "multa",
+        "inicio": 8.52,
+        "fin": 8.8
+      },
+      {
+        "texto": "a",
+        "inicio": 8.88,
+        "fin": 8.96
+      },
+      {
+        "texto": "X,",
+        "inicio": 9.2,
+        "fin": 9.547
+      },
+      {
+        "texto": "la",
+        "inicio": 9.573,
+        "fin": 9.6
+      },
+      {
+        "texto": "primera",
+        "inicio": 9.68,
+        "fin": 9.92
+      },
+      {
+        "texto": "empresa",
+        "inicio": 10.12,
+        "fin": 10.32
+      },
+      {
+        "texto": "sancionada",
+        "inicio": 10.36,
+        "fin": 10.88
+      },
+      {
+        "texto": "con",
+        "inicio": 10.92,
+        "fin": 10.96
+      },
+      {
+        "texto": "esta",
+        "inicio": 11.04,
+        "fin": 11.28
+      },
+      {
+        "texto": "ley.",
+        "inicio": 11.76,
+        "fin": 12.32
+      }
+    ],
+    [
+      {
+        "texto": "Bruselas",
+        "inicio": 0,
+        "fin": 0.56
+      },
+      {
+        "texto": "señala",
+        "inicio": 0.64,
+        "fin": 1.04
+      },
+      {
+        "texto": "el",
+        "inicio": 1.12,
+        "fin": 1.2
+      },
+      {
+        "texto": "scroll",
+        "inicio": 1.28,
+        "fin": 1.6
+      },
+      {
+        "texto": "infinito,",
+        "inicio": 1.72,
+        "fin": 2.507
+      },
+      {
+        "texto": "la",
+        "inicio": 2.533,
+        "fin": 2.56
+      },
+      {
+        "texto": "reproducción",
+        "inicio": 2.64,
+        "fin": 3.12
+      },
+      {
+        "texto": "automática,",
+        "inicio": 3.28,
+        "fin": 4.12
+      },
+      {
+        "texto": "el",
+        "inicio": 4.16,
+        "fin": 4.24
+      },
+      {
+        "texto": "video",
+        "inicio": 4.4,
+        "fin": 4.56
+      },
+      {
+        "texto": "corto",
+        "inicio": 4.6,
+        "fin": 5.12
+      },
+      {
+        "texto": "y",
+        "inicio": 5.2,
+        "fin": 5.28
+      },
+      {
+        "texto": "feeds",
+        "inicio": 5.48,
+        "fin": 5.68
+      },
+      {
+        "texto": "muy",
+        "inicio": 5.76,
+        "fin": 5.92
+      },
+      {
+        "texto": "personalizados.",
+        "inicio": 6,
+        "fin": 7.4
+      },
+      {
+        "texto": "Dice",
+        "inicio": 7.44,
+        "fin": 7.68
+      },
+      {
+        "texto": "que",
+        "inicio": 7.72,
+        "fin": 7.76
+      },
+      {
+        "texto": "fomentan",
+        "inicio": 7.84,
+        "fin": 8.32
+      },
+      {
+        "texto": "un",
+        "inicio": 8.4,
+        "fin": 8.48
+      },
+      {
+        "texto": "uso",
+        "inicio": 8.56,
+        "fin": 8.8
+      },
+      {
+        "texto": "compulsivo.",
+        "inicio": 8.92,
+        "fin": 10.28
+      },
+      {
+        "texto": "Según",
+        "inicio": 10.32,
+        "fin": 10.48
+      },
+      {
+        "texto": "la",
+        "inicio": 10.52,
+        "fin": 10.56
+      },
+      {
+        "texto": "Comisión,",
+        "inicio": 10.64,
+        "fin": 11.333
+      },
+      {
+        "texto": "las",
+        "inicio": 11.387,
+        "fin": 11.44
+      },
+      {
+        "texto": "herramientas",
+        "inicio": 11.493,
+        "fin": 11.92
+      },
+      {
+        "texto": "de",
+        "inicio": 12,
+        "fin": 12.08
+      },
+      {
+        "texto": "TikTok",
+        "inicio": 12.12,
+        "fin": 12.48
+      },
+      {
+        "texto": "para",
+        "inicio": 12.56,
+        "fin": 12.72
+      },
+      {
+        "texto": "limitar",
+        "inicio": 12.88,
+        "fin": 13.08
+      },
+      {
+        "texto": "el",
+        "inicio": 13.12,
+        "fin": 13.28
+      },
+      {
+        "texto": "tiempo",
+        "inicio": 13.32,
+        "fin": 13.76
+      },
+      {
+        "texto": "no",
+        "inicio": 13.92,
+        "fin": 14.08
+      },
+      {
+        "texto": "lograron",
+        "inicio": 14.16,
+        "fin": 14.48
+      },
+      {
+        "texto": "que",
+        "inicio": 14.56,
+        "fin": 14.64
+      },
+      {
+        "texto": "la",
+        "inicio": 14.68,
+        "fin": 14.72
+      },
+      {
+        "texto": "gente",
+        "inicio": 14.8,
+        "fin": 15.12
+      },
+      {
+        "texto": "cierre",
+        "inicio": 15.16,
+        "fin": 15.44
+      },
+      {
+        "texto": "la",
+        "inicio": 15.48,
+        "fin": 15.52
+      },
+      {
+        "texto": "app.",
+        "inicio": 15.6,
+        "fin": 16.56
+      }
+    ],
+    [
+      {
+        "texto": "TikTok",
+        "inicio": 0,
+        "fin": 0.48
+      },
+      {
+        "texto": "tiene",
+        "inicio": 0.52,
+        "fin": 0.8
+      },
+      {
+        "texto": "ciento",
+        "inicio": 0.88,
+        "fin": 1.2
+      },
+      {
+        "texto": "ochenta",
+        "inicio": 1.28,
+        "fin": 1.6
+      },
+      {
+        "texto": "y",
+        "inicio": 1.64,
+        "fin": 1.68
+      },
+      {
+        "texto": "nueve",
+        "inicio": 1.76,
+        "fin": 1.92
+      },
+      {
+        "texto": "millones",
+        "inicio": 2.08,
+        "fin": 2.4
+      },
+      {
+        "texto": "de",
+        "inicio": 2.48,
+        "fin": 2.52
+      },
+      {
+        "texto": "usuarios",
+        "inicio": 2.56,
+        "fin": 2.96
+      },
+      {
+        "texto": "en",
+        "inicio": 3.04,
+        "fin": 3.12
+      },
+      {
+        "texto": "la",
+        "inicio": 3.16,
+        "fin": 3.2
+      },
+      {
+        "texto": "UE.",
+        "inicio": 3.28,
+        "fin": 4.08
+      },
+      {
+        "texto": "Según",
+        "inicio": 4.16,
+        "fin": 4.32
+      },
+      {
+        "texto": "la",
+        "inicio": 4.36,
+        "fin": 4.4
+      },
+      {
+        "texto": "Comisión,",
+        "inicio": 4.48,
+        "fin": 5.2
+      },
+      {
+        "texto": "el",
+        "inicio": 5.32,
+        "fin": 5.44
+      },
+      {
+        "texto": "quince",
+        "inicio": 5.48,
+        "fin": 5.68
+      },
+      {
+        "texto": "por",
+        "inicio": 5.84,
+        "fin": 5.92
+      },
+      {
+        "texto": "ciento",
+        "inicio": 6,
+        "fin": 6.24
+      },
+      {
+        "texto": "de",
+        "inicio": 6.28,
+        "fin": 6.32
+      },
+      {
+        "texto": "los",
+        "inicio": 6.4,
+        "fin": 6.48
+      },
+      {
+        "texto": "menores",
+        "inicio": 6.56,
+        "fin": 6.96
+      },
+      {
+        "texto": "pasa",
+        "inicio": 7.04,
+        "fin": 7.36
+      },
+      {
+        "texto": "más",
+        "inicio": 7.44,
+        "fin": 7.6
+      },
+      {
+        "texto": "de",
+        "inicio": 7.72,
+        "fin": 7.84
+      },
+      {
+        "texto": "cuatro",
+        "inicio": 7.92,
+        "fin": 8.24
+      },
+      {
+        "texto": "horas",
+        "inicio": 8.32,
+        "fin": 8.56
+      },
+      {
+        "texto": "diarias",
+        "inicio": 8.64,
+        "fin": 8.88
+      },
+      {
+        "texto": "en",
+        "inicio": 8.96,
+        "fin": 9.04
+      },
+      {
+        "texto": "la",
+        "inicio": 9.08,
+        "fin": 9.12
+      },
+      {
+        "texto": "plataforma.",
+        "inicio": 9.16,
+        "fin": 10.32
+      },
+      {
+        "texto": "Ojo:",
+        "inicio": 10.4,
+        "fin": 10.96
+      },
+      {
+        "texto": "son",
+        "inicio": 11.08,
+        "fin": 11.2
+      },
+      {
+        "texto": "datos",
+        "inicio": 11.28,
+        "fin": 11.52
+      },
+      {
+        "texto": "de",
+        "inicio": 11.6,
+        "fin": 11.68
+      },
+      {
+        "texto": "Bruselas.",
+        "inicio": 11.72,
+        "fin": 12.96
+      }
+    ],
+    [
+      {
+        "texto": "TikTok",
+        "inicio": 0,
+        "fin": 0.48
+      },
+      {
+        "texto": "tiene",
+        "inicio": 0.52,
+        "fin": 0.72
+      },
+      {
+        "texto": "hasta",
+        "inicio": 0.8,
+        "fin": 0.96
+      },
+      {
+        "texto": "finales",
+        "inicio": 1,
+        "fin": 1.36
+      },
+      {
+        "texto": "de",
+        "inicio": 1.4,
+        "fin": 1.44
+      },
+      {
+        "texto": "mayo",
+        "inicio": 1.52,
+        "fin": 1.8
+      },
+      {
+        "texto": "de",
+        "inicio": 1.84,
+        "fin": 1.92
+      },
+      {
+        "texto": "dos",
+        "inicio": 2,
+        "fin": 2.08
+      },
+      {
+        "texto": "mil",
+        "inicio": 2.16,
+        "fin": 2.24
+      },
+      {
+        "texto": "veintisiete",
+        "inicio": 2.28,
+        "fin": 2.88
+      },
+      {
+        "texto": "para",
+        "inicio": 2.96,
+        "fin": 3.12
+      },
+      {
+        "texto": "presentar",
+        "inicio": 3.32,
+        "fin": 3.6
+      },
+      {
+        "texto": "un",
+        "inicio": 3.68,
+        "fin": 3.76
+      },
+      {
+        "texto": "plan:",
+        "inicio": 4.2,
+        "fin": 4.693
+      },
+      {
+        "texto": "desactivar",
+        "inicio": 4.747,
+        "fin": 5.2
+      },
+      {
+        "texto": "el",
+        "inicio": 5.24,
+        "fin": 5.28
+      },
+      {
+        "texto": "scroll",
+        "inicio": 5.36,
+        "fin": 5.6
+      },
+      {
+        "texto": "infinito",
+        "inicio": 5.68,
+        "fin": 6.24
+      },
+      {
+        "texto": "y",
+        "inicio": 6.32,
+        "fin": 6.36
+      },
+      {
+        "texto": "limitar",
+        "inicio": 6.4,
+        "fin": 6.8
+      },
+      {
+        "texto": "el",
+        "inicio": 6.84,
+        "fin": 6.88
+      },
+      {
+        "texto": "uso",
+        "inicio": 6.96,
+        "fin": 7.12
+      },
+      {
+        "texto": "nocturno",
+        "inicio": 7.2,
+        "fin": 7.68
+      },
+      {
+        "texto": "de",
+        "inicio": 7.72,
+        "fin": 7.76
+      },
+      {
+        "texto": "menores.",
+        "inicio": 7.88,
+        "fin": 8.84
+      },
+      {
+        "texto": "La",
+        "inicio": 8.88,
+        "fin": 9.013
+      },
+      {
+        "texto": "empresa",
+        "inicio": 9.147,
+        "fin": 9.28
+      },
+      {
+        "texto": "dice",
+        "inicio": 9.4,
+        "fin": 9.52
+      },
+      {
+        "texto": "que",
+        "inicio": 9.6,
+        "fin": 9.68
+      },
+      {
+        "texto": "es",
+        "inicio": 9.72,
+        "fin": 9.76
+      },
+      {
+        "texto": "una",
+        "inicio": 9.84,
+        "fin": 10
+      },
+      {
+        "texto": "decisión",
+        "inicio": 10.08,
+        "fin": 10.4
+      },
+      {
+        "texto": "política",
+        "inicio": 10.52,
+        "fin": 11.12
+      },
+      {
+        "texto": "y",
+        "inicio": 11.2,
+        "fin": 11.28
+      },
+      {
+        "texto": "que",
+        "inicio": 11.32,
+        "fin": 11.36
+      },
+      {
+        "texto": "apelará",
+        "inicio": 11.44,
+        "fin": 11.84
+      },
+      {
+        "texto": "en",
+        "inicio": 11.88,
+        "fin": 11.92
+      },
+      {
+        "texto": "tribunales.",
+        "inicio": 12.04,
+        "fin": 13.28
+      }
+    ],
+    [
+      {
+        "texto": "Dime",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "en",
+        "inicio": 0.28,
+        "fin": 0.32
+      },
+      {
+        "texto": "los",
+        "inicio": 0.4,
+        "fin": 0.48
+      },
+      {
+        "texto": "comentarios:",
+        "inicio": 0.56,
+        "fin": 1.52
+      },
+      {
+        "texto": "¿crees",
+        "inicio": 1.573,
+        "fin": 1.76
+      },
+      {
+        "texto": "que",
+        "inicio": 1.84,
+        "fin": 1.92
+      },
+      {
+        "texto": "TikTok",
+        "inicio": 2.08,
+        "fin": 2.48
+      },
+      {
+        "texto": "es",
+        "inicio": 2.52,
+        "fin": 2.56
+      },
+      {
+        "texto": "adictivo",
+        "inicio": 2.64,
+        "fin": 3.04
+      },
+      {
+        "texto": "de",
+        "inicio": 3.12,
+        "fin": 3.16
+      },
+      {
+        "texto": "verdad",
+        "inicio": 3.2,
+        "fin": 3.84
+      },
+      {
+        "texto": "o",
+        "inicio": 3.92,
+        "fin": 4.16
+      },
+      {
+        "texto": "que",
+        "inicio": 4.2,
+        "fin": 4.24
+      },
+      {
+        "texto": "la",
+        "inicio": 4.32,
+        "fin": 4.4
+      },
+      {
+        "texto": "multa",
+        "inicio": 4.48,
+        "fin": 4.72
+      },
+      {
+        "texto": "es",
+        "inicio": 4.8,
+        "fin": 4.88
+      },
+      {
+        "texto": "exagerada?",
+        "inicio": 4.96,
+        "fin": 6.08
+      },
+      {
+        "texto": "Y",
+        "inicio": 6.16,
+        "fin": 6.24
+      },
+      {
+        "texto": "si",
+        "inicio": 6.32,
+        "fin": 6.4
+      },
+      {
+        "texto": "quieres",
+        "inicio": 6.48,
+        "fin": 6.64
+      },
+      {
+        "texto": "seguir",
+        "inicio": 6.68,
+        "fin": 6.88
+      },
+      {
+        "texto": "enterándote",
+        "inicio": 7,
+        "fin": 7.44
+      },
+      {
+        "texto": "de",
+        "inicio": 7.48,
+        "fin": 7.52
+      },
+      {
+        "texto": "tecnología",
+        "inicio": 7.6,
+        "fin": 8.24
+      },
+      {
+        "texto": "sin",
+        "inicio": 8.32,
+        "fin": 8.48
+      },
+      {
+        "texto": "rollos,",
+        "inicio": 8.56,
+        "fin": 9.24
+      },
+      {
+        "texto": "síguenos.",
+        "inicio": 9.28,
+        "fin": 10.16
+      }
+    ]
+  ]
+}

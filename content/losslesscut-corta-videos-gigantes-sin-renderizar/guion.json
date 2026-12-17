@@ -1,0 +1,148 @@
+{
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "slug": "losslesscut-corta-videos-gigantes-sin-renderizar",
+  "tema": "LosslessCut: corta clips de grabaciones de 2 horas en segundos sin renderizar ni perder calidad",
+  "etiqueta": "Herramienta Gratis",
+  "portada": {
+    "titulo": "Corta videos en 2 segundos",
+    "frase": "Sin renderizar ni perder calidad"
+  },
+  "gancho": {
+    "titulo": "¿Grabaste 2 horas por un clip?",
+    "narracion": "Imagínate esto: grabaste una partida de dos horas en tu PC, solo quieres sacar ese clip épico de treinta segundos, abres tu editor... y te pide veinte minutos para renderizar. Estás perdiendo el tiempo.",
+    "visual": {
+      "tipo": "versus",
+      "lados": [
+        {
+          "texto": "2 horas grabadas",
+          "detalle": "Tu partida entera en 4K",
+          "icono": "pantalla",
+          "clave": "dos horas"
+        },
+        {
+          "texto": "20 min de render",
+          "detalle": "Solo por un clip de 30 s",
+          "icono": "reloj",
+          "clave": "veinte minutos"
+        }
+      ]
+    }
+  },
+  "escenas": [
+    {
+      "titulo": "Conoce LosslessCut",
+      "narracion": "Esta joya gratis y open source se llama LosslessCut. Arrastras tu video gigante, marcas dónde empieza y termina tu jugada, le das exportar... y en dos segundos ya tienes tu clip listo.",
+      "visual": {
+        "tipo": "dispositivo3d",
+        "forma": "laptop",
+        "imagen": "losslesscut/app.jpg",
+        "titulo": "losslesscut.app",
+        "detalle": "Windows, macOS y Linux · Gratis en GitHub",
+        "clave": "LosslessCut"
+      }
+    },
+    {
+      "titulo": "Cero renderizado",
+      "narracion": "¿Por qué es tan rápido? Un editor normal vuelve a codificar tu video entero y degrada la imagen. LosslessCut usa FFmpeg para hacer una copia directa de los datos originales, sin perder nada de calidad.",
+      "visual": {
+        "tipo": "flujo",
+        "pasos": [
+          {
+            "texto": "Video gigante",
+            "detalle": "MP4, MOV o MKV en 4K",
+            "icono": "imagen",
+            "clave": "editor normal"
+          },
+          {
+            "texto": "Copia directa",
+            "detalle": "Con FFmpeg sin render",
+            "icono": "rayo",
+            "clave": "FFmpeg"
+          },
+          {
+            "texto": "Clip al instante",
+            "detalle": "Calidad 100% original",
+            "icono": "check",
+            "clave": "calidad"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Saca varios clips",
+      "narracion": "Puedes marcar cinco o diez jugadas en la misma grabación y exportarlas todas de golpe o unirlas en un solo video. Hasta detecta silencios y cambios de escena automáticamente para ahorrarte horas buscando.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          {
+            "src": "losslesscut/app.jpg",
+            "texto": "Múltiples clips",
+            "detalle": "Exporta todo en un clic",
+            "foco": {
+              "x": 78,
+              "y": 88,
+              "zoom": 1.45,
+              "etiqueta": "Exportar sin render"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Navaja suiza de video",
+      "narracion": "Además, te deja cambiar de MKV a MP4 al instante, quitar o separar pistas de audio como tu micrófono o Discord, extraer subtítulos y sacar capturas en resolución original.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          {
+            "texto": "MKV a MP4 al vuelo",
+            "detalle": "Cambia formato sin render",
+            "icono": "rayo",
+            "clave": "MKV a MP4"
+          },
+          {
+            "texto": "Pistas de audio",
+            "detalle": "Quita o reemplaza pistas",
+            "icono": "capas",
+            "clave": "pistas de audio"
+          },
+          {
+            "texto": "Subtítulos y fotos",
+            "detalle": "Extrae frames sin pérdida",
+            "icono": "imagen",
+            "clave": "subtítulos"
+          }
+        ],
+        "etiquetas": {
+          "titulo": "Disponible en",
+          "lista": ["Windows", "macOS", "Linux", "FFmpeg"],
+          "clave": "resolución"
+        }
+      }
+    },
+    {
+      "titulo": "47 mil estrellas",
+      "narracion": "Ya supera las cuarenta y siete mil estrellas en GitHub, funciona en Windows, Mac y Linux, y desde su repositorio oficial es completamente gratis. Si quieres apoyar al creador, también está en las tiendas oficiales.",
+      "visual": {
+        "tipo": "repo",
+        "nombre": "mifi/lossless-cut",
+        "descripcion": "La navaja suiza open source para cortar y unir video o audio sin recodificar ni perder calidad.",
+        "lenguaje": "TypeScript",
+        "estrellas": 47163,
+        "tags": ["ffmpeg", "video", "open-source", "lossless"],
+        "clave": "GitHub"
+      },
+      "impacto": {
+        "frase": "es completamente gratis",
+        "resaltar": "gratis"
+      }
+    }
+  ],
+  "cierre": {
+    "titulo": "¿La vas a probar?",
+    "narracion": "Guarda este video para tu próxima partida o grabación pesada, cuéntame qué editor usas hoy, y sígueme en DevMorado para más herramientas gratis de tecnología."
+  },
+  "descripcion": "LosslessCut (losslesscut.app / github.com/mifi/lossless-cut) es la herramienta gratis y open source con más de 47,000 estrellas en GitHub para cortar y unir clips de grabaciones largas en segundos sin renderizar ni perder calidad. Usa FFmpeg para copiar los datos originales directamente, convierte de MKV a MP4 al instante, gestiona pistas de audio y detecta silencios o cambios de escena. Disponible en Windows, macOS y Linux.",
+  "hashtags": ["#losslesscut", "#ediciondevideo", "#gaming", "#opensource", "#herramientasgratis", "#programacion", "#DevMorado"]
+}

@@ -1,0 +1,201 @@
+{
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "slug": "gemini-live-duplex-ia-que-ve-escucha-y-habla",
+  "tema": "Google lanza Gemini Live Duplex 1 y Gemini Live 1: IA de voz que ve, escucha y habla al mismo tiempo",
+  "etiqueta": "Noticia IA",
+  "portada": {
+    "titulo": "La IA que ya no espera su turno",
+    "frase": "Gemini Live Duplex"
+  },
+  "gancho": {
+    "titulo": "Ve, escucha y habla a la vez",
+    "narracion": "Él dibuja, ella apunta con el celular, y la IA adivina en voz alta mientras el dibujo todavía se está haciendo. Google acaba de lanzar una IA que ve, escucha y habla, todo al mismo tiempo.",
+    "visual": {
+      "tipo": "imagen",
+      "imagenes": [
+        {
+          "src": "gemini-live/dibujo.mp4",
+          "texto": "Gemini Live Duplex 1",
+          "detalle": "Adivina mientras dibujas",
+          "insignia": "DEMO DE GOOGLE",
+          "x": 55
+        }
+      ]
+    }
+  },
+  "escenas": [
+    {
+      "titulo": "Dos modelos nuevos",
+      "narracion": "Son dos modelos. Gemini Live Duplex uno, el primero de Google que conversa en dúplex completo. Y Gemini Live uno, la nueva voz para el día a día y para agentes de voz en producción.",
+      "visual": {
+        "tipo": "versus",
+        "lados": [
+          {
+            "texto": "Live Duplex 1",
+            "detalle": "Ve, escucha y habla",
+            "icono": "rayo",
+            "clave": "Duplex uno"
+          },
+          {
+            "texto": "Gemini Live 1",
+            "detalle": "Voz del día a día",
+            "icono": "antena",
+            "clave": "Live uno"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "¿Qué es dúplex completo?",
+      "narracion": "Las IA de voz de siempre funcionan como walkie talkie: hablas tú, te callas, y luego responde. Dúplex completo es como una llamada real: puedes interrumpirla, pensar en voz alta o decir ajá, y no se detiene.",
+      "visual": {
+        "tipo": "versus",
+        "lados": [
+          {
+            "texto": "Por turnos",
+            "detalle": "Como walkie talkie",
+            "icono": "reloj",
+            "clave": "walkie"
+          },
+          {
+            "texto": "Dúplex completo",
+            "detalle": "Como una llamada real",
+            "icono": "usuario",
+            "clave": "llamada real"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "no se detiene",
+        "resaltar": "detiene"
+      }
+    },
+    {
+      "titulo": "Te ve mientras habla",
+      "narracion": "Y lo más impresionante: sigue mirando tu cámara o tu pantalla mientras te habla. En los videos oficiales adivina un barco mientras lo dibujan, y luego el árbol. Hasta puede meterse a media frase para corregirte un error.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          {
+            "src": "gemini-live/barco.mp4",
+            "texto": "Adivina el barco",
+            "detalle": "Mientras lo dibujan",
+            "insignia": "DEMO DE GOOGLE",
+            "x": 55,
+            "clave": "barco"
+          },
+          {
+            "src": "gemini-live/arbol.mp4",
+            "texto": "Y luego el árbol",
+            "detalle": "Viendo por la cámara",
+            "insignia": "DEMO DE GOOGLE",
+            "x": 62,
+            "clave": "árbol"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "corregirte un error",
+        "resaltar": "corregirte"
+      }
+    },
+    {
+      "titulo": "Gemini Live 1",
+      "narracion": "Gemini Live uno habla más de setenta idiomas, con más de dos mil voces. En la app de Gemini ya puede hacer tareas mientras platicas, y terminarlas aunque cuelgues.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          {
+            "src": "gemini-live/celular.mp4",
+            "texto": "70+ idiomas",
+            "detalle": "Más de 2,000 voces",
+            "insignia": "VIDEO OFICIAL",
+            "x": 58
+          },
+          {
+            "src": "gemini-live/habla.mp4",
+            "texto": "Termina tus tareas",
+            "detalle": "Aunque cuelgues",
+            "insignia": "VIDEO OFICIAL",
+            "x": 60,
+            "clave": "terminarlas"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Los números",
+      "narracion": "En la prueba Tau Bench de agentes de voz, completó el ochenta y ocho por ciento de las tareas, contra setenta y nueve del modelo anterior. Y en el índice de voz de Artificial Analysis, Duplex debuta en primer lugar y Live uno en tercero.",
+      "visual": {
+        "tipo": "grafica",
+        "titulo": "Tau-Bench 3.0 Voice",
+        "unidad": "%",
+        "barras": [
+          {
+            "etiqueta": "Live 1",
+            "valor": 88,
+            "clave": "ochenta y ocho"
+          },
+          {
+            "etiqueta": "Anterior",
+            "valor": 79.2,
+            "clave": "setenta y nueve"
+          }
+        ],
+        "destacar": 0
+      },
+      "impacto": {
+        "frase": "primer lugar",
+        "resaltar": "primer"
+      }
+    },
+    {
+      "titulo": "¿Dónde lo pruebo?",
+      "narracion": "Ya puedes probar los dos en Google AI Studio, y programar con ellos en la API. Ojo: Duplex por ahora está optimizado para inglés. Y todo el audio que generan lleva una marca de agua invisible, SynthID.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          {
+            "texto": "Google AI Studio",
+            "detalle": "Pruébalos ya",
+            "icono": "pantalla",
+            "clave": "AI Studio"
+          },
+          {
+            "texto": "API de Gemini",
+            "detalle": "Para programar",
+            "icono": "api",
+            "clave": "API"
+          },
+          {
+            "texto": "Duplex en inglés",
+            "detalle": "Por ahora",
+            "icono": "alerta",
+            "clave": "inglés"
+          },
+          {
+            "texto": "Marca SynthID",
+            "detalle": "En todo el audio",
+            "icono": "escudo",
+            "clave": "SynthID"
+          }
+        ]
+      }
+    }
+  ],
+  "cierre": {
+    "titulo": "¿La dejarías interrumpirte?",
+    "narracion": "¿Te gustaría hablar con una IA que te interrumpe como una persona? Te leo en los comentarios, y sígueme en DevMorado."
+  },
+  "descripcion": "Google lanzó Gemini Live Duplex 1, su primer modelo full-duplex que ve, escucha y habla al mismo tiempo, y Gemini Live 1, su nueva voz en 70+ idiomas (88% en Tau-Bench 3.0 Voice). Pruébalos en Google AI Studio. Videos: demo oficial de Google.",
+  "hashtags": [
+    "#gemini",
+    "#google",
+    "#inteligenciaartificial",
+    "#ia",
+    "#programacion",
+    "#noticiastech",
+    "#DevMorado"
+  ]
+}

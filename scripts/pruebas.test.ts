@@ -1355,3 +1355,165 @@ test('sidechain ducking: baja bajo la voz real y respira en pausas y cortes sin 
 
 
 
+
+// ── Rediseño de noticias: temática, maquetación, subtítulos, cortes y cierre ──
+import { PERFILES, acentosDeBloques, detectarTematica } from '../src/tematica';
+import { RECORTE_MAX, SUBTITULOS, ZONA, altoPanelFoto, disposicionEscena, encuadrarFoto, opcionesEncuesta } from '../src/composicion';
+import { agruparParaLeer } from '../src/subtitulos';
+import { planDeCortes } from '../src/transicionesCine';
+import { insigniaNoticia } from '../src/transiciones';
+import { agregarMedidas } from './lib';
+
+const guionNoticia = (titulo: string, narraciones: string[], tematica?: GuionCodigo['tematica']): GuionCodigo =>
+  ({
+    slug: 'prueba',
+    tema: titulo,
+    gancho: { titulo, narracion: narraciones[0] ?? titulo },
+    escenas: narraciones.slice(1).map((n, i) => ({ titulo: `Escena ${i + 1}`, narracion: n })),
+    cierre: { titulo: '¿Qué opinas?', narracion: 'Te leo.' },
+    ...(tematica ? { tematica } : {}),
+  }) as unknown as GuionCodigo;
+
+test('detectarTematica clasifica por palabras clave y respeta la temática fijada', () => {
+  assert.equal(detectarTematica(guionNoticia('Filtran datos de DoorDash', ['Hackers robaron contraseñas con un ransomware y una vulnerabilidad'])), 'ciberseguridad');
+  assert.equal(detectarTematica(guionNoticia('Gemini Live: la IA que ve y habla', ['El nuevo modelo de inteligencia artificial de Google', 'El LLM responde en tiempo real'])), 'ia');
+  assert.equal(detectarTematica(guionNoticia('GTA VI gana el Juego del Año', ['Rockstar arrasa en The Game Awards con su videojuego'])), 'videojuegos');
+  // Sin señales claras, cae en tecnología general
+  assert.equal(detectarTematica(guionNoticia('Una noticia', ['Pasó algo hoy'])), 'tecnologia');
+  // La temática del guion manda sobre la detección
+  assert.equal(detectarTematica(guionNoticia('Filtran datos', ['ransomware y contraseñas'], 'programacion')), 'programacion');
+});
+
+test('acentosDeBloques solo usa los dos colores de la temática y abre y cierra con el principal', () => {
+  const p = PERFILES.ciberseguridad;
+  const a = acentosDeBloques(p, 7);
+  assert.equal(a.length, 7);
+  assert.equal(a[0], p.colores[0]);
+  assert.equal(a[6], p.colores[0]);
+  for (const c of a) assert.ok(c === p.colores[0] || c === p.colores[1]);
+});
+
+test('disposicionEscena deja el visual entre el titular y la zona de subtítulos', () => {
+  const visuales = [
+    { tipo: 'tarjetas', items: [{ titulo: 'a' }, { titulo: 'b' }] },
+    { tipo: 'cifra', valor: 14, sufijo: '%', etiqueta: 'x' },
+    { tipo: 'imagen', imagenes: [{ src: 'a.png' }] },
+    { tipo: 'titular', fuente: 'x', titular: 'y' },
+  ] as unknown as EscenaCodigo['visual'][];
+  // El titular de escena más largo de las noticias publicadas tiene 28 caracteres; aquí se prueba con 46
+  for (const titulo of ['¿Qué pasó?', 'Mismo precio, pesos abiertos', 'Un titular largo que pide dos renglones enteros']) {
+    for (const v of visuales) {
+      const d = disposicionEscena(titulo, v);
+      assert.ok(d.titulo.top >= ZONA.arriba, 'titular dentro de la zona segura');
+      assert.ok(d.titulo.lineas <= 2, 'el titular no pasa de dos renglones');
+      const finTitulo = d.titulo.top + d.titulo.lineas * d.titulo.fs;
+      assert.ok(d.visual.top >= finTitulo, 'el visual no tapa el titular');
+      assert.ok(d.visual.top + d.visual.alto <= SUBTITULOS.arriba, 'el visual no invade los subtítulos');
+      assert.ok(d.visual.left >= ZONA.izquierda - 10 && d.visual.left + d.visual.ancho <= 1080 - 40);
+    }
+  }
+});
+
+test('altoPanelFoto y encuadrarFoto llenan el panel sin deformar ni dejar huecos', () => {
+  // Panorámica 16:9 en un panel de 900: alto ≈ natural × recorte, nunca más del máximo
+  const alto = altoPanelFoto({ ancho: 1600, alto: 900 }, 900, 800);
+  assert.ok(alto <= 800 && alto >= Math.min(800, 470));
+  assert.ok(alto <= Math.ceil(900 * (900 / 1600) * RECORTE_MAX) || alto === 470);
+  // Captura vertical: usa todo el alto disponible
+  assert.equal(altoPanelFoto({ ancho: 800, alto: 2400 }, 900, 760), 760);
+  assert.equal(altoPanelFoto(undefined, 900, 640), 640);
+  for (const [fx, fy, zoom] of [[50, 50, 1], [0, 0, 1.2], [100, 100, 1.1], [30, 80, 1.35]]) {
+    const e = encuadrarFoto({ ancho: 1600, alto: 900 }, { ancho: 900, alto: 620 }, fx, fy, zoom);
+    // Proporción intacta
+    assert.ok(Math.abs(e.ancho / e.alto - 1600 / 900) < 0.01);
+    // Cubre el panel entero
+    assert.ok(e.x <= 0.5 && e.y <= 0.5 && e.x + e.ancho >= 899.5 && e.y + e.alto >= 619.5);
+  }
+});
+
+test('agruparParaLeer arma renglones cortos que no terminan en artículo o preposición', () => {
+  const palabras = 'Más de veinticinco millones de líneas quedaron suspendidas por no vincular su número con el registro.'
+    .split(' ')
+    .map((texto) => ({ texto }));
+  const grupos = agruparParaLeer(palabras, 4, 18);
+  assert.equal(grupos.flat().length, palabras.length, 'no se pierde ninguna palabra');
+  for (const g of grupos) {
+    assert.ok(g.length <= 4 + 1);
+    const ultima = g[g.length - 1].texto.toLowerCase();
+    if (g !== grupos[grupos.length - 1] && !/[.,;:!?]$/.test(ultima)) assert.ok(!['de', 'el', 'la', 'con', 'por', 'su'].includes(ultima), `renglón termina en "${ultima}"`);
+  }
+});
+
+test('planDeCortes no repite el mismo corte dos veces seguidas', () => {
+  for (const p of Object.values(PERFILES)) {
+    const cortes = planDeCortes(p.cortes, ['medio', 'medio', 'lista', 'lista', 'dato', 'documento', null]);
+    assert.equal(cortes.length, 7);
+    assert.equal(cortes[0], p.cortes[0]);
+    for (let i = 1; i < cortes.length; i++) assert.notEqual(cortes[i], cortes[i - 1]);
+  }
+});
+
+test('opcionesEncuesta detecta preguntas A o B cortas', () => {
+  assert.deepEqual(opcionesEncuesta('¿PHP o Rust?'), ['PHP', 'Rust']);
+  assert.deepEqual(opcionesEncuesta('¿Merecido o robado?'), ['Merecido', 'Robado']);
+  assert.equal(opcionesEncuesta('¿Ya vinculaste tu línea?'), null);
+  assert.equal(opcionesEncuesta('¿Prefieres pagar la suscripción completa o seguir con la versión gratuita?'), null);
+});
+
+test('insigniaNoticia aterriza en el renglón del encabezado', () => {
+  const p = insigniaNoticia(2, 5);
+  assert.equal(p.y, 198);
+  assert.ok(p.ancho > 40 && p.ancho < 140);
+});
+
+test('agregarMedidas añade el tamaño real de las imágenes y deja intactos los videos', () => {
+  const g = {
+    ...guionNoticia('x', ['a', 'b']),
+    escenas: [
+      { titulo: 'e', narracion: 'n', visual: { tipo: 'imagen', imagenes: [{ src: 'mexico/no-existe.png' }, { src: 'clip.mp4' }] } },
+    ],
+  } as unknown as GuionCodigo;
+  const out = agregarMedidas(g);
+  const ims = (out.escenas[0].visual as { imagenes: { medidas?: unknown }[] }).imagenes;
+  // Un archivo inexistente no rompe nada: simplemente queda sin medidas
+  assert.equal(ims[0].medidas, undefined);
+  assert.equal(ims[1].medidas, undefined);
+});
+
+// ── Cuerpo completo, cortes nuevos, efectos de fotos y clips, tarjetas de noticias ──
+import { efectoDeMedio, estiloEfecto } from '../src/components/noticia/efectosMedio';
+import { formatoTarjetas } from '../src/components/noticia/TarjetasNoticia';
+import { medidasDeArchivo } from './lib';
+
+test('planDeCortes reparte los cortes: en 6 cortes no repite ninguno si el tema tiene seis', () => {
+  for (const p of Object.values(PERFILES)) {
+    const cortes = planDeCortes(p.cortes, ['medio', 'lista', 'dato', 'medio', 'documento', null]);
+    assert.equal(new Set(cortes).size, cortes.length, `${p.etiqueta}: ${cortes.join(', ')}`);
+  }
+});
+
+test('efectoDeMedio no repite efecto en fotos seguidas y usa encendido o enfoque en clips', () => {
+  for (const semilla of [0, 1, 7, 12345]) {
+    for (let i = 1; i < 6; i++) assert.notEqual(efectoDeMedio(semilla, i, false), efectoDeMedio(semilla, i - 1, false));
+    assert.ok(['encendido', 'enfoque'].includes(efectoDeMedio(semilla, 0, true)));
+  }
+  // Al terminar la entrada, la imagen queda sin filtros ni recortes
+  for (const e of ['obturador', 'enfoque', 'franjas', 'revelado', 'encendido'] as const) assert.deepEqual(estiloEfecto(e, 1, 900, 500), {});
+});
+
+test('altoPanelFoto con recorte 1 respeta la proporción exacta (clips)', () => {
+  assert.equal(altoPanelFoto({ ancho: 1280, alto: 720 }, 885, 800, 1), Math.round(885 * (720 / 1280)));
+});
+
+test('formatoTarjetas: lista y mazo se alternan, mosaico para 4 a 6, etiquetas siguen igual', () => {
+  assert.equal(formatoTarjetas(3, false, 1), 'lista');
+  assert.equal(formatoTarjetas(3, false, 2), 'mazo');
+  assert.equal(formatoTarjetas(5, false, 3), 'mosaico');
+  assert.equal(formatoTarjetas(3, true, 2), null);
+  assert.equal(formatoTarjetas(1, false, 2), null);
+});
+
+test('medidasDeArchivo lee el tamaño de los clips de video', () => {
+  assert.deepEqual(medidasDeArchivo('gemini-live/arbol.mp4'), { ancho: 1280, alto: 720 });
+  assert.equal(medidasDeArchivo('no-existe.mp4'), undefined);
+});

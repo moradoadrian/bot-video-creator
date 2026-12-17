@@ -1,0 +1,1143 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    13.24,
+    12.28,
+    13.01,
+    12.43,
+    11.89,
+    12.51,
+    9.09
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "Imagínate",
+        "inicio": 0,
+        "fin": 0.56
+      },
+      {
+        "texto": "esto:",
+        "inicio": 0.72,
+        "fin": 1.36
+      },
+      {
+        "texto": "grabaste",
+        "inicio": 1.44,
+        "fin": 1.76
+      },
+      {
+        "texto": "una",
+        "inicio": 1.84,
+        "fin": 1.92
+      },
+      {
+        "texto": "partida",
+        "inicio": 2.04,
+        "fin": 2.32
+      },
+      {
+        "texto": "de",
+        "inicio": 2.44,
+        "fin": 2.56
+      },
+      {
+        "texto": "dos",
+        "inicio": 2.68,
+        "fin": 2.8
+      },
+      {
+        "texto": "horas",
+        "inicio": 2.88,
+        "fin": 3.12
+      },
+      {
+        "texto": "en",
+        "inicio": 3.16,
+        "fin": 3.2
+      },
+      {
+        "texto": "tu",
+        "inicio": 3.28,
+        "fin": 3.36
+      },
+      {
+        "texto": "PC,",
+        "inicio": 3.44,
+        "fin": 4.08
+      },
+      {
+        "texto": "solo",
+        "inicio": 4.12,
+        "fin": 4.32
+      },
+      {
+        "texto": "quieres",
+        "inicio": 4.4,
+        "fin": 4.52
+      },
+      {
+        "texto": "sacar",
+        "inicio": 4.56,
+        "fin": 4.76
+      },
+      {
+        "texto": "ese",
+        "inicio": 4.8,
+        "fin": 4.96
+      },
+      {
+        "texto": "clip",
+        "inicio": 5.04,
+        "fin": 5.36
+      },
+      {
+        "texto": "épico",
+        "inicio": 5.44,
+        "fin": 5.84
+      },
+      {
+        "texto": "de",
+        "inicio": 5.92,
+        "fin": 6
+      },
+      {
+        "texto": "treinta",
+        "inicio": 6.08,
+        "fin": 6.32
+      },
+      {
+        "texto": "segundos,",
+        "inicio": 6.4,
+        "fin": 7.28
+      },
+      {
+        "texto": "abres",
+        "inicio": 7.36,
+        "fin": 7.6
+      },
+      {
+        "texto": "tu",
+        "inicio": 7.64,
+        "fin": 7.68
+      },
+      {
+        "texto": "editor...",
+        "inicio": 7.92,
+        "fin": 8.72
+      },
+      {
+        "texto": "y",
+        "inicio": 8.747,
+        "fin": 8.773
+      },
+      {
+        "texto": "te",
+        "inicio": 8.8,
+        "fin": 8.96
+      },
+      {
+        "texto": "pide",
+        "inicio": 9.04,
+        "fin": 9.2
+      },
+      {
+        "texto": "veinte",
+        "inicio": 9.36,
+        "fin": 9.68
+      },
+      {
+        "texto": "minutos",
+        "inicio": 9.84,
+        "fin": 10.24
+      },
+      {
+        "texto": "para",
+        "inicio": 10.32,
+        "fin": 10.48
+      },
+      {
+        "texto": "renderizar.",
+        "inicio": 10.64,
+        "fin": 11.36
+      },
+      {
+        "texto": "Estás",
+        "inicio": 11.6,
+        "fin": 11.92
+      },
+      {
+        "texto": "perdiendo",
+        "inicio": 12,
+        "fin": 12.32
+      },
+      {
+        "texto": "el",
+        "inicio": 12.4,
+        "fin": 12.48
+      },
+      {
+        "texto": "tiempo.",
+        "inicio": 12.56,
+        "fin": 13.2
+      }
+    ],
+    [
+      {
+        "texto": "Esta",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "joya",
+        "inicio": 0.36,
+        "fin": 0.56
+      },
+      {
+        "texto": "gratis",
+        "inicio": 0.8,
+        "fin": 1.04
+      },
+      {
+        "texto": "y",
+        "inicio": 1.08,
+        "fin": 1.12
+      },
+      {
+        "texto": "open",
+        "inicio": 1.2,
+        "fin": 1.44
+      },
+      {
+        "texto": "source",
+        "inicio": 1.52,
+        "fin": 1.92
+      },
+      {
+        "texto": "se",
+        "inicio": 2,
+        "fin": 2.08
+      },
+      {
+        "texto": "llama",
+        "inicio": 2.12,
+        "fin": 2.48
+      },
+      {
+        "texto": "LosslessCut.",
+        "inicio": 2.56,
+        "fin": 3.84
+      },
+      {
+        "texto": "Arrastras",
+        "inicio": 3.92,
+        "fin": 4.32
+      },
+      {
+        "texto": "tu",
+        "inicio": 4.36,
+        "fin": 4.4
+      },
+      {
+        "texto": "video",
+        "inicio": 4.52,
+        "fin": 4.64
+      },
+      {
+        "texto": "gigante,",
+        "inicio": 4.72,
+        "fin": 5.573
+      },
+      {
+        "texto": "marcas",
+        "inicio": 5.627,
+        "fin": 5.92
+      },
+      {
+        "texto": "dónde",
+        "inicio": 5.96,
+        "fin": 6.16
+      },
+      {
+        "texto": "empieza",
+        "inicio": 6.28,
+        "fin": 6.64
+      },
+      {
+        "texto": "y",
+        "inicio": 6.68,
+        "fin": 6.72
+      },
+      {
+        "texto": "termina",
+        "inicio": 6.88,
+        "fin": 7.12
+      },
+      {
+        "texto": "tu",
+        "inicio": 7.16,
+        "fin": 7.2
+      },
+      {
+        "texto": "jugada,",
+        "inicio": 7.28,
+        "fin": 7.96
+      },
+      {
+        "texto": "le",
+        "inicio": 8,
+        "fin": 8.08
+      },
+      {
+        "texto": "das",
+        "inicio": 8.24,
+        "fin": 8.4
+      },
+      {
+        "texto": "exportar...",
+        "inicio": 8.48,
+        "fin": 9.48
+      },
+      {
+        "texto": "y",
+        "inicio": 9.52,
+        "fin": 9.56
+      },
+      {
+        "texto": "en",
+        "inicio": 9.6,
+        "fin": 9.76
+      },
+      {
+        "texto": "dos",
+        "inicio": 9.84,
+        "fin": 9.92
+      },
+      {
+        "texto": "segundos",
+        "inicio": 10.04,
+        "fin": 10.48
+      },
+      {
+        "texto": "ya",
+        "inicio": 10.56,
+        "fin": 10.64
+      },
+      {
+        "texto": "tienes",
+        "inicio": 10.72,
+        "fin": 10.96
+      },
+      {
+        "texto": "tu",
+        "inicio": 11,
+        "fin": 11.04
+      },
+      {
+        "texto": "clip",
+        "inicio": 11.12,
+        "fin": 11.28
+      },
+      {
+        "texto": "listo.",
+        "inicio": 11.44,
+        "fin": 12.32
+      }
+    ],
+    [
+      {
+        "texto": "¿Por",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "qué",
+        "inicio": 0.2,
+        "fin": 0.24
+      },
+      {
+        "texto": "es",
+        "inicio": 0.32,
+        "fin": 0.4
+      },
+      {
+        "texto": "tan",
+        "inicio": 0.48,
+        "fin": 0.56
+      },
+      {
+        "texto": "rápido?",
+        "inicio": 0.64,
+        "fin": 1.52
+      },
+      {
+        "texto": "Un",
+        "inicio": 1.6,
+        "fin": 1.68
+      },
+      {
+        "texto": "editor",
+        "inicio": 1.84,
+        "fin": 2
+      },
+      {
+        "texto": "normal",
+        "inicio": 2.08,
+        "fin": 2.48
+      },
+      {
+        "texto": "vuelve",
+        "inicio": 2.64,
+        "fin": 2.88
+      },
+      {
+        "texto": "a",
+        "inicio": 2.92,
+        "fin": 2.96
+      },
+      {
+        "texto": "codificar",
+        "inicio": 3.04,
+        "fin": 3.44
+      },
+      {
+        "texto": "tu",
+        "inicio": 3.52,
+        "fin": 3.6
+      },
+      {
+        "texto": "video",
+        "inicio": 3.76,
+        "fin": 3.92
+      },
+      {
+        "texto": "entero",
+        "inicio": 4.12,
+        "fin": 4.56
+      },
+      {
+        "texto": "y",
+        "inicio": 4.6,
+        "fin": 4.64
+      },
+      {
+        "texto": "degrada",
+        "inicio": 4.72,
+        "fin": 5.04
+      },
+      {
+        "texto": "la",
+        "inicio": 5.12,
+        "fin": 5.16
+      },
+      {
+        "texto": "imagen.",
+        "inicio": 5.2,
+        "fin": 6.12
+      },
+      {
+        "texto": "LosslessCut",
+        "inicio": 6.16,
+        "fin": 6.8
+      },
+      {
+        "texto": "usa",
+        "inicio": 6.88,
+        "fin": 7.12
+      },
+      {
+        "texto": "FFmpeg",
+        "inicio": 7.28,
+        "fin": 8.16
+      },
+      {
+        "texto": "para",
+        "inicio": 8.24,
+        "fin": 8.4
+      },
+      {
+        "texto": "hacer",
+        "inicio": 8.453,
+        "fin": 8.56
+      },
+      {
+        "texto": "una",
+        "inicio": 8.64,
+        "fin": 8.8
+      },
+      {
+        "texto": "copia",
+        "inicio": 8.84,
+        "fin": 9.12
+      },
+      {
+        "texto": "directa",
+        "inicio": 9.32,
+        "fin": 9.6
+      },
+      {
+        "texto": "de",
+        "inicio": 9.64,
+        "fin": 9.68
+      },
+      {
+        "texto": "los",
+        "inicio": 9.76,
+        "fin": 9.84
+      },
+      {
+        "texto": "datos",
+        "inicio": 9.96,
+        "fin": 10.08
+      },
+      {
+        "texto": "originales,",
+        "inicio": 10.16,
+        "fin": 10.933
+      },
+      {
+        "texto": "sin",
+        "inicio": 10.987,
+        "fin": 11.04
+      },
+      {
+        "texto": "perder",
+        "inicio": 11.12,
+        "fin": 11.52
+      },
+      {
+        "texto": "nada",
+        "inicio": 11.6,
+        "fin": 11.84
+      },
+      {
+        "texto": "de",
+        "inicio": 11.92,
+        "fin": 12
+      },
+      {
+        "texto": "calidad.",
+        "inicio": 12.08,
+        "fin": 13.04
+      }
+    ],
+    [
+      {
+        "texto": "Puedes",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "marcar",
+        "inicio": 0.32,
+        "fin": 0.72
+      },
+      {
+        "texto": "cinco",
+        "inicio": 0.84,
+        "fin": 1.2
+      },
+      {
+        "texto": "o",
+        "inicio": 1.28,
+        "fin": 1.36
+      },
+      {
+        "texto": "diez",
+        "inicio": 1.44,
+        "fin": 1.6
+      },
+      {
+        "texto": "jugadas",
+        "inicio": 1.72,
+        "fin": 2.08
+      },
+      {
+        "texto": "en",
+        "inicio": 2.12,
+        "fin": 2.16
+      },
+      {
+        "texto": "la",
+        "inicio": 2.24,
+        "fin": 2.32
+      },
+      {
+        "texto": "misma",
+        "inicio": 2.4,
+        "fin": 2.56
+      },
+      {
+        "texto": "grabación",
+        "inicio": 2.68,
+        "fin": 3.2
+      },
+      {
+        "texto": "y",
+        "inicio": 3.24,
+        "fin": 3.28
+      },
+      {
+        "texto": "exportarlas",
+        "inicio": 3.48,
+        "fin": 4.08
+      },
+      {
+        "texto": "todas",
+        "inicio": 4.16,
+        "fin": 4.32
+      },
+      {
+        "texto": "de",
+        "inicio": 4.4,
+        "fin": 4.48
+      },
+      {
+        "texto": "golpe",
+        "inicio": 4.52,
+        "fin": 4.96
+      },
+      {
+        "texto": "o",
+        "inicio": 5.04,
+        "fin": 5.08
+      },
+      {
+        "texto": "unirlas",
+        "inicio": 5.12,
+        "fin": 5.52
+      },
+      {
+        "texto": "en",
+        "inicio": 5.6,
+        "fin": 5.68
+      },
+      {
+        "texto": "un",
+        "inicio": 5.76,
+        "fin": 5.84
+      },
+      {
+        "texto": "solo",
+        "inicio": 5.88,
+        "fin": 6.08
+      },
+      {
+        "texto": "video.",
+        "inicio": 6.16,
+        "fin": 7.1
+      },
+      {
+        "texto": "Hasta",
+        "inicio": 7.16,
+        "fin": 7.28
+      },
+      {
+        "texto": "detecta",
+        "inicio": 7.44,
+        "fin": 7.68
+      },
+      {
+        "texto": "silencios",
+        "inicio": 7.76,
+        "fin": 8.32
+      },
+      {
+        "texto": "y",
+        "inicio": 8.4,
+        "fin": 8.48
+      },
+      {
+        "texto": "cambios",
+        "inicio": 8.56,
+        "fin": 8.88
+      },
+      {
+        "texto": "de",
+        "inicio": 8.907,
+        "fin": 8.933
+      },
+      {
+        "texto": "escena",
+        "inicio": 8.96,
+        "fin": 9.2
+      },
+      {
+        "texto": "automáticamente",
+        "inicio": 9.28,
+        "fin": 10.24
+      },
+      {
+        "texto": "para",
+        "inicio": 10.32,
+        "fin": 10.4
+      },
+      {
+        "texto": "ahorrarte",
+        "inicio": 10.44,
+        "fin": 11.04
+      },
+      {
+        "texto": "horas",
+        "inicio": 11.12,
+        "fin": 11.36
+      },
+      {
+        "texto": "buscando.",
+        "inicio": 11.48,
+        "fin": 12.48
+      }
+    ],
+    [
+      {
+        "texto": "Además,",
+        "inicio": 0,
+        "fin": 0.64
+      },
+      {
+        "texto": "te",
+        "inicio": 0.68,
+        "fin": 0.72
+      },
+      {
+        "texto": "deja",
+        "inicio": 0.8,
+        "fin": 0.96
+      },
+      {
+        "texto": "cambiar",
+        "inicio": 1.04,
+        "fin": 1.36
+      },
+      {
+        "texto": "de",
+        "inicio": 1.48,
+        "fin": 1.6
+      },
+      {
+        "texto": "MKV",
+        "inicio": 1.76,
+        "fin": 2.32
+      },
+      {
+        "texto": "a",
+        "inicio": 2.4,
+        "fin": 2.48
+      },
+      {
+        "texto": "MP4",
+        "inicio": 2.64,
+        "fin": 3.28
+      },
+      {
+        "texto": "al",
+        "inicio": 3.32,
+        "fin": 3.36
+      },
+      {
+        "texto": "instante,",
+        "inicio": 3.44,
+        "fin": 4.427
+      },
+      {
+        "texto": "quitar",
+        "inicio": 4.453,
+        "fin": 4.88
+      },
+      {
+        "texto": "o",
+        "inicio": 4.92,
+        "fin": 4.96
+      },
+      {
+        "texto": "separar",
+        "inicio": 5.04,
+        "fin": 5.44
+      },
+      {
+        "texto": "pistas",
+        "inicio": 5.48,
+        "fin": 5.76
+      },
+      {
+        "texto": "de",
+        "inicio": 5.8,
+        "fin": 5.84
+      },
+      {
+        "texto": "audio",
+        "inicio": 5.92,
+        "fin": 6.16
+      },
+      {
+        "texto": "como",
+        "inicio": 6.24,
+        "fin": 6.4
+      },
+      {
+        "texto": "tu",
+        "inicio": 6.44,
+        "fin": 6.48
+      },
+      {
+        "texto": "micrófono",
+        "inicio": 6.56,
+        "fin": 7.12
+      },
+      {
+        "texto": "o",
+        "inicio": 7.16,
+        "fin": 7.2
+      },
+      {
+        "texto": "Discord,",
+        "inicio": 7.28,
+        "fin": 8.12
+      },
+      {
+        "texto": "extraer",
+        "inicio": 8.16,
+        "fin": 8.48
+      },
+      {
+        "texto": "subtítulos",
+        "inicio": 8.56,
+        "fin": 9.2
+      },
+      {
+        "texto": "y",
+        "inicio": 9.28,
+        "fin": 9.32
+      },
+      {
+        "texto": "sacar",
+        "inicio": 9.36,
+        "fin": 9.6
+      },
+      {
+        "texto": "capturas",
+        "inicio": 9.68,
+        "fin": 10.08
+      },
+      {
+        "texto": "en",
+        "inicio": 10.12,
+        "fin": 10.16
+      },
+      {
+        "texto": "resolución",
+        "inicio": 10.24,
+        "fin": 10.72
+      },
+      {
+        "texto": "original.",
+        "inicio": 11.28,
+        "fin": 11.92
+      }
+    ],
+    [
+      {
+        "texto": "Ya",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "supera",
+        "inicio": 0.28,
+        "fin": 0.48
+      },
+      {
+        "texto": "las",
+        "inicio": 0.56,
+        "fin": 0.72
+      },
+      {
+        "texto": "cuarenta",
+        "inicio": 0.76,
+        "fin": 1.08
+      },
+      {
+        "texto": "y",
+        "inicio": 1.12,
+        "fin": 1.2
+      },
+      {
+        "texto": "siete",
+        "inicio": 1.28,
+        "fin": 1.44
+      },
+      {
+        "texto": "mil",
+        "inicio": 1.6,
+        "fin": 1.76
+      },
+      {
+        "texto": "estrellas",
+        "inicio": 1.88,
+        "fin": 2.24
+      },
+      {
+        "texto": "en",
+        "inicio": 2.32,
+        "fin": 2.4
+      },
+      {
+        "texto": "GitHub,",
+        "inicio": 2.48,
+        "fin": 3.16
+      },
+      {
+        "texto": "funciona",
+        "inicio": 3.2,
+        "fin": 3.52
+      },
+      {
+        "texto": "en",
+        "inicio": 3.6,
+        "fin": 3.68
+      },
+      {
+        "texto": "Windows,",
+        "inicio": 3.96,
+        "fin": 4.28
+      },
+      {
+        "texto": "Mac",
+        "inicio": 4.32,
+        "fin": 4.64
+      },
+      {
+        "texto": "y",
+        "inicio": 4.72,
+        "fin": 4.76
+      },
+      {
+        "texto": "Linux,",
+        "inicio": 4.8,
+        "fin": 5.467
+      },
+      {
+        "texto": "y",
+        "inicio": 5.493,
+        "fin": 5.52
+      },
+      {
+        "texto": "desde",
+        "inicio": 5.6,
+        "fin": 5.76
+      },
+      {
+        "texto": "su",
+        "inicio": 5.8,
+        "fin": 5.84
+      },
+      {
+        "texto": "repositorio",
+        "inicio": 5.92,
+        "fin": 6.44
+      },
+      {
+        "texto": "oficial",
+        "inicio": 6.48,
+        "fin": 6.96
+      },
+      {
+        "texto": "es",
+        "inicio": 7.04,
+        "fin": 7.2
+      },
+      {
+        "texto": "completamente",
+        "inicio": 7.36,
+        "fin": 8.16
+      },
+      {
+        "texto": "gratis.",
+        "inicio": 8.6,
+        "fin": 9.067
+      },
+      {
+        "texto": "Si",
+        "inicio": 9.093,
+        "fin": 9.12
+      },
+      {
+        "texto": "quieres",
+        "inicio": 9.2,
+        "fin": 9.36
+      },
+      {
+        "texto": "apoyar",
+        "inicio": 9.44,
+        "fin": 9.68
+      },
+      {
+        "texto": "al",
+        "inicio": 9.72,
+        "fin": 9.76
+      },
+      {
+        "texto": "creador,",
+        "inicio": 9.84,
+        "fin": 10.36
+      },
+      {
+        "texto": "también",
+        "inicio": 10.4,
+        "fin": 10.72
+      },
+      {
+        "texto": "está",
+        "inicio": 10.8,
+        "fin": 10.907
+      },
+      {
+        "texto": "en",
+        "inicio": 10.933,
+        "fin": 10.96
+      },
+      {
+        "texto": "las",
+        "inicio": 11.04,
+        "fin": 11.12
+      },
+      {
+        "texto": "tiendas",
+        "inicio": 11.16,
+        "fin": 11.36
+      },
+      {
+        "texto": "oficiales.",
+        "inicio": 11.44,
+        "fin": 12.56
+      }
+    ],
+    [
+      {
+        "texto": "Guarda",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "este",
+        "inicio": 0.36,
+        "fin": 0.48
+      },
+      {
+        "texto": "video",
+        "inicio": 0.64,
+        "fin": 0.8
+      },
+      {
+        "texto": "para",
+        "inicio": 0.88,
+        "fin": 0.96
+      },
+      {
+        "texto": "tu",
+        "inicio": 1.04,
+        "fin": 1.12
+      },
+      {
+        "texto": "próxima",
+        "inicio": 1.16,
+        "fin": 1.52
+      },
+      {
+        "texto": "partida",
+        "inicio": 1.6,
+        "fin": 2.08
+      },
+      {
+        "texto": "o",
+        "inicio": 2.12,
+        "fin": 2.16
+      },
+      {
+        "texto": "grabación",
+        "inicio": 2.24,
+        "fin": 2.64
+      },
+      {
+        "texto": "pesada,",
+        "inicio": 2.72,
+        "fin": 3.44
+      },
+      {
+        "texto": "cuéntame",
+        "inicio": 3.52,
+        "fin": 3.92
+      },
+      {
+        "texto": "qué",
+        "inicio": 4,
+        "fin": 4.08
+      },
+      {
+        "texto": "editor",
+        "inicio": 4.28,
+        "fin": 4.48
+      },
+      {
+        "texto": "usas",
+        "inicio": 4.56,
+        "fin": 4.72
+      },
+      {
+        "texto": "hoy,",
+        "inicio": 4.8,
+        "fin": 5.32
+      },
+      {
+        "texto": "y",
+        "inicio": 5.36,
+        "fin": 5.44
+      },
+      {
+        "texto": "sígueme",
+        "inicio": 5.48,
+        "fin": 5.76
+      },
+      {
+        "texto": "en",
+        "inicio": 5.84,
+        "fin": 5.92
+      },
+      {
+        "texto": "DevMorado",
+        "inicio": 6.04,
+        "fin": 6.56
+      },
+      {
+        "texto": "para",
+        "inicio": 6.68,
+        "fin": 6.8
+      },
+      {
+        "texto": "más",
+        "inicio": 6.88,
+        "fin": 7.04
+      },
+      {
+        "texto": "herramientas",
+        "inicio": 7.08,
+        "fin": 7.6
+      },
+      {
+        "texto": "gratis",
+        "inicio": 7.68,
+        "fin": 8
+      },
+      {
+        "texto": "de",
+        "inicio": 8.04,
+        "fin": 8.08
+      },
+      {
+        "texto": "tecnología.",
+        "inicio": 8.16,
+        "fin": 9.12
+      }
+    ]
+  ]
+}

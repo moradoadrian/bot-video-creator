@@ -8,7 +8,7 @@ import { renderMedia, selectComposition } from '@remotion/renderer';
 import { mkdirSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { chromiumOptions } from './navegador';
-import { COMPOSICION, RAIZ, agregarTrazas, canalDe, leerGuion, leerMarca, leerTiming, timingEstimado, verificarCodigo, verificarTerror, verificarVisuales, choquesDeImpacto } from './lib';
+import { COMPOSICION, RAIZ, prepararGuionCodigo, canalDe, leerGuion, leerMarca, leerTiming, timingEstimado, verificarCodigo, verificarTerror, verificarVisuales, choquesDeImpacto } from './lib';
 
 async function main() {
   const slug = process.argv.slice(2).find((a) => !a.startsWith('--'));
@@ -25,7 +25,7 @@ async function main() {
   }
   if (guion.canal === 'terror') for (const a of verificarTerror(guion, true)) console.warn('⚠', a);
   const inputProps = {
-    guion: guion.canal === 'codigo' ? agregarTrazas(guion) : guion,
+    guion: guion.canal === 'codigo' ? prepararGuionCodigo(guion) : guion,
     timing,
     marca: leerMarca(canal),
   } as Record<string, unknown>;

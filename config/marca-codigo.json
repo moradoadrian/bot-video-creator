@@ -1,6 +1,7 @@
 {
   "handle": "@devmorado",
   "ctaSecundario": "Un concepto nuevo cada día",
+  "ctaNoticias": "Tecnología sin rollos, cada día",
   "colores": ["#FFB454", "#7FD1B9", "#B79CFF", "#FF7A8A", "#6CC4FF"],
   "sonidos": true,
   "personaje": {
@@ -8,6 +9,7 @@
     "ancho": 903,
     "alto": 1249,
     "cara": { "x": 620, "y": 290, "radio": 278 },
-    "boca": { "x": 625, "y": 421, "ancho": 62, "alto": 34 }
+    "boca": { "x": 625, "y": 421, "ancho": 62, "alto": 34 },
+    "cuerpo": { "imagen": "devmorado-cuerpo.png", "ancho": 290, "alto": 714 }
   }
 }

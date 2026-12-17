@@ -12,7 +12,7 @@ import path from 'node:path';
 import type { Guion, Timing } from '../src/types';
 import {
   RAIZ,
-  agregarTrazas,
+  prepararGuionCodigo,
   canalDe,
   choquesDeImpacto,
   dirContenido,
@@ -134,7 +134,7 @@ const previa = (slug: string, data: unknown) => {
         ? verificarTerror(g, true)
         : [];
   return {
-    props: { guion: g.canal === 'codigo' ? agregarTrazas(g) : g, timing: voz ?? timingEstimado(g), marca: leerMarca(canalDe(g)) },
+    props: { guion: g.canal === 'codigo' ? prepararGuionCodigo(g) : g, timing: voz ?? timingEstimado(g), marca: leerMarca(canalDe(g)) },
     avisos,
     estado: estadoDe(slug, g),
     caracteres: narraciones(g).join('').length,

@@ -4,6 +4,7 @@
  * nuevo, el botón de seguir). Aquí está la geometría, sin React, para poder probarla.
  */
 import { zoomCamara } from './camara';
+import { RENGLON } from './composicion';
 
 /** Frames antes del corte (la pieza despega) y después (llega a su lugar). */
 export const ANTES = 9;
@@ -36,6 +37,12 @@ export const insignia = (numero: number, total: number, titulo: string): Pieza =
   const altoTitulo = lineas(titulo.length, 70, libre) * 70;
   const centroY = 205 + Math.max(alto, altoTitulo) / 2;
   return { x: 70, y: centroY - alto / 2, ancho, alto, radio: 14 };
+};
+
+/** Insignia "2/5" de una escena de noticias: vive en el renglón superior, sobre el titular. */
+export const insigniaNoticia = (numero: number, total: number): Pieza => {
+  const texto = `${numero}/${total}`;
+  return { x: RENGLON.x, y: RENGLON.top, ancho: texto.length * 30 * 0.6 + 32, alto: RENGLON.alto, radio: 12 };
 };
 
 /** La raya bajo el título del gancho. */

@@ -9,7 +9,7 @@ import { renderStill, selectComposition } from '@remotion/renderer';
 import { mkdirSync } from 'node:fs';
 import path from 'node:path';
 import { FPS, framesPorBloque } from '../src/bloques';
-import { COMPOSICION, RAIZ, agregarTrazas, canalDe, leerGuion, leerMarca, leerTiming, timingEstimado } from './lib';
+import { COMPOSICION, RAIZ, prepararGuionCodigo, canalDe, leerGuion, leerMarca, leerTiming, timingEstimado } from './lib';
 import { chromiumOptions } from './navegador';
 
 async function main() {
@@ -21,7 +21,7 @@ async function main() {
   const timing = args.includes('--sin-voz') ? timingEstimado(guion) : leerTiming(slug, guion);
   const canal = canalDe(guion);
   const inputProps = {
-    guion: guion.canal === 'codigo' ? agregarTrazas(guion) : guion,
+    guion: guion.canal === 'codigo' ? prepararGuionCodigo(guion) : guion,
     timing,
     marca: leerMarca(canal),
   } as Record<string, unknown>;

@@ -7,18 +7,25 @@ type Comunes = { config: ConfigPersonaje; tam: number; acento: string };
 
 const BARRAS_EQ = 28;
 
-const Avatar: React.FC<Comunes & { volumen: number; bandas?: number[]; quieto?: boolean }> = ({
+type Opciones = {
+  quieto?: boolean;
+  /** Ya estaba en pantalla en el bloque anterior (presentador continuo de noticias): no repite la entrada. */
+  sinEntrada?: boolean;
+};
+
+const Avatar: React.FC<Comunes & Opciones & { volumen: number; bandas?: number[] }> = ({
   config,
   tam,
   acento,
   volumen,
   bandas,
   quieto,
+  sinEntrada,
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   // Entrada firme sin rebote exagerado; adelantado para que ya se vea en el primer cuadro
-  const entra = quieto ? 1 : spring({ frame: frame + 6, fps, config: { damping: 16, stiffness: 190 } });
+  const entra = quieto || sinEntrada ? 1 : spring({ frame: frame + 6, fps, config: { damping: 16, stiffness: 190 } });
   const { cara } = config;
   const esc = tam / (cara.radio * 2);
   const respira = quieto ? 0 : Math.sin(frame / 22) * 0.006;
@@ -137,7 +144,7 @@ const Avatar: React.FC<Comunes & { volumen: number; bandas?: number[]; quieto?: 
 };
 
 /** El anillo ecualizador y el halo siguen el espectro real de la voz del bloque actual. */
-const ConVoz: React.FC<Comunes & { audio: string }> = ({ audio, ...comunes }) => {
+const ConVoz: React.FC<Comunes & Opciones & { audio: string }> = ({ audio, ...comunes }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const datos = useAudioData(audio);
@@ -151,7 +158,7 @@ const ConVoz: React.FC<Comunes & { audio: string }> = ({ audio, ...comunes }) =>
   return <Avatar {...comunes} volumen={volumen} bandas={bandas} />;
 };
 
-export const Personaje: React.FC<Omit<Comunes, 'config'> & { config?: ConfigPersonaje; audio?: string; quieto?: boolean }> = ({
+export const Personaje: React.FC<Omit<Comunes, 'config'> & Opciones & { config?: ConfigPersonaje; audio?: string }> = ({
   config,
   audio,
   quieto,

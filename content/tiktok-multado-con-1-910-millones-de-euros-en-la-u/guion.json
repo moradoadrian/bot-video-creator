@@ -1,0 +1,130 @@
+{
+  "slug": "tiktok-multado-con-1-910-millones-de-euros-en-la-u",
+  "tema": "TikTok multado con 1,910 millones de euros en la UE por su diseño adictivo",
+  "gancho": {
+    "titulo": "¡Multa histórica a TikTok!",
+    "narracion": "La Unión Europea multó a TikTok con mil novecientos diez millones de euros. ¿El motivo? Dicen que su app funciona como una máquina tragaperras.",
+    "visual": {
+      "tipo": "cifra",
+      "valor": 1910,
+      "decimales": 0,
+      "prefijo": "€",
+      "sufijo": " M",
+      "texto": "Multa a TikTok",
+      "detalle": "Comisión Europea, DSA",
+      "clave": "mil novecientos diez millones"
+    }
+  },
+  "cierre": {
+    "titulo": "¿Es justa la multa?",
+    "narracion": "Dime en los comentarios: ¿crees que TikTok es adictivo de verdad o que la multa es exagerada? Y si quieres seguir enterándote de tecnología sin rollos, síguenos."
+  },
+  "descripcion": "Según Xataka, la Comisión Europea multó a TikTok con mil novecientos diez millones de euros por el diseño adictivo de su app. TikTok dice que recurrirá la sanción. Te cuento qué sigue.",
+  "hashtags": [
+    "#tiktok",
+    "#unioneuropea",
+    "#multa",
+    "#redessociales",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué pasó?",
+      "narracion": "Según Xataka, la Comisión Europea multó este jueves a TikTok por no considerar el impacto perjudicial de su diseño adictivo, sobre todo en menores y adultos vulnerables. Es la multa más alta bajo la Ley de Servicios Digitales.",
+      "visual": {
+        "tipo": "titular",
+        "medio": "Xataka",
+        "titular": "La Comisión Europea multa a TikTok con 1.910 millones de euros por el diseño adictivo",
+        "clave": "Xataka",
+        "subrayar": "diseño adictivo",
+        "claveSubrayar": "diseño adictivo"
+      }
+    },
+    {
+      "titulo": "Récord de multas",
+      "narracion": "Para que te des idea: casi cuadriplica los quinientos cincuenta millones de euros que Bruselas impuso a AliExpress. Y supera de lejos la multa a X, la primera empresa sancionada con esta ley.",
+      "visual": {
+        "tipo": "grafica",
+        "titulo": "Multas bajo la DSA",
+        "unidad": "M euros",
+        "barras": [
+          {
+            "etiqueta": "AliExpress",
+            "valor": 550,
+            "clave": "quinientos cincuenta millones"
+          },
+          {
+            "etiqueta": "TikTok",
+            "valor": 1910,
+            "clave": "supera de lejos"
+          }
+        ],
+        "destacar": 1
+      },
+      "impacto": {
+        "frase": "sancionada con esta ley",
+        "resaltar": "sancionada"
+      }
+    },
+    {
+      "titulo": "¿Qué le critican?",
+      "narracion": "Bruselas señala el scroll infinito, la reproducción automática, el video corto y feeds muy personalizados. Dice que fomentan un uso compulsivo. Según la Comisión, las herramientas de TikTok para limitar el tiempo no lograron que la gente cierre la app.",
+      "visual": {
+        "tipo": "dispositivo3d",
+        "forma": "celular",
+        "imagen": "noticias/tiktok-multado-con-1-910-millones-de-euros-en-la-u/foto-1.jpg",
+        "titulo": "Diseño adictivo",
+        "detalle": "Scroll infinito y autoplay",
+        "clave": "scroll infinito"
+      }
+    },
+    {
+      "titulo": "Los datos",
+      "narracion": "TikTok tiene ciento ochenta y nueve millones de usuarios en la UE. Según la Comisión, el quince por ciento de los menores pasa más de cuatro horas diarias en la plataforma. Ojo: son datos de Bruselas.",
+      "visual": {
+        "tipo": "cifra",
+        "valor": 15,
+        "decimales": 0,
+        "sufijo": "%",
+        "texto": "Menores con +4 h al día",
+        "detalle": "Según datos de la Comisión",
+        "maximo": 100,
+        "clave": "quince por ciento"
+      },
+      "impacto": {
+        "frase": "son datos de Bruselas",
+        "resaltar": "Bruselas"
+      }
+    },
+    {
+      "titulo": "¿Qué sigue?",
+      "narracion": "TikTok tiene hasta finales de mayo de dos mil veintisiete para presentar un plan: desactivar el scroll infinito y limitar el uso nocturno de menores. La empresa dice que es una decisión política y que apelará en tribunales.",
+      "visual": {
+        "tipo": "versus",
+        "lados": [
+          {
+            "texto": "Bruselas",
+            "detalle": "Exige plan de acción",
+            "icono": "escudo",
+            "clave": "presentar un plan"
+          },
+          {
+            "texto": "TikTok",
+            "detalle": "Recurrirá la multa",
+            "icono": "alerta",
+            "clave": "apelará"
+          }
+        ]
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 17 dic 2026",
+  "portada": {
+    "titulo": "Multa récord a TikTok",
+    "frase": "1,910 millones de euros"
+  }
+}

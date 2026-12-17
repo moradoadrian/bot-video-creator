@@ -1,3 +1,4 @@
+import { spawnSync } from 'node:child_process';
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import tls from 'node:tls';
@@ -8,6 +9,7 @@ import { MAX_COLUMNAS_CONSOLA_ANIMACION, MAX_SALIDA_VISIBLE, medidasEditor } fro
 import { clavesDe, momentosClave, tiemposFrase, ventanaImpacto } from '../src/momentos';
 import { MAX_CIFRA, textoCifra } from '../src/cifras';
 import { CAMARAS_TERROR, Canal, ESCENARIOS_TERROR, ESTILOS_TERROR, EVENTOS_TERROR, EscenaCodigo, Guion, GuionCodigo, GuionTerror, ICONOS, ICONOS_CODIGO, LUCES_TERROR, Marca, NIVELES_ALERTA, TIPOS_LINEA, TRANSICIONES_TOMA_TERROR, VEREDICTOS, Timing, Visual } from '../src/types';
+import { TEMATICAS } from '../src/tematica';
 import { calcularAnimacion, verificarAnimacion } from './animaciones';
 import { trazar } from './traza';
 
@@ -386,6 +388,7 @@ export const GuionCodigoSchema = z.object({
     .max(7),
   etiqueta: z.string().max(30).optional(),
   portada: z.object({ titulo: z.string().max(40).optional(), frase: z.string().max(40).optional() }).optional(),
+  tematica: z.enum(TEMATICAS).optional(),
 });
 
 const ImpactoSchema = z
@@ -632,6 +635,63 @@ const verificarDepurador = (e: EscenaCodigo, n: string, duracionSeg: number, con
   return avisos;
 };
 
+/** Lee formato y dimensiones reales (px) directamente de un buffer PNG, JPEG o WebP sin dependencias. */
+export const medidasImagen = (buf: Buffer): { ext: 'png' | 'jpg' | 'webp'; ancho: number; alto: number } | null => {
+  if (buf.length < 24) return null;
+
+  // PNG: firma 8 bytes + IHDR width/height en bytes 16..23
+  if (buf[0] === 0x89 && buf[1] === 0x50 && buf[2] === 0x4e && buf[3] === 0x47) {
+    const ancho = buf.readUInt32BE(16);
+    const alto = buf.readUInt32BE(20);
+    return ancho > 0 && alto > 0 ? { ext: 'png', ancho, alto } : null;
+  }
+
+  // WebP: RIFF....WEBP + chunk VP8 / VP8L / VP8X
+  if (buf.toString('ascii', 0, 4) === 'RIFF' && buf.toString('ascii', 8, 12) === 'WEBP' && buf.length >= 30) {
+    const chunk = buf.toString('ascii', 12, 16);
+    if (chunk === 'VP8X') {
+      const ancho = 1 + buf.readUIntLE(24, 3);
+      const alto = 1 + buf.readUIntLE(27, 3);
+      return ancho > 0 && alto > 0 ? { ext: 'webp', ancho, alto } : null;
+    }
+    if (chunk === 'VP8 ' && buf[23] === 0x9d && buf[24] === 0x01 && buf[25] === 0x2a) {
+      const ancho = buf.readUInt16LE(26) & 0x3fff;
+      const alto = buf.readUInt16LE(28) & 0x3fff;
+      return ancho > 0 && alto > 0 ? { ext: 'webp', ancho, alto } : null;
+    }
+    if (chunk === 'VP8L' && buf[20] === 0x2f) {
+      const bits = buf.readUInt32LE(21);
+      const ancho = (bits & 0x3fff) + 1;
+      const alto = ((bits >> 14) & 0x3fff) + 1;
+      return ancho > 0 && alto > 0 ? { ext: 'webp', ancho, alto } : null;
+    }
+    return null;
+  }
+
+  // JPEG: 0xFF 0xD8 + búsqueda de marcador SOF0/SOF1/SOF2
+  if (buf[0] === 0xff && buf[1] === 0xd8) {
+    let i = 2;
+    while (i + 9 < buf.length) {
+      if (buf[i] !== 0xff) {
+        i++;
+        continue;
+      }
+      const marker = buf[i + 1];
+      if (marker === 0xd9 || marker === 0xda) break;
+      if (marker === 0xc0 || marker === 0xc1 || marker === 0xc2) {
+        const alto = buf.readUInt16BE(i + 5);
+        const ancho = buf.readUInt16BE(i + 7);
+        return ancho > 0 && alto > 0 ? { ext: 'jpg', ancho, alto } : null;
+      }
+      if (i + 3 >= buf.length) break;
+      const len = buf.readUInt16BE(i + 2);
+      if (len < 2) break;
+      i += 2 + len;
+    }
+  }
+  return null;
+};
+
 /** Calcula los pasos de las escenas animadas y los datos de sus animaciones; la plantilla no puede ejecutar código. */
 export const agregarTrazas = (g: GuionCodigo): GuionCodigo => ({
   ...g,
@@ -640,6 +700,61 @@ export const agregarTrazas = (g: GuionCodigo): GuionCodigo => ({
     return e.animacion ? { ...conTraza, animacion: calcularAnimacion(conTraza) } : conTraza;
   }),
 });
+
+/** Medidas reales de una imagen de public/ (png, jpg o webp); undefined si no existe o es un video. */
+/** ffprobe que trae Remotion para esta plataforma (no hace falta instalar nada). */
+const rutaFfprobe = () => {
+  const dir = path.join(RAIZ, 'node_modules', '@remotion');
+  if (!existsSync(dir)) return undefined;
+  for (const d of readdirSync(dir).filter((x) => x.startsWith('compositor-'))) {
+    for (const nombre of ['ffprobe.exe', 'ffprobe']) {
+      const f = path.join(dir, d, nombre);
+      if (existsSync(f)) return f;
+    }
+  }
+  return undefined;
+};
+
+/** Tamaño de un clip de video con ffprobe (ya girado si el video trae rotación). Sin ffprobe o si falla: undefined. */
+export const medidasVideo = (archivo: string) => {
+  const ffprobe = rutaFfprobe();
+  if (!ffprobe) return undefined;
+  const r = spawnSync(ffprobe, ['-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height:stream_side_data=rotation', '-of', 'json', archivo], { encoding: 'utf8' });
+  if (r.status !== 0) return undefined;
+  try {
+    const s = JSON.parse(r.stdout).streams?.[0];
+    if (!s?.width || !s?.height) return undefined;
+    const rot = Math.abs(Number(s.side_data_list?.[0]?.rotation ?? 0)) % 180 === 90;
+    return rot ? { ancho: s.height as number, alto: s.width as number } : { ancho: s.width as number, alto: s.height as number };
+  } catch {
+    return undefined;
+  }
+};
+
+export const medidasDeArchivo = (rutaPublica: string, dirPublico = path.join(RAIZ, 'public')) => {
+  const f = path.join(dirPublico, rutaPublica);
+  if (!existsSync(f)) return undefined;
+  if (/\.(mp4|webm|mov)$/i.test(f)) return medidasVideo(f);
+  if (!/\.(png|jpe?g|webp)$/i.test(f)) return undefined;
+  const m = medidasImagen(readFileSync(f));
+  return m ? { ancho: m.ancho, alto: m.alto } : undefined;
+};
+
+/** Agrega el tamaño real de cada foto de los visuales `imagen`, para que la plantilla la encuadre sin deformarla. */
+export const agregarMedidas = (g: GuionCodigo, dirPublico?: string): GuionCodigo => {
+  const conMedidas = <V extends Visual | undefined>(v: V): V =>
+    v && v.tipo === 'imagen'
+      ? ({ ...v, imagenes: v.imagenes.map((im) => ({ ...im, medidas: im.medidas ?? medidasDeArchivo(im.src, dirPublico) })) } as V)
+      : v;
+  return {
+    ...g,
+    gancho: { ...g.gancho, visual: conMedidas(g.gancho.visual) },
+    escenas: g.escenas.map((e) => (e.visual ? { ...e, visual: conMedidas(e.visual) } : e)),
+  };
+};
+
+/** Lo que la plantilla del canal código necesita y no puede calcular sola: pasos del código y tamaño de las fotos. */
+export const prepararGuionCodigo = (g: GuionCodigo): GuionCodigo => agregarMedidas(agregarTrazas(g));
 
 /**
  * Revisa que la salida de cada escena sea la que imprime su código y que todo quepa en pantalla.

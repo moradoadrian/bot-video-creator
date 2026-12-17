@@ -42,19 +42,30 @@ import { Transicion } from './components/Transicion';
 import { LightLeakCine, presentacionCorte } from './components/TransicionesCine';
 import { MicroLottie } from './components/MicroLottie';
 import { Particulas, squash } from './components/Movimiento';
-import { ANTES, DESPUES, DESPUES_CIERRE, botonSeguir, insignia, piezaLlegada, piezaSalida, rayaGancho } from './transiciones';
-import { MITAD_TRANS, TRANS_CINE_FRAMES, duracionSecuenciaTransicion } from './transicionesCine';
+import { ANTES, DESPUES, DESPUES_CIERRE, botonSeguir, insignia, insigniaNoticia, piezaLlegada, piezaSalida, rayaGancho } from './transiciones';
+import { MITAD_TRANS, TRANS_CINE_FRAMES, duracionSecuenciaTransicion, planDeCortes } from './transicionesCine';
+import { presentacionDeTipo } from './components/TransicionesCine';
+import { PERFILES, PerfilTematica, acentosDeBloques, detectarTematica, paletaDeBloque } from './tematica';
+import { FIN_CONTENIDO, disposicionEscena, lineasTitulo, maquetaDe } from './composicion';
+import { EncabezadoNoticia } from './components/noticia/Encabezado';
+import { COLUMNA_CENTRADA,
+  COLUMNA_CIERRE_CUERPO, COLUMNA_CON_PRESENTADOR, Presentador, SubtituloNoticia } from './components/noticia/Voz';
+import { ListaEditorial } from './components/noticia/ListaEditorial';
+import { MazoTarjetas, MosaicoTarjetas, formatoTarjetas } from './components/noticia/TarjetasNoticia';
+import { FondoFoto, FotoProtagonista, fondoDeFotos, usaFotoProtagonista } from './components/noticia/FotoProtagonista';
+import { CierreNoticia, T_BOTON_CIERRE } from './components/noticia/Cierre';
 import { FPS as FPS_VIDEO } from './bloques';
 
 const fijar01 = (x: number) => Math.min(1, Math.max(0, x));
 import { agruparPalabras, esClave, esPalabraFuerte, indiceActual, palabrasClave } from './subtitulos';
 import { VisualVista } from './components/Visual';
+import { TituloPorPalabras } from './components/Titulares';
 import { Gala } from './components/Gala';
 import { conRelleno, golpesDeCamara, reencuadre, zoomCamara } from './camara';
 import { BarridoLuz, Polvo, PostProceso } from './components/Produccion';
 import { BANCO, sonidosDeImpacto, sonidosDeVisual, tramosDeVoz, volumenAmbienteSidechain } from './sonidosNoticia';
 import { duracionTecleo, iniciosDeLinea, lineaDelCursor, momentosDeTecla, visiblesPorLinea } from './tecleo';
-import { clavesDe, momentosClave, tiemposFrase, ventanaImpacto } from './momentos';
+import { tiemposDeVisual, ventanaDeImpacto } from './momentos';
 import { TextoCinetico, pesoImpacto } from './components/TextoCinetico';
 import { ATMOSFERAS, ClimaFondo, EDITORIAL, FONDO, MONO, SIN_LIGADURAS, TABULAR, TENUE, TEXTO, TINTA, TITULO, segAFrames } from './temaCodigo';
 import { CodigoProps, ConfigPersonaje, EscenaCodigo, Palabra, Visual } from './types';
@@ -99,7 +110,7 @@ const climaDeEscenas = (escenas: EscenaCodigo[]): ClimaFondo => {
  * Fondo de estudio vivo pero sobrio: lavado cenital volumétrico, manchas suaves de color,
  * cuadrícula de puntos con foco radial (spotlight) y símbolos muy tenues en profundidad.
  */
-const Fondo: React.FC<{ colores: string[]; clima: ClimaFondo }> = ({ colores, clima }) => {
+const Fondo: React.FC<{ colores: string[]; clima: ClimaFondo; glifos?: string[] }> = ({ colores, clima, glifos }) => {
   const frame = useCurrentFrame();
   const { fps, width, height } = useVideoConfig();
   const t = frame / fps;
@@ -208,7 +219,9 @@ const Fondo: React.FC<{ colores: string[]; clima: ClimaFondo }> = ({ colores, cl
         </g>
 
         {/* Fichas/teclas minimalistas de sintaxis flotando hacia arriba con profundidad */}
-        {FICHAS_DEV.map((f, i) => {
+        {FICHAS_DEV.map((f0, i) => {
+          // En noticias los símbolos van con el tema (IA, ciberseguridad, videojuegos…)
+          const f = glifos?.length ? { ...f0, texto: glifos[i % glifos.length] } : f0;
           const y = height + 110 - ((f.y + t * f.vel) % (height + 220));
           const x = f.x + Math.sin(t * 0.42 + i * 1.5) * 16;
           const rot = Math.sin(t * 0.35 + i * 1.9) * 5 + (i % 2 === 0 ? -4 : 4);
@@ -238,7 +251,7 @@ const Fondo: React.FC<{ colores: string[]; clima: ClimaFondo }> = ({ colores, cl
                 fillOpacity={0.85}
                 fontFamily={MONO}
                 fontWeight={700}
-                fontSize={Math.round(21 * f.escala)}
+                fontSize={Math.round((f.texto.length > 3 ? 18 : 21) * f.escala)}
               >
                 {f.texto}
               </text>
@@ -412,8 +425,7 @@ const Subtitulo: React.FC<{
 };
 
 /** Momentos en que aparece cada elemento de un diagrama (igual que en VisualVista). */
-const tiemposVisual = (v: Visual, narracion: string, duracionSeg: number, palabras?: Palabra[]) =>
-  momentosClave(clavesDe(v), narracion, duracionSeg, palabras).map((m) => Math.max(0.05, m.t - 0.15));
+const tiemposVisual = tiemposDeVisual;
 
 /**
  * Zoom lento, golpes en los momentos clave y una deriva suave para que la toma nunca esté quieta.
@@ -455,128 +467,6 @@ const Camara: React.FC<{ duracionSeg: number; golpes: number[]; dinamico?: boole
     >
       {children}
     </AbsoluteFill>
-  );
-};
-
-/** La palabra que se remarca en el gancho: la que trae un número, o si no la más larga. */
-const palabraFuerte = (palabras: string[]) => {
-  const conNumero = palabras.findIndex((p) => /\d/.test(p));
-  if (conNumero >= 0) return conNumero;
-  let mejor = -1;
-  palabras.forEach((p, i) => {
-    if (p.replace(/[^\p{L}]/gu, '').length >= 5 && (mejor < 0 || p.length > palabras[mejor].length)) mejor = i;
-  });
-  return mejor;
-};
-
-/**
- * Elige qué palabra adopta el contraste editorial en serif itálica (Instrument Serif):
- * si la palabra fuerte es alfabética (sin números/siglas cortas), ella misma lleva el serif itálico;
- * si la palabra fuerte es un número o sigla (p. ej. "2026" o "3D"), la palabra alfabética más larga
- * aporta el contraste editorial en tinta clara mientras el número queda en geométrica bold.
- */
-const indiceEditorial = (palabras: string[], fuerte: number): number => {
-  const esAlfabetica = (p: string) => {
-    const letras = p.replace(/[^\p{L}]/gu, '');
-    return letras.length >= 4 && !/\d/.test(p) && !/^[A-Z0-9]{2,4}$/.test(p.replace(/[^A-Za-z0-9]/g, ''));
-  };
-  if (fuerte >= 0 && esAlfabetica(palabras[fuerte])) return fuerte;
-  let mejor = -1;
-  palabras.forEach((p, i) => {
-    if (i !== fuerte && esAlfabetica(p) && p.replace(/[^\p{L}]/gu, '').length >= 5) {
-      if (mejor < 0 || p.length > palabras[mejor].length) mejor = i;
-    }
-  });
-  return mejor;
-};
-
-const easeExpoOut = (x: number) => (x >= 1 ? 1 : x <= 0 ? 0 : 1 - 2 ** (-10 * x));
-
-/**
- * Revelación editorial por palabras (masked slide-up con desaceleración Expo Out):
- * combina Bricolage Grotesque compacta con acento en serif itálica (Instrument Serif)
- * cuando `editorial` está activo (noticias tech).
- */
-const TituloPorPalabras: React.FC<{
-  texto: string;
-  acento: string;
-  style: React.CSSProperties;
-  sinRaya?: boolean;
-  conRaya?: boolean;
-  editorial?: boolean;
-}> = ({ texto, acento, style, sinRaya, conRaya = true, editorial = false }) => {
-  const frame = useCurrentFrame();
-  const { fps } = useVideoConfig();
-  const palabras = texto.split(/\s+/).filter(Boolean);
-  const fuerte = palabraFuerte(palabras);
-  const serifIdx = editorial ? indiceEditorial(palabras, fuerte) : -1;
-  // Adelantado: la primera palabra ya aparece desde el cuadro 0
-  const ADELANTO = 5;
-  const RETRASO = 2.2;
-  const DUR_PALABRA = 14;
-  const tFin = Math.round(palabras.length * RETRASO) + 2;
-  const raya = easeExpoOut((frame - tFin) / 14);
-  return (
-    <div style={{ letterSpacing: '-0.035em', ...style }}>
-      {palabras.map((p, i) => {
-        const f = frame + ADELANTO - i * RETRASO;
-        const s = f < 0 ? 0 : easeExpoOut(f / DUR_PALABRA);
-        const falta = 1 - s;
-        const esFuerte = i === fuerte;
-        const esSerif = i === serifIdx;
-        const golpe = esFuerte && f > 0 ? Math.exp(-Math.max(0, f - 5) / 6) * Math.max(0, Math.sin(Math.min(f, 15) / 3)) * 0.045 : 0;
-        return (
-          <React.Fragment key={i}>
-            <span
-              style={{
-                display: 'inline-block',
-                overflow: 'hidden',
-                verticalAlign: 'baseline',
-                paddingTop: '0.1em',
-                paddingBottom: '0.18em',
-                paddingRight: esSerif ? '0.08em' : undefined,
-                marginTop: '-0.1em',
-                marginBottom: '-0.18em',
-                marginRight: esSerif ? '-0.06em' : undefined,
-              }}
-            >
-              <span
-                style={{
-                  display: 'inline-block',
-                  opacity: Math.min(1, s * 2.4),
-                  fontFamily: esSerif ? EDITORIAL : undefined,
-                  fontStyle: esSerif ? 'italic' : undefined,
-                  fontWeight: esSerif ? 400 : undefined,
-                  fontSize: esSerif ? '1.16em' : undefined,
-                  letterSpacing: esSerif ? '-0.01em' : undefined,
-                  ...(esFuerte && /\d/.test(p) ? TABULAR : {}),
-                  color: esFuerte ? acento : undefined,
-                  textShadow: esFuerte ? `0 0 32px ${acento}4D` : 'none',
-                  transform: `translateY(${falta * 108}%) scale(${1 + golpe})`,
-                  transformOrigin: 'left bottom',
-                }}
-              >
-                {p}
-              </span>
-            </span>{' '}
-          </React.Fragment>
-        );
-      })}
-      {/* Al final del gancho la raya despega y se convierte en el número de la primera escena */}
-      {conRaya && (
-        <div
-          style={{
-            height: 14,
-            width: 320 * raya,
-            borderRadius: 7,
-            background: `linear-gradient(90deg, ${acento}CC, ${acento})`,
-            boxShadow: `0 0 22px ${acento}55`,
-            marginTop: 22,
-            opacity: sinRaya ? 0 : 1,
-          }}
-        />
-      )}
-    </div>
   );
 };
 
@@ -980,7 +870,9 @@ const BloqueVista: React.FC<{
   sonidos?: boolean;
   /** Video de noticias: cambios de toma, salida y entrada con zoom, barridos de luz. */
   dinamico?: boolean;
-}> = ({ b, acento, paleta, total, duracionSeg, handle, ctaSecundario, archivo, audio, palabras, personaje, sonidos, dinamico }) => {
+  /** Noticias: perfil visual de la temática (etiqueta, símbolos, colores). */
+  tema?: PerfilTematica;
+}> = ({ b, acento, paleta, total, duracionSeg, handle, ctaSecundario, archivo, audio, palabras, personaje, sonidos, dinamico, tema }) => {
   const frame = useCurrentFrame();
   const { fps, durationInFrames } = useVideoConfig();
   // Alrededor del corte el contenido se retira (sale) o llega (entra) mientras la pieza de la transición viaja
@@ -1008,6 +900,15 @@ const BloqueVista: React.FC<{
     <div style={{ position: 'absolute', top, left: todoAncho ? 0 : 50, width: ancho, height: alto }}>
       {v.tipo === 'gala' ? (
         <Gala visual={v} narracion={b.narracion} duracionSeg={duracionSeg} palabras={palabras} completo={b.tipo === 'gancho'} />
+      ) : dinamico && v.tipo === 'tarjetas' && formatoTarjetas(v.items.length, !!v.etiquetas, b.tipo === 'escena' ? b.numero : 1) ? (
+        // Noticias: 2 o 3 puntos alternan lista numerada y mazo según la escena; 4 a 6, mosaico
+        (() => {
+          const props = { items: v.items, ms: tiemposVisual(v, b.narracion, duracionSeg, palabras), c: { frame, fps, t: frame / fps }, paleta, acento, ancho, alto };
+          const formato = formatoTarjetas(v.items.length, !!v.etiquetas, b.tipo === 'escena' ? b.numero : 1);
+          return formato === 'mazo' ? <MazoTarjetas {...props} /> : formato === 'mosaico' ? <MosaicoTarjetas {...props} /> : <ListaEditorial {...props} />;
+        })()
+      ) : dinamico && usaFotoProtagonista(v) ? (
+        <FotoProtagonista v={v} ms={tiemposVisual(v, b.narracion, duracionSeg, palabras)} c={{ frame, fps, t: frame / fps }} acento={acento} ancho={ancho} alto={alto} duracionSeg={duracionSeg} />
       ) : (
         <VisualVista visual={v} narracion={b.narracion} duracionSeg={duracionSeg} palabras={palabras} paleta={paleta} acento={acento} ancho={ancho} alto={alto} />
       )}
@@ -1026,22 +927,28 @@ const BloqueVista: React.FC<{
    * Detrás va un fondo cercano y delante un primer plano, cada uno a otra velocidad (parallax).
    */
   // Golpe de texto (noticias): cuándo dice la voz cada palabra de la frase y cuánto se queda en pantalla
-  const impacto = (() => {
-    if (!dinamico || b.tipo !== 'escena' || !b.impacto) return null;
-    const ts = tiemposFrase(b.impacto.frase, b.narracion, duracionSeg, palabras);
-    if (!ts) return null;
-    const { desde, hasta } = ventanaImpacto(ts, palabras);
-    // Si cae encima de algo del visual que está apareciendo, no se muestra: taparía lo que la voz está señalando
-    if (b.visual && tiemposVisual(b.visual, b.narracion, duracionSeg, palabras).some((m) => m > desde && m < hasta)) return null;
-    // Nunca encima de la salida hacia la escena siguiente
-    return { ...b.impacto, ts, desde, hasta: Math.min(hasta, duracionSeg - 0.35) };
-  })();
+  // Si cae encima de algo del visual que está apareciendo, no se muestra: taparía lo que la voz está señalando
+  const impacto = dinamico && b.tipo === 'escena' ? ventanaDeImpacto(b, duracionSeg, palabras) : null;
   const velo = impacto ? pesoImpacto(frame / fps, impacto.desde, impacto.hasta) : 0;
 
   // La gala llena la pantalla: sin las capas de símbolos de código
   const esGala = b.tipo !== 'cierre' && b.visual?.tipo === 'gala';
+  // Noticias con foto protagonista: la propia foto, desenfocada, da profundidad a todo el fondo
+  const fondoFoto =
+    dinamico && b.tipo !== 'cierre' && b.visual && usaFotoProtagonista(b.visual)
+      ? fondoDeFotos(b.visual, tiemposVisual(b.visual, b.narracion, duracionSeg, palabras))
+      : null;
 
-  const conCamara = (momentos: number[], escenario: React.ReactNode, tamPersonaje: number, dy = 0, gestos: Gesto[] = [], ocultarAvatar = false) => {
+  /** `fijo`: lo que no se mueve con la cámara (el encabezado de las noticias), para que el titular nunca se acerque al borde. */
+  const conCamara = (
+    momentos: number[],
+    escenario: React.ReactNode,
+    tamPersonaje: number,
+    dy = 0,
+    gestos: Gesto[] = [],
+    ocultarAvatar = false,
+    fijo?: React.ReactNode,
+  ) => {
     // Al salir del golpe de texto la cámara ya está en otra toma, como si hubiera un corte
     const base = golpesDeCamara([...momentos, ...(impacto ? [impacto.hasta - 0.15] : [])], duracionSeg);
     // En noticias nunca pasan más de ~3 s sin un cambio de toma
@@ -1058,11 +965,13 @@ const BloqueVista: React.FC<{
             opacity: llega * (1 - sale * 0.7),
           }}
         />
+        {fondoFoto && <FondoFoto {...fondoFoto} />}
         {!esGala && <FondoCercano camara={mov} semilla={semilla} colores={paleta} />}
         <Camara duracionSeg={duracionSeg} golpes={golpes} dinamico={dinamico} velo={velo}>
           <AbsoluteFill style={transicionContenido}>{escenario}</AbsoluteFill>
           {dinamico && <BarridoLuz en={golpes} />}
         </Camara>
+        {fijo && <AbsoluteFill style={{ filter: velo > 0.01 ? `blur(${(9 * velo).toFixed(2)}px)` : undefined, opacity: 1 - 0.4 * velo }}>{fijo}</AbsoluteFill>}
         {!esGala && <PrimerPlano camara={mov} semilla={semilla} colores={paleta} />}
         {impacto && (
           <>
@@ -1072,6 +981,8 @@ const BloqueVista: React.FC<{
             {sonidos && sonidosDeImpacto(impacto.frase, impacto.ts, impacto.resaltar, fps).map((x) => <Efectos key={x.archivo} {...x} />)}
           </>
         )}
+        {/* En noticias el subtítulo y el presentador los dibuja la capa de voz, fuera de las transiciones */}
+        {!dinamico && (
         <Subtitulo
           ocultar={velo}
           ocultarAvatar={ocultarAvatar}
@@ -1084,11 +995,14 @@ const BloqueVista: React.FC<{
           semilla={semilla}
           {...voz}
         />
+        )}
       </AbsoluteFill>
     );
   };
 
   if (b.tipo === 'escena') {
+    // Noticias: la maqueta (tamaño del titular y espacio del visual) depende de lo que muestra la escena
+    const disp = dinamico ? disposicionEscena(b.titulo, b.visual) : null;
     const conAnimacion = tieneAnimacion(b);
     const ritmo = ritmoConAnimacion(b, duracionSeg, palabras);
     const plan = conAnimacion ? planAnimacion(b, duracionSeg, palabras) : null;
@@ -1207,6 +1121,12 @@ const BloqueVista: React.FC<{
       momentos,
       <>
         {b.visual?.tipo === 'gala' && visual(b.visual, 0, 1920)}
+        {dinamico && disp ? (
+          <>
+            {b.visual && b.visual.tipo !== 'gala' && visual(b.visual, disp.visual.top, disp.visual.alto)}
+          </>
+        ) : (
+        <>
         <div style={{ position: 'absolute', top: 205, left: 70, right: 160, display: 'flex', alignItems: 'center', gap: 24 }}>
           <div
             style={{
@@ -1263,10 +1183,14 @@ const BloqueVista: React.FC<{
         ) : b.visual && b.visual.tipo !== 'gala' ? (
           b.visual.tipo === 'recorrido' ? visual(b.visual, 350, 940) : visual(b.visual, 390, 900)
         ) : null}
+        </>
+        )}
       </>,
       200,
       escena?.encuadre.dy ?? 0,
       gestosEscena(),
+      false,
+      dinamico && disp ? <EncabezadoNoticia numero={b.numero} total={total} titulo={b.titulo} tema={tema?.etiqueta ?? 'Tecnología'} acento={acento} disp={disp} /> : undefined,
     );
   }
 
@@ -1348,7 +1272,10 @@ const BloqueVista: React.FC<{
         {sonidos && (dinamico || esVs || esShock) && <Efectos en={[0]} archivo="subdrop.wav" volumen={0.28} frames={18} />}
 
         <div style={{ position: 'absolute', top: 210, left: 70, right: 160, display: 'flex', flexDirection: 'column', gap: 34 }}>
-          <EtiquetaGlitch texto={`// ${b.etiqueta ?? 'JavaScript desde cero'}`} color={acento} />
+          <EtiquetaGlitch
+            texto={`// ${dinamico && tema ? (b.etiqueta ?? 'Noticia').replace(/^Noticia/, tema.etiqueta) : (b.etiqueta ?? 'JavaScript desde cero')}`}
+            color={acento}
+          />
           <TituloPorPalabras
             sinRaya={frame >= durationInFrames - ANTES}
             editorial={dinamico}
@@ -1360,7 +1287,15 @@ const BloqueVista: React.FC<{
             <CodigoTecleado codigo={conCodigo} duracionSeg={duracionSeg} acento={acento} sonidos={sonidos} lenguaje={lenguajeDeArchivo(b.archivo ?? archivo)} />
           )}
         </div>
-        {b.visual && b.visual.tipo !== 'gala' && visual(b.visual, 790, 480)}
+        {b.visual &&
+          b.visual.tipo !== 'gala' &&
+          (dinamico
+            ? (() => {
+                // En noticias el visual del gancho empieza donde termina el titular: sin hueco muerto en medio
+                const top = Math.min(790, 210 + 84 + Math.round(lineasTitulo(b.titulo.length, 112, 850) * 112 * 0.94) + 92);
+                return visual(b.visual, top, Math.min(700, FIN_CONTENIDO - top));
+              })()
+            : visual(b.visual, 790, 480))}
         {/* Momento estelar en 3D: el logo se arma bajo el título (si el gancho no trae diagrama) */}
         {!b.visual && (
           <div style={{ position: 'absolute', left: 380, top: 950, width: 540, height: 320 }}>
@@ -1372,6 +1307,28 @@ const BloqueVista: React.FC<{
       0,
       // En el gancho saluda
       [{ t: 0.25, pose: 'saluda' }],
+    );
+  }
+
+  if (dinamico) {
+    // Noticias: cierre de marca con la pregunta del video como comentario (o encuesta) y el retrato de DevMorado
+    return conCamara(
+      [T_BOTON_CIERRE],
+      <>
+        <CierreNoticia
+          pregunta={b.titulo}
+          acento={acento}
+          paleta={paleta}
+          handle={handle}
+          frase={ctaSecundario}
+          personaje={personaje && personaje.animado !== true ? personaje : undefined}
+        />
+        {sonidos && <Efectos en={[T_BOTON_CIERRE]} archivo="pop.wav" volumen={0.4} frames={4} />}
+      </>,
+      220,
+      0,
+      [],
+      true,
     );
   }
 
@@ -1592,6 +1549,90 @@ const Ambiente: React.FC<{
   return <Audio src={staticFile(archivo)} loop volume={volumenEn} />;
 };
 
+/** Momentos en que el presentador reacciona: cuando entra algo del visual, separados al menos 2 s y máximo tres. */
+const reaccionesDe = (b: Bloque, duracionSeg: number, palabras?: Palabra[]) => {
+  if (b.tipo !== 'escena' || !b.visual || b.visual.tipo === 'recorrido' || b.visual.tipo === 'gala') return [];
+  const out: number[] = [];
+  for (const t of tiemposVisual(b.visual, b.narracion, duracionSeg, palabras)) {
+    if (t > 0.6 && t < duracionSeg - 0.8 && (!out.length || t - out[out.length - 1] >= 2)) out.push(t);
+  }
+  return out.slice(0, 3);
+};
+
+const VozBloque: React.FC<{
+  b: Bloque;
+  i: number;
+  n: number;
+  acento: string;
+  duracionSeg: number;
+  audio?: string;
+  palabras?: Palabra[];
+  personaje?: ConfigPersonaje;
+}> = ({ b, i, n, acento, duracionSeg, audio, palabras, personaje }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const impacto = b.tipo === 'escena' ? ventanaDeImpacto(b, duracionSeg, palabras) : null;
+  const ocultar = impacto ? pesoImpacto(frame / fps, impacto.desde, impacto.hasta) : 0;
+  const conPresentador = b.tipo !== 'cierre' && !!personaje;
+  return (
+    <AbsoluteFill style={{ pointerEvents: 'none' }}>
+      <SubtituloNoticia
+        texto={b.narracion}
+        duracionSeg={duracionSeg}
+        acento={acento}
+        claves={palabrasClave(b)}
+        palabras={palabras}
+        ocultar={ocultar}
+        columna={conPresentador ? COLUMNA_CON_PRESENTADOR : b.tipo === 'cierre' && personaje?.cuerpo ? COLUMNA_CIERRE_CUERPO : COLUMNA_CENTRADA}
+      />
+      {conPresentador && (
+        <Presentador
+          config={personaje}
+          audio={audio}
+          acento={acento}
+          tamDesde={176}
+          tam={i === 0 ? 176 : 150}
+          entra={i === 0}
+          sale={i === n - 2}
+          reacciones={reaccionesDe(b, duracionSeg, palabras)}
+          ocultar={ocultar}
+        />
+      )}
+    </AbsoluteFill>
+  );
+};
+
+/**
+ * Noticias: subtítulos y presentador en una capa propia, alineada con el audio de cada bloque y fuera de
+ * las transiciones de escena: en los cortes no salen volando con la escena y siempre están en el mismo sitio.
+ */
+const CapaVoz: React.FC<{
+  bloques: Bloque[];
+  frames: number[];
+  inicios: number[];
+  acentos: string[];
+  timing: CodigoProps['timing'];
+  slug: string;
+  personaje?: ConfigPersonaje;
+}> = ({ bloques, frames, inicios, acentos, timing, slug, personaje }) => (
+  <>
+    {bloques.map((b, i) => (
+      <Sequence key={`capa-voz-${i}`} from={inicios[i]} durationInFrames={frames[i]} name={`voz-${i}`}>
+        <VozBloque
+          b={b}
+          i={i}
+          n={bloques.length}
+          acento={acentos[i]}
+          duracionSeg={timing.duraciones[i]}
+          audio={timing.conAudio ? staticFile(`audio/${slug}/bloque-${i}.mp3`) : undefined}
+          palabras={timing.palabras?.[i]}
+          personaje={personaje}
+        />
+      </Sequence>
+    ))}
+  </>
+);
+
 export const CodigoVideo: React.FC<CodigoProps> = ({ guion, timing, marca }) => {
   const primeraConCodigo = guion.escenas.find((e) => e.codigo);
   const bloques: Bloque[] = [
@@ -1603,8 +1644,16 @@ export const CodigoVideo: React.FC<CodigoProps> = ({ guion, timing, marca }) => 
   const archivo = `${guion.slug.split('-').slice(0, 3).join('-')}.js`;
   // Noticias: ninguna escena trae código. Solo ellas llevan el acabado dinámico completo
   const dinamico = !guion.escenas.some((e) => e.codigo);
-  const clima = climaDeEscenas(guion.escenas);
+  // Noticias: la temática decide colores, símbolos del fondo, etiqueta y cortes; el canal código sigue igual
+  const perfil = dinamico ? PERFILES[detectarTematica(guion)] : null;
+  const climaBase = climaDeEscenas(guion.escenas);
+  const clima = perfil && climaBase !== 'crimson' ? perfil.clima : climaBase;
   const inicios = frames.reduce<number[]>((acc, f) => [...acc, (acc[acc.length - 1] ?? 0) + f], [0]);
+  const acentos = perfil ? acentosDeBloques(perfil, bloques.length) : bloques.map((_, i) => marca.colores[i % marca.colores.length]);
+  const paletas = bloques.map((_, i) =>
+    perfil ? paletaDeBloque(perfil, acentos[i], marca.colores) : marca.colores.map((__, k) => marca.colores[(i + 1 + k) % marca.colores.length]),
+  );
+  const cortes = perfil ? planDeCortes(perfil.cortes, bloques.slice(1).map((b) => (b.tipo === 'cierre' ? null : maquetaDe(b.visual)))) : [];
 
   return (
     <AbsoluteFill>
@@ -1617,7 +1666,7 @@ export const CodigoVideo: React.FC<CodigoProps> = ({ guion, timing, marca }) => 
           archivo={archivoAmbiente(guion.escenas)}
         />
       )}
-      <Fondo colores={marca.colores} clima={clima} />
+      <Fondo colores={marca.colores} clima={clima} glifos={perfil?.glifos} />
       <Polvo colores={marca.colores} />
       {dinamico ? (
         <>
@@ -1639,24 +1688,25 @@ export const CodigoVideo: React.FC<CodigoProps> = ({ guion, timing, marca }) => 
                     >
                       <BloqueVista
                         b={b}
-                        acento={marca.colores[i % marca.colores.length]}
-                        paleta={marca.colores.map((_, k) => marca.colores[(i + 1 + k) % marca.colores.length])}
+                        acento={acentos[i]}
+                        paleta={paletas[i]}
                         total={guion.escenas.length}
                         duracionSeg={timing.duraciones[i]}
                         handle={marca.handle}
-                        ctaSecundario={marca.ctaSecundario}
+                        ctaSecundario={marca.ctaNoticias ?? marca.ctaSecundario}
                         archivo={archivo}
                         audio={audio}
                         palabras={timing.palabras?.[i]}
                         personaje={marca.personaje}
                         sonidos={marca.sonidos}
                         dinamico={dinamico}
+                        tema={perfil ?? undefined}
                       />
                     </Sequence>
                   </TransitionSeries.Sequence>
                   {i < bloques.length - 1 && (
                     <TransitionSeries.Transition
-                      presentation={presentacionCorte(i, bloques.length - 1)}
+                      presentation={presentacionDeTipo(cortes[i], acentos[i + 1])}
                       timing={linearTiming({ durationInFrames: TRANS_CINE_FRAMES, easing: Easing.bezier(0.76, 0, 0.24, 1) })}
                     />
                   )}
@@ -1670,6 +1720,7 @@ export const CodigoVideo: React.FC<CodigoProps> = ({ guion, timing, marca }) => 
                 <Audio src={staticFile(`audio/${guion.slug}/bloque-${i}.mp3`)} />
               </Sequence>
             ))}
+          <CapaVoz bloques={bloques} frames={frames} inicios={inicios} acentos={acentos} timing={timing} slug={guion.slug} personaje={marca.personaje} />
         </>
       ) : (
         bloques.map((b, i) => {
@@ -1699,19 +1750,17 @@ export const CodigoVideo: React.FC<CodigoProps> = ({ guion, timing, marca }) => 
       )}
       {/* Viñeta y grano encima de las escenas para cohesionar tarjetas, capturas y texto */}
       <PostProceso />
-      <Progreso frames={frames} colores={marca.colores} />
+      <Progreso frames={frames} colores={perfil ? acentos : marca.colores} />
       {/* En cada corte una pieza viaja de un bloque al siguiente; va al final para quedar encima de todo */}
       {bloques.slice(1).map((b, k) => {
         const i = k + 1;
         const previo = bloques[i - 1];
         const corte = frames.slice(0, i).reduce((a, f) => a + f, 0);
         const despues = b.tipo === 'cierre' ? DESPUES_CIERRE : DESPUES;
-        const color = (n: number) => marca.colores[n % marca.colores.length];
-        const desde =
-          previo.tipo === 'escena'
-            ? insignia(previo.numero, guion.escenas.length, previo.titulo)
-            : rayaGancho(previo.titulo);
-        const hacia = b.tipo === 'escena' ? insignia(b.numero, guion.escenas.length, b.titulo) : botonSeguir();
+        const color = (n: number) => acentos[n];
+        const placa = (n: number, titulo: string) => (dinamico ? insigniaNoticia(n, guion.escenas.length) : insignia(n, guion.escenas.length, titulo));
+        const desde = previo.tipo === 'escena' ? placa(previo.numero, previo.titulo) : rayaGancho(previo.titulo);
+        const hacia = b.tipo === 'escena' ? placa(b.numero, b.titulo) : botonSeguir();
         return (
           <Sequence key={`transicion-${i}`} from={corte - ANTES} durationInFrames={ANTES + despues + 5} name={`transicion-${i}`}>
             <Transicion

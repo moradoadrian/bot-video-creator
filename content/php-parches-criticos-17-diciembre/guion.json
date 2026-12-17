@@ -1,0 +1,71 @@
+{
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "slug": "php-parches-criticos-17-diciembre",
+  "tema": "PHP publica parches de seguridad críticos el 17 de diciembre de 2026 para todas las versiones con soporte",
+  "etiqueta": "Alerta PHP",
+  "portada": { "titulo": "Actualiza PHP HOY", "frase": "Parche crítico" },
+  "gancho": {
+    "titulo": "Si usas PHP, actualiza hoy",
+    "narracion": "Si tu sitio corre en PHP, para lo que estás haciendo. Acaban de salir parches de seguridad críticos, y afectan a todas las versiones con soporte.",
+    "visual": { "tipo": "alerta", "nivel": "peligro", "titulo": "Parche crítico de PHP", "texto": "Todas las versiones con soporte están afectadas", "boton": "Actualizar", "clave": "críticos" }
+  },
+  "escenas": [
+    {
+      "titulo": "El aviso",
+      "narracion": "Ayer el equipo de seguridad de PHP avisó en su sitio oficial: hoy jueves, entre las catorce y las catorce treinta UTC, saldrían parches para todas las versiones. Y la gravedad más alta, crítica.",
+      "visual": { "tipo": "titular", "medio": "php.net", "titular": "Upcoming Critical PHP Security Release", "resumen": "17 de diciembre de 2026, entre 14:00 y 14:30 UTC. Afecta a todas las versiones con soporte.", "clave": "sitio oficial", "subrayar": "Critical", "claveSubrayar": "crítica" }
+    },
+    {
+      "titulo": "Ya salieron",
+      "narracion": "Y ya están aquí. Las versiones nuevas son ocho punto seis punto uno, ocho punto cinco punto catorce, ocho punto cuatro punto veintinueve, ocho punto tres punto treinta y ocho y ocho punto dos punto treinta y siete.",
+      "visual": { "tipo": "tarjetas", "items": [
+        { "texto": "PHP 8.6.1", "icono": "check", "clave": "seis punto uno" },
+        { "texto": "PHP 8.5.14", "icono": "check", "clave": "cinco punto catorce" },
+        { "texto": "PHP 8.4.29", "icono": "check", "clave": "cuatro punto veintinueve" },
+        { "texto": "PHP 8.3.38", "icono": "check", "clave": "tres punto treinta" },
+        { "texto": "PHP 8.2.37", "icono": "check", "clave": "dos punto treinta" }
+      ] }
+    },
+    {
+      "titulo": "¿Cuántos fallos?",
+      "narracion": "Solo en la ocho punto seis corrigieron quince fallos de seguridad, con su propio aviso cada uno.",
+      "visual": { "tipo": "cifra", "valor": 15, "texto": "fallos de seguridad", "detalle": "Corregidos en PHP 8.6.1", "clave": "quince" }
+    },
+    {
+      "titulo": "Qué arreglaron",
+      "narracion": "Hay de todo: una inyección SQL en MySQL con el juego de caracteres gb dieciocho mil treinta, una inyección de comandos con codificaciones antiguas, corrupción de memoria en el módulo de Apache, y un XSS en la página de estado de PHP FPM.",
+      "visual": { "tipo": "tarjetas", "items": [
+        { "texto": "Inyección SQL", "detalle": "MySQL con gb18030", "icono": "base-datos", "clave": "inyección SQL" },
+        { "texto": "Inyección de comandos", "detalle": "Codificaciones antiguas", "icono": "codigo", "clave": "comandos" },
+        { "texto": "Módulo de Apache", "detalle": "Corrupción de memoria", "icono": "servidor", "clave": "Apache" },
+        { "texto": "XSS en PHP-FPM", "detalle": "Página de estado", "icono": "alerta", "clave": "XSS" }
+      ] },
+      "impacto": { "frase": "Hay de todo", "resaltar": "todo" }
+    },
+    {
+      "titulo": "Revisa tu versión",
+      "narracion": "Ojo, sin pánico: los fallos críticos solo aplican con configuraciones poco comunes. Aun así, revisa tu versión con php guion v, y si es menor, actualiza con tu gestor de paquetes, tu hosting o tu imagen de Docker.",
+      "visual": { "tipo": "terminal", "clave": "php guion v", "lineas": [
+        { "texto": "php -v", "tipo": "comando" },
+        { "texto": "PHP 8.5.13 (cli)", "tipo": "error" },
+        { "texto": "# actualiza a 8.5.14", "tipo": "salida" },
+        { "texto": "php -v", "tipo": "comando" },
+        { "texto": "PHP 8.5.14 (cli)", "tipo": "ok" }
+      ] },
+      "impacto": { "frase": "sin pánico", "resaltar": "pánico" }
+    },
+    {
+      "titulo": "Adiós, PHP 8.2",
+      "narracion": "Y un dato más: este es de los últimos parches para PHP ocho punto dos. El treinta y uno de diciembre se queda sin soporte de seguridad. Si sigues ahí, ya toca migrar.",
+      "visual": { "tipo": "alerta", "nivel": "aviso", "titulo": "PHP 8.2 sin soporte", "texto": "El 31 de diciembre de 2026 deja de recibir parches de seguridad", "boton": "Migrar", "clave": "treinta y uno" },
+      "impacto": { "frase": "ya toca migrar", "resaltar": "migrar" }
+    }
+  ],
+  "cierre": {
+    "titulo": "¿Ya actualizaste?",
+    "narracion": "¿Ya actualizaste tus servidores? Compártelo con quien tenga un sitio en PHP, y sígueme en DevMorado."
+  },
+  "descripcion": "PHP publicó hoy, 17 de diciembre de 2026, parches de seguridad críticos: 8.6.1, 8.5.14, 8.4.29, 8.3.38 y 8.2.37. Revisa tu versión con php -v y actualiza. PHP 8.2 queda sin soporte el 31 de diciembre. Fuente: php.net (News Archive 2026 y ChangeLog 8).",
+  "hashtags": ["#php", "#seguridad", "#ciberseguridad", "#programacion", "#backend", "#noticiastech", "#DevMorado"]
+}

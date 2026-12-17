@@ -1,0 +1,151 @@
+{
+  "slug": "mexico-desactiva-25-millones-de-lineas-celulares",
+  "tema": "México desactiva 25 millones de líneas celulares: qué hacer si tu número fue suspendido",
+  "gancho": {
+    "titulo": "¡Suspendieron 25 millones de líneas!",
+    "narracion": "Cerca de veinticinco millones de líneas en México fueron suspendidas por no vincularse a una CURP. ¿Será que la tuya sigue activa?",
+    "visual": {
+      "tipo": "versus",
+      "lados": [
+        {
+          "texto": "Línea suspendida",
+          "detalle": "Sin registro",
+          "icono": "alerta",
+          "clave": "suspendidas"
+        },
+        {
+          "texto": "Línea activa",
+          "detalle": "Vinculada a tu CURP",
+          "icono": "check",
+          "clave": "sigue activa"
+        }
+      ]
+    }
+  },
+  "cierre": {
+    "titulo": "¿Ya vinculaste tu línea?",
+    "narracion": "Dime en los comentarios: ¿ya registraste tu número o te agarró el plazo? Soy DevMorado, y aquí te explico la tecnología sin rollos. Síguenos y no te pierdas la siguiente noticia."
+  },
+  "descripcion": "Según Wired en español, la CRT suspendió cerca de 25 millones de líneas celulares que no se vincularon a una CURP. Te explico cómo registrar tu número y reactivarlo si te lo suspendieron.",
+  "hashtags": [
+    "#mexico",
+    "#celulares",
+    "#CURP",
+    "#registrodelineas",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué pasó?",
+      "narracion": "Según Wired en español, la Comisión Reguladora de Telecomunicaciones informó a principios de este mes que suspendió cerca de veinticinco millones de líneas que no cumplieron con el registro.",
+      "visual": {
+        "tipo": "titular",
+        "medio": "Wired en español",
+        "titular": "México desactiva 25 millones de líneas celulares: qué hacer si tu número fue suspendido",
+        "clave": "Wired en español",
+        "subrayar": "25 millones de líneas",
+        "claveSubrayar": "veinticinco millones de líneas"
+      }
+    },
+    {
+      "titulo": "Los números del registro",
+      "narracion": "La comisión asegura que más de ciento once punto cuatro millones de líneas ya se vincularon, cerca del noventa y dos por ciento de las que se espera registrar. Y el plazo está por terminar.",
+      "visual": {
+        "tipo": "cifra",
+        "valor": 92,
+        "decimales": 0,
+        "prefijo": "",
+        "sufijo": "%",
+        "texto": "Líneas ya vinculadas",
+        "detalle": "Más de 111.4 millones de números",
+        "maximo": 100,
+        "clave": "noventa y dos por ciento"
+      },
+      "impacto": {
+        "frase": "el plazo está por terminar",
+        "resaltar": "plazo"
+      }
+    },
+    {
+      "titulo": "¿Cuáles eran?",
+      "narracion": "Según la comisión, esos números estaban en desuso o eran chips de promociones, regalos o uso temporal. Por ahora, los únicos pendientes son las líneas con terminación nueve.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          {
+            "texto": "En desuso",
+            "detalle": "Sin movimiento",
+            "icono": "reloj",
+            "clave": "desuso"
+          },
+          {
+            "texto": "Chips de promoción",
+            "detalle": "Regalos o temporales",
+            "icono": "carrito",
+            "clave": "promociones"
+          },
+          {
+            "texto": "Terminación 9",
+            "detalle": "Los últimos pendientes",
+            "icono": "alerta",
+            "clave": "terminación nueve"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Cómo vincular tu línea",
+      "narracion": "Puedes hacerlo en persona o a distancia. Necesitas tu INE, pasaporte vigente o CURP biométrica. En línea, la plataforma te pide identificación, prueba de vida y valida todo con tu CURP.",
+      "visual": {
+        "tipo": "recorrido",
+        "pasos": [
+          {
+            "texto": "Identificación",
+            "detalle": "INE, pasaporte o CURP",
+            "icono": "formulario",
+            "clave": "INE"
+          },
+          {
+            "texto": "Prueba de vida",
+            "detalle": "En la plataforma",
+            "icono": "usuario",
+            "clave": "prueba de vida"
+          },
+          {
+            "texto": "Validación CURP",
+            "detalle": "Registro Nacional",
+            "icono": "check",
+            "clave": "valida todo con tu CURP"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Si te suspendieron",
+      "narracion": "Tienes hasta tres intentos para vincular tu línea y un periodo de gracia de setenta y dos horas antes de la suspensión. Si ya te la suspendieron, vincularla la reactiva casi de inmediato.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          {
+            "src": "noticias/mexico-desactiva-25-millones-de-lineas-celulares/foto-1.webp",
+            "texto": "Vincula tu línea",
+            "detalle": "Reactivación casi inmediata"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "reactiva casi de inmediato",
+        "resaltar": "reactiva"
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 16 dic 2026",
+  "portada": {
+    "titulo": "Suspenden 25 millones de líneas",
+    "frase": "¿Será que la tuya sigue activa?"
+  }
+}

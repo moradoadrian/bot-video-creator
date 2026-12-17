@@ -41,6 +41,37 @@ export const agruparPalabras = (palabras: Palabra[], max = 6): Palabra[][] => {
   return grupos;
 };
 
+/** Palabras que no deben cerrar un grupo: dejarlas al final corta la frase a la mitad ("la venta de" / "datos"). */
+const ENLACES = new Set([
+  'de', 'del', 'la', 'el', 'los', 'las', 'un', 'una', 'unos', 'unas', 'y', 'o', 'a', 'al', 'en', 'con', 'por', 'para',
+  'que', 'su', 'sus', 'tu', 'tus', 'mi', 'se', 'lo', 'le', 'no', 'es', 'muy', 'mas', 'más', 'sin', 'sobre', 'entre', 'como',
+]);
+const esEnlace = (texto: string) => ENLACES.has(texto.toLowerCase().replace(/[^\p{L}]/gu, ''));
+
+/**
+ * Grupos de subtítulo pensados para leerse de un vistazo (noticias): corta en la puntuación, respeta un
+ * máximo de palabras y de caracteres, y nunca deja colgando un artículo o preposición al final del grupo.
+ */
+export const agruparParaLeer = <T extends { texto: string }>(palabras: T[], maxPalabras = 5, maxCaracteres = 26): T[][] => {
+  const grupos: T[][] = [];
+  let cur: T[] = [];
+  const largo = (g: T[]) => g.reduce((a, p) => a + p.texto.length, 0) + Math.max(0, g.length - 1);
+  const cerrar = (enPuntuacion = false) => {
+    // Pasa los enlaces del final al grupo siguiente, siempre que el grupo conserve al menos una palabra
+    const pasan: T[] = [];
+    while (!enPuntuacion && cur.length > 1 && esEnlace(cur[cur.length - 1].texto)) pasan.unshift(cur.pop()!);
+    if (cur.length) grupos.push(cur);
+    cur = pasan;
+  };
+  for (const p of palabras) {
+    if (cur.length && (cur.length >= maxPalabras || largo([...cur, p]) > maxCaracteres)) cerrar();
+    cur.push(p);
+    if (/[.,;:!?]$/.test(p.texto) && cur.length >= 2) cerrar(true);
+  }
+  if (cur.length) grupos.push(cur);
+  return grupos;
+};
+
 /** Índice del último elemento que ya empezó en el segundo t; 0 si aún no empieza ninguno. */
 export const indiceActual = <T>(elementos: T[], inicioDe: (e: T) => number, t: number) => {
   let idx = 0;
