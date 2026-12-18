@@ -1,0 +1,134 @@
+{
+  "slug": "netflix-transmitira-el-mundial-2030-y-2034",
+  "tema": "Netflix transmitirá el Mundial 2030 y 2034 en Estados Unidos",
+  "gancho": {
+    "titulo": "¡Netflix se queda el Mundial!",
+    "narracion": "Prepárate, porque los próximos dos Mundiales de futbol se van a ver en Netflix. Sí, en Estados Unidos, el balón ahora rueda en streaming.",
+    "visual": {
+      "tipo": "titular",
+      "medio": "The Verge",
+      "titular": "Netflix transmitirá el Mundial en 2030 y 2034",
+      "clave": "Prepárate",
+      "subrayar": "Mundial en 2030 y 2034",
+      "claveSubrayar": "dos Mundiales"
+    }
+  },
+  "cierre": {
+    "titulo": "¿Pagarías por el Mundial?",
+    "narracion": "El futbol se va al streaming. Cuéntame en los comentarios: ¿te late verlo en Netflix o prefieres la tele abierta? Soy DevMorado, y aquí te explico la tecnología sin rollos. Síguenos para más noticias."
+  },
+  "descripcion": "Según The Verge, Netflix tendrá los derechos exclusivos en Estados Unidos, en inglés y español, de los Mundiales varoniles de 2030 y 2034. Te cuento qué incluye el trato y qué critica Fox Sports.",
+  "hashtags": [
+    "#netflix",
+    "#mundial",
+    "#futbol",
+    "#streaming",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué pasó?",
+      "narracion": "Según The Verge, Netflix anunció que consiguió los derechos exclusivos de transmisión en inglés y en español en Estados Unidos para los Mundiales varoniles de dos mil treinta y dos mil treinta y cuatro.",
+      "visual": {
+        "tipo": "versus",
+        "lados": [
+          {
+            "texto": "Mundial 2030",
+            "detalle": "Inicia 8 de junio",
+            "icono": "reloj",
+            "clave": "dos mil treinta"
+          },
+          {
+            "texto": "Mundial 2034",
+            "detalle": "Fechas sin anunciar",
+            "icono": "alerta",
+            "clave": "dos mil treinta y cuatro"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Todos los partidos",
+      "narracion": "El trato incluye los ciento cuatro partidos de cada torneo. Además habrá programas antes, en el medio tiempo y después de los juegos, y contenido original sobre jugadores y equipos. Y va en todos los planes.",
+      "visual": {
+        "tipo": "cifra",
+        "valor": 104,
+        "decimales": 0,
+        "prefijo": "",
+        "sufijo": "",
+        "texto": "Partidos por Mundial",
+        "detalle": "En todos los planes",
+        "clave": "ciento cuatro"
+      },
+      "impacto": {
+        "frase": "todos los planes",
+        "resaltar": "todos"
+      }
+    },
+    {
+      "titulo": "Ver en bares",
+      "narracion": "Netflix también ofrecerá watch parties presenciales gratis, para que el Mundial esté disponible en decenas de miles de bares, restaurantes y otros locales de Estados Unidos. O sea, no todo será verlo en tu sala.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          {
+            "src": "noticias/netflix-transmitira-el-mundial-2030-y-2034/foto-1.webp",
+            "texto": "Netflix y el Mundial",
+            "detalle": "Watch parties gratis"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "El dinero y la crítica",
+      "narracion": "Reportes previos dicen que Netflix pagaría hasta cuatro mil millones de dólares. Fox Sports, que tenía los derechos, criticó que esconder el juego tras un paywall exclusivo reduce la accesibilidad y lo hace más caro.",
+      "visual": {
+        "tipo": "cita",
+        "autor": "Fox Sports",
+        "cargo": "Antes tenía los derechos",
+        "texto": "Cuando escondes el juego hermoso detrás de un paywall exclusivo, se reduce la accesibilidad y el evento sale más caro al consumidor estadounidense.",
+        "resaltar": "paywall exclusivo",
+        "fuente": "The Verge",
+        "clave": "Fox Sports"
+      },
+      "impacto": {
+        "frase": "hace más caro",
+        "resaltar": "caro"
+      }
+    },
+    {
+      "titulo": "¿Y lo femenil?",
+      "narracion": "Ojo: el anuncio es para Estados Unidos. Netflix también transmitirá el Mundial Femenil de dos mil veintisiete, el varonil que arranca el ocho de junio de dos mil treinta, y el Femenil de dos mil treinta y uno.",
+      "visual": {
+        "tipo": "timeline",
+        "titulo": "Lo que viene",
+        "hitos": [
+          {
+            "fecha": "2027",
+            "texto": "Mundial Femenil",
+            "clave": "dos mil veintisiete"
+          },
+          {
+            "fecha": "8 jun 2030",
+            "texto": "Arranca el Mundial",
+            "clave": "ocho de junio"
+          },
+          {
+            "fecha": "2031",
+            "texto": "Mundial Femenil",
+            "clave": "dos mil treinta y uno"
+          }
+        ]
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 17 dic 2026",
+  "portada": {
+    "titulo": "Netflix tendrá el Mundial",
+    "frase": "2030 y 2034 en streaming"
+  }
+}

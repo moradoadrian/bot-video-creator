@@ -1,0 +1,110 @@
+{
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "slug": "midulive-transmite-a-todas-partes-desde-tu-mac",
+  "tema": "Midulive: la app nativa de midudev para transmitir en vivo a todas las plataformas a la vez, hecha en Rust",
+  "etiqueta": "Herramientas para devs",
+  "tematica": "programacion",
+  "gancho": {
+    "titulo": "Una alternativa a OBS, hecha en Rust",
+    "narracion": "¿Haces directos? midudev acaba de publicar Midulive: una app nativa para Mac, hecha en Rust, que transmite a Twitch, YouTube, Kick, TikTok, Instagram y X al mismo tiempo.",
+    "visual": {
+      "tipo": "imagen",
+      "imagenes": [
+        { "src": "midulive/screenshot.png", "texto": "Midulive", "detalle": "Gratis y open source", "clave": "Midulive" }
+      ],
+      "logo": { "src": "midulive/icon.png", "clave": "Midulive" }
+    }
+  },
+  "escenas": [
+    {
+      "titulo": "¿Quién la hizo?",
+      "narracion": "La creó Miguel Ángel Durán, más conocido como midudev, que enseña programación, inteligencia artificial y desarrollo web en Twitch y YouTube. Él mismo la presenta como una alternativa nativa a OBS.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          { "src": "midulive/midudev.jpg", "texto": "Miguel Ángel Durán", "detalle": "midudev", "clave": "Miguel Ángel Durán", "insignia": "CREADOR" }
+        ]
+      }
+    },
+    {
+      "titulo": "¿Qué puede hacer?",
+      "narracion": "Codifica una sola vez y lo manda a todas las plataformas. Puedes transmitir en horizontal y en vertical al mismo tiempo, ver el chat de Twitch y YouTube en un solo panel, quitar el fondo de tu cámara sin pantalla verde, grabar en MP4 directo del stream, y si tu Internet falla, ajusta la calidad solo.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          { "texto": "Multistream", "detalle": "Una codificación, todo", "icono": "antena", "clave": "una sola vez" },
+          { "texto": "Horizontal y vertical", "detalle": "Al mismo tiempo", "icono": "pantalla", "clave": "horizontal" },
+          { "texto": "Chats juntos", "detalle": "Twitch y YouTube", "icono": "usuario", "clave": "chat" },
+          { "texto": "Sin pantalla verde", "detalle": "Quita el fondo de tu cámara", "icono": "imagen", "clave": "quitar el fondo" },
+          { "texto": "Graba en MP4", "detalle": "Directo del stream", "icono": "check", "clave": "grabar" },
+          { "texto": "Se adapta", "detalle": "Si tu Internet falla", "icono": "rayo", "clave": "ajusta la calidad" }
+        ]
+      }
+    },
+    {
+      "titulo": "¿Más ligera que OBS?",
+      "narracion": "Según las pruebas del propio repo, con la misma escena en un Mac con M4 Max, Midulive usa unos seiscientos sesenta megas de memoria. OBS Studio, casi mil seiscientos. Es cincuenta y ocho por ciento menos.",
+      "visual": {
+        "tipo": "grafica",
+        "titulo": "Memoria, misma escena",
+        "unidad": "MB",
+        "barras": [
+          { "etiqueta": "Midulive", "valor": 659, "clave": "seiscientos sesenta" },
+          { "etiqueta": "OBS Studio", "valor": 1579, "clave": "mil seiscientos" }
+        ],
+        "destacar": 0
+      }
+    },
+    {
+      "titulo": "¿Por qué es tan ligera?",
+      "narracion": "No usa Electron, ni Chromium, ni ffmpeg. La captura, la composición con Metal y la codificación por hardware con VideoToolbox comparten la misma memoria de la GPU. Y si nada cambia en pantalla, no vuelve a dibujar nada.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          { "texto": "Sin Electron", "detalle": "Ni Chromium, ni ffmpeg", "icono": "capas", "clave": "Electron" },
+          { "texto": "Todo en la GPU", "detalle": "Metal y VideoToolbox", "icono": "rayo", "clave": "Metal" },
+          { "texto": "Dibuja lo justo", "detalle": "Solo si algo cambia", "icono": "pantalla", "clave": "nada cambia" }
+        ]
+      }
+    },
+    {
+      "titulo": "¿Cómo lo instalo?",
+      "narracion": "La forma fácil es con Homebrew, o descargando la app desde los releases del repo. Y si eres dev, la compilas tú mismo: clonas el repo y corres cargo run en modo release.",
+      "visual": {
+        "tipo": "terminal",
+        "clave": "compilas",
+        "lineas": [
+          { "texto": "gh repo clone midudev/midulive", "tipo": "comando" },
+          { "texto": "cd midulive", "tipo": "comando" },
+          { "texto": "cargo run --release", "tipo": "comando" },
+          { "texto": "Compiling midulive", "tipo": "salida" },
+          { "texto": "Running `midulive`", "tipo": "ok" }
+        ]
+      }
+    },
+    {
+      "titulo": "Antes de instalarla",
+      "narracion": "Un detalle importante: por ahora es solo para Mac. Necesitas macOS catorce o más nuevo, con un chip de Apple.",
+      "visual": {
+        "tipo": "alerta",
+        "nivel": "aviso",
+        "titulo": "Solo para Mac",
+        "texto": "Requiere macOS 14 o más nuevo en una Mac con Apple Silicon.",
+        "clave": "solo para Mac"
+      }
+    }
+  ],
+  "cierre": {
+    "titulo": "¿La vas a probar?",
+    "narracion": "Es gratis, de código abierto, y en un mes ya pasa de novecientas estrellas en GitHub. ¿Y tú con qué haces tus directos? Cuéntame en los comentarios y sígueme en DevMorado."
+  },
+  "descripcion": "Midulive es la app nativa de midudev (Miguel Ángel Durán) para transmitir en vivo a Twitch, YouTube, Kick, TikTok, Instagram y X a la vez desde macOS. Hecha en Rust, sin Electron, Chromium ni ffmpeg: según las pruebas del repo usa 659 MB de memoria contra 1,579 MB de OBS Studio 33. Horizontal y vertical al mismo tiempo, chats juntos, quitar fondo de cámara y grabación en MP4. Requiere macOS 14+ en Apple Silicon. Gratis y open source (GPL-3.0). Repo: github.com/midudev/midulive",
+  "hashtags": ["#programacion", "#rust", "#opensource", "#streaming", "#midudev", "#obs", "#macos", "#DevMorado"],
+  "portada": {
+    "titulo": "La alternativa a OBS de midudev",
+    "frase": "Transmite a todas partes a la vez",
+    "imagen": "midulive/screenshot.png",
+    "rostro": { "src": "midulive/midudev.jpg", "nombre": "@midudev" }
+  }
+}

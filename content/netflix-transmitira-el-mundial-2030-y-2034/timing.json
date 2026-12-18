@@ -1,0 +1,1208 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    9.09,
+    11.55,
+    13.17,
+    12.75,
+    13.56,
+    11.96,
+    12.83
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "Prepárate,",
+        "inicio": 0,
+        "fin": 0.8
+      },
+      {
+        "texto": "porque",
+        "inicio": 0.92,
+        "fin": 1.12
+      },
+      {
+        "texto": "los",
+        "inicio": 1.2,
+        "fin": 1.28
+      },
+      {
+        "texto": "próximos",
+        "inicio": 1.32,
+        "fin": 1.84
+      },
+      {
+        "texto": "dos",
+        "inicio": 1.96,
+        "fin": 2.08
+      },
+      {
+        "texto": "Mundiales",
+        "inicio": 2.16,
+        "fin": 2.56
+      },
+      {
+        "texto": "de",
+        "inicio": 2.6,
+        "fin": 2.64
+      },
+      {
+        "texto": "futbol",
+        "inicio": 2.72,
+        "fin": 3.12
+      },
+      {
+        "texto": "se",
+        "inicio": 3.28,
+        "fin": 3.36
+      },
+      {
+        "texto": "van",
+        "inicio": 3.44,
+        "fin": 3.6
+      },
+      {
+        "texto": "a",
+        "inicio": 3.64,
+        "fin": 3.68
+      },
+      {
+        "texto": "ver",
+        "inicio": 3.76,
+        "fin": 3.84
+      },
+      {
+        "texto": "en",
+        "inicio": 4,
+        "fin": 4.16
+      },
+      {
+        "texto": "Netflix.",
+        "inicio": 4.24,
+        "fin": 5
+      },
+      {
+        "texto": "Sí,",
+        "inicio": 5.2,
+        "fin": 5.68
+      },
+      {
+        "texto": "en",
+        "inicio": 5.72,
+        "fin": 5.76
+      },
+      {
+        "texto": "Estados",
+        "inicio": 5.84,
+        "fin": 6.16
+      },
+      {
+        "texto": "Unidos,",
+        "inicio": 6.24,
+        "fin": 6.72
+      },
+      {
+        "texto": "el",
+        "inicio": 6.8,
+        "fin": 6.88
+      },
+      {
+        "texto": "balón",
+        "inicio": 6.96,
+        "fin": 7.28
+      },
+      {
+        "texto": "ahora",
+        "inicio": 7.36,
+        "fin": 7.68
+      },
+      {
+        "texto": "rueda",
+        "inicio": 7.76,
+        "fin": 8
+      },
+      {
+        "texto": "en",
+        "inicio": 8.08,
+        "fin": 8.16
+      },
+      {
+        "texto": "streaming.",
+        "inicio": 8.32,
+        "fin": 9.04
+      }
+    ],
+    [
+      {
+        "texto": "Según",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "The",
+        "inicio": 0.36,
+        "fin": 0.4
+      },
+      {
+        "texto": "Verge,",
+        "inicio": 0.48,
+        "fin": 1.04
+      },
+      {
+        "texto": "Netflix",
+        "inicio": 1.12,
+        "fin": 1.52
+      },
+      {
+        "texto": "anunció",
+        "inicio": 1.6,
+        "fin": 1.96
+      },
+      {
+        "texto": "que",
+        "inicio": 2,
+        "fin": 2.08
+      },
+      {
+        "texto": "consiguió",
+        "inicio": 2.16,
+        "fin": 2.56
+      },
+      {
+        "texto": "los",
+        "inicio": 2.64,
+        "fin": 2.72
+      },
+      {
+        "texto": "derechos",
+        "inicio": 2.84,
+        "fin": 3.2
+      },
+      {
+        "texto": "exclusivos",
+        "inicio": 3.28,
+        "fin": 4
+      },
+      {
+        "texto": "de",
+        "inicio": 4.08,
+        "fin": 4.16
+      },
+      {
+        "texto": "transmisión",
+        "inicio": 4.28,
+        "fin": 4.8
+      },
+      {
+        "texto": "en",
+        "inicio": 4.88,
+        "fin": 4.96
+      },
+      {
+        "texto": "inglés",
+        "inicio": 5.08,
+        "fin": 5.44
+      },
+      {
+        "texto": "y",
+        "inicio": 5.52,
+        "fin": 5.56
+      },
+      {
+        "texto": "en",
+        "inicio": 5.6,
+        "fin": 5.68
+      },
+      {
+        "texto": "español",
+        "inicio": 5.76,
+        "fin": 6.24
+      },
+      {
+        "texto": "en",
+        "inicio": 6.28,
+        "fin": 6.32
+      },
+      {
+        "texto": "Estados",
+        "inicio": 6.4,
+        "fin": 6.72
+      },
+      {
+        "texto": "Unidos",
+        "inicio": 6.8,
+        "fin": 7.44
+      },
+      {
+        "texto": "para",
+        "inicio": 7.52,
+        "fin": 7.6
+      },
+      {
+        "texto": "los",
+        "inicio": 7.68,
+        "fin": 7.76
+      },
+      {
+        "texto": "Mundiales",
+        "inicio": 7.8,
+        "fin": 8.16
+      },
+      {
+        "texto": "varoniles",
+        "inicio": 8.24,
+        "fin": 8.72
+      },
+      {
+        "texto": "de",
+        "inicio": 8.76,
+        "fin": 8.8
+      },
+      {
+        "texto": "dos",
+        "inicio": 8.88,
+        "fin": 8.96
+      },
+      {
+        "texto": "mil",
+        "inicio": 9.04,
+        "fin": 9.2
+      },
+      {
+        "texto": "treinta",
+        "inicio": 9.28,
+        "fin": 9.68
+      },
+      {
+        "texto": "y",
+        "inicio": 9.76,
+        "fin": 9.8
+      },
+      {
+        "texto": "dos",
+        "inicio": 9.84,
+        "fin": 10
+      },
+      {
+        "texto": "mil",
+        "inicio": 10.08,
+        "fin": 10.16
+      },
+      {
+        "texto": "treinta",
+        "inicio": 10.24,
+        "fin": 10.48
+      },
+      {
+        "texto": "y",
+        "inicio": 10.507,
+        "fin": 10.533
+      },
+      {
+        "texto": "cuatro.",
+        "inicio": 10.56,
+        "fin": 11.6
+      }
+    ],
+    [
+      {
+        "texto": "El",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "trato",
+        "inicio": 0.16,
+        "fin": 0.4
+      },
+      {
+        "texto": "incluye",
+        "inicio": 0.52,
+        "fin": 0.8
+      },
+      {
+        "texto": "los",
+        "inicio": 0.88,
+        "fin": 1.04
+      },
+      {
+        "texto": "ciento",
+        "inicio": 1.12,
+        "fin": 1.44
+      },
+      {
+        "texto": "cuatro",
+        "inicio": 1.52,
+        "fin": 1.76
+      },
+      {
+        "texto": "partidos",
+        "inicio": 1.84,
+        "fin": 2.32
+      },
+      {
+        "texto": "de",
+        "inicio": 2.4,
+        "fin": 2.48
+      },
+      {
+        "texto": "cada",
+        "inicio": 2.52,
+        "fin": 2.72
+      },
+      {
+        "texto": "torneo.",
+        "inicio": 2.8,
+        "fin": 3.72
+      },
+      {
+        "texto": "Además",
+        "inicio": 3.76,
+        "fin": 4.32
+      },
+      {
+        "texto": "habrá",
+        "inicio": 4.36,
+        "fin": 4.48
+      },
+      {
+        "texto": "programas",
+        "inicio": 4.56,
+        "fin": 5.04
+      },
+      {
+        "texto": "antes,",
+        "inicio": 5.2,
+        "fin": 5.787
+      },
+      {
+        "texto": "en",
+        "inicio": 5.813,
+        "fin": 5.84
+      },
+      {
+        "texto": "el",
+        "inicio": 5.92,
+        "fin": 6
+      },
+      {
+        "texto": "medio",
+        "inicio": 6.08,
+        "fin": 6.24
+      },
+      {
+        "texto": "tiempo",
+        "inicio": 6.32,
+        "fin": 6.8
+      },
+      {
+        "texto": "y",
+        "inicio": 6.84,
+        "fin": 6.88
+      },
+      {
+        "texto": "después",
+        "inicio": 6.96,
+        "fin": 7.36
+      },
+      {
+        "texto": "de",
+        "inicio": 7.4,
+        "fin": 7.44
+      },
+      {
+        "texto": "los",
+        "inicio": 7.52,
+        "fin": 7.6
+      },
+      {
+        "texto": "juegos,",
+        "inicio": 7.64,
+        "fin": 8.28
+      },
+      {
+        "texto": "y",
+        "inicio": 8.32,
+        "fin": 8.36
+      },
+      {
+        "texto": "contenido",
+        "inicio": 8.4,
+        "fin": 8.8
+      },
+      {
+        "texto": "original",
+        "inicio": 9.04,
+        "fin": 9.28
+      },
+      {
+        "texto": "sobre",
+        "inicio": 9.32,
+        "fin": 9.52
+      },
+      {
+        "texto": "jugadores",
+        "inicio": 9.64,
+        "fin": 10.08
+      },
+      {
+        "texto": "y",
+        "inicio": 10.16,
+        "fin": 10.2
+      },
+      {
+        "texto": "equipos.",
+        "inicio": 10.24,
+        "fin": 11.227
+      },
+      {
+        "texto": "Y",
+        "inicio": 11.253,
+        "fin": 11.28
+      },
+      {
+        "texto": "va",
+        "inicio": 11.36,
+        "fin": 11.44
+      },
+      {
+        "texto": "en",
+        "inicio": 11.56,
+        "fin": 11.68
+      },
+      {
+        "texto": "todos",
+        "inicio": 11.76,
+        "fin": 12
+      },
+      {
+        "texto": "los",
+        "inicio": 12.08,
+        "fin": 12.16
+      },
+      {
+        "texto": "planes.",
+        "inicio": 12.24,
+        "fin": 13.2
+      }
+    ],
+    [
+      {
+        "texto": "Netflix",
+        "inicio": 0,
+        "fin": 0.4
+      },
+      {
+        "texto": "también",
+        "inicio": 0.48,
+        "fin": 0.72
+      },
+      {
+        "texto": "ofrecerá",
+        "inicio": 0.8,
+        "fin": 1.28
+      },
+      {
+        "texto": "watch",
+        "inicio": 1.4,
+        "fin": 1.52
+      },
+      {
+        "texto": "parties",
+        "inicio": 1.6,
+        "fin": 1.92
+      },
+      {
+        "texto": "presenciales",
+        "inicio": 2.04,
+        "fin": 2.64
+      },
+      {
+        "texto": "gratis,",
+        "inicio": 3.04,
+        "fin": 3.493
+      },
+      {
+        "texto": "para",
+        "inicio": 3.547,
+        "fin": 3.6
+      },
+      {
+        "texto": "que",
+        "inicio": 3.64,
+        "fin": 3.68
+      },
+      {
+        "texto": "el",
+        "inicio": 3.72,
+        "fin": 3.76
+      },
+      {
+        "texto": "Mundial",
+        "inicio": 3.8,
+        "fin": 4.16
+      },
+      {
+        "texto": "esté",
+        "inicio": 4.24,
+        "fin": 4.44
+      },
+      {
+        "texto": "disponible",
+        "inicio": 4.48,
+        "fin": 4.96
+      },
+      {
+        "texto": "en",
+        "inicio": 5.04,
+        "fin": 5.12
+      },
+      {
+        "texto": "decenas",
+        "inicio": 5.28,
+        "fin": 5.68
+      },
+      {
+        "texto": "de",
+        "inicio": 5.76,
+        "fin": 5.84
+      },
+      {
+        "texto": "miles",
+        "inicio": 5.88,
+        "fin": 6.16
+      },
+      {
+        "texto": "de",
+        "inicio": 6.2,
+        "fin": 6.24
+      },
+      {
+        "texto": "bares,",
+        "inicio": 6.32,
+        "fin": 6.84
+      },
+      {
+        "texto": "restaurantes",
+        "inicio": 6.88,
+        "fin": 7.68
+      },
+      {
+        "texto": "y",
+        "inicio": 7.76,
+        "fin": 7.8
+      },
+      {
+        "texto": "otros",
+        "inicio": 7.84,
+        "fin": 8.08
+      },
+      {
+        "texto": "locales",
+        "inicio": 8.28,
+        "fin": 8.48
+      },
+      {
+        "texto": "de",
+        "inicio": 8.52,
+        "fin": 8.56
+      },
+      {
+        "texto": "Estados",
+        "inicio": 8.64,
+        "fin": 8.88
+      },
+      {
+        "texto": "Unidos.",
+        "inicio": 8.96,
+        "fin": 9.88
+      },
+      {
+        "texto": "O",
+        "inicio": 9.92,
+        "fin": 9.96
+      },
+      {
+        "texto": "sea,",
+        "inicio": 10,
+        "fin": 10.52
+      },
+      {
+        "texto": "no",
+        "inicio": 10.56,
+        "fin": 10.72
+      },
+      {
+        "texto": "todo",
+        "inicio": 10.84,
+        "fin": 10.96
+      },
+      {
+        "texto": "será",
+        "inicio": 11.04,
+        "fin": 11.2
+      },
+      {
+        "texto": "verlo",
+        "inicio": 11.28,
+        "fin": 11.4
+      },
+      {
+        "texto": "en",
+        "inicio": 11.44,
+        "fin": 11.52
+      },
+      {
+        "texto": "tu",
+        "inicio": 11.56,
+        "fin": 11.6
+      },
+      {
+        "texto": "sala.",
+        "inicio": 11.68,
+        "fin": 12.8
+      }
+    ],
+    [
+      {
+        "texto": "Reportes",
+        "inicio": 0,
+        "fin": 0.48
+      },
+      {
+        "texto": "previos",
+        "inicio": 0.56,
+        "fin": 0.96
+      },
+      {
+        "texto": "dicen",
+        "inicio": 1.04,
+        "fin": 1.28
+      },
+      {
+        "texto": "que",
+        "inicio": 1.36,
+        "fin": 1.44
+      },
+      {
+        "texto": "Netflix",
+        "inicio": 1.52,
+        "fin": 1.92
+      },
+      {
+        "texto": "pagaría",
+        "inicio": 2,
+        "fin": 2.4
+      },
+      {
+        "texto": "hasta",
+        "inicio": 2.48,
+        "fin": 2.8
+      },
+      {
+        "texto": "cuatro",
+        "inicio": 2.84,
+        "fin": 3.12
+      },
+      {
+        "texto": "mil",
+        "inicio": 3.28,
+        "fin": 3.44
+      },
+      {
+        "texto": "millones",
+        "inicio": 3.52,
+        "fin": 4
+      },
+      {
+        "texto": "de",
+        "inicio": 4.04,
+        "fin": 4.08
+      },
+      {
+        "texto": "dólares.",
+        "inicio": 4.12,
+        "fin": 5.32
+      },
+      {
+        "texto": "Fox",
+        "inicio": 5.36,
+        "fin": 5.6
+      },
+      {
+        "texto": "Sports,",
+        "inicio": 5.84,
+        "fin": 6.133
+      },
+      {
+        "texto": "que",
+        "inicio": 6.187,
+        "fin": 6.24
+      },
+      {
+        "texto": "tenía",
+        "inicio": 6.32,
+        "fin": 6.48
+      },
+      {
+        "texto": "los",
+        "inicio": 6.52,
+        "fin": 6.56
+      },
+      {
+        "texto": "derechos,",
+        "inicio": 6.64,
+        "fin": 7.32
+      },
+      {
+        "texto": "criticó",
+        "inicio": 7.36,
+        "fin": 7.76
+      },
+      {
+        "texto": "que",
+        "inicio": 7.8,
+        "fin": 7.84
+      },
+      {
+        "texto": "esconder",
+        "inicio": 7.92,
+        "fin": 8.24
+      },
+      {
+        "texto": "el",
+        "inicio": 8.32,
+        "fin": 8.4
+      },
+      {
+        "texto": "juego",
+        "inicio": 8.44,
+        "fin": 8.72
+      },
+      {
+        "texto": "tras",
+        "inicio": 8.8,
+        "fin": 8.88
+      },
+      {
+        "texto": "un",
+        "inicio": 8.96,
+        "fin": 9.12
+      },
+      {
+        "texto": "paywall",
+        "inicio": 9.24,
+        "fin": 9.52
+      },
+      {
+        "texto": "exclusivo",
+        "inicio": 9.64,
+        "fin": 10.32
+      },
+      {
+        "texto": "reduce",
+        "inicio": 10.4,
+        "fin": 10.8
+      },
+      {
+        "texto": "la",
+        "inicio": 10.84,
+        "fin": 10.88
+      },
+      {
+        "texto": "accesibilidad",
+        "inicio": 10.96,
+        "fin": 11.76
+      },
+      {
+        "texto": "y",
+        "inicio": 11.84,
+        "fin": 11.88
+      },
+      {
+        "texto": "lo",
+        "inicio": 11.92,
+        "fin": 12
+      },
+      {
+        "texto": "hace",
+        "inicio": 12.107,
+        "fin": 12.32
+      },
+      {
+        "texto": "más",
+        "inicio": 12.36,
+        "fin": 12.56
+      },
+      {
+        "texto": "caro.",
+        "inicio": 12.68,
+        "fin": 13.6
+      }
+    ],
+    [
+      {
+        "texto": "Ojo:",
+        "inicio": 0,
+        "fin": 0.64
+      },
+      {
+        "texto": "el",
+        "inicio": 0.68,
+        "fin": 0.72
+      },
+      {
+        "texto": "anuncio",
+        "inicio": 0.8,
+        "fin": 1.28
+      },
+      {
+        "texto": "es",
+        "inicio": 1.36,
+        "fin": 1.44
+      },
+      {
+        "texto": "para",
+        "inicio": 1.52,
+        "fin": 1.6
+      },
+      {
+        "texto": "Estados",
+        "inicio": 1.68,
+        "fin": 2
+      },
+      {
+        "texto": "Unidos.",
+        "inicio": 2.08,
+        "fin": 3
+      },
+      {
+        "texto": "Netflix",
+        "inicio": 3.04,
+        "fin": 3.52
+      },
+      {
+        "texto": "también",
+        "inicio": 3.56,
+        "fin": 3.84
+      },
+      {
+        "texto": "transmitirá",
+        "inicio": 3.96,
+        "fin": 4.32
+      },
+      {
+        "texto": "el",
+        "inicio": 4.36,
+        "fin": 4.4
+      },
+      {
+        "texto": "Mundial",
+        "inicio": 4.48,
+        "fin": 4.8
+      },
+      {
+        "texto": "Femenil",
+        "inicio": 4.84,
+        "fin": 5.2
+      },
+      {
+        "texto": "de",
+        "inicio": 5.28,
+        "fin": 5.36
+      },
+      {
+        "texto": "dos",
+        "inicio": 5.44,
+        "fin": 5.52
+      },
+      {
+        "texto": "mil",
+        "inicio": 5.6,
+        "fin": 5.68
+      },
+      {
+        "texto": "veintisiete,",
+        "inicio": 5.72,
+        "fin": 6.68
+      },
+      {
+        "texto": "el",
+        "inicio": 6.72,
+        "fin": 6.8
+      },
+      {
+        "texto": "varonil",
+        "inicio": 6.88,
+        "fin": 7.28
+      },
+      {
+        "texto": "que",
+        "inicio": 7.32,
+        "fin": 7.36
+      },
+      {
+        "texto": "arranca",
+        "inicio": 7.44,
+        "fin": 7.76
+      },
+      {
+        "texto": "el",
+        "inicio": 7.8,
+        "fin": 7.84
+      },
+      {
+        "texto": "ocho",
+        "inicio": 7.92,
+        "fin": 8.08
+      },
+      {
+        "texto": "de",
+        "inicio": 8.16,
+        "fin": 8.24
+      },
+      {
+        "texto": "junio",
+        "inicio": 8.32,
+        "fin": 8.48
+      },
+      {
+        "texto": "de",
+        "inicio": 8.56,
+        "fin": 8.64
+      },
+      {
+        "texto": "dos",
+        "inicio": 8.72,
+        "fin": 8.8
+      },
+      {
+        "texto": "mil",
+        "inicio": 8.88,
+        "fin": 8.96
+      },
+      {
+        "texto": "treinta,",
+        "inicio": 9.04,
+        "fin": 9.64
+      },
+      {
+        "texto": "y",
+        "inicio": 9.68,
+        "fin": 9.72
+      },
+      {
+        "texto": "el",
+        "inicio": 9.76,
+        "fin": 9.84
+      },
+      {
+        "texto": "Femenil",
+        "inicio": 9.88,
+        "fin": 10.4
+      },
+      {
+        "texto": "de",
+        "inicio": 10.44,
+        "fin": 10.48
+      },
+      {
+        "texto": "dos",
+        "inicio": 10.56,
+        "fin": 10.72
+      },
+      {
+        "texto": "mil",
+        "inicio": 10.76,
+        "fin": 10.8
+      },
+      {
+        "texto": "treinta",
+        "inicio": 10.88,
+        "fin": 11.12
+      },
+      {
+        "texto": "y",
+        "inicio": 11.2,
+        "fin": 11.24
+      },
+      {
+        "texto": "uno.",
+        "inicio": 11.28,
+        "fin": 12
+      }
+    ],
+    [
+      {
+        "texto": "El",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "futbol",
+        "inicio": 0.16,
+        "fin": 0.56
+      },
+      {
+        "texto": "se",
+        "inicio": 0.64,
+        "fin": 0.8
+      },
+      {
+        "texto": "va",
+        "inicio": 0.88,
+        "fin": 0.96
+      },
+      {
+        "texto": "al",
+        "inicio": 1.04,
+        "fin": 1.12
+      },
+      {
+        "texto": "streaming.",
+        "inicio": 1.2,
+        "fin": 2.24
+      },
+      {
+        "texto": "Cuéntame",
+        "inicio": 2.28,
+        "fin": 2.48
+      },
+      {
+        "texto": "en",
+        "inicio": 2.56,
+        "fin": 2.613
+      },
+      {
+        "texto": "los",
+        "inicio": 2.667,
+        "fin": 2.72
+      },
+      {
+        "texto": "comentarios:",
+        "inicio": 2.76,
+        "fin": 3.6
+      },
+      {
+        "texto": "¿te",
+        "inicio": 3.64,
+        "fin": 3.72
+      },
+      {
+        "texto": "late",
+        "inicio": 3.76,
+        "fin": 4
+      },
+      {
+        "texto": "verlo",
+        "inicio": 4.08,
+        "fin": 4.24
+      },
+      {
+        "texto": "en",
+        "inicio": 4.28,
+        "fin": 4.32
+      },
+      {
+        "texto": "Netflix",
+        "inicio": 4.6,
+        "fin": 4.88
+      },
+      {
+        "texto": "o",
+        "inicio": 5.12,
+        "fin": 5.36
+      },
+      {
+        "texto": "prefieres",
+        "inicio": 5.48,
+        "fin": 5.84
+      },
+      {
+        "texto": "la",
+        "inicio": 5.88,
+        "fin": 5.92
+      },
+      {
+        "texto": "tele",
+        "inicio": 6,
+        "fin": 6.16
+      },
+      {
+        "texto": "abierta?",
+        "inicio": 6.24,
+        "fin": 7.28
+      },
+      {
+        "texto": "Soy",
+        "inicio": 7.36,
+        "fin": 7.52
+      },
+      {
+        "texto": "DevMorado,",
+        "inicio": 7.6,
+        "fin": 8.28
+      },
+      {
+        "texto": "y",
+        "inicio": 8.32,
+        "fin": 8.36
+      },
+      {
+        "texto": "aquí",
+        "inicio": 8.4,
+        "fin": 8.52
+      },
+      {
+        "texto": "te",
+        "inicio": 8.56,
+        "fin": 8.6
+      },
+      {
+        "texto": "explico",
+        "inicio": 8.64,
+        "fin": 8.96
+      },
+      {
+        "texto": "la",
+        "inicio": 9.04,
+        "fin": 9.12
+      },
+      {
+        "texto": "tecnología",
+        "inicio": 9.16,
+        "fin": 10
+      },
+      {
+        "texto": "sin",
+        "inicio": 10.12,
+        "fin": 10.24
+      },
+      {
+        "texto": "rollos.",
+        "inicio": 10.32,
+        "fin": 11.08
+      },
+      {
+        "texto": "Síguenos",
+        "inicio": 11.12,
+        "fin": 11.52
+      },
+      {
+        "texto": "para",
+        "inicio": 11.64,
+        "fin": 11.76
+      },
+      {
+        "texto": "más",
+        "inicio": 11.8,
+        "fin": 11.92
+      },
+      {
+        "texto": "noticias.",
+        "inicio": 12,
+        "fin": 12.88
+      }
+    ]
+  ]
+}

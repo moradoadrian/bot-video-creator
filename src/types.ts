@@ -395,8 +395,12 @@ export type GuionCodigo = Comun & {
   /** Texto sobre el título del gancho. Por defecto: "JavaScript desde cero". */
   etiqueta?: string;
   escenas: EscenaCodigo[];
-  /** Opcional: por defecto la portada usa el título del gancho. */
-  portada?: { titulo?: string; frase?: string };
+  /**
+   * Opcional: por defecto la portada usa el título del gancho y la primera foto de las escenas.
+   * `imagen` elige la foto del panel; `rostro` pone la foto real de una persona (por ejemplo, quien creó
+   * el proyecto) en un círculo con su nombre, sobre la esquina del panel.
+   */
+  portada?: { titulo?: string; frase?: string; imagen?: string; rostro?: { src: string; nombre: string } };
   /** Noticias: fija la temática visual; sin ella se detecta del contenido (src/tematica.ts). */
   tematica?: Tematica;
 };

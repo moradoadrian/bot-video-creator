@@ -1,0 +1,164 @@
+{
+  "slug": "spotify-ahora-te-deja-subir-tu-propia-musica",
+  "tema": "Spotify ahora te deja subir tu propia música: archivos locales en la nube",
+  "gancho": {
+    "titulo": "¡Ya puedes subir tu música!",
+    "narracion": "Spotify cambió las reglas: ahora puedes subir tus propios archivos de audio y escucharlos en cualquier dispositivo. Adiós a esas rolas que solo vivían en tu compu.",
+    "visual": {
+      "tipo": "versus",
+      "lados": [
+        {
+          "texto": "Antes",
+          "detalle": "Solo en un dispositivo",
+          "icono": "candado",
+          "clave": "propios archivos"
+        },
+        {
+          "texto": "Ahora",
+          "detalle": "En todos tus dispositivos",
+          "icono": "nube",
+          "clave": "cualquier dispositivo"
+        }
+      ]
+    }
+  },
+  "cierre": {
+    "titulo": "¿Qué vas a subir?",
+    "narracion": "Cuéntame en los comentarios: ¿qué rola o concierto rarito subirías primero? Soy DevMorado, y aquí te explico la tecnología sin rollos. Síguenos para más noticias."
+  },
+  "descripcion": "Según Hipertextual, Spotify ahora te deja importar tus archivos de audio a la biblioteca y escucharlos en cualquier dispositivo. Te explico cómo se hace y cuáles son los límites para cuentas gratis y Premium.",
+  "hashtags": [
+    "#spotify",
+    "#musica",
+    "#streaming",
+    "#archivoslocales",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué cambió?",
+      "narracion": "Según Hipertextual, Spotify lanzó una actualización a los archivos locales. Antes, la música quedaba ligada al dispositivo donde la añadías. Ahora se asocia a tu biblioteca y se queda disponible en la nube.",
+      "visual": {
+        "tipo": "titular",
+        "medio": "Hipertextual",
+        "titular": "Spotify cambia las reglas y ahora te deja subir tu música para escucharla donde quieras",
+        "clave": "Hipertextual",
+        "subrayar": "subir tu música",
+        "claveSubrayar": "biblioteca"
+      }
+    },
+    {
+      "titulo": "Sube y escucha",
+      "narracion": "Puedes subir música desde tu computadora y reproducirla en tu celular o en la tele, siempre que hayas iniciado sesión. Sin tener una copia en cada aparato. Así de fácil.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          {
+            "src": "noticias/spotify-ahora-te-deja-subir-tu-propia-musica/foto-1.webp",
+            "texto": "Archivos locales",
+            "detalle": "Ahora en la nube"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "una copia en cada aparato",
+        "resaltar": "copia"
+      }
+    },
+    {
+      "titulo": "Paso a paso",
+      "narracion": "Abre Spotify en el dispositivo donde tienes la música, haz clic en el menú Crear y elige Importar a tu biblioteca. Tus canciones aparecerán en la colección Archivos locales.",
+      "visual": {
+        "tipo": "recorrido",
+        "pasos": [
+          {
+            "texto": "Menú Crear",
+            "detalle": "Desde tu dispositivo",
+            "icono": "menu",
+            "clave": "menú Crear"
+          },
+          {
+            "texto": "Importar",
+            "detalle": "A tu biblioteca",
+            "icono": "nube",
+            "clave": "Importar a tu biblioteca"
+          },
+          {
+            "texto": "Archivos locales",
+            "detalle": "Listos en tu biblioteca",
+            "icono": "check",
+            "clave": "Archivos locales"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Qué puedes subir",
+      "narracion": "No es solo música: también puedes importar pódcast y notas de voz. Sirve para bootlegs o conciertos no oficiales, que el catálogo de Spotify normalmente no incluye. Puedes meterlos a tus listas de reproducción.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          {
+            "texto": "Música",
+            "detalle": "Tus archivos de audio",
+            "icono": "lista",
+            "clave": "música"
+          },
+          {
+            "texto": "Pódcast",
+            "detalle": "Importables",
+            "icono": "antena",
+            "clave": "pódcast"
+          },
+          {
+            "texto": "Notas de voz",
+            "detalle": "Grabadas por ti",
+            "icono": "usuario",
+            "clave": "notas de voz"
+          },
+          {
+            "texto": "Bootlegs",
+            "detalle": "Fuera del catálogo",
+            "icono": "candado",
+            "clave": "bootlegs"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Los límites",
+      "narracion": "Ojo con los topes: puedes compartir canciones con máximo diez usuarios. No salen en búsquedas ni recomendaciones, y no se monetizan. Cuentas gratis importan diez horas; Premium, cien horas.",
+      "visual": {
+        "tipo": "grafica",
+        "titulo": "Horas para importar",
+        "unidad": "horas",
+        "barras": [
+          {
+            "etiqueta": "Gratis",
+            "valor": 10,
+            "clave": "diez horas"
+          },
+          {
+            "etiqueta": "Premium",
+            "valor": 100,
+            "clave": "cien horas"
+          }
+        ],
+        "destacar": 1
+      },
+      "impacto": {
+        "frase": "cien horas",
+        "resaltar": "cien"
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 18 dic 2026",
+  "portada": {
+    "titulo": "Spotify te deja subir tu música",
+    "frase": "Escúchala en todos tus dispositivos"
+  }
+}

@@ -387,7 +387,14 @@ export const GuionCodigoSchema = z.object({
     .min(3)
     .max(7),
   etiqueta: z.string().max(30).optional(),
-  portada: z.object({ titulo: z.string().max(40).optional(), frase: z.string().max(40).optional() }).optional(),
+  portada: z
+    .object({
+      titulo: z.string().max(40).optional(),
+      frase: z.string().max(40).optional(),
+      imagen: RutaPublica.optional(),
+      rostro: z.object({ src: RutaPublica, nombre: z.string().min(1).max(20) }).optional(),
+    })
+    .optional(),
   tematica: z.enum(TEMATICAS).optional(),
 });
 

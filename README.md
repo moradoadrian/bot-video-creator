@@ -199,6 +199,8 @@ Para revisar un video sin renderizarlo entero: `npm run fotos -- <slug>` (en Pow
   - Ejemplo con los tres: `content/estados-unidos-detuvo-sus-vuelos/guion.json`.
   - Cada elemento: `{ "texto": "Backend", "detalle": "Valida y procesa", "icono": "servidor", "clave": "valida" }`. Íconos: `pantalla`, `servidor`, `base-datos`, `api`, `cursor`, `imagen`, `formulario`, `menu`, `engrane`, `escudo`, `lista`, `capas`, `check`, `carrito`, `codigo`, `rayo`, `gota`, `usuario`, `nube`, `candado`, `avion`, `torre`, `alerta`, `reloj`, `antena`. Ejemplo completo: `content/frontend-vs-backend-que-es-cada-uno/guion.json`.
 - Opcional, para la portada: `"portada": { "titulo": "...", "frase": "..." }`. Sin esto usa el título del gancho.
+  - `"imagen": "carpeta/foto.png"` elige la foto del panel; sin esto usa la primera foto de las escenas.
+  - `"rostro": { "src": "carpeta/persona.jpg", "nombre": "@usuario" }` pone la foto real de una persona en un círculo con su nombre, en la esquina del panel. Úsalo con fotos reales, por ejemplo el avatar público de quien creó el proyecto.
 
 ## Animaciones por concepto
 

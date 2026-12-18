@@ -78,8 +78,9 @@ export const Portada: React.FC<PortadaProps> = ({ guion, marca }) => {
   const lenguaje = lenguajeDeArchivo(archivoCodigo ?? (primeraMorph?.tipo === 'morph' ? primeraMorph.lenguaje : undefined) ?? guion.lenguaje);
 
   const primeraImagen = !lineasCodigo.length
-    ? guion.escenas.map(IMAGEN_DE_ESCENA).find((x): x is string => Boolean(x))
+    ? guion.portada?.imagen ?? guion.escenas.map(IMAGEN_DE_ESCENA).find((x): x is string => Boolean(x))
     : undefined;
+  const rostro = guion.portada?.rostro;
 
   const marcaTech =
     buscarMarca([titulo, guion.tema, guion.etiqueta].filter(Boolean).join(' ')) ??
@@ -376,6 +377,7 @@ export const Portada: React.FC<PortadaProps> = ({ guion, marca }) => {
         )}
 
         {!lineasCodigo.length && primeraImagen && (
+          <div style={{ position: 'relative' }}>
           <div
             style={{
               ...panelGlass(acento, false, 26),
@@ -403,6 +405,48 @@ export const Portada: React.FC<PortadaProps> = ({ guion, marca }) => {
                 style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center top' }}
               />
             </div>
+          </div>
+          {rostro && (
+            <div
+              style={{
+                position: 'absolute',
+                right: 26,
+                bottom: -96,
+                display: 'flex',
+                flexDirection: 'column',
+                alignItems: 'center',
+                gap: 10,
+              }}
+            >
+              <div
+                style={{
+                  width: 196,
+                  height: 196,
+                  borderRadius: '50%',
+                  overflow: 'hidden',
+                  border: `6px solid ${acento}`,
+                  boxShadow: `0 18px 44px rgba(0,0,0,0.55), 0 0 0 10px rgba(12,10,24,0.85), 0 0 46px ${acento}66`,
+                  background: EDITOR,
+                }}
+              >
+                <Img src={staticFile(rostro.src)} style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center 30%' }} />
+              </div>
+              <div
+                style={{
+                  fontFamily: '"JetBrains Mono", monospace',
+                  fontWeight: 700,
+                  fontSize: 26,
+                  color: '#0d0b1c',
+                  background: acento,
+                  padding: '6px 18px',
+                  borderRadius: 999,
+                  boxShadow: '0 8px 22px rgba(0,0,0,0.45)',
+                }}
+              >
+                {rostro.nombre}
+              </div>
+            </div>
+          )}
           </div>
         )}
 
