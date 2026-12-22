@@ -1,0 +1,136 @@
+{
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "slug": "claude-opus-5-6-llego",
+  "tema": "Anthropic lanza Claude Opus 5.6 y Sonnet 5.6: su mejor modelo para programar con agentes, al mismo precio",
+  "etiqueta": "Nuevo modelo",
+  "tematica": "ia",
+  "portada": {
+    "titulo": "Llegó Claude Opus 5.6",
+    "frase": "Más capaz, al mismo precio"
+  },
+  "gancho": {
+    "titulo": "Llegó Claude Opus 5.6",
+    "narracion": "Anthropic acaba de lanzar Claude Opus cinco punto seis. En programación con agentes le gana hasta a Fable cinco punto dos, el modelo más caro de la casa. Y cuesta exactamente lo mismo que el modelo anterior.",
+    "visual": {
+      "tipo": "titular",
+      "medio": "Anthropic",
+      "titular": "Claude Opus 5.6 y Sonnet 5.6: más capaces, al mismo precio",
+      "resumen": "Lanzados el 21 de diciembre de 2026 en la API, Claude Code y las apps",
+      "subrayar": "al mismo precio",
+      "clave": "Claude Opus",
+      "claveSubrayar": "cuesta exactamente"
+    }
+  },
+  "escenas": [
+    {
+      "titulo": "Dos modelos nuevos",
+      "narracion": "Hoy, veintiuno de diciembre, salieron dos. Opus cinco punto seis, para trabajo largo y difícil: cuatro dólares por millón de tokens de entrada y veinte de salida. Y Sonnet cinco punto seis, el rápido, a dos y diez, el que ahora usan por defecto las cuentas gratis de Claude. Los dos leen un millón de tokens y siempre piensan antes de responder.",
+      "visual": {
+        "tipo": "versus",
+        "lados": [
+          {
+            "texto": "Opus 5.6",
+            "detalle": "$4 / $20 por millón",
+            "icono": "capas",
+            "clave": "Opus cinco punto seis"
+          },
+          {
+            "texto": "Sonnet 5.6",
+            "detalle": "$2 / $10 · el rápido",
+            "icono": "rayo",
+            "clave": "Sonnet cinco punto seis"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Programa con agentes",
+      "narracion": "Ahora, lo que importa: programar. En FrontierCode, una prueba donde el modelo resuelve tareas de código él solo, Opus cinco punto cinco sacaba cuarenta y siete por ciento. Fable cinco punto dos, cincuenta. Y Opus cinco punto seis llega a cincuenta y siete punto seis.",
+      "visual": {
+        "tipo": "grafica",
+        "titulo": "FrontierCode 2.0",
+        "unidad": "%",
+        "barras": [
+          { "etiqueta": "Opus 5.5", "valor": 47.3, "clave": "cuarenta y siete" },
+          { "etiqueta": "Fable 5.2", "valor": 50.2, "clave": "punto dos, cincuenta" },
+          { "etiqueta": "Opus 5.6", "valor": 57.6, "clave": "cincuenta y siete" }
+        ],
+        "destacar": 2
+      },
+      "impacto": {
+        "frase": "le gana a Fable",
+        "resaltar": "Fable"
+      }
+    },
+    {
+      "titulo": "Así lo usas",
+      "narracion": "Y para usarlo en tu código cambias una sola línea: el modelo. El pensamiento ya no se puede apagar. Lo que controlas es el esfuerzo: de bajo a máximo, y por defecto viene en medio. Para auditar un repositorio completo, súbelo a alto.",
+      "archivo": "claude.js",
+      "codigo": "const r = await claude.messages\n  .create({\n    model: \"claude-opus-5-6\",\n    max_tokens: 16000,\n    output_config: {\n      effort: \"high\",\n    },\n    messages,\n  });",
+      "resaltar": [3, 5, 6]
+    },
+    {
+      "titulo": "Audita sin cansarse",
+      "narracion": "Y aguanta trabajos larguísimos. Un evaluador escondió errores en quinientas cuarenta páginas de documentos: Sonnet cinco punto seis encontró el noventa y cuatro por ciento, contra sesenta y cinco del anterior. Y en Klarna, Opus cinco punto seis le ganó al cinco punto cinco en sus nueve investigaciones, con solo un tercio de las afirmaciones falsas.",
+      "visual": {
+        "tipo": "cifra",
+        "valor": 94,
+        "sufijo": "%",
+        "texto": "De errores encontrados",
+        "detalle": "En 540 páginas · Sonnet 5.5 halló 65%",
+        "maximo": 100,
+        "clave": "noventa y cuatro"
+      }
+    },
+    {
+      "titulo": "Ve el mundo en 3D",
+      "narracion": "Su mayor salto es la visión y el espacio. En BenchCAD, diseño en 3D, pasó de sesenta y cinco a noventa y uno por ciento. En RoboDojo, que simula robots, de treinta y nueve a ochenta y dos. Y armó un rompecabezas usando la computadora, cinco de cinco veces. El anterior no terminó ninguno.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          { "texto": "BenchCAD 91%", "detalle": "Diseño 3D · antes 65%", "icono": "capas", "clave": "BenchCAD" },
+          { "texto": "RoboDojo 82%", "detalle": "Robots · antes 39%", "icono": "engrane", "clave": "RoboDojo" },
+          { "texto": "Rompecabezas 5/5", "detalle": "El anterior: 0 de 5", "icono": "cursor", "clave": "rompecabezas" }
+        ]
+      }
+    },
+    {
+      "titulo": "Crea con código",
+      "narracion": "Y aquí lo curioso: Opus cinco punto seis hace sus propias imágenes y videos escribiendo código, sin un modelo de imagen. Hizo un comercial de veinte segundos con su propio simulador de fluidos. Construyó un escritorio de Linux que corre en una pestaña del navegador. Y Claude estrena 3D Builds, para crear y exportar modelos en 3D.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          { "texto": "Comercial de 20 s", "detalle": "Con su simulador de fluidos", "icono": "imagen", "clave": "comercial" },
+          { "texto": "Linux en el navegador", "detalle": "Un escritorio en una pestaña", "icono": "pantalla", "clave": "escritorio de Linux" },
+          { "texto": "Claude 3D Builds", "detalle": "Crea y exporta modelos 3D", "icono": "capas", "clave": "3D Builds" }
+        ]
+      }
+    },
+    {
+      "titulo": "La letra chiquita",
+      "narracion": "Pero ojo. En la API, Opus cinco punto seis exige guardar tus datos treinta días, salvo cuentas autorizadas. Y trae salvaguardas: algunas preguntas de biología o criptografía se mandan a un modelo anterior. Anthropic admite que a veces se activan de más.",
+      "visual": {
+        "tipo": "alerta",
+        "nivel": "aviso",
+        "titulo": "Antes de migrar",
+        "texto": "Retención de 30 días en la API. Biología y criptografía pueden ir a un modelo anterior.",
+        "boton": "Lee la guía",
+        "clave": "Pero ojo"
+      }
+    }
+  ],
+  "cierre": {
+    "titulo": "¿Ya lo probaste?",
+    "narracion": "Y de regalo: hasta el tres de enero, los planes de pago tienen el doble de uso. ¿Ya lo probaste? Te leo en los comentarios, y sígueme en DevMorado."
+  },
+  "descripcion": "🤖 Anthropic lanzó hoy Claude Opus 5.6 y Sonnet 5.6. Opus 5.6 cuesta lo mismo que Opus 5.5 ($4 / $20 por millón de tokens) y en FrontierCode 2.0 sube de 47.3% a 57.6%, por encima de Fable 5.2. Sonnet 5.6 ($2 / $10) es el nuevo modelo gratis en Claude. Fuentes: anuncio oficial de Anthropic y documentación de la API (platform.claude.com). El código es un ejemplo simplificado del SDK de JavaScript.",
+  "hashtags": [
+    "#claude",
+    "#anthropic",
+    "#ia",
+    "#programacion",
+    "#claudecode",
+    "#devmorado"
+  ]
+}

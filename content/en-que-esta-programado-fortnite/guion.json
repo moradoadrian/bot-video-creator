@@ -1,0 +1,210 @@
+{
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "slug": "en-que-esta-programado-fortnite",
+  "tema": "En qué lenguajes está programado Fortnite",
+  "etiqueta": "¿Cómo funciona?",
+  "tematica": "videojuegos",
+  "portada": {
+    "titulo": "¿En qué está hecho Fortnite?",
+    "frase": "Uno de sus lenguajes lo inventó Epic",
+    "imagen": "fortnite/gdc.jpg"
+  },
+  "gancho": {
+    "titulo": "¿En qué está programado Fortnite?",
+    "narracion": "¿En qué está programado Fortnite? No es un solo lenguaje, son varios. Y uno de ellos, Epic lo inventó desde cero y lo estrenó en Fortnite.",
+    "visual": {
+      "tipo": "imagen",
+      "imagenes": [
+        {
+          "src": "fortnite/portada.jpg",
+          "texto": "Fortnite",
+          "detalle": "Epic Games"
+        },
+        {
+          "src": "fortnite/gdc.jpg",
+          "texto": "Varios lenguajes",
+          "detalle": "Official GDC · CC BY 2.0",
+          "clave": "son varios"
+        }
+      ]
+    }
+  },
+  "escenas": [
+    {
+      "titulo": "Todo empieza en el motor",
+      "narracion": "Todo empieza en Unreal Engine, el motor gráfico de Epic Games. Desde diciembre de dos mil veintiuno, Fortnite corre en Unreal Engine cinco, el mismo motor que hoy usan estudios de videojuegos y hasta series de televisión.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          {
+            "src": "fortnite/ue-stand.jpg",
+            "texto": "Unreal Engine",
+            "detalle": "Official GDC · CC BY 2.0"
+          },
+          {
+            "src": "fortnite/fantasia.mp4",
+            "texto": "Unreal Engine 5",
+            "detalle": "Infinite Forges · CC BY 3.0",
+            "insignia": "UE5",
+            "x": 50,
+            "velocidad": 0.8,
+            "clave": "Unreal Engine cinco"
+          },
+          {
+            "src": "fortnite/acantilado.mp4",
+            "texto": "Hecho con UE5",
+            "detalle": "monk3y_85 · CC BY 3.0",
+            "insignia": "UE5",
+            "x": 50,
+            "velocidad": 0.8,
+            "clave": "estudios",
+            "desdeSeg": 4
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Lenguaje 1: C++",
+      "narracion": "Y ese motor está escrito en Ce más más. Ahí se programa lo pesado: la física, los disparos y la red que mantiene a cien jugadores en la misma partida. Por ejemplo, disparar: si quedan balas, resta una, lanza un rayo y aplica el daño.",
+      "archivo": "Arma.cpp",
+      "codigo": "void AArma::Disparar()\n{\n  if (Balas <= 0) return;\n  Balas--;\n  FHitResult Impacto;\n  LanzarRayo(Impacto);\n  AplicarDano(Impacto, 25.f);\n}",
+      "resaltar": [
+        3,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "titulo": "Lenguaje 2: Blueprints",
+      "narracion": "Pero no todo es código escrito. Unreal tiene Blueprints: programación visual, con cajitas conectadas por cables. Los diseñadores la usan para probar ideas rápido. Por ejemplo: abres un cofre, se elige un arma al azar, y aparece frente a ti.",
+      "visual": {
+        "tipo": "flujo",
+        "pasos": [
+          {
+            "texto": "Abres un cofre",
+            "detalle": "Evento",
+            "icono": "cursor",
+            "clave": "abres un cofre"
+          },
+          {
+            "texto": "Arma al azar",
+            "detalle": "Nodo de lógica",
+            "icono": "engrane",
+            "clave": "al azar"
+          },
+          {
+            "texto": "Aparece",
+            "detalle": "Frente a ti",
+            "icono": "check",
+            "clave": "aparece frente"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Lenguaje 3: Verse",
+      "narracion": "Y el tercero es el más curioso: Verse. Lo diseñaron Tim Sweeney, el fundador de Epic, y Simon Peyton Jones, uno de los creadores de Haskell. Se estrenó en dos mil veintitrés, para que cualquiera programe su propia isla de Fortnite. Así se ve: una función que recibe el nombre de un jugador y lo saluda.",
+      "archivo": "saludo.verse",
+      "codigo": "# Funciones en Verse\nSaludar(Nombre:string):string =\n  \"¡Hola, {Nombre}!\"\n\n# Esta puede fallar: por eso\n# lleva <decides> y [ ]\nPrimero(L:[]int)<decides>:int =\n  L[0]",
+      "resaltar": [
+        2,
+        3
+      ]
+    },
+    {
+      "titulo": "Y los servidores, en Java",
+      "narracion": "¿Y los servidores? Ahí aparece otro lenguaje: Java. Según Epic, en dos mil dieciocho tu partida pasaba primero por Nginx, luego por su servicio principal en Java, y terminaba en una base de datos MongoDB repartida en nueve partes.",
+      "visual": {
+        "tipo": "recorrido",
+        "pasos": [
+          {
+            "texto": "Tu consola",
+            "detalle": "Entras a jugar",
+            "icono": "pantalla",
+            "clave": "tu partida"
+          },
+          {
+            "texto": "Nginx",
+            "detalle": "La puerta de entrada",
+            "icono": "escudo",
+            "clave": "Nginx"
+          },
+          {
+            "texto": "Java",
+            "detalle": "El servicio principal",
+            "icono": "servidor",
+            "clave": "servicio principal"
+          },
+          {
+            "texto": "MongoDB",
+            "detalle": "En nueve partes",
+            "icono": "base-datos",
+            "clave": "MongoDB"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "El día que no aguantó",
+      "narracion": "Y lo contó porque se cayó. Ese fin de semana había tres punto cuatro millones de jugadores conectados, y el servicio recibía ciento veinticuatro mil peticiones por segundo. Falló seis veces en dos días.",
+      "visual": {
+        "tipo": "cifra",
+        "valor": 124,
+        "sufijo": " mil",
+        "texto": "Peticiones por segundo",
+        "detalle": "Con 3.4 millones de jugadores",
+        "clave": "ciento veinticuatro"
+      },
+      "impacto": {
+        "frase": "Falló seis veces",
+        "resaltar": "seis"
+      }
+    },
+    {
+      "titulo": "Datos curiosos",
+      "narracion": "Unos datos curiosos para cerrar. Fortnite se anunció en dos mil once y tardó seis años en salir. Pero el modo Battle Royale lo hicieron en unos dos meses. Y en dos mil veinte, el evento de Galactus juntó a quince punto tres millones de jugadores al mismo tiempo.",
+      "visual": {
+        "tipo": "timeline",
+        "titulo": "Fortnite en fechas",
+        "hitos": [
+          {
+            "fecha": "2011",
+            "texto": "Se anuncia",
+            "detalle": "Y tarda seis años en salir",
+            "clave": "dos mil once"
+          },
+          {
+            "fecha": "2017",
+            "texto": "Battle Royale",
+            "detalle": "Hecho en unos dos meses",
+            "clave": "Battle Royale"
+          },
+          {
+            "fecha": "2020",
+            "texto": "Evento de Galactus",
+            "detalle": "15.3 millones a la vez",
+            "clave": "Galactus"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "al mismo tiempo",
+        "resaltar": "mismo"
+      }
+    }
+  ],
+  "cierre": {
+    "titulo": "¿Tú qué aprenderías?",
+    "narracion": "¿Tú qué aprenderías: Verse para crear tu propia isla, o Ce más más para hacer tu propio motor? Te leo en los comentarios, y sígueme en DevMorado."
+  },
+  "descripcion": "🎮 ¿En qué está programado Fortnite? En Unreal Engine (C++), Blueprints, Verse —el lenguaje que Epic creó y estrenó en Fortnite— y servidores en Java. Más datos curiosos. Fuentes: Epic Games (postmortem del 8 de febrero de 2018, anuncio de UEFN y Verse en GDC 2023, evento Nexus War). Imágenes: Official GDC (CC BY 2.0), demos de Unreal Engine 5 de Infinite Forges y monk3y_85 (CC BY 3.0), vía Wikimedia Commons. Fortnite y Unreal Engine son marcas de Epic Games. El código es un ejemplo simplificado.",
+  "hashtags": [
+    "#fortnite",
+    "#programacion",
+    "#unrealengine",
+    "#videojuegos",
+    "#devmorado"
+  ]
+}

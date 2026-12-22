@@ -1,0 +1,1043 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    9.48,
+    13.64,
+    9.87,
+    12.43,
+    14.6,
+    11.55,
+    11.23
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "Si",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "usas",
+        "inicio": 0.24,
+        "fin": 0.48
+      },
+      {
+        "texto": "Gmail",
+        "inicio": 0.56,
+        "fin": 0.96
+      },
+      {
+        "texto": "para",
+        "inicio": 1.04,
+        "fin": 1.12
+      },
+      {
+        "texto": "manejar",
+        "inicio": 1.2,
+        "fin": 1.52
+      },
+      {
+        "texto": "tu",
+        "inicio": 1.6,
+        "fin": 1.68
+      },
+      {
+        "texto": "Hotmail,",
+        "inicio": 1.76,
+        "fin": 2.4
+      },
+      {
+        "texto": "Outlook",
+        "inicio": 2.48,
+        "fin": 2.96
+      },
+      {
+        "texto": "o",
+        "inicio": 3.04,
+        "fin": 3.12
+      },
+      {
+        "texto": "Yahoo,",
+        "inicio": 3.36,
+        "fin": 3.92
+      },
+      {
+        "texto": "ojo:",
+        "inicio": 4,
+        "fin": 4.72
+      },
+      {
+        "texto": "desde",
+        "inicio": 4.84,
+        "fin": 5
+      },
+      {
+        "texto": "enero",
+        "inicio": 5.04,
+        "fin": 5.36
+      },
+      {
+        "texto": "de",
+        "inicio": 5.4,
+        "fin": 5.44
+      },
+      {
+        "texto": "dos",
+        "inicio": 5.52,
+        "fin": 5.6
+      },
+      {
+        "texto": "mil",
+        "inicio": 5.68,
+        "fin": 5.76
+      },
+      {
+        "texto": "veintisiete",
+        "inicio": 5.84,
+        "fin": 6.48
+      },
+      {
+        "texto": "Google",
+        "inicio": 6.72,
+        "fin": 6.96
+      },
+      {
+        "texto": "te",
+        "inicio": 7.04,
+        "fin": 7.12
+      },
+      {
+        "texto": "quita",
+        "inicio": 7.28,
+        "fin": 7.6
+      },
+      {
+        "texto": "esa",
+        "inicio": 7.72,
+        "fin": 7.84
+      },
+      {
+        "texto": "función.",
+        "inicio": 7.92,
+        "fin": 8.48
+      },
+      {
+        "texto": "Es",
+        "inicio": 8.64,
+        "fin": 8.72
+      },
+      {
+        "texto": "oficial.",
+        "inicio": 8.8,
+        "fin": 9.44
+      }
+    ],
+    [
+      {
+        "texto": "Según",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "Xataka,",
+        "inicio": 0.4,
+        "fin": 1.2
+      },
+      {
+        "texto": "Google",
+        "inicio": 1.28,
+        "fin": 1.52
+      },
+      {
+        "texto": "retirará",
+        "inicio": 1.6,
+        "fin": 2
+      },
+      {
+        "texto": "la",
+        "inicio": 2.08,
+        "fin": 2.16
+      },
+      {
+        "texto": "función",
+        "inicio": 2.28,
+        "fin": 2.56
+      },
+      {
+        "texto": "de",
+        "inicio": 2.64,
+        "fin": 2.8
+      },
+      {
+        "texto": "Enviar",
+        "inicio": 2.88,
+        "fin": 3.28
+      },
+      {
+        "texto": "como",
+        "inicio": 3.36,
+        "fin": 3.6
+      },
+      {
+        "texto": "para",
+        "inicio": 3.68,
+        "fin": 3.76
+      },
+      {
+        "texto": "cuentas",
+        "inicio": 3.84,
+        "fin": 4.16
+      },
+      {
+        "texto": "que",
+        "inicio": 4.24,
+        "fin": 4.4
+      },
+      {
+        "texto": "no",
+        "inicio": 4.48,
+        "fin": 4.64
+      },
+      {
+        "texto": "son",
+        "inicio": 4.72,
+        "fin": 4.8
+      },
+      {
+        "texto": "suyas,",
+        "inicio": 4.88,
+        "fin": 5.627
+      },
+      {
+        "texto": "como",
+        "inicio": 5.733,
+        "fin": 5.84
+      },
+      {
+        "texto": "Hotmail,",
+        "inicio": 5.96,
+        "fin": 6.6
+      },
+      {
+        "texto": "Outlook",
+        "inicio": 6.64,
+        "fin": 7.12
+      },
+      {
+        "texto": "o",
+        "inicio": 7.2,
+        "fin": 7.24
+      },
+      {
+        "texto": "Yahoo.",
+        "inicio": 7.28,
+        "fin": 8.12
+      },
+      {
+        "texto": "Desde",
+        "inicio": 8.16,
+        "fin": 8.4
+      },
+      {
+        "texto": "enero",
+        "inicio": 8.48,
+        "fin": 9.04
+      },
+      {
+        "texto": "ya",
+        "inicio": 9.12,
+        "fin": 9.2
+      },
+      {
+        "texto": "no",
+        "inicio": 9.28,
+        "fin": 9.32
+      },
+      {
+        "texto": "estará.",
+        "inicio": 9.36,
+        "fin": 10.48
+      },
+      {
+        "texto": "Google",
+        "inicio": 10.56,
+        "fin": 10.64
+      },
+      {
+        "texto": "dice",
+        "inicio": 10.72,
+        "fin": 10.96
+      },
+      {
+        "texto": "que",
+        "inicio": 11,
+        "fin": 11.04
+      },
+      {
+        "texto": "exigen",
+        "inicio": 11.12,
+        "fin": 11.52
+      },
+      {
+        "texto": "recursos",
+        "inicio": 11.64,
+        "fin": 12
+      },
+      {
+        "texto": "desproporcionados.",
+        "inicio": 12.12,
+        "fin": 13.68
+      }
+    ],
+    [
+      {
+        "texto": "A",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "quien",
+        "inicio": 0.12,
+        "fin": 0.32
+      },
+      {
+        "texto": "junta",
+        "inicio": 0.36,
+        "fin": 0.64
+      },
+      {
+        "texto": "todos",
+        "inicio": 0.8,
+        "fin": 1.04
+      },
+      {
+        "texto": "sus",
+        "inicio": 1.16,
+        "fin": 1.28
+      },
+      {
+        "texto": "correos",
+        "inicio": 1.36,
+        "fin": 1.68
+      },
+      {
+        "texto": "en",
+        "inicio": 1.76,
+        "fin": 1.84
+      },
+      {
+        "texto": "una",
+        "inicio": 1.96,
+        "fin": 2.08
+      },
+      {
+        "texto": "sola",
+        "inicio": 2.12,
+        "fin": 2.32
+      },
+      {
+        "texto": "app.",
+        "inicio": 2.4,
+        "fin": 3.12
+      },
+      {
+        "texto": "También",
+        "inicio": 3.16,
+        "fin": 3.6
+      },
+      {
+        "texto": "a",
+        "inicio": 3.68,
+        "fin": 3.72
+      },
+      {
+        "texto": "muchas",
+        "inicio": 3.76,
+        "fin": 4.08
+      },
+      {
+        "texto": "pymes",
+        "inicio": 4.12,
+        "fin": 4.48
+      },
+      {
+        "texto": "que",
+        "inicio": 4.52,
+        "fin": 4.56
+      },
+      {
+        "texto": "gestionan",
+        "inicio": 4.64,
+        "fin": 5.04
+      },
+      {
+        "texto": "dominios",
+        "inicio": 5.16,
+        "fin": 5.52
+      },
+      {
+        "texto": "corporativos",
+        "inicio": 5.6,
+        "fin": 6.32
+      },
+      {
+        "texto": "dentro",
+        "inicio": 6.4,
+        "fin": 6.72
+      },
+      {
+        "texto": "del",
+        "inicio": 6.76,
+        "fin": 6.8
+      },
+      {
+        "texto": "ecosistema",
+        "inicio": 6.88,
+        "fin": 7.52
+      },
+      {
+        "texto": "gratis",
+        "inicio": 7.72,
+        "fin": 7.92
+      },
+      {
+        "texto": "de",
+        "inicio": 7.96,
+        "fin": 8
+      },
+      {
+        "texto": "Google,",
+        "inicio": 8.08,
+        "fin": 8.613
+      },
+      {
+        "texto": "según",
+        "inicio": 8.667,
+        "fin": 8.8
+      },
+      {
+        "texto": "Xataka.",
+        "inicio": 8.88,
+        "fin": 9.92
+      }
+    ],
+    [
+      {
+        "texto": "Quien",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "no",
+        "inicio": 0.32,
+        "fin": 0.4
+      },
+      {
+        "texto": "migre",
+        "inicio": 0.44,
+        "fin": 0.64
+      },
+      {
+        "texto": "a",
+        "inicio": 0.72,
+        "fin": 0.8
+      },
+      {
+        "texto": "tiempo",
+        "inicio": 0.88,
+        "fin": 1.28
+      },
+      {
+        "texto": "podría",
+        "inicio": 1.36,
+        "fin": 1.6
+      },
+      {
+        "texto": "sufrir",
+        "inicio": 1.68,
+        "fin": 1.92
+      },
+      {
+        "texto": "interrupciones",
+        "inicio": 2,
+        "fin": 2.72
+      },
+      {
+        "texto": "al",
+        "inicio": 2.8,
+        "fin": 2.88
+      },
+      {
+        "texto": "recibir",
+        "inicio": 3,
+        "fin": 3.44
+      },
+      {
+        "texto": "y",
+        "inicio": 3.52,
+        "fin": 3.56
+      },
+      {
+        "texto": "responder",
+        "inicio": 3.6,
+        "fin": 4.08
+      },
+      {
+        "texto": "correos.",
+        "inicio": 4.16,
+        "fin": 4.92
+      },
+      {
+        "texto": "Y",
+        "inicio": 4.96,
+        "fin": 5.04
+      },
+      {
+        "texto": "ojo:",
+        "inicio": 5.12,
+        "fin": 5.72
+      },
+      {
+        "texto": "al",
+        "inicio": 5.76,
+        "fin": 5.84
+      },
+      {
+        "texto": "salir",
+        "inicio": 5.92,
+        "fin": 6.16
+      },
+      {
+        "texto": "del",
+        "inicio": 6.24,
+        "fin": 6.32
+      },
+      {
+        "texto": "ecosistema,",
+        "inicio": 6.4,
+        "fin": 7.16
+      },
+      {
+        "texto": "alguien",
+        "inicio": 7.2,
+        "fin": 7.52
+      },
+      {
+        "texto": "podría",
+        "inicio": 7.6,
+        "fin": 7.84
+      },
+      {
+        "texto": "usar",
+        "inicio": 7.92,
+        "fin": 8.08
+      },
+      {
+        "texto": "una",
+        "inicio": 8.16,
+        "fin": 8.24
+      },
+      {
+        "texto": "herramienta",
+        "inicio": 8.293,
+        "fin": 8.76
+      },
+      {
+        "texto": "de",
+        "inicio": 8.8,
+        "fin": 8.88
+      },
+      {
+        "texto": "terceros",
+        "inicio": 9,
+        "fin": 9.44
+      },
+      {
+        "texto": "que",
+        "inicio": 9.52,
+        "fin": 9.6
+      },
+      {
+        "texto": "comprometa",
+        "inicio": 9.72,
+        "fin": 10.16
+      },
+      {
+        "texto": "su",
+        "inicio": 10.24,
+        "fin": 10.32
+      },
+      {
+        "texto": "seguridad",
+        "inicio": 10.44,
+        "fin": 10.96
+      },
+      {
+        "texto": "y",
+        "inicio": 11.04,
+        "fin": 11.12
+      },
+      {
+        "texto": "privacidad.",
+        "inicio": 11.2,
+        "fin": 12.48
+      }
+    ],
+    [
+      {
+        "texto": "Abre",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "Gmail",
+        "inicio": 0.4,
+        "fin": 0.72
+      },
+      {
+        "texto": "en",
+        "inicio": 0.8,
+        "fin": 0.88
+      },
+      {
+        "texto": "el",
+        "inicio": 0.92,
+        "fin": 0.96
+      },
+      {
+        "texto": "navegador,",
+        "inicio": 1,
+        "fin": 2
+      },
+      {
+        "texto": "entra",
+        "inicio": 2.08,
+        "fin": 2.4
+      },
+      {
+        "texto": "a",
+        "inicio": 2.44,
+        "fin": 2.48
+      },
+      {
+        "texto": "Configuración,",
+        "inicio": 2.56,
+        "fin": 3.88
+      },
+      {
+        "texto": "luego",
+        "inicio": 3.92,
+        "fin": 4.4
+      },
+      {
+        "texto": "Ver",
+        "inicio": 4.48,
+        "fin": 4.72
+      },
+      {
+        "texto": "todos",
+        "inicio": 4.8,
+        "fin": 5.04
+      },
+      {
+        "texto": "los",
+        "inicio": 5.12,
+        "fin": 5.2
+      },
+      {
+        "texto": "ajustes",
+        "inicio": 5.28,
+        "fin": 6
+      },
+      {
+        "texto": "y",
+        "inicio": 6.04,
+        "fin": 6.08
+      },
+      {
+        "texto": "después",
+        "inicio": 6.2,
+        "fin": 6.8
+      },
+      {
+        "texto": "Cuentas",
+        "inicio": 6.84,
+        "fin": 7.36
+      },
+      {
+        "texto": "e",
+        "inicio": 7.4,
+        "fin": 7.44
+      },
+      {
+        "texto": "importación.",
+        "inicio": 7.64,
+        "fin": 9
+      },
+      {
+        "texto": "Si",
+        "inicio": 9.04,
+        "fin": 9.12
+      },
+      {
+        "texto": "en",
+        "inicio": 9.2,
+        "fin": 9.44
+      },
+      {
+        "texto": "Enviar",
+        "inicio": 9.64,
+        "fin": 9.84
+      },
+      {
+        "texto": "como",
+        "inicio": 9.92,
+        "fin": 10.4
+      },
+      {
+        "texto": "aparece",
+        "inicio": 10.48,
+        "fin": 10.8
+      },
+      {
+        "texto": "una",
+        "inicio": 10.88,
+        "fin": 10.96
+      },
+      {
+        "texto": "dirección",
+        "inicio": 11.08,
+        "fin": 11.44
+      },
+      {
+        "texto": "que",
+        "inicio": 11.52,
+        "fin": 11.76
+      },
+      {
+        "texto": "no",
+        "inicio": 11.84,
+        "fin": 11.92
+      },
+      {
+        "texto": "es",
+        "inicio": 12,
+        "fin": 12.08
+      },
+      {
+        "texto": "de",
+        "inicio": 12.12,
+        "fin": 12.16
+      },
+      {
+        "texto": "Google,",
+        "inicio": 12.24,
+        "fin": 12.84
+      },
+      {
+        "texto": "te",
+        "inicio": 12.88,
+        "fin": 13.04
+      },
+      {
+        "texto": "toca",
+        "inicio": 13.08,
+        "fin": 13.36
+      },
+      {
+        "texto": "moverte.",
+        "inicio": 13.4,
+        "fin": 14.64
+      }
+    ],
+    [
+      {
+        "texto": "No",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "pierdes",
+        "inicio": 0.24,
+        "fin": 0.56
+      },
+      {
+        "texto": "tu",
+        "inicio": 0.6,
+        "fin": 0.64
+      },
+      {
+        "texto": "dirección",
+        "inicio": 0.76,
+        "fin": 1.04
+      },
+      {
+        "texto": "ajena",
+        "inicio": 1.12,
+        "fin": 1.44
+      },
+      {
+        "texto": "a",
+        "inicio": 1.48,
+        "fin": 1.52
+      },
+      {
+        "texto": "Google",
+        "inicio": 1.6,
+        "fin": 2
+      },
+      {
+        "texto": "ni",
+        "inicio": 2.08,
+        "fin": 2.16
+      },
+      {
+        "texto": "tus",
+        "inicio": 2.24,
+        "fin": 2.32
+      },
+      {
+        "texto": "mensajes",
+        "inicio": 2.4,
+        "fin": 2.88
+      },
+      {
+        "texto": "ya",
+        "inicio": 2.96,
+        "fin": 3.04
+      },
+      {
+        "texto": "importados.",
+        "inicio": 3.24,
+        "fin": 4.187
+      },
+      {
+        "texto": "Pero",
+        "inicio": 4.213,
+        "fin": 4.48
+      },
+      {
+        "texto": "necesitarás",
+        "inicio": 4.52,
+        "fin": 5.28
+      },
+      {
+        "texto": "otro",
+        "inicio": 5.36,
+        "fin": 5.52
+      },
+      {
+        "texto": "gestor",
+        "inicio": 5.64,
+        "fin": 5.84
+      },
+      {
+        "texto": "de",
+        "inicio": 5.88,
+        "fin": 5.92
+      },
+      {
+        "texto": "correo",
+        "inicio": 6,
+        "fin": 6.32
+      },
+      {
+        "texto": "para",
+        "inicio": 6.4,
+        "fin": 6.48
+      },
+      {
+        "texto": "juntarlos",
+        "inicio": 6.56,
+        "fin": 7.04
+      },
+      {
+        "texto": "todos;",
+        "inicio": 7.44,
+        "fin": 7.88
+      },
+      {
+        "texto": "Xataka",
+        "inicio": 7.92,
+        "fin": 8.32
+      },
+      {
+        "texto": "menciona",
+        "inicio": 8.36,
+        "fin": 8.8
+      },
+      {
+        "texto": "Spark",
+        "inicio": 8.88,
+        "fin": 9.28
+      },
+      {
+        "texto": "y",
+        "inicio": 9.36,
+        "fin": 9.44
+      },
+      {
+        "texto": "Thunderbird",
+        "inicio": 9.6,
+        "fin": 10.08
+      },
+      {
+        "texto": "como",
+        "inicio": 10.16,
+        "fin": 10.24
+      },
+      {
+        "texto": "opciones.",
+        "inicio": 10.36,
+        "fin": 11.6
+      }
+    ],
+    [
+      {
+        "texto": "Dime",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "en",
+        "inicio": 0.28,
+        "fin": 0.32
+      },
+      {
+        "texto": "los",
+        "inicio": 0.4,
+        "fin": 0.48
+      },
+      {
+        "texto": "comentarios:",
+        "inicio": 0.56,
+        "fin": 1.52
+      },
+      {
+        "texto": "¿usas",
+        "inicio": 1.573,
+        "fin": 1.84
+      },
+      {
+        "texto": "Gmail",
+        "inicio": 1.92,
+        "fin": 2.24
+      },
+      {
+        "texto": "para",
+        "inicio": 2.32,
+        "fin": 2.48
+      },
+      {
+        "texto": "manejar",
+        "inicio": 2.56,
+        "fin": 2.8
+      },
+      {
+        "texto": "otros",
+        "inicio": 2.92,
+        "fin": 3.04
+      },
+      {
+        "texto": "correos,",
+        "inicio": 3.12,
+        "fin": 3.88
+      },
+      {
+        "texto": "o",
+        "inicio": 3.92,
+        "fin": 4.16
+      },
+      {
+        "texto": "ya",
+        "inicio": 4.24,
+        "fin": 4.32
+      },
+      {
+        "texto": "tenías",
+        "inicio": 4.4,
+        "fin": 4.64
+      },
+      {
+        "texto": "otro",
+        "inicio": 4.72,
+        "fin": 4.88
+      },
+      {
+        "texto": "gestor?",
+        "inicio": 5,
+        "fin": 5.8
+      },
+      {
+        "texto": "Soy",
+        "inicio": 5.84,
+        "fin": 6
+      },
+      {
+        "texto": "DevMorado,",
+        "inicio": 6.12,
+        "fin": 6.827
+      },
+      {
+        "texto": "y",
+        "inicio": 6.853,
+        "fin": 6.88
+      },
+      {
+        "texto": "aquí",
+        "inicio": 6.96,
+        "fin": 7.08
+      },
+      {
+        "texto": "te",
+        "inicio": 7.12,
+        "fin": 7.16
+      },
+      {
+        "texto": "explico",
+        "inicio": 7.2,
+        "fin": 7.52
+      },
+      {
+        "texto": "la",
+        "inicio": 7.6,
+        "fin": 7.68
+      },
+      {
+        "texto": "tecnología",
+        "inicio": 7.72,
+        "fin": 8.4
+      },
+      {
+        "texto": "sin",
+        "inicio": 8.48,
+        "fin": 8.64
+      },
+      {
+        "texto": "rollos.",
+        "inicio": 8.72,
+        "fin": 9.44
+      },
+      {
+        "texto": "Síguenos",
+        "inicio": 9.48,
+        "fin": 9.84
+      },
+      {
+        "texto": "para",
+        "inicio": 9.92,
+        "fin": 10.08
+      },
+      {
+        "texto": "más",
+        "inicio": 10.16,
+        "fin": 10.32
+      },
+      {
+        "texto": "noticias.",
+        "inicio": 10.44,
+        "fin": 11.28
+      }
+    ]
+  ]
+}

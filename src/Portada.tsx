@@ -69,7 +69,8 @@ export const Portada: React.FC<PortadaProps> = ({ guion, marca }) => {
     : undefined;
   const fuenteCodigo = primeraCodigo?.codigo ?? (primeraMorph?.tipo === 'morph' ? primeraMorph.pasos[primeraMorph.pasos.length - 1]?.codigo : undefined);
   const archivoCodigo = primeraCodigo?.archivo ?? (primeraMorph?.tipo === 'morph' ? primeraMorph.archivo : undefined);
-  const lineasCodigo = fuenteCodigo
+  // Una imagen elegida a mano en el guion gana sobre el código de la primera escena
+  const lineasCodigo = fuenteCodigo && !guion.portada?.imagen
     ? fuenteCodigo
         .split('\n')
         .filter((l) => l.trim().length > 0)

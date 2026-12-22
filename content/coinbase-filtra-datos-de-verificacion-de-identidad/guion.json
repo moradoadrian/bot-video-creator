@@ -1,0 +1,174 @@
+{
+  "slug": "coinbase-filtra-datos-de-verificacion-de-identidad",
+  "tema": "Coinbase filtra datos de verificación de identidad por una falla en Au10tix",
+  "gancho": {
+    "titulo": "¡Hackearon tu identificación!",
+    "narracion": "Si subiste tu identificación a Coinbase, pon atención. Hackers accedieron a datos de verificación de identidad de sus clientes.",
+    "visual": {
+      "tipo": "titular",
+      "medio": "The Verge",
+      "titular": "Coinbase customers' identity verification data was exposed in a data breach",
+      "resumen": "Un proveedor externo de verificación fue hackeado",
+      "clave": "Coinbase",
+      "subrayar": "identity verification data",
+      "claveSubrayar": "datos de verificación de identidad"
+    }
+  },
+  "cierre": {
+    "titulo": "¿Subirías tu ID?",
+    "narracion": "Cada vez piden más identificaciones en internet. Dime en los comentarios: ¿te sientes seguro subiendo tu ID a una plataforma? Soy DevMorado, y aquí te explico la tecnología sin rollos. Síguenos."
+  },
+  "descripcion": "Según The Verge, hackers accedieron a datos de verificación de identidad de clientes de Coinbase a través del proveedor Au10tix. Te cuento qué se filtró, qué no y cómo cuidarte del phishing.",
+  "hashtags": [
+    "#coinbase",
+    "#ciberseguridad",
+    "#privacidad",
+    "#brechadedatos",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué pasó?",
+      "narracion": "Según The Verge, datos de clientes de Coinbase estaban guardados por Au10tix, un proveedor externo de verificación. Ahí entraron los hackers y accedieron a nombres, fechas de nacimiento y números de identificación oficial.",
+      "visual": {
+        "tipo": "flujo",
+        "pasos": [
+          {
+            "texto": "Coinbase",
+            "detalle": "Plataforma cripto",
+            "icono": "pantalla",
+            "clave": "Coinbase"
+          },
+          {
+            "texto": "Au10tix",
+            "detalle": "Proveedor externo",
+            "icono": "servidor",
+            "clave": "Au10tix"
+          },
+          {
+            "texto": "Hackers",
+            "detalle": "Aprovecharon una falla",
+            "icono": "alerta",
+            "clave": "hackers"
+          }
+        ],
+        "final": {
+          "texto": "Datos expuestos",
+          "detalle": "Nombres, fechas, IDs",
+          "icono": "base-datos",
+          "clave": "números de identificación"
+        }
+      }
+    },
+    {
+      "titulo": "Qué se filtró",
+      "narracion": "Se filtraron nombres, fechas de nacimiento y números de identificación, además de enlaces a las imágenes de tus IDs. Coinbase dice que no se filtraron números de Seguro Social, datos bancarios ni contraseñas. Pero tus datos personales sí quedaron expuestos.",
+      "visual": {
+        "tipo": "verificar",
+        "items": [
+          {
+            "texto": "Nombres y fechas",
+            "detalle": "Nacimiento",
+            "icono": "usuario",
+            "clave": "nombres",
+            "veredicto": "confirmado",
+            "claveVeredicto": "nombres"
+          },
+          {
+            "texto": "Números de ID",
+            "detalle": "Documento oficial",
+            "icono": "formulario",
+            "clave": "números de identificación",
+            "veredicto": "confirmado",
+            "claveVeredicto": "números de identificación"
+          },
+          {
+            "texto": "Datos bancarios",
+            "detalle": "Según Coinbase",
+            "icono": "candado",
+            "clave": "datos bancarios",
+            "veredicto": "falso",
+            "claveVeredicto": "datos bancarios"
+          },
+          {
+            "texto": "Contraseñas",
+            "detalle": "Según Coinbase",
+            "icono": "escudo",
+            "clave": "contraseñas",
+            "veredicto": "falso",
+            "claveVeredicto": "contraseñas"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "sí quedaron expuestos",
+        "resaltar": "expuestos"
+      }
+    },
+    {
+      "titulo": "El riesgo real",
+      "narracion": "Aun así, Coinbase advierte que esos datos podrían usarse para hacerse pasar por clientes o mandar phishing más convincente. O sea: desconfía de correos o llamadas sospechosas, aunque parezcan reales.",
+      "visual": {
+        "tipo": "alerta",
+        "nivel": "aviso",
+        "titulo": "Cuidado con el phishing",
+        "texto": "Los datos podrían usarse para suplantarte o mandarte mensajes más convincentes.",
+        "boton": "Desconfía",
+        "clave": "phishing"
+      },
+      "impacto": {
+        "frase": "aunque parezcan reales",
+        "resaltar": "reales"
+      }
+    },
+    {
+      "titulo": "Fechas y alcance",
+      "narracion": "Au10tix detectó la brecha el veinticinco de noviembre y avisó el cinco de diciembre. Coinbase no dice cuántos clientes fueron afectados, pero un reporte en Texas habla de diecisiete mil trescientos ochenta y dos personas.",
+      "visual": {
+        "tipo": "timeline",
+        "titulo": "Cronología de la brecha",
+        "hitos": [
+          {
+            "fecha": "25 nov",
+            "texto": "Au10tix detecta la brecha",
+            "clave": "veinticinco de noviembre"
+          },
+          {
+            "fecha": "5 dic",
+            "texto": "Au10tix avisa a afectados",
+            "clave": "cinco de diciembre"
+          },
+          {
+            "fecha": "Texas",
+            "texto": "17,382 personas afectadas",
+            "detalle": "Según reporte al fiscal",
+            "clave": "diecisiete mil trescientos ochenta y dos"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "¿Qué sigue?",
+      "narracion": "Coinbase dice que dejó de enviar datos a Au10tix y ya usa otro servicio de verificación. Y ojo: cada vez más plataformas, como Roblox, YouTube y Discord, piden identificaciones o selfies.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          {
+            "src": "noticias/coinbase-filtra-datos-de-verificacion-de-identidad/foto-1.webp",
+            "texto": "Coinbase",
+            "detalle": "Cambió de proveedor"
+          }
+        ]
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 21 dic 2026",
+  "portada": {
+    "titulo": "Coinbase filtra tus datos",
+    "frase": "Hackearon a su proveedor de ID"
+  }
+}

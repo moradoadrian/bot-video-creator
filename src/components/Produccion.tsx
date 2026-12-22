@@ -6,6 +6,7 @@
  */
 import React from 'react';
 import { AbsoluteFill, interpolate, random, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
+import { CON_VAIVEN } from '../curvas';
 
 const fijar = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
 
@@ -115,7 +116,7 @@ export const BarridoLuz: React.FC<{ en: number[] }> = ({ en }) => {
         style={{
           position: 'absolute',
           top: -400,
-          left: interpolate(p, [0, 1], [-700, 1500]),
+          left: interpolate(p, [0, 1], [-700, 1500], CON_VAIVEN),
           width: 420,
           height: 2800,
           background: 'linear-gradient(90deg, transparent, rgba(244,241,255,0.10) 40%, rgba(244,241,255,0.16) 50%, rgba(244,241,255,0.10) 60%, transparent)',
@@ -135,7 +136,7 @@ export const DestelloCorte: React.FC<{ color: string; antes: number }> = ({ colo
   const frame = useCurrentFrame();
   const d = frame - antes;
   const flash = interpolate(d, [-3, 0, 6], [0, 0.55, 0], fijar);
-  const fuga = interpolate(d, [-8, 14], [0, 1], fijar);
+  const fuga = interpolate(d, [-8, 14], [0, 1], CON_VAIVEN);
   return (
     <AbsoluteFill style={{ pointerEvents: 'none', mixBlendMode: 'screen' }}>
       <AbsoluteFill style={{ background: `radial-gradient(circle at 50% 42%, ${color} 0%, ${color}88 25%, transparent 70%)`, opacity: flash }} />

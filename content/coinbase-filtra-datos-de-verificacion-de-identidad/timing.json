@@ -1,0 +1,1123 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    7.31,
+    13.95,
+    16.85,
+    12.93,
+    13.79,
+    12.67,
+    12.12
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "Si",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "subiste",
+        "inicio": 0.24,
+        "fin": 0.56
+      },
+      {
+        "texto": "tu",
+        "inicio": 0.6,
+        "fin": 0.64
+      },
+      {
+        "texto": "identificación",
+        "inicio": 0.76,
+        "fin": 1.36
+      },
+      {
+        "texto": "a",
+        "inicio": 1.4,
+        "fin": 1.44
+      },
+      {
+        "texto": "Coinbase,",
+        "inicio": 1.52,
+        "fin": 2.24
+      },
+      {
+        "texto": "pon",
+        "inicio": 2.36,
+        "fin": 2.48
+      },
+      {
+        "texto": "atención.",
+        "inicio": 2.56,
+        "fin": 3.28
+      },
+      {
+        "texto": "Hackers",
+        "inicio": 3.52,
+        "fin": 3.92
+      },
+      {
+        "texto": "accedieron",
+        "inicio": 4,
+        "fin": 4.4
+      },
+      {
+        "texto": "a",
+        "inicio": 4.44,
+        "fin": 4.48
+      },
+      {
+        "texto": "datos",
+        "inicio": 4.64,
+        "fin": 4.8
+      },
+      {
+        "texto": "de",
+        "inicio": 4.84,
+        "fin": 4.88
+      },
+      {
+        "texto": "verificación",
+        "inicio": 4.96,
+        "fin": 5.52
+      },
+      {
+        "texto": "de",
+        "inicio": 5.56,
+        "fin": 5.6
+      },
+      {
+        "texto": "identidad",
+        "inicio": 5.76,
+        "fin": 6.16
+      },
+      {
+        "texto": "de",
+        "inicio": 6.2,
+        "fin": 6.24
+      },
+      {
+        "texto": "sus",
+        "inicio": 6.32,
+        "fin": 6.48
+      },
+      {
+        "texto": "clientes.",
+        "inicio": 6.56,
+        "fin": 7.28
+      }
+    ],
+    [
+      {
+        "texto": "Según",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "The",
+        "inicio": 0.4,
+        "fin": 0.48
+      },
+      {
+        "texto": "Verge,",
+        "inicio": 0.52,
+        "fin": 1.12
+      },
+      {
+        "texto": "datos",
+        "inicio": 1.2,
+        "fin": 1.44
+      },
+      {
+        "texto": "de",
+        "inicio": 1.52,
+        "fin": 1.6
+      },
+      {
+        "texto": "clientes",
+        "inicio": 1.8,
+        "fin": 2
+      },
+      {
+        "texto": "de",
+        "inicio": 2.08,
+        "fin": 2.16
+      },
+      {
+        "texto": "Coinbase",
+        "inicio": 2.32,
+        "fin": 2.72
+      },
+      {
+        "texto": "estaban",
+        "inicio": 2.8,
+        "fin": 3.12
+      },
+      {
+        "texto": "guardados",
+        "inicio": 3.24,
+        "fin": 3.6
+      },
+      {
+        "texto": "por",
+        "inicio": 3.72,
+        "fin": 3.84
+      },
+      {
+        "texto": "Au10tix,",
+        "inicio": 3.92,
+        "fin": 4.8
+      },
+      {
+        "texto": "un",
+        "inicio": 4.84,
+        "fin": 4.88
+      },
+      {
+        "texto": "proveedor",
+        "inicio": 4.96,
+        "fin": 5.36
+      },
+      {
+        "texto": "externo",
+        "inicio": 5.6,
+        "fin": 5.88
+      },
+      {
+        "texto": "de",
+        "inicio": 5.92,
+        "fin": 6
+      },
+      {
+        "texto": "verificación.",
+        "inicio": 6.08,
+        "fin": 7.4
+      },
+      {
+        "texto": "Ahí",
+        "inicio": 7.44,
+        "fin": 7.64
+      },
+      {
+        "texto": "entraron",
+        "inicio": 7.68,
+        "fin": 8.08
+      },
+      {
+        "texto": "los",
+        "inicio": 8.16,
+        "fin": 8.24
+      },
+      {
+        "texto": "hackers",
+        "inicio": 8.36,
+        "fin": 8.72
+      },
+      {
+        "texto": "y",
+        "inicio": 8.8,
+        "fin": 8.84
+      },
+      {
+        "texto": "accedieron",
+        "inicio": 8.88,
+        "fin": 9.36
+      },
+      {
+        "texto": "a",
+        "inicio": 9.44,
+        "fin": 9.52
+      },
+      {
+        "texto": "nombres,",
+        "inicio": 9.56,
+        "fin": 10.213
+      },
+      {
+        "texto": "fechas",
+        "inicio": 10.267,
+        "fin": 10.4
+      },
+      {
+        "texto": "de",
+        "inicio": 10.48,
+        "fin": 10.56
+      },
+      {
+        "texto": "nacimiento",
+        "inicio": 10.773,
+        "fin": 11.2
+      },
+      {
+        "texto": "y",
+        "inicio": 11.28,
+        "fin": 11.36
+      },
+      {
+        "texto": "números",
+        "inicio": 11.44,
+        "fin": 11.76
+      },
+      {
+        "texto": "de",
+        "inicio": 11.8,
+        "fin": 11.84
+      },
+      {
+        "texto": "identificación",
+        "inicio": 11.96,
+        "fin": 12.56
+      },
+      {
+        "texto": "oficial.",
+        "inicio": 12.64,
+        "fin": 13.92
+      }
+    ],
+    [
+      {
+        "texto": "Se",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "filtraron",
+        "inicio": 0.28,
+        "fin": 0.64
+      },
+      {
+        "texto": "nombres,",
+        "inicio": 0.72,
+        "fin": 1.44
+      },
+      {
+        "texto": "fechas",
+        "inicio": 1.52,
+        "fin": 1.76
+      },
+      {
+        "texto": "de",
+        "inicio": 1.787,
+        "fin": 1.813
+      },
+      {
+        "texto": "nacimiento",
+        "inicio": 1.84,
+        "fin": 2.56
+      },
+      {
+        "texto": "y",
+        "inicio": 2.64,
+        "fin": 2.72
+      },
+      {
+        "texto": "números",
+        "inicio": 2.8,
+        "fin": 3.12
+      },
+      {
+        "texto": "de",
+        "inicio": 3.16,
+        "fin": 3.2
+      },
+      {
+        "texto": "identificación,",
+        "inicio": 3.32,
+        "fin": 4.44
+      },
+      {
+        "texto": "además",
+        "inicio": 4.48,
+        "fin": 4.8
+      },
+      {
+        "texto": "de",
+        "inicio": 4.84,
+        "fin": 4.88
+      },
+      {
+        "texto": "enlaces",
+        "inicio": 4.96,
+        "fin": 5.36
+      },
+      {
+        "texto": "a",
+        "inicio": 5.44,
+        "fin": 5.493
+      },
+      {
+        "texto": "las",
+        "inicio": 5.547,
+        "fin": 5.6
+      },
+      {
+        "texto": "imágenes",
+        "inicio": 5.68,
+        "fin": 6.08
+      },
+      {
+        "texto": "de",
+        "inicio": 6.12,
+        "fin": 6.16
+      },
+      {
+        "texto": "tus",
+        "inicio": 6.24,
+        "fin": 6.4
+      },
+      {
+        "texto": "IDs.",
+        "inicio": 6.44,
+        "fin": 7.68
+      },
+      {
+        "texto": "Coinbase",
+        "inicio": 7.76,
+        "fin": 8
+      },
+      {
+        "texto": "dice",
+        "inicio": 8.08,
+        "fin": 8.32
+      },
+      {
+        "texto": "que",
+        "inicio": 8.4,
+        "fin": 8.64
+      },
+      {
+        "texto": "no",
+        "inicio": 8.72,
+        "fin": 8.8
+      },
+      {
+        "texto": "se",
+        "inicio": 8.84,
+        "fin": 8.88
+      },
+      {
+        "texto": "filtraron",
+        "inicio": 8.96,
+        "fin": 9.44
+      },
+      {
+        "texto": "números",
+        "inicio": 9.48,
+        "fin": 9.76
+      },
+      {
+        "texto": "de",
+        "inicio": 9.8,
+        "fin": 9.84
+      },
+      {
+        "texto": "Seguro",
+        "inicio": 9.92,
+        "fin": 10.16
+      },
+      {
+        "texto": "Social,",
+        "inicio": 10.24,
+        "fin": 10.96
+      },
+      {
+        "texto": "datos",
+        "inicio": 11.04,
+        "fin": 11.12
+      },
+      {
+        "texto": "bancarios",
+        "inicio": 11.2,
+        "fin": 11.84
+      },
+      {
+        "texto": "ni",
+        "inicio": 11.92,
+        "fin": 12
+      },
+      {
+        "texto": "contraseñas.",
+        "inicio": 12.12,
+        "fin": 13.32
+      },
+      {
+        "texto": "Pero",
+        "inicio": 13.36,
+        "fin": 13.68
+      },
+      {
+        "texto": "tus",
+        "inicio": 13.733,
+        "fin": 13.84
+      },
+      {
+        "texto": "datos",
+        "inicio": 13.96,
+        "fin": 14.08
+      },
+      {
+        "texto": "personales",
+        "inicio": 14.16,
+        "fin": 14.88
+      },
+      {
+        "texto": "sí",
+        "inicio": 14.96,
+        "fin": 15.12
+      },
+      {
+        "texto": "quedaron",
+        "inicio": 15.16,
+        "fin": 15.52
+      },
+      {
+        "texto": "expuestos.",
+        "inicio": 15.64,
+        "fin": 16.88
+      }
+    ],
+    [
+      {
+        "texto": "Aun",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "así,",
+        "inicio": 0.36,
+        "fin": 0.84
+      },
+      {
+        "texto": "Coinbase",
+        "inicio": 0.88,
+        "fin": 1.28
+      },
+      {
+        "texto": "advierte",
+        "inicio": 1.36,
+        "fin": 1.76
+      },
+      {
+        "texto": "que",
+        "inicio": 1.84,
+        "fin": 1.92
+      },
+      {
+        "texto": "esos",
+        "inicio": 2,
+        "fin": 2.24
+      },
+      {
+        "texto": "datos",
+        "inicio": 2.44,
+        "fin": 2.64
+      },
+      {
+        "texto": "podrían",
+        "inicio": 2.72,
+        "fin": 3.04
+      },
+      {
+        "texto": "usarse",
+        "inicio": 3.12,
+        "fin": 3.52
+      },
+      {
+        "texto": "para",
+        "inicio": 3.6,
+        "fin": 3.68
+      },
+      {
+        "texto": "hacerse",
+        "inicio": 3.787,
+        "fin": 4.08
+      },
+      {
+        "texto": "pasar",
+        "inicio": 4.2,
+        "fin": 4.4
+      },
+      {
+        "texto": "por",
+        "inicio": 4.48,
+        "fin": 4.56
+      },
+      {
+        "texto": "clientes",
+        "inicio": 4.64,
+        "fin": 5.2
+      },
+      {
+        "texto": "o",
+        "inicio": 5.24,
+        "fin": 5.28
+      },
+      {
+        "texto": "mandar",
+        "inicio": 5.4,
+        "fin": 5.6
+      },
+      {
+        "texto": "phishing",
+        "inicio": 5.68,
+        "fin": 6.08
+      },
+      {
+        "texto": "más",
+        "inicio": 6.12,
+        "fin": 6.24
+      },
+      {
+        "texto": "convincente.",
+        "inicio": 6.32,
+        "fin": 7.547
+      },
+      {
+        "texto": "O",
+        "inicio": 7.573,
+        "fin": 7.6
+      },
+      {
+        "texto": "sea:",
+        "inicio": 7.68,
+        "fin": 8.4
+      },
+      {
+        "texto": "desconfía",
+        "inicio": 8.48,
+        "fin": 8.96
+      },
+      {
+        "texto": "de",
+        "inicio": 9.04,
+        "fin": 9.12
+      },
+      {
+        "texto": "correos",
+        "inicio": 9.2,
+        "fin": 9.6
+      },
+      {
+        "texto": "o",
+        "inicio": 9.627,
+        "fin": 9.653
+      },
+      {
+        "texto": "llamadas",
+        "inicio": 9.68,
+        "fin": 10
+      },
+      {
+        "texto": "sospechosas,",
+        "inicio": 10.08,
+        "fin": 10.92
+      },
+      {
+        "texto": "aunque",
+        "inicio": 10.96,
+        "fin": 11.28
+      },
+      {
+        "texto": "parezcan",
+        "inicio": 11.4,
+        "fin": 11.76
+      },
+      {
+        "texto": "reales.",
+        "inicio": 11.84,
+        "fin": 12.96
+      }
+    ],
+    [
+      {
+        "texto": "Au10tix",
+        "inicio": 0,
+        "fin": 0.8
+      },
+      {
+        "texto": "detectó",
+        "inicio": 0.88,
+        "fin": 1.24
+      },
+      {
+        "texto": "la",
+        "inicio": 1.28,
+        "fin": 1.36
+      },
+      {
+        "texto": "brecha",
+        "inicio": 1.44,
+        "fin": 1.68
+      },
+      {
+        "texto": "el",
+        "inicio": 1.72,
+        "fin": 1.76
+      },
+      {
+        "texto": "veinticinco",
+        "inicio": 1.8,
+        "fin": 2.32
+      },
+      {
+        "texto": "de",
+        "inicio": 2.4,
+        "fin": 2.48
+      },
+      {
+        "texto": "noviembre",
+        "inicio": 2.56,
+        "fin": 2.96
+      },
+      {
+        "texto": "y",
+        "inicio": 3.12,
+        "fin": 3.2
+      },
+      {
+        "texto": "avisó",
+        "inicio": 3.36,
+        "fin": 3.56
+      },
+      {
+        "texto": "el",
+        "inicio": 3.6,
+        "fin": 3.76
+      },
+      {
+        "texto": "cinco",
+        "inicio": 3.84,
+        "fin": 4.12
+      },
+      {
+        "texto": "de",
+        "inicio": 4.16,
+        "fin": 4.24
+      },
+      {
+        "texto": "diciembre.",
+        "inicio": 4.32,
+        "fin": 5.44
+      },
+      {
+        "texto": "Coinbase",
+        "inicio": 5.52,
+        "fin": 6
+      },
+      {
+        "texto": "no",
+        "inicio": 6.08,
+        "fin": 6.24
+      },
+      {
+        "texto": "dice",
+        "inicio": 6.4,
+        "fin": 6.56
+      },
+      {
+        "texto": "cuántos",
+        "inicio": 6.64,
+        "fin": 7.04
+      },
+      {
+        "texto": "clientes",
+        "inicio": 7.24,
+        "fin": 7.44
+      },
+      {
+        "texto": "fueron",
+        "inicio": 7.493,
+        "fin": 7.68
+      },
+      {
+        "texto": "afectados,",
+        "inicio": 7.76,
+        "fin": 8.6
+      },
+      {
+        "texto": "pero",
+        "inicio": 8.64,
+        "fin": 8.8
+      },
+      {
+        "texto": "un",
+        "inicio": 8.84,
+        "fin": 8.88
+      },
+      {
+        "texto": "reporte",
+        "inicio": 8.96,
+        "fin": 9.333
+      },
+      {
+        "texto": "en",
+        "inicio": 9.387,
+        "fin": 9.44
+      },
+      {
+        "texto": "Texas",
+        "inicio": 9.68,
+        "fin": 9.92
+      },
+      {
+        "texto": "habla",
+        "inicio": 10,
+        "fin": 10.16
+      },
+      {
+        "texto": "de",
+        "inicio": 10.24,
+        "fin": 10.32
+      },
+      {
+        "texto": "diecisiete",
+        "inicio": 10.44,
+        "fin": 10.96
+      },
+      {
+        "texto": "mil",
+        "inicio": 11.12,
+        "fin": 11.2
+      },
+      {
+        "texto": "trescientos",
+        "inicio": 11.36,
+        "fin": 11.84
+      },
+      {
+        "texto": "ochenta",
+        "inicio": 11.92,
+        "fin": 12.24
+      },
+      {
+        "texto": "y",
+        "inicio": 12.28,
+        "fin": 12.32
+      },
+      {
+        "texto": "dos",
+        "inicio": 12.4,
+        "fin": 12.48
+      },
+      {
+        "texto": "personas.",
+        "inicio": 12.56,
+        "fin": 13.84
+      }
+    ],
+    [
+      {
+        "texto": "Coinbase",
+        "inicio": 0,
+        "fin": 0.48
+      },
+      {
+        "texto": "dice",
+        "inicio": 0.64,
+        "fin": 0.8
+      },
+      {
+        "texto": "que",
+        "inicio": 0.88,
+        "fin": 0.96
+      },
+      {
+        "texto": "dejó",
+        "inicio": 1.04,
+        "fin": 1.2
+      },
+      {
+        "texto": "de",
+        "inicio": 1.24,
+        "fin": 1.28
+      },
+      {
+        "texto": "enviar",
+        "inicio": 1.36,
+        "fin": 1.6
+      },
+      {
+        "texto": "datos",
+        "inicio": 1.76,
+        "fin": 1.92
+      },
+      {
+        "texto": "a",
+        "inicio": 2,
+        "fin": 2.04
+      },
+      {
+        "texto": "Au10tix",
+        "inicio": 2.08,
+        "fin": 2.8
+      },
+      {
+        "texto": "y",
+        "inicio": 2.88,
+        "fin": 2.96
+      },
+      {
+        "texto": "ya",
+        "inicio": 3.04,
+        "fin": 3.12
+      },
+      {
+        "texto": "usa",
+        "inicio": 3.2,
+        "fin": 3.44
+      },
+      {
+        "texto": "otro",
+        "inicio": 3.52,
+        "fin": 3.68
+      },
+      {
+        "texto": "servicio",
+        "inicio": 3.76,
+        "fin": 4.08
+      },
+      {
+        "texto": "de",
+        "inicio": 4.12,
+        "fin": 4.16
+      },
+      {
+        "texto": "verificación.",
+        "inicio": 4.24,
+        "fin": 5.48
+      },
+      {
+        "texto": "Y",
+        "inicio": 5.52,
+        "fin": 5.6
+      },
+      {
+        "texto": "ojo:",
+        "inicio": 5.68,
+        "fin": 6.267
+      },
+      {
+        "texto": "cada",
+        "inicio": 6.293,
+        "fin": 6.48
+      },
+      {
+        "texto": "vez",
+        "inicio": 6.6,
+        "fin": 6.72
+      },
+      {
+        "texto": "más",
+        "inicio": 6.8,
+        "fin": 6.96
+      },
+      {
+        "texto": "plataformas,",
+        "inicio": 7.04,
+        "fin": 7.84
+      },
+      {
+        "texto": "como",
+        "inicio": 7.92,
+        "fin": 8
+      },
+      {
+        "texto": "Roblox,",
+        "inicio": 8.08,
+        "fin": 8.72
+      },
+      {
+        "texto": "YouTube",
+        "inicio": 8.8,
+        "fin": 9.28
+      },
+      {
+        "texto": "y",
+        "inicio": 9.32,
+        "fin": 9.36
+      },
+      {
+        "texto": "Discord,",
+        "inicio": 9.44,
+        "fin": 10.133
+      },
+      {
+        "texto": "piden",
+        "inicio": 10.187,
+        "fin": 10.32
+      },
+      {
+        "texto": "identificaciones",
+        "inicio": 10.4,
+        "fin": 11.52
+      },
+      {
+        "texto": "o",
+        "inicio": 11.6,
+        "fin": 11.68
+      },
+      {
+        "texto": "selfies.",
+        "inicio": 11.84,
+        "fin": 12.72
+      }
+    ],
+    [
+      {
+        "texto": "Cada",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "vez",
+        "inicio": 0.24,
+        "fin": 0.4
+      },
+      {
+        "texto": "piden",
+        "inicio": 0.48,
+        "fin": 0.8
+      },
+      {
+        "texto": "más",
+        "inicio": 0.84,
+        "fin": 1.04
+      },
+      {
+        "texto": "identificaciones",
+        "inicio": 1.12,
+        "fin": 1.92
+      },
+      {
+        "texto": "en",
+        "inicio": 1.96,
+        "fin": 2
+      },
+      {
+        "texto": "internet.",
+        "inicio": 2.08,
+        "fin": 3.08
+      },
+      {
+        "texto": "Dime",
+        "inicio": 3.12,
+        "fin": 3.2
+      },
+      {
+        "texto": "en",
+        "inicio": 3.24,
+        "fin": 3.28
+      },
+      {
+        "texto": "los",
+        "inicio": 3.36,
+        "fin": 3.44
+      },
+      {
+        "texto": "comentarios:",
+        "inicio": 3.52,
+        "fin": 4.5
+      },
+      {
+        "texto": "¿te",
+        "inicio": 4.52,
+        "fin": 4.56
+      },
+      {
+        "texto": "sientes",
+        "inicio": 4.64,
+        "fin": 4.88
+      },
+      {
+        "texto": "seguro",
+        "inicio": 5,
+        "fin": 5.28
+      },
+      {
+        "texto": "subiendo",
+        "inicio": 5.36,
+        "fin": 5.68
+      },
+      {
+        "texto": "tu",
+        "inicio": 5.76,
+        "fin": 5.84
+      },
+      {
+        "texto": "ID",
+        "inicio": 5.92,
+        "fin": 6.2
+      },
+      {
+        "texto": "a",
+        "inicio": 6.24,
+        "fin": 6.28
+      },
+      {
+        "texto": "una",
+        "inicio": 6.32,
+        "fin": 6.48
+      },
+      {
+        "texto": "plataforma?",
+        "inicio": 6.52,
+        "fin": 7.64
+      },
+      {
+        "texto": "Soy",
+        "inicio": 7.68,
+        "fin": 7.76
+      },
+      {
+        "texto": "DevMorado,",
+        "inicio": 7.88,
+        "fin": 8.58
+      },
+      {
+        "texto": "y",
+        "inicio": 8.6,
+        "fin": 8.62
+      },
+      {
+        "texto": "aquí",
+        "inicio": 8.64,
+        "fin": 8.8
+      },
+      {
+        "texto": "te",
+        "inicio": 8.84,
+        "fin": 8.88
+      },
+      {
+        "texto": "explico",
+        "inicio": 8.96,
+        "fin": 9.28
+      },
+      {
+        "texto": "la",
+        "inicio": 9.32,
+        "fin": 9.36
+      },
+      {
+        "texto": "tecnología",
+        "inicio": 9.44,
+        "fin": 10.24
+      },
+      {
+        "texto": "sin",
+        "inicio": 10.36,
+        "fin": 10.48
+      },
+      {
+        "texto": "rollos.",
+        "inicio": 10.56,
+        "fin": 11.32
+      },
+      {
+        "texto": "Síguenos.",
+        "inicio": 11.36,
+        "fin": 12.16
+      }
+    ]
+  ]
+}

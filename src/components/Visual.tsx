@@ -7,7 +7,8 @@ import { IconoCirculo, LogoMarca, buscarMarca } from './IconosCodigo';
 import { AnotacionMano } from './AnotacionMano';
 import { EscenaVista, TIPOS_ESCENA } from './Escenas';
 import { MicroLottie } from './MicroLottie';
-import { Ctx, Textos, entrada, fijar, panelGlass, pop, sacudida, siluetaGlass, tarjeta, ultimo } from './visualComun';
+import { Ctx, Reflejo, Textos, entrada, fijar, flotar, panelGlass, pop, sacudida, siluetaGlass, tarjeta, ultimo } from './visualComun';
+import { CON_FRENO, CON_VAIVEN } from '../curvas';
 import {
   Curva,
   DUR_REGRESO,
@@ -70,7 +71,9 @@ const Tarjetas: React.FC<{ v: Extract<Visual, { tipo: 'tarjetas' }>; ms: number[
               <div
                 style={{
                   ...tarjeta(color, i === activa),
-                  ...pop(s),
+                  ...pop(s, 24, flotar(c, i, s)),
+                  position: 'relative',
+                  overflow: 'hidden',
                   display: 'flex',
                   flexDirection: esColumna ? 'column' : 'row',
                   alignItems: 'center',
@@ -81,13 +84,14 @@ const Tarjetas: React.FC<{ v: Extract<Visual, { tipo: 'tarjetas' }>; ms: number[
               >
                 <IconoCirculo tipo={item.icono} fondo={color} tinta={FONDO} size={esColumna ? 108 : 96} contexto={`${item.texto} ${item.detalle ?? ''}`} />
                 <Textos item={item} tam={esColumna ? 44 : 46} centro={esColumna} />
+                <Reflejo t={c.t} desde={ms[i] + 0.12} />
               </div>
             </div>
           );
         })}
       </div>
       {v.etiquetas && (
-        <div style={{ display: 'flex', flexDirection: 'column', gap: 18, opacity: interpolate(c.t, [tEtiquetas - 0.1, tEtiquetas + 0.2], [0, 1], fijar) }}>
+        <div style={{ display: 'flex', flexDirection: 'column', gap: 18, opacity: interpolate(c.t, [tEtiquetas - 0.1, tEtiquetas + 0.2], [0, 1], CON_FRENO) }}>
           <div style={{ fontFamily: MONO, fontWeight: 700, fontSize: 28, letterSpacing: 3, color: TENUE }}>
             {(v.etiquetas.titulo ?? 'Tecnologías').toUpperCase()}
           </div>
@@ -172,7 +176,7 @@ const Flujo: React.FC<{ v: Extract<Visual, { tipo: 'flujo' }>; ms: number[]; c: 
   const DUR_REGRESO = 1.3;
   const tFinal = v.final ? ms[n + (v.regreso ? 1 : 0)] : Infinity;
   // Sin regreso, tRegreso es Infinity e interpolate no acepta rangos infinitos.
-  const pRegreso = v.regreso ? interpolate(c.t, [tRegreso, tRegreso + DUR_REGRESO], [0, 1], fijar) : 0;
+  const pRegreso = v.regreso ? interpolate(c.t, [tRegreso, tRegreso + DUR_REGRESO], [0, 1], CON_VAIVEN) : 0;
   const activa = c.t < tRegreso ? ultimo(ms.slice(0, n), c.t) : pRegreso >= 1 ? 0 : -1;
 
   const xRegreso = colW + 80;
@@ -186,7 +190,7 @@ const Flujo: React.FC<{ v: Extract<Visual, { tipo: 'flujo' }>; ms: number[]; c: 
   // Paquete: baja entre pasos justo antes de que se nombre el siguiente.
   let paquete: [number, number] | null = null;
   for (let i = 0; i < n - 1; i++) {
-    const p = interpolate(c.t, [ms[i + 1] - VIAJE, ms[i + 1]], [0, 1], fijar);
+    const p = interpolate(c.t, [ms[i + 1] - VIAJE, ms[i + 1]], [0, 1], CON_VAIVEN);
     if (p > 0 && p < 1) paquete = [xIcono, arriba(i) + NODO + (arriba(i + 1) - arriba(i) - NODO) * p];
   }
   if (pRegreso > 0 && pRegreso < 1) paquete = sobreLinea(ruta, pRegreso);
@@ -224,7 +228,7 @@ const Flujo: React.FC<{ v: Extract<Visual, { tipo: 'flujo' }>; ms: number[]; c: 
         {v.pasos.slice(1).map((_, k) => {
           const y1 = arriba(k) + NODO + 6;
           const y2 = arriba(k + 1) - 8;
-          const p = interpolate(c.t, [ms[k + 1] - VIAJE, ms[k + 1]], [0, 1], fijar);
+          const p = interpolate(c.t, [ms[k + 1] - VIAJE, ms[k + 1]], [0, 1], CON_VAIVEN);
           if (p <= 0) return null;
           const yp = y1 + (y2 - y1) * p;
           return (
@@ -328,7 +332,7 @@ const Suma: React.FC<{ v: Extract<Visual, { tipo: 'suma' }>; ms: number[]; c: Ct
                   height: 330,
                   boxSizing: 'border-box',
                   ...tarjeta(color, c.t < tRes && ultimo(ms.slice(0, n), c.t) === i),
-                  ...pop(entrada(c, ms[i])),
+                  ...pop(entrada(c, ms[i]), 24, flotar(c, i, entrada(c, ms[i]))),
                   display: 'flex',
                   flexDirection: 'column',
                   alignItems: 'center',
@@ -823,7 +827,7 @@ const Red: React.FC<{ v: Extract<Visual, { tipo: 'red' }>; ms: number[]; c: Ctx;
         ))}
         {pos.map((p, i) => {
           const t0 = ms[i + 1];
-          const avance = interpolate(c.t, [t0 - 0.35, t0], [0, 1], fijar);
+          const avance = interpolate(c.t, [t0 - 0.35, t0], [0, 1], CON_FRENO);
           if (avance <= 0) return null;
           const color = paleta[(i + 1) % paleta.length];
           // La línea va del borde de la tarjeta central al borde del nodo, y la X queda en el hueco entre ambos
@@ -878,7 +882,7 @@ const Red: React.FC<{ v: Extract<Visual, { tipo: 'red' }>; ms: number[]; c: Ctx;
       {v.nodos.map((item, i) => {
         const color = paleta[(i + 1) % paleta.length];
         const s = entrada(c, ms[i + 1]);
-        const apagado = fallo ? interpolate(c.t, [tFalla + 0.1 + i * 0.09, tFalla + 0.5 + i * 0.09], [1, 0.55], fijar) : 1;
+        const apagado = fallo ? interpolate(c.t, [tFalla + 0.1 + i * 0.09, tFalla + 0.5 + i * 0.09], [1, 0.55], CON_FRENO) : 1;
         return (
           <div
             key={i}
@@ -1081,7 +1085,7 @@ const Verificar: React.FC<{ v: Extract<Visual, { tipo: 'verificar' }>; ms: numbe
               height: H,
               boxSizing: 'border-box',
               ...tarjeta(sellado ? sello.color : BORDE, sellado),
-              ...pop(s),
+              ...pop(s, 24, flotar(c, i, s)),
               transform: `translateY(${(1 - s) * 30 + dy}px) scale(${0.82 + 0.18 * s})`,
               display: 'flex',
               alignItems: 'center',
@@ -1403,7 +1407,7 @@ const Imagenes: React.FC<{ v: Extract<Visual, { tipo: 'imagen' }>; ms: number[];
       {inicios.map((desde, i) => {
         const d = c.t - desde;
         if (i === 0 || d < 0 || d > 0.7) return null;
-        const x = interpolate(d, [0, 0.7], [-0.4, 1.3]) * ancho;
+        const x = interpolate(d, [0, 0.7], [-0.4, 1.3], CON_VAIVEN) * ancho;
         return (
           <div
             key={`brillo-${i}`}

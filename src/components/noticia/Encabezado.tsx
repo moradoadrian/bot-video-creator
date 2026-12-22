@@ -4,6 +4,7 @@ import { Disposicion, RENGLON } from '../../composicion';
 import { DESPUES } from '../../transiciones';
 import { FONDO, MONO, TABULAR, TENUE, TINTA, TITULO } from '../../temaCodigo';
 import { SALIDA_TITULO, TituloPorPalabras } from '../Titulares';
+import { CON_ARRANQUE } from '../../curvas';
 
 const fijar = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
 const easeOut = (x: number) => 1 - (1 - x) ** 3;
@@ -25,7 +26,7 @@ export const EncabezadoNoticia: React.FC<{
   const { durationInFrames } = useVideoConfig();
   const linea = easeOut(interpolate(frame, [4, 20], [0, 1], fijar));
   const letras = Math.floor(interpolate(frame, [8, 8 + tema.length * 0.9], [0, tema.length], fijar));
-  const sale = interpolate(frame, [durationInFrames - SALIDA_TITULO, durationInFrames - 1], [0, 1], fijar);
+  const sale = interpolate(frame, [durationInFrames - SALIDA_TITULO, durationInFrames - 1], [0, 1], CON_ARRANQUE);
   return (
     <>
       <div

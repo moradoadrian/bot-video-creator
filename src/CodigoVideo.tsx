@@ -54,7 +54,10 @@ import { ListaEditorial } from './components/noticia/ListaEditorial';
 import { MazoTarjetas, MosaicoTarjetas, formatoTarjetas } from './components/noticia/TarjetasNoticia';
 import { FondoFoto, FotoProtagonista, fondoDeFotos, usaFotoProtagonista } from './components/noticia/FotoProtagonista';
 import { CierreNoticia, T_BOTON_CIERRE } from './components/noticia/Cierre';
+import { CuerpoCompleto } from './components/noticia/CuerpoCompleto';
+import { Reflejo } from './components/visualComun';
 import { FPS as FPS_VIDEO } from './bloques';
+import { CON_FRENO, RESORTE, easeIn, easeOut } from './curvas';
 
 const fijar01 = (x: number) => Math.min(1, Math.max(0, x));
 import { agruparPalabras, esClave, esPalabraFuerte, indiceActual, palabrasClave } from './subtitulos';
@@ -311,7 +314,10 @@ const Subtitulo: React.FC<{
   ocultar?: number;
   /** Oculta el avatar circular cuando ya hay retrato protagonista en pantalla (p. ej. cierre). */
   ocultarAvatar?: boolean;
-}> = ({ texto, duracionSeg, acento, claves, audio, palabras, personaje, tamPersonaje, gestos, semilla, ocultar = 0, ocultarAvatar = false }) => {
+  /** Cierre con DevMorado de cuerpo completo a la derecha: el subtítulo va en la columna izquierda. */
+  columnaIzquierda?: boolean;
+}> = ({ texto, duracionSeg, acento, claves, audio, palabras, personaje, tamPersonaje, gestos, semilla, ocultar = 0, ocultarAvatar = false, columnaIzquierda = false }) => {
+  const centrado = ocultarAvatar && !columnaIzquierda;
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const t = frame / fps;
@@ -340,11 +346,11 @@ const Subtitulo: React.FC<{
           position: 'absolute',
           top: 1335,
           left: ocultarAvatar ? 76 : 60,
-          right: 150,
+          right: columnaIzquierda ? 470 : 150,
           height: 220,
           display: 'flex',
           alignItems: 'center',
-          justifyContent: ocultarAvatar ? 'center' : 'flex-start',
+          justifyContent: centrado ? 'center' : 'flex-start',
           gap: 34,
         }}
       >
@@ -357,12 +363,12 @@ const Subtitulo: React.FC<{
         <div
           style={{
             position: 'relative',
-            flex: ocultarAvatar ? '0 1 820px' : '1 1 auto',
+            flex: centrado ? '0 1 820px' : '1 1 auto',
             minWidth: 0,
             display: 'flex',
             flexWrap: 'wrap',
             alignItems: 'center',
-            justifyContent: ocultarAvatar ? 'center' : 'flex-start',
+            justifyContent: centrado ? 'center' : 'flex-start',
             columnGap: 6,
             rowGap: 8,
             fontFamily: TEXTO,
@@ -442,6 +448,34 @@ const movimientoCamara = (frame: number, fps: number, duracionSeg: number, golpe
     giro: r.giro + noise2D('cam-rot', t * 0.15, 2.1) * 0.18,
     desenfoque: r.desenfoque,
   };
+};
+
+/**
+ * El visual "respira" cuando ya llegó: flota y se ladea apenas en 3D con ruido suave, para que la
+ * pantalla nunca se quede congelada. Arranca después de la entrada para no estorbarla.
+ */
+const Respira: React.FC<{ intensidad: number; children: React.ReactNode }> = ({ intensidad, children }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const t = frame / fps;
+  const k = intensidad * easeOut((t - 0.5) / 1.4);
+  if (k <= 0) return <>{children}</>;
+  const x = noise2D('respira-x', 2.7, t * 0.3) * 6 * k;
+  const y = noise2D('respira-y', t * 0.35, 1.3) * 10 * k;
+  const rx = noise2D('respira-rx', t * 0.25, 4.1) * 2.2 * k;
+  const ry = noise2D('respira-ry', 5.3, t * 0.22) * 3 * k;
+  const escala = 1 + Math.sin(t * 0.8) * 0.007 * k;
+  return (
+    <div
+      style={{
+        position: 'absolute',
+        inset: 0,
+        transform: `perspective(1600px) translate(${x.toFixed(2)}px, ${y.toFixed(2)}px) rotateX(${rx.toFixed(3)}deg) rotateY(${ry.toFixed(3)}deg) scale(${escala.toFixed(4)})`,
+      }}
+    >
+      {children}
+    </div>
+  );
 };
 
 const Camara: React.FC<{ duracionSeg: number; golpes: number[]; dinamico?: boolean; velo?: number; children: React.ReactNode }> = ({
@@ -656,7 +690,9 @@ const Editor: React.FC<{
   const brillo = exito ? Math.max(0, 1 - (t - tUltima) / 0.8) : 0;
   const VERDE = SINTAXIS.cadena;
   const lenguaje = lenguajeDeArchivo(archivo);
-  const logoLenguaje = buscarMarca(lenguaje);
+  // Una extensión desconocida (p. ej. .verse) no lleva el logo de JavaScript por defecto
+  // .rt (Rattle) se resalta como Rust pero no es Rust: sin su logo
+  const logoLenguaje = lenguajeDeArchivo(archivo, '') && !/\.rt$/i.test(archivo ?? '') ? buscarMarca(lenguaje) : null;
   // Spotlight estilo Fireship: atenúa suavemente las líneas que no se están explicando
   const hayFoco = (Boolean(e.resaltar?.length) && t >= tResaltar) || (activa !== undefined && activa > 0);
   const pesoFocoLinea =
@@ -689,11 +725,15 @@ const Editor: React.FC<{
           borderTop: '1.5px solid rgba(244,241,255,0.24)',
           overflow: 'hidden',
           boxShadow: escena
-            ? `inset 0 1px 0 rgba(255,255,255,0.20), 0 4px 12px rgba(0,0,0,0.4), 0 ${32 * escena.pesoEditor}px 64px rgba(0,0,0,${0.34 + 0.24 * escena.pesoEditor}), 0 0 36px ${acento}1A`
-            : `inset 0 1px 0 rgba(255,255,255,0.20), 0 4px 12px rgba(0,0,0,0.38), 0 24px 52px rgba(0,0,0,0.54)`,
+            ? `inset 0 1px 0 rgba(255,255,255,0.20), 0 4px 12px rgba(0,0,0,0.4), 0 ${32 * escena.pesoEditor}px 64px rgba(0,0,0,${0.34 + 0.24 * escena.pesoEditor}), 0 0 ${40 + 30 * escena.pesoEditor}px ${acento}${escena.pesoEditor > 0.5 ? '33' : '1A'}`
+            : `inset 0 1px 0 rgba(255,255,255,0.20), 0 4px 12px rgba(0,0,0,0.38), 0 24px 52px rgba(0,0,0,0.54), 0 0 ${64 + 50 * brillo}px ${acento}${brillo > 0.3 ? '55' : '30'}`,
+          position: 'relative',
           ...(escena ? panel3D(escena.pesoEditor, -1, escena.entraEditor, escena.viaja) : {}),
         }}
       >
+        {/* Luz que cruza el cristal al asentarse el editor y otra vez cuando el programa termina bien */}
+        <Reflejo t={t} desde={0.3} />
+        {exito && <Reflejo t={t} desde={tUltima} dur={0.8} fuerza={0.8} />}
         <div
           style={{
             display: 'flex',
@@ -792,8 +832,8 @@ const Editor: React.FC<{
             overflow: 'hidden',
             ...(enFila ? { flex: 1, height: ALTO_ANIMACION } : {}),
             opacity: enFila
-              ? interpolate(t, [finCodigo, finCodigo + 0.3], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' })
-              : interpolate(t, [tSalida - 0.2, tSalida], [0, 1], { extrapolateRight: 'clamp' }),
+              ? interpolate(t, [finCodigo, finCodigo + 0.3], [0, 1], CON_FRENO)
+              : interpolate(t, [tSalida - 0.2, tSalida], [0, 1], CON_FRENO),
           }}
         >
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 10 }}>
@@ -876,18 +916,22 @@ const BloqueVista: React.FC<{
   const frame = useCurrentFrame();
   const { fps, durationInFrames } = useVideoConfig();
   // Alrededor del corte el contenido se retira (sale) o llega (entra) mientras la pieza de la transición viaja
-  const sale = b.tipo === 'cierre' ? 0 : fijar01((frame - (durationInFrames - ANTES)) / ANTES);
-  const llega = b.tipo === 'gancho' ? 1 : fijar01(frame / 7);
+  // Con inercia: lo que sale acelera hacia arriba y se desenfoca; lo que llega viene de abajo
+  // siguiendo ese mismo impulso y se asienta con un resorte (rebote mínimo), nunca un fundido lineal
+  const sale = b.tipo === 'cierre' ? 0 : easeIn((frame - (durationInFrames - ANTES)) / ANTES);
+  const llega = b.tipo === 'gancho' ? 1 : spring({ frame, fps, config: RESORTE.vivo });
   // En noticias, @remotion/transitions maneja el cruce visual sin caer a negro entre escenas
+  const desenfoqueCorte = 7 * sale + 6 * fijar01(1 - llega * 1.25);
   const transicionContenido: React.CSSProperties = dinamico
     ? {
         opacity: 1,
         transformOrigin: '50% 42%',
       }
     : {
-        opacity: llega * (1 - sale),
-        transform: `translateY(${-30 * sale ** 2}px) scale(${1 - 0.04 * sale})`,
+        opacity: Math.min(1, llega * 1.8) * (1 - sale),
+        transform: `translateY(${(1 - llega) * 56 - 64 * sale}px) scale(${(0.965 + 0.035 * llega) * (1 - 0.05 * sale)})`,
         transformOrigin: '50% 40%',
+        filter: desenfoqueCorte > 0.15 ? `blur(${desenfoqueCorte.toFixed(2)}px)` : undefined,
       };
   // Adelantado para que el primer cuadro nunca salga vacío
   const entra = spring({ frame: frame + 8, fps, config: { damping: 13, stiffness: 160 } });
@@ -898,6 +942,7 @@ const BloqueVista: React.FC<{
     const ancho = todoAncho ? 1080 : 885;
     return (
     <div style={{ position: 'absolute', top, left: todoAncho ? 0 : 50, width: ancho, height: alto }}>
+      <Respira intensidad={todoAncho ? 0 : dinamico && usaFotoProtagonista(v) ? 0.5 : 1}>
       {v.tipo === 'gala' ? (
         <Gala visual={v} narracion={b.narracion} duracionSeg={duracionSeg} palabras={palabras} completo={b.tipo === 'gancho'} />
       ) : dinamico && v.tipo === 'tarjetas' && formatoTarjetas(v.items.length, !!v.etiquetas, b.tipo === 'escena' ? b.numero : 1) ? (
@@ -912,6 +957,7 @@ const BloqueVista: React.FC<{
       ) : (
         <VisualVista visual={v} narracion={b.narracion} duracionSeg={duracionSeg} palabras={palabras} paleta={paleta} acento={acento} ancho={ancho} alto={alto} />
       )}
+      </Respira>
       {sonidos &&
         (dinamico ? (
           // Noticias: cada escena suena a lo que hace (notificación, alerta, barra que crece…)
@@ -986,6 +1032,7 @@ const BloqueVista: React.FC<{
         <Subtitulo
           ocultar={velo}
           ocultarAvatar={ocultarAvatar}
+          columnaIzquierda={b.tipo === 'cierre' && ocultarAvatar && Boolean(personaje?.cuerpo)}
           texto={b.narracion}
           duracionSeg={duracionSeg}
           acento={acento}
@@ -1156,20 +1203,13 @@ const BloqueVista: React.FC<{
               style={{ fontFamily: TITULO, fontWeight: 800, fontSize: 70, lineHeight: 0.96, letterSpacing: '-0.032em', color: TINTA }}
             />
           ) : (
-            <div
-              style={{
-                fontFamily: TITULO,
-                fontWeight: 800,
-                fontSize: 70,
-                lineHeight: 0.96,
-                letterSpacing: '-0.032em',
-                color: TINTA,
-                opacity: entra,
-                transform: `translateY(${(1 - entra) * 26}px)`,
-              }}
-            >
-              {b.titulo}
-            </div>
+            // Código: el título se descubre palabra por palabra tras una máscara, con la misma letra de siempre
+            <TituloPorPalabras
+              conRaya={false}
+              texto={b.titulo}
+              acento={acento}
+              style={{ fontFamily: TITULO, fontWeight: 800, fontSize: 70, lineHeight: 0.96, letterSpacing: '-0.032em', color: TINTA }}
+            />
           )}
         </div>
         {b.codigo && b.traza ? (
@@ -1406,11 +1446,14 @@ const BloqueVista: React.FC<{
       >
         {b.titulo}
       </div>
-      {conRetratoHero && (
+      {/* DevMorado de cuerpo completo si la marca tiene esa ilustración; si no, la tarjeta del retrato */}
+      {conRetratoHero && personaje?.cuerpo ? (
+        <CuerpoCompleto cuerpo={personaje.cuerpo} acento={acento} enBoton={T_BOTON} />
+      ) : conRetratoHero ? (
         <div style={{ position: 'absolute', left: 555, top: 855, width: 355, height: 415 }}>
           <RetratoHero config={personaje} acento={acento} ancho={355} alto={415} />
         </div>
-      )}
+      ) : null}
       <div
         style={{
           position: 'absolute',

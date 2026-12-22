@@ -1,0 +1,160 @@
+{
+  "slug": "fotos-y-videos-de-ia-llegaran-por-whatsapp-en-navi",
+  "tema": "Fotos y videos de IA llegarán por WhatsApp en Navidad",
+  "gancho": {
+    "titulo": "Navidad llena de IA en WhatsApp",
+    "narracion": "Tu grupo familiar de WhatsApp se va a llenar de fotos y videos hechos con inteligencia artificial esta Navidad. Y el motivo es clarísimo.",
+    "visual": {
+      "tipo": "titular",
+      "medio": "Xataka",
+      "titular": "No estamos preparados para las fotos y vídeos de IA que llegarán por WhatsApp e Instagram",
+      "resumen": "Los grupos de WhatsApp y los MDs de Instagram probablemente se llenen de imágenes y vídeos creados con IA",
+      "clave": "WhatsApp",
+      "subrayar": "fotos y vídeos de IA",
+      "claveSubrayar": "inteligencia artificial"
+    }
+  },
+  "cierre": {
+    "titulo": "¿Ya mandaste uno?",
+    "narracion": "Se viene una Navidad bastante más sintética. Cuéntame en los comentarios: ¿ya mandaste una foto o video hecho con IA a tu familia? Síguenos para más noticias de tecnología sin rollos."
+  },
+  "descripcion": "Según Xataka, esta Navidad tus chats de WhatsApp e Instagram probablemente se llenen de fotos y videos hechos con IA, gracias a Muse de Meta y a las herramientas de Google. Te explico qué sirve para qué.",
+  "hashtags": [
+    "#whatsapp",
+    "#metaai",
+    "#inteligenciaartificial",
+    "#navidad",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "El detonante: Meta",
+      "narracion": "Según Xataka, Meta presentó hace unos días Muse Video 2 y Muse Image 2. El video crea clips con audio de hasta treinta segundos, y la imagen mejora fotos en el chat de Meta AI. Es gratis.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          {
+            "texto": "Muse Video 2",
+            "detalle": "Videos con audio",
+            "icono": "pantalla",
+            "clave": "Muse Video 2"
+          },
+          {
+            "texto": "Muse Image 2",
+            "detalle": "Crea y edita fotos",
+            "icono": "imagen",
+            "clave": "Muse Image 2"
+          },
+          {
+            "texto": "Gratis",
+            "detalle": "Con cuenta de Meta",
+            "icono": "check",
+            "clave": "Es gratis"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "Es gratis",
+        "resaltar": "gratis"
+      }
+    },
+    {
+      "titulo": "El muñequito de Muse",
+      "narracion": "Ese muñequito que ya viste en WhatsApp es Muse, y según Xataka no se puede quitar. Además, Meta AI ya contesta dentro de los chats, así que ni sales de la app.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          {
+            "src": "noticias/fotos-y-videos-de-ia-llegaran-por-whatsapp-en-navi/foto-1.jpg",
+            "texto": "Muse en WhatsApp",
+            "detalle": "No se puede quitar"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Google también entra",
+      "narracion": "Google juega a dos bandas. Para video tiene Gemini Omni uno punto dos Flash, con clips de hasta quince segundos, pero con suscripción. Para fotos rápidas, Nano Banana en Gemini es la opción más accesible.",
+      "visual": {
+        "tipo": "versus",
+        "lados": [
+          {
+            "texto": "Video",
+            "detalle": "Hasta 15 segundos",
+            "icono": "pantalla",
+            "clave": "Gemini Omni"
+          },
+          {
+            "texto": "Fotos",
+            "detalle": "Nano Banana en Gemini",
+            "icono": "imagen",
+            "clave": "Nano Banana"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Ojo con los agentes",
+      "narracion": "Xataka aclara que no es lo mismo crear que ejecutar. Muse y Nano Banana sí generan contenido. Dots e Instinct, en cambio, están pensados para hacer tareas, no para generar. Ojo: generar no es ejecutar.",
+      "visual": {
+        "tipo": "verificar",
+        "items": [
+          {
+            "texto": "Muse y Nano Banana",
+            "detalle": "Generan contenido",
+            "icono": "imagen",
+            "veredicto": "confirmado",
+            "claveVeredicto": "sí generan contenido"
+          },
+          {
+            "texto": "Dots e Instinct",
+            "detalle": "Hacen tareas",
+            "icono": "engrane",
+            "veredicto": "confirmado",
+            "claveVeredicto": "pensados para hacer tareas"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "generar no es ejecutar",
+        "resaltar": "generar"
+      }
+    },
+    {
+      "titulo": "El efecto contagio",
+      "narracion": "Cuando crear un montaje ya no implica abrir una web ni pagar, todos se animan. Basta que alguien mande la primera foto imposible en la cena para que medio grupo pregunte cómo y lo pruebe.",
+      "visual": {
+        "tipo": "cascada",
+        "fichas": [
+          {
+            "texto": "Primera foto",
+            "detalle": "Alguien la manda",
+            "icono": "imagen",
+            "clave": "primera foto imposible"
+          },
+          {
+            "texto": "Preguntan cómo",
+            "detalle": "Medio grupo",
+            "icono": "usuario",
+            "clave": "pregunte cómo"
+          },
+          {
+            "texto": "Lo prueban",
+            "detalle": "En otro grupo",
+            "icono": "rayo",
+            "clave": "lo pruebe"
+          }
+        ]
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 20 dic 2026",
+  "portada": {
+    "titulo": "Navidad llena de IA",
+    "frase": "Tu WhatsApp se va a llenar"
+  }
+}

@@ -271,6 +271,71 @@
       "slug": "spotify-ahora-te-deja-subir-tu-propia-musica",
       "fecha": "2026-12-18 09:00:21",
       "estado": "ok"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "titulo": "OpenAI adds live video chat to ChatGPT",
+      "tema": "ChatGPT ya puede usar la cámara en videollamada",
+      "slug": "chatgpt-ya-puede-usar-la-camara-en-videollamada",
+      "fecha": "2026-12-18 18:00:16",
+      "estado": "ok"
+    },
+    {
+      "link": "https://www.xataka.com/servicios/silencio-google-se-esta-cargando-busqueda-anonima-internet-28-anos-despues",
+      "titulo": "En silencio, Google se está cargando la búsqueda anónima en internet 28 años después",
+      "tema": "Google se carga la búsqueda anónima en silencio",
+      "slug": "google-se-carga-la-busqueda-anonima-en-silencio",
+      "fecha": "2026-12-19 09:00:21",
+      "estado": "ok"
+    },
+    {
+      "link": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+      "titulo": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+      "tema": "LG y el posible truco en pruebas de televisores",
+      "slug": "lg-y-el-posible-truco-en-pruebas-de-televisores",
+      "fecha": "2026-12-19 18:00:17",
+      "estado": "ok"
+    },
+    {
+      "link": "https://www.xataka.com/moviles/no-estamos-preparados-para-fotos-videos-ia-que-van-a-llegarnos-whatsapp-e-instagram-estas-navidades-hay-motivo-claro",
+      "titulo": "No estamos preparados para las fotos y vídeos de IA que van a llegarnos por WhatsApp e Instagram estas navidades. Hay un motivo claro",
+      "tema": "Fotos y videos de IA llegarán por WhatsApp en Navidad",
+      "slug": "fotos-y-videos-de-ia-llegaran-por-whatsapp-en-navi",
+      "fecha": "2026-12-20 09:00:21",
+      "estado": "ok"
+    },
+    {
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "titulo": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "tema": "OpenAI afirma haber resuelto un problema del Milenio",
+      "slug": "openai-afirma-haber-resuelto-un-problema-del-milen",
+      "fecha": "2026-12-20 18:00:16",
+      "estado": "error",
+      "error": "Command failed: npx tsx --env-file-if-exists=.env scripts/guion.ts --noticia=content\\openai-afirma-haber-resuelto-un-problema-del-milen\\fuente.json OpenAI afirma haber resuelto un problema del Milenio"
+    },
+    {
+      "link": "https://www.xataka.com/aplicaciones/oficial-gmail-cambia-normas-2027-eliminara-funciones-para-enviar-recibir-correos-cuentas-externas",
+      "titulo": "Es oficial: Gmail cambia las normas y desde 2027 eliminará las funciones para enviar y recibir correos de cuentas externas",
+      "tema": "Gmail quita envío y recepción de cuentas externas en 2027",
+      "slug": "gmail-quita-envio-y-recepcion-de-cuentas-externas-",
+      "fecha": "2026-12-21 09:00:17",
+      "estado": "ok"
+    },
+    {
+      "link": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+      "titulo": "Coinbase customers’ identity verification data was exposed in a data breach",
+      "tema": "Coinbase filtra datos de verificación de identidad",
+      "slug": "coinbase-filtra-datos-de-verificacion-de-identidad",
+      "fecha": "2026-12-21 18:00:18",
+      "estado": "ok"
+    },
+    {
+      "link": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+      "titulo": "Xbox is down, stopping users from signing in and playing games",
+      "tema": "Caída de Xbox Live deja sin jugar a millones",
+      "slug": "caida-de-xbox-live-deja-sin-jugar-a-millones",
+      "fecha": "2026-12-22 09:00:18",
+      "estado": "ok"
     }
   ]
 }

@@ -2,6 +2,7 @@
  * Renderiza el video final y el texto para publicarlo.
  * Uso: npm run render -- <slug>            (usa la voz generada)
  *      npm run render -- <slug> --sin-voz  (preview sin audio, duraciones estimadas)
+ *      npm run render -- <slug> --tramo=31,34  (solo esos segundos, para revisar movimiento: out/<slug>-tramo.mp4)
  */
 import { bundle } from '@remotion/bundler';
 import { renderMedia, selectComposition } from '@remotion/renderer';
@@ -14,6 +15,7 @@ async function main() {
   const slug = process.argv.slice(2).find((a) => !a.startsWith('--'));
   if (!slug) throw new Error('Uso: npm run render -- <slug> [--sin-voz]');
   const sinVoz = process.argv.includes('--sin-voz');
+  const tramo = process.argv.find((a) => a.startsWith('--tramo='))?.split('=')[1]?.split(',').map(Number);
 
   const guion = leerGuion(slug);
   const timing = sinVoz ? timingEstimado(guion) : leerTiming(slug, guion);
@@ -38,7 +40,11 @@ async function main() {
   const outDir = path.join(RAIZ, 'out');
   mkdirSync(outDir, { recursive: true });
   // Una vista previa nunca reemplaza el video final
-  const salida = path.join(outDir, sinVoz ? `${slug}-preview.mp4` : `${slug}.mp4`);
+  const salida = path.join(outDir, tramo ? `${slug}-tramo.mp4` : sinVoz ? `${slug}-preview.mp4` : `${slug}.mp4`);
+  const ultimoFrame = composition.durationInFrames - 1;
+  const frameRange: [number, number] | undefined = tramo
+    ? [Math.min(ultimoFrame, Math.round(tramo[0] * composition.fps)), Math.min(ultimoFrame, Math.round(tramo[1] * composition.fps))]
+    : undefined;
   let ultimo = -1;
   await renderMedia({
     composition,
@@ -46,6 +52,7 @@ async function main() {
     // Con poca memoria: RENDER_HILOS=2 npm run render -- <slug>
     ...(process.env.RENDER_HILOS ? { concurrency: Number(process.env.RENDER_HILOS), offthreadVideoCacheSizeInBytes: 1024 ** 3 } : {}),
     codec: 'h264',
+    frameRange,
     crf: 17,
     x264Preset: 'medium',
     imageFormat: 'png',
@@ -62,6 +69,10 @@ async function main() {
     },
   });
 
+  if (tramo) {
+    console.log(`\n✔ Tramo: out/${slug}-tramo.mp4 (${tramo[0]}–${tramo[1]} s)`);
+    return;
+  }
   const seg = composition.durationInFrames / composition.fps;
   if (sinVoz) {
     console.log(`\n✔ Vista previa sin voz: out/${slug}-preview.mp4 (${seg.toFixed(1)} s)`);

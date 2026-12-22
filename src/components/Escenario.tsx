@@ -198,8 +198,9 @@ export const FondoCercano: React.FC<{ camara: MovimientoCamara; semilla: string;
               top: fig.y + dy,
               width: fig.tam,
               height: fig.tam,
-              opacity: fig.op,
-              filter: fig.blur > 0 ? `blur(${fig.blur}px)` : undefined,
+              opacity: fig.op * 1.2,
+              // Profundidad de campo: quedan detrás del plano de enfoque del contenido
+              filter: `blur(${(fig.blur * 3.4).toFixed(1)}px)`,
               transform: `rotate(${rot.toFixed(2)}deg)`,
             }}
           >

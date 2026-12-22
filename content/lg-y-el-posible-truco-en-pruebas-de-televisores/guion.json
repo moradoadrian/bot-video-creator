@@ -1,0 +1,155 @@
+{
+  "slug": "lg-y-el-posible-truco-en-pruebas-de-televisores",
+  "tema": "LG y el posible truco en pruebas de televisores",
+  "gancho": {
+    "titulo": "¿LG hizo trampa en pruebas?",
+    "narracion": "¿Una tele de LG hizo trampa en las pruebas? Según The Verge, hay señales raras en su código. Ojo: no todo es lo que parece.",
+    "visual": {
+      "tipo": "titular",
+      "medio": "The Verge",
+      "titular": "Sí parece que LG intentó hacer trampa en las pruebas de TV a principios de este año",
+      "clave": "The Verge",
+      "subrayar": "hacer trampa",
+      "claveSubrayar": "señales raras"
+    }
+  },
+  "cierre": {
+    "titulo": "¿Error o truco?",
+    "narracion": "Entonces, ¿fue un error de ingenieros o un truco? Cuéntame qué piensas en los comentarios. Soy DevMorado, y aquí te explico la tecnología sin rollos. ¡Síguenos!"
+  },
+  "descripcion": "Según The Verge, Rtings encontró su nombre en el firmware de varias marcas de televisores, y el caso de LG es el más dudoso por un histograma ligado a la prueba de judder. Te explico qué se sabe y qué no.",
+  "hashtags": [
+    "#lg",
+    "#rtings",
+    "#televisores",
+    "#firmware",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué encontraron?",
+      "narracion": "El sitio Rtings, que mide televisores, encontró su propio nombre dentro del firmware de teles de Samsung, Hisense, TCL y LG. Suena sospechoso, pero casi todas las menciones eran notas inocentes de ingenieros arreglando fallas.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          {
+            "texto": "Samsung",
+            "detalle": "Nombre en firmware",
+            "icono": "pantalla",
+            "clave": "Samsung"
+          },
+          {
+            "texto": "Hisense",
+            "detalle": "Nombre en firmware",
+            "icono": "pantalla",
+            "clave": "Hisense"
+          },
+          {
+            "texto": "TCL",
+            "detalle": "Nombre en firmware",
+            "icono": "pantalla",
+            "clave": "TCL"
+          },
+          {
+            "texto": "LG",
+            "detalle": "Nombre en firmware",
+            "icono": "pantalla",
+            "clave": "LG"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "El problema del judder",
+      "narracion": "El caso más delicado es el judder: esa imagen entrecortada que sale cuando la pantalla y el video no llevan el mismo ritmo. Rtings halló código con su nombre para arreglarlo en teles de Samsung y de LG.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          {
+            "src": "noticias/lg-y-el-posible-truco-en-pruebas-de-televisores/foto-1.webp",
+            "texto": "Pruebas de judder",
+            "detalle": "Imagen entrecortada"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "El histograma",
+      "narracion": "La LG G6 pasó la prueba de Rtings, pero seguía con judder en la serie Adolescence. Su firmware traía un histograma para detectar la prueba. Cuando Rtings cambió el fondo de negro a gris, el arreglo dejó de funcionar.",
+      "visual": {
+        "tipo": "versus",
+        "lados": [
+          {
+            "texto": "Patrón de prueba",
+            "detalle": "Sin judder",
+            "icono": "check",
+            "clave": "pasó la prueba"
+          },
+          {
+            "texto": "Serie real",
+            "detalle": "Seguía con judder",
+            "icono": "alerta",
+            "clave": "seguía con judder"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "el arreglo dejó de funcionar",
+        "resaltar": "funcionar"
+      }
+    },
+    {
+      "titulo": "Responde LG",
+      "narracion": "LG dice que una actualización del primero de diciembre ya corrigió el problema con contenido real. Y asegura que esos nombres no indican funciones hechas solo para lucirse en pruebas. Rtings confirmó que sí se arregló.",
+      "visual": {
+        "tipo": "cita",
+        "autor": "LG",
+        "cargo": "Declaración a Rtings",
+        "texto": "Estos nombres no indican funciones diseñadas para operar solo en entornos de prueba específicos.",
+        "resaltar": "no indican funciones",
+        "fuente": "The Verge",
+        "clave": "no indican funciones"
+      },
+      "impacto": {
+        "frase": "sí se arregló",
+        "resaltar": "arregló"
+      }
+    },
+    {
+      "titulo": "¿Qué sigue?",
+      "narracion": "Lo que no sabemos es cuándo apareció ese histograma. Rtings habla con LG desde mayo por el problema. Ahora volverá a probar las teles afectadas y actualizará sus reseñas.",
+      "visual": {
+        "tipo": "recorrido",
+        "pasos": [
+          {
+            "texto": "Duda abierta",
+            "detalle": "¿Cuándo apareció?",
+            "icono": "alerta",
+            "clave": "no sabemos"
+          },
+          {
+            "texto": "Contacto con LG",
+            "detalle": "Desde mayo",
+            "icono": "reloj",
+            "clave": "desde mayo"
+          },
+          {
+            "texto": "Nuevas pruebas",
+            "detalle": "Reseñas actualizadas",
+            "icono": "check",
+            "clave": "volverá a probar"
+          }
+        ]
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 19 dic 2026",
+  "portada": {
+    "titulo": "¿LG hizo trampa?",
+    "frase": "El código de sus teles levanta dudas"
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "slug": "rattle-el-lenguaje-de-anthropic",
+  "tema": "Rattle: el lenguaje de programación de Anthropic que demuestra que tu código es correcto",
+  "etiqueta": "Nuevo lenguaje",
+  "tematica": "programacion",
+  "portada": {
+    "titulo": "Anthropic creó su propio lenguaje",
+    "frase": "Y demuestra que tu código es correcto"
+  },
+  "gancho": {
+    "titulo": "Anthropic creó un lenguaje",
+    "narracion": "Anthropic, la empresa detrás de Claude, acaba de lanzar su propio lenguaje de programación. Se llama Rattle, y promete algo que ni Rust te da: demostrar con matemáticas que tu código hace lo que dice.",
+    "visual": {
+      "tipo": "repo",
+      "nombre": "anthropics/rattle",
+      "descripcion": "Un lenguaje tipo Rust que demuestra que tu programa es correcto, hasta el ejecutable",
+      "lenguaje": "Rust",
+      "estrellas": 28828,
+      "tags": [
+        "research-preview",
+        "verificación",
+        "Apache-2.0"
+      ],
+      "clave": "Rattle"
+    }
+  },
+  "escenas": [
+    {
+      "titulo": "¿Qué es Rattle?",
+      "narracion": "Salió el diecisiete de diciembre en GitHub, y en cuatro días ya pasa las veintiocho mil estrellas. Si sabes Rust, lo vas a reconocer: dueños, préstamos, traits y async. Pero tiene un superpoder: tipos dependientes, que te dejan escribir pruebas matemáticas junto a tu código.",
+      "visual": {
+        "tipo": "versus",
+        "lados": [
+          {
+            "texto": "Rust",
+            "detalle": "Seguro con la memoria",
+            "icono": "escudo",
+            "clave": "sabes Rust"
+          },
+          {
+            "texto": "Rattle",
+            "detalle": "Y además, probado",
+            "icono": "check",
+            "clave": "superpoder"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Contratos en el código",
+      "narracion": "Así se ve. Cada función lleva un contrato: requires dice lo que necesita, y ensures, lo que garantiza. Aquí, quien la llama tiene que demostrar que el índice está dentro del vector. Por eso la función ni siquiera revisa los límites: ya está probado que no se sale.",
+      "archivo": "vec.rt",
+      "codigo": "#[total]\npub fn at(&self, i: usize) -> &T\n  requires { i < length self.now }\n  ensures {\n    IsAt self.now i result.now\n  }\n{\n  unsafe { &*self.buf.add(i) }\n}",
+      "resaltar": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "titulo": "Probado hasta los bytes",
+      "narracion": "Y aquí viene lo impresionante: la prueba no se queda en tu código. El compilador lo baja a su lenguaje intermedio, MIR. Luego un backend verificado lo optimiza, y llega hasta el ejecutable de x86. Y cada paso tiene que demostrar que no cambió lo que hace tu programa.",
+      "visual": {
+        "tipo": "recorrido",
+        "pasos": [
+          {
+            "texto": "Tu código",
+            "detalle": "Con sus contratos",
+            "icono": "codigo",
+            "clave": "tu código"
+          },
+          {
+            "texto": "MIR",
+            "detalle": "Lenguaje intermedio",
+            "icono": "capas",
+            "clave": "MIR"
+          },
+          {
+            "texto": "Backend verificado",
+            "detalle": "Optimiza con pruebas",
+            "icono": "escudo",
+            "clave": "backend verificado"
+          },
+          {
+            "texto": "Ejecutable x86",
+            "detalle": "Los bytes que corren",
+            "icono": "pantalla",
+            "clave": "ejecutable"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "no cambió lo que hace",
+        "resaltar": "cambió"
+      }
+    },
+    {
+      "titulo": "¿Por qué lo hizo Anthropic?",
+      "narracion": "¿Y para qué? Anthropic lo dice claro en el repositorio: cree que probar el código con matemáticas va a ser clave cuando la inteligencia artificial escriba la mayor parte del software. O sea: que la IA escriba el código, y también la prueba.",
+      "visual": {
+        "tipo": "cita",
+        "autor": "Anthropic",
+        "cargo": "Repositorio de Rattle",
+        "texto": "La verificación formal es clave para crear software correcto y seguro cuando la IA escriba la mayor parte del código",
+        "resaltar": "cuando la IA escriba la mayor parte del código",
+        "fuente": "README de Rattle (traducido)",
+        "clave": "lo dice claro"
+      }
+    },
+    {
+      "titulo": "Lo que ya construyeron",
+      "narracion": "Y no se quedó en la teoría. Ya hicieron un zlib verificado que descomprime una vez y media más rápido que libdeflate, la librería más rápida que compararon. Un trazador de rayos probado desde la física. Y un compilador cuyo teorema cabe en una sola línea.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          {
+            "texto": "zlib verificado",
+            "detalle": "Le gana 1.5× a libdeflate",
+            "icono": "rayo",
+            "clave": "zlib"
+          },
+          {
+            "texto": "Trazador de rayos",
+            "detalle": "Probado desde la física",
+            "icono": "imagen",
+            "clave": "trazador de rayos"
+          },
+          {
+            "texto": "Compilador verificado",
+            "detalle": "Su teorema: una línea",
+            "icono": "codigo",
+            "clave": "compilador"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Datos curiosos",
+      "narracion": "Unos datos curiosos. Su verificador revisó casi toda Mathlib, la gran biblioteca de matemáticas de Lean: más de doscientos treinta mil teoremas. Su modelo de un procesador x86 arranca Linux, y hasta corre Doom. Y compilar Rattle desde cero tarda entre cuatro y seis horas.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          {
+            "texto": "230 mil teoremas",
+            "detalle": "De Mathlib, revisados",
+            "icono": "check",
+            "clave": "doscientos treinta mil"
+          },
+          {
+            "texto": "Corre Doom",
+            "detalle": "En su modelo de x86",
+            "icono": "pantalla",
+            "clave": "Doom"
+          },
+          {
+            "texto": "4 a 6 horas",
+            "detalle": "Para compilarlo desde cero",
+            "icono": "reloj",
+            "clave": "cuatro y seis horas"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "La letra chiquita",
+      "narracion": "Pero ojo: es un experimento. Anthropic avisa que no está auditado, que no lo va a mantener, y que no lo uses en producción. Y a los pocos días, un desarrollador encontró tres bugs en su parser verificado. La prueba estaba bien: lo que estaba mal era la especificación.",
+      "visual": {
+        "tipo": "alerta",
+        "nivel": "aviso",
+        "titulo": "Vista previa de investigación",
+        "texto": "Sin auditoría de seguridad y sin mantenimiento. No es para producción.",
+        "boton": "Léelo antes",
+        "clave": "es un experimento"
+      },
+      "impacto": {
+        "frase": "la especificación",
+        "resaltar": "especificación"
+      }
+    }
+  ],
+  "cierre": {
+    "titulo": "¿Tú lo usarías?",
+    "narracion": "¿Tú lo usarías, o te quedas con Rust? Te leo en los comentarios, y sígueme en DevMorado."
+  },
+  "descripcion": "🦀 Anthropic lanzó Rattle: un lenguaje tipo Rust con tipos dependientes que demuestra que tu programa es correcto, desde el código hasta el ejecutable de x86. Es una vista previa de investigación: sin auditoría, sin mantenimiento y no apta para producción. Fuentes: github.com/anthropics/rattle (README, guía y modelo de amenazas), The Next Web y paddo.dev (bugs del parser hallados por Modestas Valauskas). El código es un ejemplo simplificado del repositorio.",
+  "hashtags": [
+    "#programacion",
+    "#rust",
+    "#anthropic",
+    "#claude",
+    "#github",
+    "#devmorado"
+  ]
+}

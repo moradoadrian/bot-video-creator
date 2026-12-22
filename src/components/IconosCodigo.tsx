@@ -83,6 +83,10 @@ import {
   siVuedotjs,
   siYoutube,
   siYoutubemusic,
+  siFortnite,
+  siUnrealengine,
+  siEpicgames,
+  siCplusplus,
   type SimpleIcon,
 } from 'simple-icons';
 import { FONDO } from '../temaCodigo';
@@ -120,6 +124,10 @@ const PHOSPHOR_POR_TIPO: Record<IconoCodigo, PhosphorIcon> = {
 /** Logos oficiales de marcas/tecnologías (tree-shakeable de simple-icons). */
 const MARCAS: [RegExp, SimpleIcon][] = [
   [/\byoutube\s*music\b/i, siYoutubemusic],
+  [/\bfortnite\b/i, siFortnite],
+  [/\bunreal\b/i, siUnrealengine],
+  [/\bepic\s*games\b/i, siEpicgames],
+  [/c\+\+|\.cpp\b/i, siCplusplus],
   [/\bspotify\b/i, siSpotify],
   [/\belectron\b/i, siElectron],
   [/\brust\b/i, siRust],

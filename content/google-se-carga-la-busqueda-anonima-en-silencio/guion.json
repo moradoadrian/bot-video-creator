@@ -1,0 +1,156 @@
+{
+  "slug": "google-se-carga-la-busqueda-anonima-en-silencio",
+  "tema": "Google se carga la búsqueda anónima en silencio",
+  "gancho": {
+    "titulo": "Google ya te pide cuenta",
+    "narracion": "Durante veintiocho años buscaste en Google sin cuenta. Eso está cambiando en silencio: ahora te pide iniciar sesión para ver más resultados.",
+    "visual": {
+      "tipo": "versus",
+      "lados": [
+        {
+          "texto": "Antes",
+          "detalle": "Búsqueda sin cuenta",
+          "icono": "usuario",
+          "clave": "sin cuenta"
+        },
+        {
+          "texto": "Ahora",
+          "detalle": "Te pide iniciar sesión",
+          "icono": "candado",
+          "clave": "iniciar sesión"
+        }
+      ]
+    }
+  },
+  "cierre": {
+    "titulo": "¿Te late este cambio?",
+    "narracion": "Google dice que es contra el spam, pero también cambia la privacidad de tus búsquedas. Cuéntame en los comentarios: ¿iniciarías sesión o buscarías otra opción? Síguenos para más noticias de tecnología sin rollos."
+  },
+  "descripcion": "Según Xataka, Google empezó a pedir iniciar sesión para ver resultados desde la cuarta página en escritorio, incluso en modo incógnito. Te explico qué dice Google y cómo te afecta.",
+  "hashtags": [
+    "#google",
+    "#privacidad",
+    "#buscador",
+    "#chrome",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué pasó?",
+      "narracion": "Según Xataka, Google empezó a pedir que inicies sesión para ver resultados más allá de la tercera página. Lo adelantó Android Authority: el login aparece a partir de la cuarta página.",
+      "visual": {
+        "tipo": "titular",
+        "medio": "Xataka",
+        "titular": "En silencio, Google se está cargando la búsqueda anónima en internet 28 años después",
+        "clave": "Xataka",
+        "subrayar": "búsqueda anónima",
+        "claveSubrayar": "cuarta página"
+      }
+    },
+    {
+      "titulo": "Ni en incógnito",
+      "narracion": "Ojo: solo afecta a la versión de escritorio. Y Android Police comprobó que ni siquiera el modo incógnito de Chrome te salva de encontrarte con este muro. Se acabó el escondite.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          {
+            "src": "noticias/google-se-carga-la-busqueda-anonima-en-silencio/foto-1.jpg",
+            "texto": "Muro de sesión",
+            "detalle": "Solo en escritorio",
+            "foco": {
+              "x": 50,
+              "y": 45,
+              "zoom": 1.3,
+              "etiqueta": "Pide iniciar sesión"
+            }
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "Se acabó el escondite",
+        "resaltar": "escondite"
+      }
+    },
+    {
+      "titulo": "Por qué importa",
+      "narracion": "Desde el principio Google te dejaba buscar sin cuenta. Pero por primera vez impone un límite de profundidad a la búsqueda anónima: más allá de los primeros treinta resultados, ya necesitas loguearte.",
+      "visual": {
+        "tipo": "cifra",
+        "valor": 30,
+        "decimales": 0,
+        "prefijo": "",
+        "sufijo": "",
+        "texto": "Resultados sin cuenta",
+        "detalle": "Límite de la búsqueda anónima",
+        "clave": "treinta resultados"
+      }
+    },
+    {
+      "titulo": "¿Su razón?",
+      "narracion": "Google dijo a Android Authority que lo hace para combatir el spam y el abuso, incluido el scrapeo, o sea, la extracción automatizada de datos. En pocas palabras, frenar a los bots de inteligencia artificial.",
+      "visual": {
+        "tipo": "flujo",
+        "pasos": [
+          {
+            "texto": "Spam y abuso",
+            "detalle": "Lo que dice Google",
+            "icono": "alerta",
+            "clave": "spam y el abuso"
+          },
+          {
+            "texto": "Scrapeo",
+            "detalle": "Extracción automática",
+            "icono": "servidor",
+            "clave": "scrapeo"
+          },
+          {
+            "texto": "Bots de IA",
+            "detalle": "El freno buscado",
+            "icono": "escudo",
+            "clave": "bots de inteligencia artificial"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "¿Y a ti?",
+      "narracion": "Para la mayoría, casi ni se notará, porque nos quedamos en las primeras páginas. Pero si buscas algo muy específico y te toca loguearte, tu actividad queda asociada a tu cuenta.",
+      "visual": {
+        "tipo": "recorrido",
+        "pasos": [
+          {
+            "texto": "Búsqueda específica",
+            "detalle": "Páginas iniciales no bastan",
+            "icono": "cursor",
+            "clave": "algo muy específico"
+          },
+          {
+            "texto": "Inicias sesión",
+            "detalle": "Pasas por el aro",
+            "icono": "candado",
+            "clave": "loguearte"
+          },
+          {
+            "texto": "Cuenta de Google",
+            "detalle": "Actividad asociada",
+            "icono": "usuario",
+            "clave": "tu cuenta"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "queda asociada a tu cuenta",
+        "resaltar": "asociada"
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 19 dic 2026",
+  "portada": {
+    "titulo": "Google ya no es anónimo",
+    "frase": "Te pide cuenta para buscar más"
+  }
+}

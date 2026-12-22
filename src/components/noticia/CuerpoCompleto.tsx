@@ -1,6 +1,7 @@
 import React from 'react';
 import { Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 import { ConfigPersonaje } from '../../types';
+import { CON_FRENO } from '../../curvas';
 
 const fijar = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
 
@@ -42,7 +43,7 @@ export const CuerpoCompleto: React.FC<{
   const rebote = fB < 0 ? 1 : 1 + Math.sin(Math.min(1, sB) * Math.PI) * 0.035;
   const brinco = fB < 0 ? 0 : -Math.sin(Math.min(1, sB) * Math.PI) * 18;
 
-  const aparece = interpolate(frame, [0, 6], [0, 1], fijar);
+  const aparece = interpolate(frame, [0, 6], [0, 1], CON_FRENO);
   const sombra = 1 - Math.min(1, Math.abs(salto + brinco) / 80) * 0.45;
 
   return (

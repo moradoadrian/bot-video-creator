@@ -7,6 +7,7 @@ import { EDITOR, MONO, TENUE, TEXTO, TINTA, TITULO } from '../../temaCodigo';
 import { ImagenVisual, Visual } from '../../types';
 import { AnotacionMano } from '../AnotacionMano';
 import { Ctx, entrada, ultimo } from '../visualComun';
+import { CON_FRENO, CON_VAIVEN } from '../../curvas';
 
 const fijar = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
 const easeInOut = (x: number) => (x < 0.5 ? 2 * x * x : 1 - (-2 * x + 2) ** 2 / 2);
@@ -34,7 +35,7 @@ export const FondoFoto: React.FC<{ srcs: string[]; inicios: number[] }> = ({ src
       {srcs.map((src, i) => {
         // Los clips no se usan de fondo: sigue el de la foto anterior (o solo la viñeta)
         if (i < actual - 1 || i > actual || esVideo(src)) return null;
-        const op = i === 0 ? interpolate(t, [0, 0.5], [0, 1], fijar) : interpolate(t, [inicios[i], inicios[i] + 0.6], [0, 1], fijar);
+        const op = i === 0 ? interpolate(t, [0, 0.5], [0, 1], CON_FRENO) : interpolate(t, [inicios[i], inicios[i] + 0.6], [0, 1], CON_FRENO);
         return (
           <Img
             key={src + i}
@@ -154,7 +155,7 @@ export const FotoProtagonista: React.FC<{
             const pEfecto = interpolate(local, [0, efecto === 'franjas' ? 0.75 : 0.6], [0, 1], fijar);
             const video = esVideo(im.src);
             const f = im.foco;
-            const pFoco = f ? interpolate(local, [0.7, 1.3], [0, 1], fijar) : 0;
+            const pFoco = f ? interpolate(local, [0.7, 1.3], [0, 1], CON_VAIVEN) : 0;
             const px = f ? enc.x + (f.x / 100) * enc.ancho : 0;
             const py = f ? enc.y + (f.y / 100) * enc.alto : 0;
             return (
@@ -207,7 +208,7 @@ export const FotoProtagonista: React.FC<{
                       fontSize: 19,
                       letterSpacing: '0.06em',
                       color: TINTA,
-                      opacity: interpolate(local, [0.4, 0.8], [0, 1], fijar),
+                      opacity: interpolate(local, [0.4, 0.8], [0, 1], CON_FRENO),
                     }}
                   >
                     <MicroLottie tipo="pulse" size={20} loop />

@@ -9,6 +9,7 @@ import { agruparParaLeer, esClave, esPalabraFuerte, indiceActual } from '../../s
 import { TEXTO, TINTA } from '../../temaCodigo';
 import { ConfigPersonaje, Palabra } from '../../types';
 import { Personaje } from '../Personaje';
+import { CON_ARRANQUE, CON_FRENO } from '../../curvas';
 
 const fijar = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
 const CENTRO_BANDA = (SUBTITULOS.arriba + SUBTITULOS.abajo) / 2;
@@ -58,7 +59,7 @@ export const SubtituloNoticia: React.FC<{
   const g = indiceActual(grupos, (x) => x[0].inicio, t);
   const grupo = grupos[g];
   const activa = indiceActual(grupo, (p) => p.inicio, t);
-  const e = interpolate(t - grupo[0].inicio, [0, 5 / fps], [0, 1], fijar);
+  const e = interpolate(t - grupo[0].inicio, [0, 5 / fps], [0, 1], CON_FRENO);
   const colorFuerte = acento === '#FF7A8A' ? '#FFB454' : '#FF7A8A';
   const sombra = '0 4px 18px rgba(0, 0, 0, 0.94), 0 1px 4px rgba(0, 0, 0, 0.98)';
   return (
@@ -114,7 +115,7 @@ export const SubtituloNoticia: React.FC<{
             const fuerte = esPalabraFuerte(p.texto);
             const colorDest = clave ? acento : fuerte ? colorFuerte : acento;
             const solida = esActiva && (clave || fuerte);
-            const s = esActiva ? interpolate(t - p.inicio, [0, 0.12], [0, 1], fijar) : 1;
+            const s = esActiva ? interpolate(t - p.inicio, [0, 0.12], [0, 1], CON_FRENO) : 1;
             // Mismo padding en todas: la píldora se mueve sin empujar a las demás palabras
             return (
               <span
@@ -169,7 +170,7 @@ export const Presentador: React.FC<{
   const t = frame / fps;
   const tamActual = interpolate(frame, [0, 12], [tamDesde, tam], { ...fijar, easing: (x) => 1 - (1 - x) ** 3 });
   const pEntrada = entra ? interpolate(frame, [0, 14], [0, 1], { ...fijar, easing: (x) => 1 - (1 - x) ** 3 }) : 1;
-  const pSalida = sale ? interpolate(frame, [durationInFrames - 10, durationInFrames - 1], [0, 1], fijar) : 0;
+  const pSalida = sale ? interpolate(frame, [durationInFrames - 10, durationInFrames - 1], [0, 1], CON_ARRANQUE) : 0;
   const r = reacciones.reduce((m, t0) => Math.max(m, reaccion(t - t0)), 0);
   const anillo = reacciones.map((t0) => t - t0).find((dt) => dt >= 0 && dt < 0.6);
   const visible = pEntrada * (1 - pSalida) * (1 - ocultar);

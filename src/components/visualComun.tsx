@@ -12,10 +12,45 @@ export const entrada = ({ frame, fps }: Ctx, desde: number, rigido = 210) => {
   return frame < f0 ? 0 : spring({ frame: frame - f0, fps, config: { damping: 19, stiffness: rigido, mass: 0.86 } });
 };
 
-export const pop = (s: number, dy = 24): React.CSSProperties => ({
+export const pop = (s: number, dy = 24, extra = ''): React.CSSProperties => ({
   opacity: Math.min(1, s * 1.6),
-  transform: `translateY(${(1 - s) * dy}px) scale(${0.93 + 0.07 * s})`,
+  transform: `translateY(${(1 - s) * dy}px) scale(${0.93 + 0.07 * s})${extra ? ` ${extra}` : ''}`,
 });
+
+/**
+ * Reflejo de cristal: una franja de luz cruza el panel una vez, justo cuando se asienta.
+ * El panel que lo contiene necesita position: relative y overflow: hidden.
+ */
+export const Reflejo: React.FC<{ t: number; desde: number; dur?: number; fuerza?: number }> = ({ t, desde, dur = 1.1, fuerza = 1 }) => {
+  const p = (t - desde) / dur;
+  if (p <= 0 || p >= 1) return null;
+  // Cruza a ritmo parejo mientras está en su punto más brillante (no de golpe al principio)
+  const x = -25 + (p < 0.5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2) * 150;
+  return (
+    <div
+      style={{
+        position: 'absolute',
+        inset: 0,
+        pointerEvents: 'none',
+        zIndex: 3,
+        mixBlendMode: 'screen',
+        opacity: fuerza * Math.sin(p * Math.PI),
+        background: `linear-gradient(105deg, transparent ${x - 22}%, rgba(244,241,255,0.14) ${x - 8}%, rgba(244,241,255,0.42) ${x}%, rgba(244,241,255,0.14) ${x + 8}%, transparent ${x + 22}%)`,
+      }}
+    />
+  );
+};
+
+/**
+ * Flotación de un elemento que ya llegó: sube, baja y se ladea apenas, cada uno a su ritmo
+ * (según `i`), para que la pantalla nunca se quede congelada. Crece con `s` para no estorbar la entrada.
+ */
+export const flotar = (c: Ctx, i: number, s = 1) => {
+  const k = Math.min(1, Math.max(0, s));
+  const y = Math.sin(c.t * 1.25 + i * 2.1) * 5 * k;
+  const giro = Math.sin(c.t * 0.9 + i * 1.3) * 0.35 * k;
+  return `translateY(${y.toFixed(2)}px) rotate(${giro.toFixed(3)}deg)`;
+};
 
 export const fijar = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
 

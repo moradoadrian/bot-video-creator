@@ -4,6 +4,7 @@ import { FONDO, MONO, TABULAR, TENUE, TEXTO, TINTA, TITULO } from '../../temaCod
 import { ItemVisual } from '../../types';
 import { IconoCirculo } from '../IconosCodigo';
 import { Ctx, entrada, panelGlass, siluetaGlass, ultimo } from '../visualComun';
+import { CON_FRENO, CON_FRENO_EXPO } from '../../curvas';
 
 const fijar = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
 
@@ -58,9 +59,9 @@ export const ListaEditorial: React.FC<{
         const s = entrada(c, ms[i], 190);
         const esActiva = i === activa;
         const pasada = activa > i;
-        const atenua = pasada ? interpolate(c.t, [ms[activa], ms[activa] + 0.35], [0, 1], fijar) : 0;
+        const atenua = pasada ? interpolate(c.t, [ms[activa], ms[activa] + 0.35], [0, 1], CON_FRENO) : 0;
         const top = arriba + i * (altoFila + HUECO);
-        const revela = interpolate(c.t, [ms[i] + 0.05, ms[i] + 0.5], [0, 100], fijar);
+        const revela = interpolate(c.t, [ms[i] + 0.05, ms[i] + 0.5], [0, 100], CON_FRENO_EXPO);
         return (
           <React.Fragment key={i}>
             {/* Número del punto, sobre la línea */}

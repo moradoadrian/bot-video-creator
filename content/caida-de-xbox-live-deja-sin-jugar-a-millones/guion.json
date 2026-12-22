@@ -1,0 +1,140 @@
+{
+  "slug": "caida-de-xbox-live-deja-sin-jugar-a-millones",
+  "tema": "Caída de Xbox Live: usuarios sin poder iniciar sesión ni jugar",
+  "gancho": {
+    "titulo": "¡Se cayó Xbox Live!",
+    "narracion": "Ojo, gamer: según The Verge, Xbox Live sufre una caída mayor y no puedes iniciar sesión ni jugar.",
+    "visual": {
+      "tipo": "titular",
+      "medio": "The Verge",
+      "titular": "Xbox está caído e impide a los usuarios iniciar sesión y jugar",
+      "clave": "The Verge",
+      "subrayar": "iniciar sesión",
+      "claveSubrayar": "iniciar sesión"
+    }
+  },
+  "cierre": {
+    "titulo": "¿Ya te pegó la caída?",
+    "narracion": "¿A ti ya te pegó la caída de Xbox? Cuéntame en los comentarios qué estabas por jugar. Soy DevMorado, y aquí te explico la tecnología sin rollos. Síguenos para más noticias."
+  },
+  "descripcion": "Según The Verge, Xbox Live sufre una caída mayor que impide iniciar sesión y jugar, con reportes de afectación a nivel global. Te cuento qué dijo Xbox y qué todavía no se sabe.",
+  "hashtags": [
+    "#xbox",
+    "#xboxlive",
+    "#caida",
+    "#videojuegos",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué pasó?",
+      "narracion": "La falla se reportó por primera vez alrededor de las cinco y media de la mañana, hora del este de Estados Unidos, según la página de soporte de Xbox. Downdetector sugiere que afecta a usuarios en todo el mundo.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          {
+            "src": "noticias/caida-de-xbox-live-deja-sin-jugar-a-millones/foto-1.webp",
+            "texto": "Xbox Live caído",
+            "detalle": "Falla mayor"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Qué no funciona",
+      "narracion": "No puedes entrar a tu perfil, te desconectan aunque hayas iniciado sesión, y fallan la mayoría de juegos, apps y actividad social. Usuarios en X dicen que la consola pide conectarse a la red de Xbox, aunque tengan internet.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          {
+            "texto": "Perfil",
+            "detalle": "No deja iniciar sesión",
+            "icono": "usuario",
+            "clave": "perfil"
+          },
+          {
+            "texto": "Desconexiones",
+            "detalle": "Con sesión iniciada",
+            "icono": "alerta",
+            "clave": "desconectan"
+          },
+          {
+            "texto": "Juegos y apps",
+            "detalle": "La mayoría fallan",
+            "icono": "pantalla",
+            "clave": "juegos"
+          },
+          {
+            "texto": "Consola",
+            "detalle": "Pide conectarse a Xbox",
+            "icono": "antena",
+            "clave": "consola"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "aunque tengan internet",
+        "resaltar": "internet"
+      }
+    },
+    {
+      "titulo": "Lo que dice Xbox",
+      "narracion": "Xbox Support dijo en X que su equipo está investigando. A las nueve y veinticinco de la mañana, hora del este, reportó una recuperación gradual, pero admite que tardará más de lo esperado.",
+      "visual": {
+        "tipo": "cita",
+        "autor": "Xbox Support",
+        "cargo": "Cuenta oficial en X",
+        "texto": "Nuestro equipo está investigando y trabajando para que todo vuelva a la normalidad lo antes posible.",
+        "resaltar": "investigando",
+        "fuente": "X",
+        "clave": "investigando"
+      },
+      "impacto": {
+        "frase": "más de lo esperado",
+        "resaltar": "esperado"
+      }
+    },
+    {
+      "titulo": "¿Qué sigue?",
+      "narracion": "Microsoft no ha dicho qué causó la falla ni cuándo volverá todo a la normalidad. The Verge pidió comentarios y actualizará si responden. Mientras tanto, paciencia: puede que algunos sigan con problemas.",
+      "visual": {
+        "tipo": "verificar",
+        "items": [
+          {
+            "texto": "Causa de la falla",
+            "detalle": "Microsoft no la ha dicho",
+            "icono": "alerta",
+            "clave": "causó la falla",
+            "veredicto": "sin-pruebas",
+            "claveVeredicto": "causó la falla"
+          },
+          {
+            "texto": "Hora de solución",
+            "detalle": "Sin tiempo estimado",
+            "icono": "reloj",
+            "clave": "volverá todo",
+            "veredicto": "sin-pruebas",
+            "claveVeredicto": "volverá todo"
+          },
+          {
+            "texto": "Siguen las fallas",
+            "detalle": "Recuperación gradual",
+            "icono": "engrane",
+            "clave": "sigan con problemas",
+            "veredicto": "confirmado",
+            "claveVeredicto": "sigan con problemas"
+          }
+        ]
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 22 dic 2026",
+  "portada": {
+    "titulo": "Se cayó Xbox Live",
+    "frase": "No puedes iniciar sesión ni jugar"
+  }
+}

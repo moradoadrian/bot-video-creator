@@ -1,0 +1,156 @@
+{
+  "slug": "chatgpt-ya-puede-usar-la-camara-en-videollamada",
+  "tema": "ChatGPT ya puede usar la cámara en videollamada con GPT-Live 1.2",
+  "gancho": {
+    "titulo": "¡ChatGPT ya tiene ojos!",
+    "narracion": "ChatGPT ya tiene ojos: le enseñas lo que hay a tu alrededor con la cámara del celular y te responde según lo que ve.",
+    "visual": {
+      "tipo": "flujo",
+      "pasos": [
+        {
+          "texto": "Tu alrededor",
+          "detalle": "Lo que hay frente a ti",
+          "icono": "usuario",
+          "clave": "alrededor"
+        },
+        {
+          "texto": "Cámara",
+          "detalle": "Del celular",
+          "icono": "imagen",
+          "clave": "cámara"
+        },
+        {
+          "texto": "Respuesta",
+          "detalle": "Según lo que ve",
+          "icono": "check",
+          "clave": "responde"
+        }
+      ]
+    }
+  },
+  "cierre": {
+    "titulo": "¿Le mostrarías tu cámara?",
+    "narracion": "¿Le enseñarías tu cámara a ChatGPT para que te ayude con tus cosas? Cuéntame en los comentarios. Soy DevMorado, y aquí te explico la tecnología sin rollos. Síguenos para más."
+  },
+  "descripcion": "Según TechCrunch, OpenAI lanzó GPT-Live 1.2, un modelo que entiende video y permite mostrarle a ChatGPT lo que te rodea con la cámara del celular. Te cuento quién lo tiene y qué más trae.",
+  "hashtags": [
+    "#chatgpt",
+    "#openai",
+    "#inteligenciaartificial",
+    "#gemini",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué pasó?",
+      "narracion": "Según TechCrunch, OpenAI lanzó hoy una nueva versión de su modelo full-duplex, llamada GPT-Live uno punto dos, que entiende video. O sea, puedes mostrarle lo que te rodea y obtener respuestas basadas en lo que ve.",
+      "visual": {
+        "tipo": "titular",
+        "medio": "TechCrunch",
+        "titular": "OpenAI agrega videochat en vivo a ChatGPT",
+        "resumen": "Los usuarios pueden mostrarle a ChatGPT lo que los rodea con la cámara del celular.",
+        "clave": "TechCrunch",
+        "subrayar": "videochat en vivo",
+        "claveSubrayar": "entiende video"
+      }
+    },
+    {
+      "titulo": "¿Para qué sirve?",
+      "narracion": "Según la empresa, sirve para traducir un menú, entender para qué sirve una refacción de un electrodoméstico o armar un mueble paso a paso. También puedes compartir la pantalla de tu celular para recibir respuestas.",
+      "visual": {
+        "tipo": "dispositivo3d",
+        "forma": "celular",
+        "imagen": "noticias/chatgpt-ya-puede-usar-la-camara-en-videollamada/foto-1.webp",
+        "titulo": "ChatGPT con video en vivo",
+        "detalle": "Menús, refacciones y muebles",
+        "clave": "traducir un menú"
+      }
+    },
+    {
+      "titulo": "¿Quién lo tiene?",
+      "narracion": "GPT-Live uno punto dos ya es el modelo predeterminado del modo de voz para Plus, Pro, Business y Enterprise, con video y pantalla. Para Free y Go, la variante Quip es la predeterminada.",
+      "visual": {
+        "tipo": "versus",
+        "lados": [
+          {
+            "texto": "Plus, Pro y más",
+            "detalle": "GPT-Live 1.2, con video",
+            "icono": "rayo",
+            "clave": "Plus"
+          },
+          {
+            "texto": "Free y Go",
+            "detalle": "Variante Quip",
+            "icono": "usuario",
+            "clave": "Free y Go"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "variante Quip",
+        "resaltar": "Quip"
+      }
+    },
+    {
+      "titulo": "Más novedades",
+      "narracion": "Además llegan quince voces nuevas, en inglés de varios países, árabe egipcio, mandarín, español de España y turco. Y los desarrolladores lo tienen por API; Be My Eyes, una app de asistencia visual, lo está probando.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          {
+            "texto": "15 voces nuevas",
+            "detalle": "Varios idiomas",
+            "icono": "antena",
+            "clave": "quince voces"
+          },
+          {
+            "texto": "API",
+            "detalle": "Para desarrolladores",
+            "icono": "api",
+            "clave": "API"
+          },
+          {
+            "texto": "Be My Eyes",
+            "detalle": "Lo está probando",
+            "icono": "usuario",
+            "clave": "Be My Eyes"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "La competencia",
+      "narracion": "Esto pone a ChatGPT contra Gemini Live de Google, que este mes ya puede hacer acciones como actualizar una lista. Y ojo: estos modelos podrían servirle al hardware que prepara OpenAI, si al final trae cámara.",
+      "visual": {
+        "tipo": "versus",
+        "lados": [
+          {
+            "texto": "ChatGPT",
+            "detalle": "Video y pantalla",
+            "icono": "imagen",
+            "clave": "ChatGPT"
+          },
+          {
+            "texto": "Gemini Live",
+            "detalle": "Actualiza listas",
+            "icono": "lista",
+            "clave": "Gemini Live"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "si al final trae cámara",
+        "resaltar": "cámara"
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 18 dic 2026",
+  "portada": {
+    "titulo": "ChatGPT ya ve con tu cámara",
+    "frase": "Video en vivo con GPT-Live 1.2"
+  }
+}

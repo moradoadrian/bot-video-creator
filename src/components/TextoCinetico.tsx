@@ -9,13 +9,14 @@ import { interpolate, spring, useCurrentFrame, useVideoConfig } from 'remotion';
 import { FONDO, TINTA, TITULO } from '../temaCodigo';
 import { normalizar } from '../momentos';
 import { fijar, sacudida } from './visualComun';
+import { CON_ARRANQUE, CON_FRENO } from '../curvas';
 
 const ENTRA = 0.2;
 const SALE = 0.25;
 
 /** Cuánto pesa el golpe en el segundo t: 0 fuera, 1 mientras se lee. Sirve para oscurecer el fondo y ocultar el subtítulo. */
 export const pesoImpacto = (t: number, desde: number, hasta: number) =>
-  Math.min(interpolate(t, [desde, desde + ENTRA], [0, 1], fijar), interpolate(t, [hasta - SALE, hasta], [1, 0], fijar));
+  Math.min(interpolate(t, [desde, desde + ENTRA], [0, 1], CON_FRENO), interpolate(t, [hasta - SALE, hasta], [1, 0], CON_ARRANQUE));
 
 /** Tamaño de letra para que la palabra más larga quepa en el ancho y la frase en máximo tres líneas. */
 export const tamImpacto = (palabras: string[], ancho: number) => {
@@ -39,7 +40,7 @@ export const TextoCinetico: React.FC<{
   if (t < desde || t > hasta) return null;
   const palabras = frase.split(/\s+/).filter(Boolean);
   const peso = pesoImpacto(t, desde, hasta);
-  const salida = interpolate(t, [hasta - SALE, hasta], [0, 1], fijar);
+  const salida = interpolate(t, [hasta - SALE, hasta], [0, 1], CON_ARRANQUE);
   const ANCHO = 860;
   const fs = tamImpacto(palabras, ANCHO);
   const temblor = tiempos.reduce((a, tw) => a + sacudida(t, tw, 0.22, 7, 110), 0);

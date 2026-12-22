@@ -14,10 +14,10 @@ import { Visual } from '../types';
 import { AnotacionMano } from './AnotacionMano';
 import { Particulas } from './Movimiento';
 import { Ctx, entrada, fijar, panelGlass } from './visualComun';
+import { easeOut } from '../curvas';
 
 const ANCHO = 885;
 const ALTO = 900;
-const easeOut = (x: number) => 1 - (1 - Math.min(1, Math.max(0, x))) ** 3;
 
 type Base = { ms: number[]; c: Ctx; paleta: string[]; acento: string };
 

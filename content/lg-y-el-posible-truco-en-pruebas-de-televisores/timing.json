@@ -1,0 +1,1168 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    8.75,
+    15.8,
+    12.83,
+    15.15,
+    13.56,
+    11.39,
+    10.92
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "¿Una",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "tele",
+        "inicio": 0.32,
+        "fin": 0.56
+      },
+      {
+        "texto": "de",
+        "inicio": 0.64,
+        "fin": 0.72
+      },
+      {
+        "texto": "LG",
+        "inicio": 0.8,
+        "fin": 1.2
+      },
+      {
+        "texto": "hizo",
+        "inicio": 1.24,
+        "fin": 1.52
+      },
+      {
+        "texto": "trampa",
+        "inicio": 1.6,
+        "fin": 1.92
+      },
+      {
+        "texto": "en",
+        "inicio": 1.96,
+        "fin": 2
+      },
+      {
+        "texto": "las",
+        "inicio": 2.04,
+        "fin": 2.08
+      },
+      {
+        "texto": "pruebas?",
+        "inicio": 2.16,
+        "fin": 2.92
+      },
+      {
+        "texto": "Según",
+        "inicio": 3.2,
+        "fin": 3.44
+      },
+      {
+        "texto": "The",
+        "inicio": 3.48,
+        "fin": 3.52
+      },
+      {
+        "texto": "Verge,",
+        "inicio": 3.6,
+        "fin": 4.16
+      },
+      {
+        "texto": "hay",
+        "inicio": 4.24,
+        "fin": 4.32
+      },
+      {
+        "texto": "señales",
+        "inicio": 4.4,
+        "fin": 4.8
+      },
+      {
+        "texto": "raras",
+        "inicio": 4.88,
+        "fin": 5.2
+      },
+      {
+        "texto": "en",
+        "inicio": 5.28,
+        "fin": 5.36
+      },
+      {
+        "texto": "su",
+        "inicio": 5.4,
+        "fin": 5.44
+      },
+      {
+        "texto": "código.",
+        "inicio": 5.52,
+        "fin": 5.92
+      },
+      {
+        "texto": "Ojo:",
+        "inicio": 6.4,
+        "fin": 6.72
+      },
+      {
+        "texto": "no",
+        "inicio": 7.12,
+        "fin": 7.28
+      },
+      {
+        "texto": "todo",
+        "inicio": 7.44,
+        "fin": 7.68
+      },
+      {
+        "texto": "es",
+        "inicio": 7.76,
+        "fin": 7.84
+      },
+      {
+        "texto": "lo",
+        "inicio": 7.92,
+        "fin": 7.96
+      },
+      {
+        "texto": "que",
+        "inicio": 8,
+        "fin": 8.08
+      },
+      {
+        "texto": "parece.",
+        "inicio": 8.16,
+        "fin": 8.72
+      }
+    ],
+    [
+      {
+        "texto": "El",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "sitio",
+        "inicio": 0.16,
+        "fin": 0.48
+      },
+      {
+        "texto": "Rtings,",
+        "inicio": 0.64,
+        "fin": 1.28
+      },
+      {
+        "texto": "que",
+        "inicio": 1.36,
+        "fin": 1.44
+      },
+      {
+        "texto": "mide",
+        "inicio": 1.52,
+        "fin": 1.76
+      },
+      {
+        "texto": "televisores,",
+        "inicio": 1.84,
+        "fin": 2.72
+      },
+      {
+        "texto": "encontró",
+        "inicio": 2.8,
+        "fin": 3.2
+      },
+      {
+        "texto": "su",
+        "inicio": 3.32,
+        "fin": 3.44
+      },
+      {
+        "texto": "propio",
+        "inicio": 3.56,
+        "fin": 3.76
+      },
+      {
+        "texto": "nombre",
+        "inicio": 3.84,
+        "fin": 4.08
+      },
+      {
+        "texto": "dentro",
+        "inicio": 4.16,
+        "fin": 4.4
+      },
+      {
+        "texto": "del",
+        "inicio": 4.48,
+        "fin": 4.64
+      },
+      {
+        "texto": "firmware",
+        "inicio": 4.72,
+        "fin": 5.12
+      },
+      {
+        "texto": "de",
+        "inicio": 5.2,
+        "fin": 5.28
+      },
+      {
+        "texto": "teles",
+        "inicio": 5.32,
+        "fin": 5.52
+      },
+      {
+        "texto": "de",
+        "inicio": 5.6,
+        "fin": 5.76
+      },
+      {
+        "texto": "Samsung,",
+        "inicio": 6.04,
+        "fin": 6.48
+      },
+      {
+        "texto": "Hisense,",
+        "inicio": 6.64,
+        "fin": 7.28
+      },
+      {
+        "texto": "TCL",
+        "inicio": 7.36,
+        "fin": 8
+      },
+      {
+        "texto": "y",
+        "inicio": 8.08,
+        "fin": 8.24
+      },
+      {
+        "texto": "LG.",
+        "inicio": 8.32,
+        "fin": 9.44
+      },
+      {
+        "texto": "Suena",
+        "inicio": 9.52,
+        "fin": 9.68
+      },
+      {
+        "texto": "sospechoso,",
+        "inicio": 9.76,
+        "fin": 10.747
+      },
+      {
+        "texto": "pero",
+        "inicio": 10.853,
+        "fin": 10.987
+      },
+      {
+        "texto": "casi",
+        "inicio": 11.013,
+        "fin": 11.28
+      },
+      {
+        "texto": "todas",
+        "inicio": 11.36,
+        "fin": 11.52
+      },
+      {
+        "texto": "las",
+        "inicio": 11.6,
+        "fin": 11.68
+      },
+      {
+        "texto": "menciones",
+        "inicio": 11.76,
+        "fin": 12.16
+      },
+      {
+        "texto": "eran",
+        "inicio": 12.24,
+        "fin": 12.4
+      },
+      {
+        "texto": "notas",
+        "inicio": 12.48,
+        "fin": 12.72
+      },
+      {
+        "texto": "inocentes",
+        "inicio": 12.8,
+        "fin": 13.36
+      },
+      {
+        "texto": "de",
+        "inicio": 13.44,
+        "fin": 13.48
+      },
+      {
+        "texto": "ingenieros",
+        "inicio": 13.52,
+        "fin": 14
+      },
+      {
+        "texto": "arreglando",
+        "inicio": 14.04,
+        "fin": 14.48
+      },
+      {
+        "texto": "fallas.",
+        "inicio": 14.56,
+        "fin": 15.84
+      }
+    ],
+    [
+      {
+        "texto": "El",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "caso",
+        "inicio": 0.24,
+        "fin": 0.4
+      },
+      {
+        "texto": "más",
+        "inicio": 0.48,
+        "fin": 0.64
+      },
+      {
+        "texto": "delicado",
+        "inicio": 0.72,
+        "fin": 1.28
+      },
+      {
+        "texto": "es",
+        "inicio": 1.36,
+        "fin": 1.44
+      },
+      {
+        "texto": "el",
+        "inicio": 1.52,
+        "fin": 1.6
+      },
+      {
+        "texto": "judder:",
+        "inicio": 1.68,
+        "fin": 2.48
+      },
+      {
+        "texto": "esa",
+        "inicio": 2.56,
+        "fin": 2.64
+      },
+      {
+        "texto": "imagen",
+        "inicio": 2.84,
+        "fin": 3.04
+      },
+      {
+        "texto": "entrecortada",
+        "inicio": 3.12,
+        "fin": 3.76
+      },
+      {
+        "texto": "que",
+        "inicio": 3.84,
+        "fin": 3.92
+      },
+      {
+        "texto": "sale",
+        "inicio": 4,
+        "fin": 4.24
+      },
+      {
+        "texto": "cuando",
+        "inicio": 4.28,
+        "fin": 4.48
+      },
+      {
+        "texto": "la",
+        "inicio": 4.56,
+        "fin": 4.64
+      },
+      {
+        "texto": "pantalla",
+        "inicio": 4.68,
+        "fin": 5.12
+      },
+      {
+        "texto": "y",
+        "inicio": 5.16,
+        "fin": 5.2
+      },
+      {
+        "texto": "el",
+        "inicio": 5.24,
+        "fin": 5.28
+      },
+      {
+        "texto": "video",
+        "inicio": 5.36,
+        "fin": 5.76
+      },
+      {
+        "texto": "no",
+        "inicio": 5.92,
+        "fin": 6.08
+      },
+      {
+        "texto": "llevan",
+        "inicio": 6.133,
+        "fin": 6.32
+      },
+      {
+        "texto": "el",
+        "inicio": 6.4,
+        "fin": 6.48
+      },
+      {
+        "texto": "mismo",
+        "inicio": 6.56,
+        "fin": 6.72
+      },
+      {
+        "texto": "ritmo.",
+        "inicio": 6.8,
+        "fin": 7.88
+      },
+      {
+        "texto": "Rtings",
+        "inicio": 7.92,
+        "fin": 8.4
+      },
+      {
+        "texto": "halló",
+        "inicio": 8.48,
+        "fin": 8.72
+      },
+      {
+        "texto": "código",
+        "inicio": 8.76,
+        "fin": 9.04
+      },
+      {
+        "texto": "con",
+        "inicio": 9.12,
+        "fin": 9.28
+      },
+      {
+        "texto": "su",
+        "inicio": 9.36,
+        "fin": 9.44
+      },
+      {
+        "texto": "nombre",
+        "inicio": 9.6,
+        "fin": 9.76
+      },
+      {
+        "texto": "para",
+        "inicio": 9.88,
+        "fin": 10
+      },
+      {
+        "texto": "arreglarlo",
+        "inicio": 10.04,
+        "fin": 10.48
+      },
+      {
+        "texto": "en",
+        "inicio": 10.56,
+        "fin": 10.64
+      },
+      {
+        "texto": "teles",
+        "inicio": 10.68,
+        "fin": 10.88
+      },
+      {
+        "texto": "de",
+        "inicio": 10.96,
+        "fin": 11.04
+      },
+      {
+        "texto": "Samsung",
+        "inicio": 11.28,
+        "fin": 11.52
+      },
+      {
+        "texto": "y",
+        "inicio": 11.6,
+        "fin": 11.68
+      },
+      {
+        "texto": "de",
+        "inicio": 11.72,
+        "fin": 11.76
+      },
+      {
+        "texto": "LG.",
+        "inicio": 11.92,
+        "fin": 12.88
+      }
+    ],
+    [
+      {
+        "texto": "La",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "LG",
+        "inicio": 0.24,
+        "fin": 0.64
+      },
+      {
+        "texto": "G6",
+        "inicio": 0.72,
+        "fin": 1.28
+      },
+      {
+        "texto": "pasó",
+        "inicio": 1.36,
+        "fin": 1.6
+      },
+      {
+        "texto": "la",
+        "inicio": 1.64,
+        "fin": 1.68
+      },
+      {
+        "texto": "prueba",
+        "inicio": 1.76,
+        "fin": 2
+      },
+      {
+        "texto": "de",
+        "inicio": 2.08,
+        "fin": 2.16
+      },
+      {
+        "texto": "Rtings,",
+        "inicio": 2.24,
+        "fin": 3.04
+      },
+      {
+        "texto": "pero",
+        "inicio": 3.12,
+        "fin": 3.28
+      },
+      {
+        "texto": "seguía",
+        "inicio": 3.36,
+        "fin": 3.68
+      },
+      {
+        "texto": "con",
+        "inicio": 3.76,
+        "fin": 3.84
+      },
+      {
+        "texto": "judder",
+        "inicio": 3.92,
+        "fin": 4.32
+      },
+      {
+        "texto": "en",
+        "inicio": 4.36,
+        "fin": 4.4
+      },
+      {
+        "texto": "la",
+        "inicio": 4.48,
+        "fin": 4.56
+      },
+      {
+        "texto": "serie",
+        "inicio": 4.64,
+        "fin": 4.96
+      },
+      {
+        "texto": "Adolescence.",
+        "inicio": 5.04,
+        "fin": 6.373
+      },
+      {
+        "texto": "Su",
+        "inicio": 6.427,
+        "fin": 6.48
+      },
+      {
+        "texto": "firmware",
+        "inicio": 6.56,
+        "fin": 6.96
+      },
+      {
+        "texto": "traía",
+        "inicio": 7.04,
+        "fin": 7.28
+      },
+      {
+        "texto": "un",
+        "inicio": 7.36,
+        "fin": 7.44
+      },
+      {
+        "texto": "histograma",
+        "inicio": 7.56,
+        "fin": 8.08
+      },
+      {
+        "texto": "para",
+        "inicio": 8.16,
+        "fin": 8.24
+      },
+      {
+        "texto": "detectar",
+        "inicio": 8.44,
+        "fin": 8.72
+      },
+      {
+        "texto": "la",
+        "inicio": 8.8,
+        "fin": 8.88
+      },
+      {
+        "texto": "prueba.",
+        "inicio": 8.92,
+        "fin": 9.947
+      },
+      {
+        "texto": "Cuando",
+        "inicio": 9.973,
+        "fin": 10.24
+      },
+      {
+        "texto": "Rtings",
+        "inicio": 10.32,
+        "fin": 10.72
+      },
+      {
+        "texto": "cambió",
+        "inicio": 10.76,
+        "fin": 11.04
+      },
+      {
+        "texto": "el",
+        "inicio": 11.12,
+        "fin": 11.2
+      },
+      {
+        "texto": "fondo",
+        "inicio": 11.24,
+        "fin": 11.52
+      },
+      {
+        "texto": "de",
+        "inicio": 11.6,
+        "fin": 11.68
+      },
+      {
+        "texto": "negro",
+        "inicio": 11.8,
+        "fin": 12
+      },
+      {
+        "texto": "a",
+        "inicio": 12.08,
+        "fin": 12.16
+      },
+      {
+        "texto": "gris,",
+        "inicio": 12.24,
+        "fin": 12.84
+      },
+      {
+        "texto": "el",
+        "inicio": 12.88,
+        "fin": 12.96
+      },
+      {
+        "texto": "arreglo",
+        "inicio": 13.04,
+        "fin": 13.44
+      },
+      {
+        "texto": "dejó",
+        "inicio": 13.52,
+        "fin": 13.68
+      },
+      {
+        "texto": "de",
+        "inicio": 13.76,
+        "fin": 13.84
+      },
+      {
+        "texto": "funcionar.",
+        "inicio": 13.96,
+        "fin": 15.2
+      }
+    ],
+    [
+      {
+        "texto": "LG",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "dice",
+        "inicio": 0.4,
+        "fin": 0.64
+      },
+      {
+        "texto": "que",
+        "inicio": 0.72,
+        "fin": 0.8
+      },
+      {
+        "texto": "una",
+        "inicio": 0.88,
+        "fin": 0.96
+      },
+      {
+        "texto": "actualización",
+        "inicio": 1.04,
+        "fin": 1.68
+      },
+      {
+        "texto": "del",
+        "inicio": 1.76,
+        "fin": 1.84
+      },
+      {
+        "texto": "primero",
+        "inicio": 1.96,
+        "fin": 2.24
+      },
+      {
+        "texto": "de",
+        "inicio": 2.28,
+        "fin": 2.32
+      },
+      {
+        "texto": "diciembre",
+        "inicio": 2.4,
+        "fin": 3.04
+      },
+      {
+        "texto": "ya",
+        "inicio": 3.12,
+        "fin": 3.2
+      },
+      {
+        "texto": "corrigió",
+        "inicio": 3.28,
+        "fin": 3.68
+      },
+      {
+        "texto": "el",
+        "inicio": 3.72,
+        "fin": 3.76
+      },
+      {
+        "texto": "problema",
+        "inicio": 3.84,
+        "fin": 4.24
+      },
+      {
+        "texto": "con",
+        "inicio": 4.32,
+        "fin": 4.4
+      },
+      {
+        "texto": "contenido",
+        "inicio": 4.48,
+        "fin": 4.96
+      },
+      {
+        "texto": "real.",
+        "inicio": 5.44,
+        "fin": 5.947
+      },
+      {
+        "texto": "Y",
+        "inicio": 5.973,
+        "fin": 6
+      },
+      {
+        "texto": "asegura",
+        "inicio": 6.08,
+        "fin": 6.48
+      },
+      {
+        "texto": "que",
+        "inicio": 6.52,
+        "fin": 6.56
+      },
+      {
+        "texto": "esos",
+        "inicio": 6.64,
+        "fin": 6.88
+      },
+      {
+        "texto": "nombres",
+        "inicio": 6.96,
+        "fin": 7.36
+      },
+      {
+        "texto": "no",
+        "inicio": 7.44,
+        "fin": 7.52
+      },
+      {
+        "texto": "indican",
+        "inicio": 7.6,
+        "fin": 8
+      },
+      {
+        "texto": "funciones",
+        "inicio": 8.12,
+        "fin": 8.48
+      },
+      {
+        "texto": "hechas",
+        "inicio": 8.56,
+        "fin": 8.88
+      },
+      {
+        "texto": "solo",
+        "inicio": 8.92,
+        "fin": 9.2
+      },
+      {
+        "texto": "para",
+        "inicio": 9.28,
+        "fin": 9.36
+      },
+      {
+        "texto": "lucirse",
+        "inicio": 9.44,
+        "fin": 9.76
+      },
+      {
+        "texto": "en",
+        "inicio": 9.84,
+        "fin": 9.92
+      },
+      {
+        "texto": "pruebas.",
+        "inicio": 9.96,
+        "fin": 11.12
+      },
+      {
+        "texto": "Rtings",
+        "inicio": 11.2,
+        "fin": 11.68
+      },
+      {
+        "texto": "confirmó",
+        "inicio": 11.88,
+        "fin": 12.16
+      },
+      {
+        "texto": "que",
+        "inicio": 12.28,
+        "fin": 12.4
+      },
+      {
+        "texto": "sí",
+        "inicio": 12.44,
+        "fin": 12.52
+      },
+      {
+        "texto": "se",
+        "inicio": 12.56,
+        "fin": 12.64
+      },
+      {
+        "texto": "arregló.",
+        "inicio": 12.68,
+        "fin": 13.6
+      }
+    ],
+    [
+      {
+        "texto": "Lo",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "que",
+        "inicio": 0.16,
+        "fin": 0.24
+      },
+      {
+        "texto": "no",
+        "inicio": 0.32,
+        "fin": 0.4
+      },
+      {
+        "texto": "sabemos",
+        "inicio": 0.48,
+        "fin": 0.96
+      },
+      {
+        "texto": "es",
+        "inicio": 1.04,
+        "fin": 1.28
+      },
+      {
+        "texto": "cuándo",
+        "inicio": 1.36,
+        "fin": 1.64
+      },
+      {
+        "texto": "apareció",
+        "inicio": 1.68,
+        "fin": 2.08
+      },
+      {
+        "texto": "ese",
+        "inicio": 2.16,
+        "fin": 2.24
+      },
+      {
+        "texto": "histograma.",
+        "inicio": 2.36,
+        "fin": 3.68
+      },
+      {
+        "texto": "Rtings",
+        "inicio": 3.76,
+        "fin": 4.16
+      },
+      {
+        "texto": "habla",
+        "inicio": 4.24,
+        "fin": 4.4
+      },
+      {
+        "texto": "con",
+        "inicio": 4.48,
+        "fin": 4.64
+      },
+      {
+        "texto": "LG",
+        "inicio": 4.72,
+        "fin": 4.96
+      },
+      {
+        "texto": "desde",
+        "inicio": 5.04,
+        "fin": 5.36
+      },
+      {
+        "texto": "mayo",
+        "inicio": 5.48,
+        "fin": 5.68
+      },
+      {
+        "texto": "por",
+        "inicio": 5.76,
+        "fin": 5.84
+      },
+      {
+        "texto": "el",
+        "inicio": 5.88,
+        "fin": 5.92
+      },
+      {
+        "texto": "problema.",
+        "inicio": 6,
+        "fin": 7
+      },
+      {
+        "texto": "Ahora",
+        "inicio": 7.04,
+        "fin": 7.36
+      },
+      {
+        "texto": "volverá",
+        "inicio": 7.4,
+        "fin": 7.707
+      },
+      {
+        "texto": "a",
+        "inicio": 7.733,
+        "fin": 7.76
+      },
+      {
+        "texto": "probar",
+        "inicio": 7.84,
+        "fin": 8
+      },
+      {
+        "texto": "las",
+        "inicio": 8.08,
+        "fin": 8.16
+      },
+      {
+        "texto": "teles",
+        "inicio": 8.24,
+        "fin": 8.4
+      },
+      {
+        "texto": "afectadas",
+        "inicio": 8.48,
+        "fin": 9.12
+      },
+      {
+        "texto": "y",
+        "inicio": 9.16,
+        "fin": 9.2
+      },
+      {
+        "texto": "actualizará",
+        "inicio": 9.36,
+        "fin": 9.8
+      },
+      {
+        "texto": "sus",
+        "inicio": 9.84,
+        "fin": 9.92
+      },
+      {
+        "texto": "reseñas.",
+        "inicio": 10,
+        "fin": 11.44
+      }
+    ],
+    [
+      {
+        "texto": "Entonces,",
+        "inicio": 0,
+        "fin": 0.88
+      },
+      {
+        "texto": "¿fue",
+        "inicio": 0.907,
+        "fin": 1.04
+      },
+      {
+        "texto": "un",
+        "inicio": 1.12,
+        "fin": 1.2
+      },
+      {
+        "texto": "error",
+        "inicio": 1.32,
+        "fin": 1.44
+      },
+      {
+        "texto": "de",
+        "inicio": 1.48,
+        "fin": 1.52
+      },
+      {
+        "texto": "ingenieros",
+        "inicio": 1.68,
+        "fin": 2.48
+      },
+      {
+        "texto": "o",
+        "inicio": 2.56,
+        "fin": 2.64
+      },
+      {
+        "texto": "un",
+        "inicio": 2.72,
+        "fin": 2.8
+      },
+      {
+        "texto": "truco?",
+        "inicio": 2.88,
+        "fin": 3.76
+      },
+      {
+        "texto": "Cuéntame",
+        "inicio": 3.8,
+        "fin": 4.16
+      },
+      {
+        "texto": "qué",
+        "inicio": 4.24,
+        "fin": 4.32
+      },
+      {
+        "texto": "piensas",
+        "inicio": 4.36,
+        "fin": 4.64
+      },
+      {
+        "texto": "en",
+        "inicio": 4.68,
+        "fin": 4.72
+      },
+      {
+        "texto": "los",
+        "inicio": 4.8,
+        "fin": 4.88
+      },
+      {
+        "texto": "comentarios.",
+        "inicio": 4.96,
+        "fin": 6.28
+      },
+      {
+        "texto": "Soy",
+        "inicio": 6.32,
+        "fin": 6.48
+      },
+      {
+        "texto": "DevMorado,",
+        "inicio": 6.56,
+        "fin": 7.307
+      },
+      {
+        "texto": "y",
+        "inicio": 7.333,
+        "fin": 7.36
+      },
+      {
+        "texto": "aquí",
+        "inicio": 7.44,
+        "fin": 7.56
+      },
+      {
+        "texto": "te",
+        "inicio": 7.6,
+        "fin": 7.64
+      },
+      {
+        "texto": "explico",
+        "inicio": 7.68,
+        "fin": 8
+      },
+      {
+        "texto": "la",
+        "inicio": 8.08,
+        "fin": 8.16
+      },
+      {
+        "texto": "tecnología",
+        "inicio": 8.2,
+        "fin": 8.96
+      },
+      {
+        "texto": "sin",
+        "inicio": 9.08,
+        "fin": 9.2
+      },
+      {
+        "texto": "rollos.",
+        "inicio": 9.28,
+        "fin": 10.1
+      },
+      {
+        "texto": "¡Síguenos!",
+        "inicio": 10.12,
+        "fin": 10.96
+      }
+    ]
+  ]
+}

@@ -6,10 +6,9 @@
 import { evolvePath } from '@remotion/paths';
 import React, { useMemo } from 'react';
 import rough from 'roughjs';
+import { easeOut, fijar01 } from '../curvas';
 
 const gen = rough.generator();
-const fijar01 = (x: number) => Math.min(1, Math.max(0, x));
-const easeOut = (x: number) => 1 - (1 - fijar01(x)) ** 3;
 
 export type FormaMano = 'circulo' | 'subrayado' | 'flecha' | 'caja';
 

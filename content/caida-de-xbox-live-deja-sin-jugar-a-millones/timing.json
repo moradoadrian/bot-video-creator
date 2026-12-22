@@ -1,0 +1,985 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    7.39,
+    12.75,
+    14.21,
+    11.55,
+    12.12,
+    10.37
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "Ojo,",
+        "inicio": 0,
+        "fin": 0.56
+      },
+      {
+        "texto": "gamer:",
+        "inicio": 0.64,
+        "fin": 1.44
+      },
+      {
+        "texto": "según",
+        "inicio": 1.52,
+        "fin": 1.76
+      },
+      {
+        "texto": "The",
+        "inicio": 1.8,
+        "fin": 1.84
+      },
+      {
+        "texto": "Verge,",
+        "inicio": 1.92,
+        "fin": 2.48
+      },
+      {
+        "texto": "Xbox",
+        "inicio": 2.56,
+        "fin": 2.88
+      },
+      {
+        "texto": "Live",
+        "inicio": 2.96,
+        "fin": 3.2
+      },
+      {
+        "texto": "sufre",
+        "inicio": 3.24,
+        "fin": 3.52
+      },
+      {
+        "texto": "una",
+        "inicio": 3.6,
+        "fin": 3.68
+      },
+      {
+        "texto": "caída",
+        "inicio": 3.76,
+        "fin": 4.08
+      },
+      {
+        "texto": "mayor",
+        "inicio": 4.16,
+        "fin": 4.64
+      },
+      {
+        "texto": "y",
+        "inicio": 4.8,
+        "fin": 4.88
+      },
+      {
+        "texto": "no",
+        "inicio": 5.04,
+        "fin": 5.12
+      },
+      {
+        "texto": "puedes",
+        "inicio": 5.28,
+        "fin": 5.52
+      },
+      {
+        "texto": "iniciar",
+        "inicio": 5.6,
+        "fin": 5.92
+      },
+      {
+        "texto": "sesión",
+        "inicio": 6.04,
+        "fin": 6.4
+      },
+      {
+        "texto": "ni",
+        "inicio": 6.56,
+        "fin": 6.64
+      },
+      {
+        "texto": "jugar.",
+        "inicio": 6.72,
+        "fin": 7.36
+      }
+    ],
+    [
+      {
+        "texto": "La",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "falla",
+        "inicio": 0.16,
+        "fin": 0.4
+      },
+      {
+        "texto": "se",
+        "inicio": 0.48,
+        "fin": 0.56
+      },
+      {
+        "texto": "reportó",
+        "inicio": 0.76,
+        "fin": 1.04
+      },
+      {
+        "texto": "por",
+        "inicio": 1.12,
+        "fin": 1.2
+      },
+      {
+        "texto": "primera",
+        "inicio": 1.32,
+        "fin": 1.6
+      },
+      {
+        "texto": "vez",
+        "inicio": 1.76,
+        "fin": 1.92
+      },
+      {
+        "texto": "alrededor",
+        "inicio": 2,
+        "fin": 2.48
+      },
+      {
+        "texto": "de",
+        "inicio": 2.52,
+        "fin": 2.56
+      },
+      {
+        "texto": "las",
+        "inicio": 2.68,
+        "fin": 2.8
+      },
+      {
+        "texto": "cinco",
+        "inicio": 2.92,
+        "fin": 3.08
+      },
+      {
+        "texto": "y",
+        "inicio": 3.12,
+        "fin": 3.2
+      },
+      {
+        "texto": "media",
+        "inicio": 3.32,
+        "fin": 3.44
+      },
+      {
+        "texto": "de",
+        "inicio": 3.52,
+        "fin": 3.56
+      },
+      {
+        "texto": "la",
+        "inicio": 3.6,
+        "fin": 3.64
+      },
+      {
+        "texto": "mañana,",
+        "inicio": 3.68,
+        "fin": 4.28
+      },
+      {
+        "texto": "hora",
+        "inicio": 4.32,
+        "fin": 4.48
+      },
+      {
+        "texto": "del",
+        "inicio": 4.56,
+        "fin": 4.64
+      },
+      {
+        "texto": "este",
+        "inicio": 4.72,
+        "fin": 4.96
+      },
+      {
+        "texto": "de",
+        "inicio": 4.987,
+        "fin": 5.013
+      },
+      {
+        "texto": "Estados",
+        "inicio": 5.04,
+        "fin": 5.36
+      },
+      {
+        "texto": "Unidos,",
+        "inicio": 5.44,
+        "fin": 6.16
+      },
+      {
+        "texto": "según",
+        "inicio": 6.24,
+        "fin": 6.4
+      },
+      {
+        "texto": "la",
+        "inicio": 6.48,
+        "fin": 6.56
+      },
+      {
+        "texto": "página",
+        "inicio": 6.6,
+        "fin": 6.88
+      },
+      {
+        "texto": "de",
+        "inicio": 6.92,
+        "fin": 6.96
+      },
+      {
+        "texto": "soporte",
+        "inicio": 7.04,
+        "fin": 7.44
+      },
+      {
+        "texto": "de",
+        "inicio": 7.52,
+        "fin": 7.6
+      },
+      {
+        "texto": "Xbox.",
+        "inicio": 7.76,
+        "fin": 8.84
+      },
+      {
+        "texto": "Downdetector",
+        "inicio": 8.88,
+        "fin": 9.6
+      },
+      {
+        "texto": "sugiere",
+        "inicio": 9.64,
+        "fin": 10
+      },
+      {
+        "texto": "que",
+        "inicio": 10.04,
+        "fin": 10.08
+      },
+      {
+        "texto": "afecta",
+        "inicio": 10.2,
+        "fin": 10.5
+      },
+      {
+        "texto": "a",
+        "inicio": 10.52,
+        "fin": 10.54
+      },
+      {
+        "texto": "usuarios",
+        "inicio": 10.56,
+        "fin": 11.04
+      },
+      {
+        "texto": "en",
+        "inicio": 11.12,
+        "fin": 11.36
+      },
+      {
+        "texto": "todo",
+        "inicio": 11.44,
+        "fin": 11.6
+      },
+      {
+        "texto": "el",
+        "inicio": 11.68,
+        "fin": 11.76
+      },
+      {
+        "texto": "mundo.",
+        "inicio": 11.8,
+        "fin": 12.8
+      }
+    ],
+    [
+      {
+        "texto": "No",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "puedes",
+        "inicio": 0.293,
+        "fin": 0.48
+      },
+      {
+        "texto": "entrar",
+        "inicio": 0.56,
+        "fin": 0.8
+      },
+      {
+        "texto": "a",
+        "inicio": 0.84,
+        "fin": 0.88
+      },
+      {
+        "texto": "tu",
+        "inicio": 0.92,
+        "fin": 0.96
+      },
+      {
+        "texto": "perfil,",
+        "inicio": 1.04,
+        "fin": 1.787
+      },
+      {
+        "texto": "te",
+        "inicio": 1.813,
+        "fin": 1.84
+      },
+      {
+        "texto": "desconectan",
+        "inicio": 1.92,
+        "fin": 2.56
+      },
+      {
+        "texto": "aunque",
+        "inicio": 2.64,
+        "fin": 2.88
+      },
+      {
+        "texto": "hayas",
+        "inicio": 2.96,
+        "fin": 3.12
+      },
+      {
+        "texto": "iniciado",
+        "inicio": 3.2,
+        "fin": 3.6
+      },
+      {
+        "texto": "sesión,",
+        "inicio": 3.72,
+        "fin": 4.36
+      },
+      {
+        "texto": "y",
+        "inicio": 4.4,
+        "fin": 4.48
+      },
+      {
+        "texto": "fallan",
+        "inicio": 4.6,
+        "fin": 4.8
+      },
+      {
+        "texto": "la",
+        "inicio": 4.88,
+        "fin": 4.96
+      },
+      {
+        "texto": "mayoría",
+        "inicio": 5.08,
+        "fin": 5.44
+      },
+      {
+        "texto": "de",
+        "inicio": 5.52,
+        "fin": 5.6
+      },
+      {
+        "texto": "juegos,",
+        "inicio": 5.68,
+        "fin": 6.32
+      },
+      {
+        "texto": "apps",
+        "inicio": 6.4,
+        "fin": 6.72
+      },
+      {
+        "texto": "y",
+        "inicio": 6.76,
+        "fin": 6.8
+      },
+      {
+        "texto": "actividad",
+        "inicio": 6.88,
+        "fin": 7.36
+      },
+      {
+        "texto": "social.",
+        "inicio": 7.92,
+        "fin": 8.613
+      },
+      {
+        "texto": "Usuarios",
+        "inicio": 8.747,
+        "fin": 8.88
+      },
+      {
+        "texto": "en",
+        "inicio": 8.96,
+        "fin": 9.04
+      },
+      {
+        "texto": "X",
+        "inicio": 9.36,
+        "fin": 9.44
+      },
+      {
+        "texto": "dicen",
+        "inicio": 9.52,
+        "fin": 9.68
+      },
+      {
+        "texto": "que",
+        "inicio": 9.76,
+        "fin": 9.84
+      },
+      {
+        "texto": "la",
+        "inicio": 9.88,
+        "fin": 9.92
+      },
+      {
+        "texto": "consola",
+        "inicio": 10.04,
+        "fin": 10.4
+      },
+      {
+        "texto": "pide",
+        "inicio": 10.44,
+        "fin": 10.64
+      },
+      {
+        "texto": "conectarse",
+        "inicio": 10.72,
+        "fin": 11.2
+      },
+      {
+        "texto": "a",
+        "inicio": 11.24,
+        "fin": 11.28
+      },
+      {
+        "texto": "la",
+        "inicio": 11.32,
+        "fin": 11.36
+      },
+      {
+        "texto": "red",
+        "inicio": 11.44,
+        "fin": 11.52
+      },
+      {
+        "texto": "de",
+        "inicio": 11.6,
+        "fin": 11.68
+      },
+      {
+        "texto": "Xbox,",
+        "inicio": 11.84,
+        "fin": 12.36
+      },
+      {
+        "texto": "aunque",
+        "inicio": 12.4,
+        "fin": 12.72
+      },
+      {
+        "texto": "tengan",
+        "inicio": 12.76,
+        "fin": 13.04
+      },
+      {
+        "texto": "internet.",
+        "inicio": 13.6,
+        "fin": 14.24
+      }
+    ],
+    [
+      {
+        "texto": "Xbox",
+        "inicio": 0,
+        "fin": 0.4
+      },
+      {
+        "texto": "Support",
+        "inicio": 0.48,
+        "fin": 0.96
+      },
+      {
+        "texto": "dijo",
+        "inicio": 1.04,
+        "fin": 1.28
+      },
+      {
+        "texto": "en",
+        "inicio": 1.36,
+        "fin": 1.44
+      },
+      {
+        "texto": "X",
+        "inicio": 1.68,
+        "fin": 1.76
+      },
+      {
+        "texto": "que",
+        "inicio": 1.84,
+        "fin": 1.92
+      },
+      {
+        "texto": "su",
+        "inicio": 1.96,
+        "fin": 2
+      },
+      {
+        "texto": "equipo",
+        "inicio": 2.08,
+        "fin": 2.4
+      },
+      {
+        "texto": "está",
+        "inicio": 2.48,
+        "fin": 2.64
+      },
+      {
+        "texto": "investigando.",
+        "inicio": 2.8,
+        "fin": 3.96
+      },
+      {
+        "texto": "A",
+        "inicio": 4,
+        "fin": 4.04
+      },
+      {
+        "texto": "las",
+        "inicio": 4.08,
+        "fin": 4.16
+      },
+      {
+        "texto": "nueve",
+        "inicio": 4.24,
+        "fin": 4.4
+      },
+      {
+        "texto": "y",
+        "inicio": 4.48,
+        "fin": 4.507
+      },
+      {
+        "texto": "veinticinco",
+        "inicio": 4.533,
+        "fin": 5.04
+      },
+      {
+        "texto": "de",
+        "inicio": 5.08,
+        "fin": 5.12
+      },
+      {
+        "texto": "la",
+        "inicio": 5.2,
+        "fin": 5.24
+      },
+      {
+        "texto": "mañana,",
+        "inicio": 5.28,
+        "fin": 5.84
+      },
+      {
+        "texto": "hora",
+        "inicio": 5.92,
+        "fin": 6
+      },
+      {
+        "texto": "del",
+        "inicio": 6.08,
+        "fin": 6.16
+      },
+      {
+        "texto": "este,",
+        "inicio": 6.44,
+        "fin": 6.76
+      },
+      {
+        "texto": "reportó",
+        "inicio": 6.8,
+        "fin": 7.24
+      },
+      {
+        "texto": "una",
+        "inicio": 7.28,
+        "fin": 7.44
+      },
+      {
+        "texto": "recuperación",
+        "inicio": 7.52,
+        "fin": 8.08
+      },
+      {
+        "texto": "gradual,",
+        "inicio": 8.2,
+        "fin": 8.853
+      },
+      {
+        "texto": "pero",
+        "inicio": 8.907,
+        "fin": 9.04
+      },
+      {
+        "texto": "admite",
+        "inicio": 9.12,
+        "fin": 9.44
+      },
+      {
+        "texto": "que",
+        "inicio": 9.52,
+        "fin": 9.6
+      },
+      {
+        "texto": "tardará",
+        "inicio": 9.653,
+        "fin": 10.08
+      },
+      {
+        "texto": "más",
+        "inicio": 10.12,
+        "fin": 10.24
+      },
+      {
+        "texto": "de",
+        "inicio": 10.28,
+        "fin": 10.32
+      },
+      {
+        "texto": "lo",
+        "inicio": 10.4,
+        "fin": 10.507
+      },
+      {
+        "texto": "esperado.",
+        "inicio": 10.613,
+        "fin": 11.6
+      }
+    ],
+    [
+      {
+        "texto": "Microsoft",
+        "inicio": 0,
+        "fin": 0.48
+      },
+      {
+        "texto": "no",
+        "inicio": 0.64,
+        "fin": 0.72
+      },
+      {
+        "texto": "ha",
+        "inicio": 0.76,
+        "fin": 0.8
+      },
+      {
+        "texto": "dicho",
+        "inicio": 0.88,
+        "fin": 1.2
+      },
+      {
+        "texto": "qué",
+        "inicio": 1.28,
+        "fin": 1.36
+      },
+      {
+        "texto": "causó",
+        "inicio": 1.44,
+        "fin": 1.72
+      },
+      {
+        "texto": "la",
+        "inicio": 1.76,
+        "fin": 1.84
+      },
+      {
+        "texto": "falla",
+        "inicio": 1.92,
+        "fin": 2.32
+      },
+      {
+        "texto": "ni",
+        "inicio": 2.44,
+        "fin": 2.56
+      },
+      {
+        "texto": "cuándo",
+        "inicio": 2.6,
+        "fin": 2.84
+      },
+      {
+        "texto": "volverá",
+        "inicio": 2.88,
+        "fin": 3.36
+      },
+      {
+        "texto": "todo",
+        "inicio": 3.48,
+        "fin": 3.6
+      },
+      {
+        "texto": "a",
+        "inicio": 3.627,
+        "fin": 3.653
+      },
+      {
+        "texto": "la",
+        "inicio": 3.68,
+        "fin": 3.76
+      },
+      {
+        "texto": "normalidad.",
+        "inicio": 3.92,
+        "fin": 4.827
+      },
+      {
+        "texto": "The",
+        "inicio": 4.853,
+        "fin": 4.88
+      },
+      {
+        "texto": "Verge",
+        "inicio": 4.96,
+        "fin": 5.28
+      },
+      {
+        "texto": "pidió",
+        "inicio": 5.36,
+        "fin": 5.6
+      },
+      {
+        "texto": "comentarios",
+        "inicio": 5.68,
+        "fin": 6.24
+      },
+      {
+        "texto": "y",
+        "inicio": 6.32,
+        "fin": 6.36
+      },
+      {
+        "texto": "actualizará",
+        "inicio": 6.4,
+        "fin": 6.92
+      },
+      {
+        "texto": "si",
+        "inicio": 6.96,
+        "fin": 7.04
+      },
+      {
+        "texto": "responden.",
+        "inicio": 7.12,
+        "fin": 8
+      },
+      {
+        "texto": "Mientras",
+        "inicio": 8.107,
+        "fin": 8.32
+      },
+      {
+        "texto": "tanto,",
+        "inicio": 8.36,
+        "fin": 8.987
+      },
+      {
+        "texto": "paciencia:",
+        "inicio": 9.013,
+        "fin": 9.96
+      },
+      {
+        "texto": "puede",
+        "inicio": 10,
+        "fin": 10.16
+      },
+      {
+        "texto": "que",
+        "inicio": 10.2,
+        "fin": 10.24
+      },
+      {
+        "texto": "algunos",
+        "inicio": 10.32,
+        "fin": 10.64
+      },
+      {
+        "texto": "sigan",
+        "inicio": 10.68,
+        "fin": 10.96
+      },
+      {
+        "texto": "con",
+        "inicio": 11,
+        "fin": 11.04
+      },
+      {
+        "texto": "problemas.",
+        "inicio": 11.12,
+        "fin": 12.16
+      }
+    ],
+    [
+      {
+        "texto": "¿A",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "ti",
+        "inicio": 0.16,
+        "fin": 0.4
+      },
+      {
+        "texto": "ya",
+        "inicio": 0.48,
+        "fin": 0.56
+      },
+      {
+        "texto": "te",
+        "inicio": 0.64,
+        "fin": 0.72
+      },
+      {
+        "texto": "pegó",
+        "inicio": 0.8,
+        "fin": 0.96
+      },
+      {
+        "texto": "la",
+        "inicio": 1.04,
+        "fin": 1.12
+      },
+      {
+        "texto": "caída",
+        "inicio": 1.16,
+        "fin": 1.36
+      },
+      {
+        "texto": "de",
+        "inicio": 1.44,
+        "fin": 1.52
+      },
+      {
+        "texto": "Xbox?",
+        "inicio": 1.6,
+        "fin": 2.48
+      },
+      {
+        "texto": "Cuéntame",
+        "inicio": 2.52,
+        "fin": 2.72
+      },
+      {
+        "texto": "en",
+        "inicio": 2.76,
+        "fin": 2.8
+      },
+      {
+        "texto": "los",
+        "inicio": 2.84,
+        "fin": 2.88
+      },
+      {
+        "texto": "comentarios",
+        "inicio": 2.96,
+        "fin": 3.52
+      },
+      {
+        "texto": "qué",
+        "inicio": 3.6,
+        "fin": 3.68
+      },
+      {
+        "texto": "estabas",
+        "inicio": 3.76,
+        "fin": 4.08
+      },
+      {
+        "texto": "por",
+        "inicio": 4.16,
+        "fin": 4.24
+      },
+      {
+        "texto": "jugar.",
+        "inicio": 4.32,
+        "fin": 5.28
+      },
+      {
+        "texto": "Soy",
+        "inicio": 5.333,
+        "fin": 5.44
+      },
+      {
+        "texto": "DevMorado,",
+        "inicio": 5.52,
+        "fin": 6.107
+      },
+      {
+        "texto": "y",
+        "inicio": 6.133,
+        "fin": 6.16
+      },
+      {
+        "texto": "aquí",
+        "inicio": 6.24,
+        "fin": 6.36
+      },
+      {
+        "texto": "te",
+        "inicio": 6.4,
+        "fin": 6.44
+      },
+      {
+        "texto": "explico",
+        "inicio": 6.48,
+        "fin": 6.8
+      },
+      {
+        "texto": "la",
+        "inicio": 6.84,
+        "fin": 6.88
+      },
+      {
+        "texto": "tecnología",
+        "inicio": 6.96,
+        "fin": 7.68
+      },
+      {
+        "texto": "sin",
+        "inicio": 7.76,
+        "fin": 7.92
+      },
+      {
+        "texto": "rollos.",
+        "inicio": 8,
+        "fin": 8.76
+      },
+      {
+        "texto": "Síguenos",
+        "inicio": 8.8,
+        "fin": 9.2
+      },
+      {
+        "texto": "para",
+        "inicio": 9.32,
+        "fin": 9.44
+      },
+      {
+        "texto": "más",
+        "inicio": 9.48,
+        "fin": 9.6
+      },
+      {
+        "texto": "noticias.",
+        "inicio": 9.72,
+        "fin": 10.4
+      }
+    ]
+  ]
+}

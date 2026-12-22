@@ -693,22 +693,52 @@ export const RepoGitHub: React.FC<Base & { v: Extract<Visual, { tipo: 'repo' }> 
 export const CitaEditorial: React.FC<Base & { v: Extract<Visual, { tipo: 'cita' }> }> = ({ v, ms, c, acento }) => {
   const s = entrada(c, ms[0] ?? 0.08, 150);
   const marca = buscarMarca(`${v.autor} ${v.cargo ?? ''}`);
-  const progSub = c01((c.t - ((ms[0] ?? 0.2) + 0.55)) / 0.48);
+  // La declaración se lee palabra por palabra: cada una sube, se enfoca y aparece tras la anterior
+  const T_TEXTO = (ms[0] ?? 0.08) + 0.18;
+  const PASO = 0.05;
+  const palabra = (k: number): React.CSSProperties => {
+    const p = easeOut((c.t - (T_TEXTO + k * PASO)) / 0.38);
+    return {
+      display: 'inline-block',
+      opacity: p,
+      transform: `translateY(${((1 - p) * 0.42).toFixed(3)}em)`,
+      filter: p < 0.99 ? `blur(${((1 - p) * 5).toFixed(2)}px)` : undefined,
+    };
+  };
+  const idxRes = v.resaltar ? v.texto.toLowerCase().indexOf(v.resaltar.toLowerCase()) : -1;
+  const antes = (idxRes >= 0 ? v.texto.slice(0, idxRes) : v.texto).split(/\s+/).filter(Boolean);
+  // El subrayado se dibuja cuando la frase resaltada ya terminó de aparecer
+  const progSub = c01((c.t - (T_TEXTO + antes.length * PASO + 0.45)) / 0.48);
+
+  /** Palabras sueltas desde el índice `desde`; la comilla de cierre va pegada a la última. */
+  const palabras = (lista: string[], desde: number, cierre: string) =>
+    lista.map((w, i) => (
+      <React.Fragment key={`${desde}-${i}`}>
+        <span style={palabra(desde + i)}>
+          {w}
+          {i === lista.length - 1 ? cierre : ''}
+        </span>{' '}
+      </React.Fragment>
+    ));
 
   const renderTexto = () => {
-    if (!v.resaltar) return v.texto;
-    const idx = v.texto.toLowerCase().indexOf(v.resaltar.toLowerCase());
-    if (idx < 0) return v.texto;
-    const fin = idx + v.resaltar.length;
+    if (idxRes < 0 || !v.resaltar) return palabras(`“${v.texto}`.split(/\s+/).filter(Boolean), 0, '”');
+    const fin = idxRes + v.resaltar.length;
+    const despues = v.texto.slice(fin).split(/\s+/).filter(Boolean);
+    const conPrimera = [...antes];
+    if (conPrimera.length) conPrimera[0] = `“${conPrimera[0]}`;
     return (
       <>
-        {v.texto.slice(0, idx)}
-        <span style={{ position: 'relative', display: 'inline-block', color: acento }}>
-          {v.texto.slice(idx, fin)}
+        {palabras(conPrimera, 0, '')}
+        <span style={{ position: 'relative', display: 'inline-block', color: acento, ...palabra(antes.length) }}>
+          {conPrimera.length ? '' : '“'}
+          {v.texto.slice(idxRes, fin)}
+          {/* Si la frase resaltada cierra la cita, la comilla va pegada a ella y nunca queda sola en un renglón */}
+          {despues.length ? '' : '”'}
           {progSub > 0.02 && (
             <AnotacionMano
               forma="subrayado"
-              ancho={Math.max(90, (fin - idx) * 24)}
+              ancho={Math.max(90, (fin - idxRes) * 24)}
               alto={20}
               color={acento}
               progreso={progSub}
@@ -717,8 +747,8 @@ export const CitaEditorial: React.FC<Base & { v: Extract<Visual, { tipo: 'cita' 
               style={{ position: 'absolute', left: -6, bottom: -12, width: 'calc(100% + 12px)' }}
             />
           )}
-        </span>
-        {v.texto.slice(fin)}
+        </span>{' '}
+        {palabras(despues, antes.length + 1, '”')}
       </>
     );
   };
@@ -808,7 +838,7 @@ export const CitaEditorial: React.FC<Base & { v: Extract<Visual, { tipo: 'cita' 
             textWrap: 'balance',
           }}
         >
-          “{renderTexto()}”
+          {renderTexto()}
         </div>
 
         {/* Fuente verificada */}

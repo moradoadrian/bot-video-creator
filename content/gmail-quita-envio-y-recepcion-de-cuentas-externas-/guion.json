@@ -1,0 +1,166 @@
+{
+  "slug": "gmail-quita-envio-y-recepcion-de-cuentas-externas-",
+  "tema": "Gmail quita envío y recepción de cuentas externas en 2027",
+  "gancho": {
+    "titulo": "¡Gmail te corta una función!",
+    "narracion": "Si usas Gmail para manejar tu Hotmail, Outlook o Yahoo, ojo: desde enero de dos mil veintisiete Google te quita esa función. Es oficial.",
+    "visual": {
+      "tipo": "titular",
+      "medio": "Xataka",
+      "titular": "Es oficial: Gmail eliminará en 2027 el envío y recepción de correos externos",
+      "resumen": "Google retirará funciones para cuentas ajenas a sus servicios",
+      "clave": "Hotmail",
+      "subrayar": "eliminará en 2027",
+      "claveSubrayar": "desde enero"
+    }
+  },
+  "cierre": {
+    "titulo": "¿Ya revisaste tu cuenta?",
+    "narracion": "Dime en los comentarios: ¿usas Gmail para manejar otros correos, o ya tenías otro gestor? Soy DevMorado, y aquí te explico la tecnología sin rollos. Síguenos para más noticias."
+  },
+  "descripcion": "Según Xataka, desde enero de 2027 Gmail retirará la función Enviar como para cuentas ajenas a Google, como Hotmail, Outlook o Yahoo. Te explico cómo saber si te afecta y qué opciones tienes.",
+  "hashtags": [
+    "#gmail",
+    "#google",
+    "#correo",
+    "#tecnologia",
+    "#noticias",
+    "#productividad",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué cambia?",
+      "narracion": "Según Xataka, Google retirará la función de Enviar como para cuentas que no son suyas, como Hotmail, Outlook o Yahoo. Desde enero ya no estará. Google dice que exigen recursos desproporcionados.",
+      "visual": {
+        "tipo": "versus",
+        "lados": [
+          {
+            "texto": "Hoy",
+            "detalle": "Gmail gestiona todo",
+            "icono": "check",
+            "clave": "Enviar como"
+          },
+          {
+            "texto": "Desde enero",
+            "detalle": "Sin cuentas externas",
+            "icono": "candado",
+            "clave": "Desde enero"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "recursos desproporcionados",
+        "resaltar": "desproporcionados"
+      }
+    },
+    {
+      "titulo": "¿A quién afecta?",
+      "narracion": "A quien junta todos sus correos en una sola app. También a muchas pymes que gestionan dominios corporativos dentro del ecosistema gratis de Google, según Xataka.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          {
+            "texto": "Usuarios",
+            "detalle": "Todo en una cuenta",
+            "icono": "usuario",
+            "clave": "una sola app"
+          },
+          {
+            "texto": "Pymes",
+            "detalle": "Dominios corporativos",
+            "icono": "servidor",
+            "clave": "pymes"
+          },
+          {
+            "texto": "Ecosistema Google",
+            "detalle": "Gratis",
+            "icono": "nube",
+            "clave": "ecosistema gratis"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "El riesgo",
+      "narracion": "Quien no migre a tiempo podría sufrir interrupciones al recibir y responder correos. Y ojo: al salir del ecosistema, alguien podría usar una herramienta de terceros que comprometa su seguridad y privacidad.",
+      "visual": {
+        "tipo": "alerta",
+        "nivel": "aviso",
+        "titulo": "Riesgo de interrupciones",
+        "texto": "Sin migrar a tiempo, fallará recibir y responder correos.",
+        "boton": "Revisa tu cuenta",
+        "clave": "interrupciones"
+      },
+      "impacto": {
+        "frase": "seguridad y privacidad",
+        "resaltar": "privacidad"
+      }
+    },
+    {
+      "titulo": "¿Te afecta?",
+      "narracion": "Abre Gmail en el navegador, entra a Configuración, luego Ver todos los ajustes y después Cuentas e importación. Si en Enviar como aparece una dirección que no es de Google, te toca moverte.",
+      "visual": {
+        "tipo": "recorrido",
+        "pasos": [
+          {
+            "texto": "Configuración",
+            "detalle": "En Gmail web",
+            "icono": "engrane",
+            "clave": "Configuración"
+          },
+          {
+            "texto": "Ver todos los ajustes",
+            "icono": "menu",
+            "clave": "Ver todos los ajustes"
+          },
+          {
+            "texto": "Cuentas e importación",
+            "icono": "lista",
+            "clave": "Cuentas e importación"
+          }
+        ],
+        "final": {
+          "texto": "Revisa Enviar como",
+          "detalle": "¿Hay otra dirección?",
+          "icono": "check",
+          "clave": "Enviar como"
+        }
+      }
+    },
+    {
+      "titulo": "¿Qué haces?",
+      "narracion": "No pierdes tu dirección ajena a Google ni tus mensajes ya importados. Pero necesitarás otro gestor de correo para juntarlos todos; Xataka menciona Spark y Thunderbird como opciones.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          {
+            "texto": "Tu dirección",
+            "detalle": "No la pierdes",
+            "icono": "check",
+            "clave": "No pierdes"
+          },
+          {
+            "texto": "Spark",
+            "detalle": "Gestor alterno",
+            "icono": "pantalla",
+            "clave": "Spark"
+          },
+          {
+            "texto": "Thunderbird",
+            "detalle": "Gestor alterno",
+            "icono": "pantalla",
+            "clave": "Thunderbird"
+          }
+        ]
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 21 dic 2026",
+  "portada": {
+    "titulo": "Gmail te quita una función",
+    "frase": "Cambia el correo desde 2027"
+  }
+}

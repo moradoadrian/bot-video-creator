@@ -4,6 +4,7 @@ import { FONDO, MONO, TABULAR, TENUE, TEXTO, TINTA, TITULO } from '../../temaCod
 import { ItemVisual } from '../../types';
 import { IconoCirculo } from '../IconosCodigo';
 import { Ctx, entrada, panelGlass, siluetaGlass, ultimo } from '../visualComun';
+import { CON_FRENO, CON_FRENO_EXPO } from '../../curvas';
 
 const fijar = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
 
@@ -36,7 +37,7 @@ export const MazoTarjetas: React.FC<Props> = ({ items, ms, c, paleta, acento, an
         const top = baseTop - encima * ASOMA;
         const escala = 1 - encima * 0.06;
         const luz = 1 - Math.min(1, encima) * 0.45;
-        const revela = interpolate(c.t, [ms[i] + 0.15, ms[i] + 0.6], [0, 100], fijar);
+        const revela = interpolate(c.t, [ms[i] + 0.15, ms[i] + 0.6], [0, 100], CON_FRENO_EXPO);
         return (
           <div
             key={i}
@@ -122,7 +123,7 @@ export const MosaicoTarjetas: React.FC<Props> = ({ items, ms, c, paleta, acento,
         const w = ancha ? ancho : anchoCelda;
         const top = arriba + fila * (altoFila + HUECO);
         const esActiva = i === activa && !todas;
-        const foco = interpolate(c.t, [ms[i], ms[i] + 0.3], [0, 1], fijar) * (esActiva ? 1 : 0);
+        const foco = interpolate(c.t, [ms[i], ms[i] + 0.3], [0, 1], CON_FRENO) * (esActiva ? 1 : 0);
         const apagada = activa > i && !todas ? 1 : 0;
         return (
           <div key={i} style={{ position: 'absolute', left, top, width: w, height: altoFila }}>

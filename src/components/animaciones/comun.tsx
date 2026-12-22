@@ -8,12 +8,7 @@ export const ALARMA = '#FF5A6E';
 export const VERDE = SINTAXIS.cadena;
 export const MARGEN = 16;
 
-export const fijar01 = (x: number) => Math.min(1, Math.max(0, x));
-export const easeOut = (x: number) => 1 - (1 - fijar01(x)) ** 3;
-export const easeInOut = (x: number) => {
-  const p = fijar01(x);
-  return p < 0.5 ? 4 * p ** 3 : 1 - (-2 * p + 2) ** 3 / 2;
-};
+export { easeInOut, easeOut, fijar01 } from '../../curvas';
 
 /** Rebote con overshoot que arranca en `desde` (segundos); 0 antes. */
 export const rebote = (frame: number, fps: number, desde: number, rigido = 200, amortigua = 10) =>

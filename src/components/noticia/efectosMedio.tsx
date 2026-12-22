@@ -1,8 +1,9 @@
 import React from 'react';
 import { interpolate } from 'remotion';
+import { CON_FRENO, easeOut } from '../../curvas';
 
 const fijar = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
-const suave = (x: number) => 1 - (1 - Math.min(1, Math.max(0, x))) ** 3;
+const suave = easeOut;
 
 /**
  * Cómo aparece una foto o un clip dentro de su panel. Ninguno deforma la imagen: solo recortan,
@@ -44,7 +45,7 @@ export const estiloEfecto = (e: EfectoEntrada, p: number, ancho: number, alto: n
       return { filter: `grayscale(${(1 - q).toFixed(3)}) sepia(${(0.35 * (1 - q)).toFixed(3)}) brightness(${(0.25 + 0.75 * q).toFixed(3)})` };
     case 'encendido': {
       // Primero la línea se estira a lo ancho, luego se abre de arriba abajo
-      const abreX = interpolate(p, [0, 0.35], [0, 1], fijar);
+      const abreX = interpolate(p, [0, 0.35], [0, 1], CON_FRENO);
       const abreY = suave(interpolate(p, [0.3, 1], [0, 1], fijar));
       const mx = ((1 - abreX) * ancho) / 2;
       const my = Math.max(0, ((1 - abreY) * alto) / 2 - 2);
@@ -76,7 +77,7 @@ export const capaEfecto = (e: EfectoEntrada, p: number, acento: string, ancho: n
     return <div style={{ position: 'absolute', inset: 0, background: '#fff', opacity: flash * 0.85, pointerEvents: 'none' }} />;
   }
   if (e === 'encendido') {
-    const abreX = interpolate(p, [0, 0.35], [0, 1], fijar);
+    const abreX = interpolate(p, [0, 0.35], [0, 1], CON_FRENO);
     const op = interpolate(p, [0, 0.1, 0.5, 0.8], [0, 1, 1, 0], fijar);
     const abreY = suave(interpolate(p, [0.3, 1], [0, 1], fijar));
     const y = alto / 2;

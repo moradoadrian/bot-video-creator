@@ -20,13 +20,13 @@ import { ChatIA, CitaEditorial, Mapa3D, RepoGitHub } from './EscenasTech';
 import { MorphCodigo } from './MorphCodigo';
 import { Particulas } from './Movimiento';
 import { Ctx, entrada, fijar, panelGlass, sacudida } from './visualComun';
+import { CON_FRENO, easeOut } from '../curvas';
 
 export const ANCHO_ESCENA = 885;
 export const ALTO_ESCENA = 900;
 
 type Base = { ms: number[]; c: Ctx; paleta: string[]; acento: string };
 
-const easeOut = (x: number) => 1 - (1 - Math.min(1, Math.max(0, x))) ** 3;
 /** Cursor de texto que parpadea dos veces por segundo. */
 const parpadea = (c: Ctx) => Math.floor(c.t * 2) % 2 === 0;
 
@@ -85,7 +85,7 @@ export const Celular: React.FC<Base & { v: Extract<Visual, { tipo: 'celular' }> 
   const H = 880;
   const s = entrada(c, 0.05, 110);
   const tPrende = Math.max(0.15, ms[0] - 0.45);
-  const encendido = interpolate(c.t, [tPrende, tPrende + 0.3], [0, 1], fijar);
+  const encendido = interpolate(c.t, [tPrende, tPrende + 0.3], [0, 1], CON_FRENO);
   const vibra = ms.reduce((a, m) => a + sacudida(c.t, m, 0.4, 7, 95), 0);
   const flota = Math.sin(c.t * 1.3) * 10;
   const giro = -9 + Math.sin(c.t * 0.7) * 2;
@@ -170,7 +170,7 @@ export const Celular: React.FC<Base & { v: Extract<Visual, { tipo: 'celular' }> 
             {v.notificaciones.map((n, i) => {
               const sn = entrada(c, ms[i], 200);
               if (sn <= 0) return null;
-              const nueva = interpolate(c.t, [ms[i], ms[i] + 1.2], [1, 0], fijar);
+              const nueva = interpolate(c.t, [ms[i], ms[i] + 1.2], [1, 0], CON_FRENO);
               return (
                 <div
                   key={i}
@@ -344,7 +344,7 @@ export const Titular: React.FC<Base & { v: Extract<Visual, { tipo: 'titular' }> 
           { texto: v.titular.slice(iMarca + v.subrayar!.length), desde: iMarca + v.subrayar!.length, marcada: false },
         ]
       : [{ texto: v.titular, desde: 0, marcada: false }];
-  const resumen = interpolate(c.t, [tEscribe + durEscribe, tEscribe + durEscribe + 0.4], [0, 1], fijar);
+  const resumen = interpolate(c.t, [tEscribe + durEscribe, tEscribe + durEscribe + 0.4], [0, 1], CON_FRENO);
   return (
     <div style={{ position: 'relative', width: ANCHO_ESCENA, height: ALTO_ESCENA, display: 'flex', alignItems: 'center' }}>
       <div style={{ width: '100%', ...panelGlass(acento, true, 30), overflow: 'hidden', ...entradaVentana(c) }}>
@@ -426,7 +426,7 @@ export const Grafica: React.FC<Base & { v: Extract<Visual, { tipo: 'grafica' }> 
   const anchoBarra = Math.min(150, (ANCHO - hueco * (n - 1)) / n);
   const inicioX = X0 + (ANCHO - (anchoBarra * n + hueco * (n - 1))) / 2;
   const tTodas = Math.max(...ms) + 0.5;
-  const apagar = v.destacar !== undefined ? interpolate(c.t, [tTodas, tTodas + 0.4], [0, 1], fijar) : 0;
+  const apagar = v.destacar !== undefined ? interpolate(c.t, [tTodas, tTodas + 0.4], [0, 1], CON_FRENO) : 0;
   const decimales = v.barras.some((b) => !Number.isInteger(b.valor)) ? 1 : 0;
   return (
     <div style={{ position: 'relative', width: ANCHO_ESCENA, height: ALTO_ESCENA, ...panelGlass(acento, true, 30), ...entradaVentana(c) }}>

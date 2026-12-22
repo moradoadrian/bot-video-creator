@@ -80,6 +80,7 @@ const EXT_A_LENGUAJE: Record<string, string> = {
   tsx: 'tsx',
   py: 'python',
   rs: 'rust',
+  rt: 'rust', // Rattle: sintaxis de Rust
   php: 'php',
   go: 'go',
   sql: 'sql',

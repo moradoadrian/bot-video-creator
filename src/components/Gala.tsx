@@ -8,6 +8,7 @@ import { clavesDe, momentosClave } from '../momentos';
 import { TEXTO, TITULO } from '../temaCodigo';
 import { Palabra, Visual } from '../types';
 import { Ctx, entrada, fijar, ultimo } from './visualComun';
+import { CON_FRENO, CON_VAIVEN } from '../curvas';
 
 export const ORO = '#F5C86A';
 const NEGRO = '#0A0812';
@@ -55,7 +56,7 @@ export const Gala: React.FC<Props> = ({ visual, narracion, duracionSeg, palabras
           const desde = inicios[i];
           const hasta = inicios[i + 1] ?? Infinity;
           if (t < desde - 0.03 || t > hasta + 0.4) return null;
-          const p = i === 0 ? 1 : interpolate(t, [desde, desde + 0.13], [0, 1], fijar);
+          const p = i === 0 ? 1 : interpolate(t, [desde, desde + 0.13], [0, 1], CON_FRENO);
           const dt = Math.max(0, t - desde);
           const lado = i % 2 ? -1 : 1;
           const video = ES_VIDEO.test(im.src);
@@ -100,7 +101,7 @@ export const Gala: React.FC<Props> = ({ visual, narracion, duracionSeg, palabras
               position: 'absolute',
               top: top - 100,
               height: alto + 200,
-              left: interpolate(local, [0, 0.75], [-500, 1300]),
+              left: interpolate(local, [0, 0.75], [-500, 1300], CON_VAIVEN),
               width: 340,
               transform: 'rotate(14deg)',
               background: `linear-gradient(90deg, transparent, ${ORO}55, #FFFFFF66, ${ORO}55, transparent)`,

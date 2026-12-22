@@ -5,7 +5,9 @@
  */
 
 /** Cuánto se acerca a lo largo de todo el bloque. */
-export const ZOOM_LENTO = 0.03;
+import { easeInOut, easeOut, easeOutExpo, fijar01 } from './curvas';
+
+export const ZOOM_LENTO = 0.06;
 /** Acercamiento extra al empezar el bloque, que se asienta enseguida. */
 export const ZOOM_ENTRADA = 0.06;
 /** Tamaño del golpe en un momento clave. */
@@ -17,9 +19,6 @@ const ENTRADA = 0.5;
 const SUBIDA = 0.12;
 const BAJADA = 1.0;
 
-const easeOut = (x: number) => 1 - (1 - x) ** 3;
-const easeInOut = (x: number) => (x < 0.5 ? 4 * x ** 3 : 1 - (-2 * x + 2) ** 3 / 2);
-const fijar01 = (x: number) => Math.min(1, Math.max(0, x));
 
 /** Ordena los momentos, descarta los que caen fuera del bloque y los demasiado juntos. */
 export const golpesDeCamara = (tiempos: number[], duracion: number, separacion = SEPARACION_MIN) => {
@@ -63,7 +62,6 @@ export const CAMBIO_TOMA = 0.3;
 /** Más tiempo que esto sin cambiar de toma se siente estático. */
 export const HUECO_MAX = 3;
 
-const easeOutExpo = (x: number) => (x >= 1 ? 1 : 1 - 2 ** (-10 * x));
 
 /** Agrega golpes de relleno donde pasan más de `hueco` segundos sin ninguno. Devuelve los de relleno aparte, para su sonido. */
 export const conRelleno = (golpes: number[], duracion: number, hueco = HUECO_MAX) => {
