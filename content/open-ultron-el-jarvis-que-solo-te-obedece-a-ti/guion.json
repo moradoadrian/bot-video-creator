@@ -1,0 +1,150 @@
+{
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "slug": "open-ultron-el-jarvis-que-solo-te-obedece-a-ti",
+  "tema": "Open Ultron: el asistente de voz gratis, basado en OpenJarvis, que solo te obedece a ti y maneja tu PC",
+  "etiqueta": "Repo del día",
+  "tematica": "ia",
+  "portada": {
+    "titulo": "Jarvis ahora es Ultron",
+    "frase": "Gratis, y solo te obedece a ti",
+    "imagen": "openultron/ultron-hud.png"
+  },
+  "gancho": {
+    "titulo": "Jarvis se volvió Ultron",
+    "narracion": "¿Te acuerdas de OpenJarvis, el asistente de Stanford? Alguien lo tomó y lo convirtió en Ultron: un asistente de voz gratis, que solo obedece tu voz… y que puede tomar el control de tu mouse.",
+    "visual": {
+      "tipo": "repo",
+      "nombre": "codeWithNitish01/OpenUltron",
+      "descripcion": "Tu propio asistente de voz para tu PC, gratis: reconoce tu voz y solo te responde a ti",
+      "lenguaje": "Python",
+      "estrellas": 2982,
+      "tags": ["voz", "Windows", "Apache-2.0"],
+      "clave": "Ultron"
+    }
+  },
+  "escenas": [
+    {
+      "titulo": "Un núcleo que piensa",
+      "narracion": "Lo dices: Ultron. Y un orbe rojo despierta en tu pantalla. Es una nube de partículas que se agita cuando hablas, y se enrosca más entre más difícil es lo que le pides. Salió el veintiocho de noviembre, y en menos de un mes ya tiene casi tres mil estrellas y cuatrocientos ochenta forks.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          {
+            "src": "openultron/ultron-demo.mp4",
+            "texto": "El orbe neural",
+            "detalle": "WebGL2 · reacciona a tu voz",
+            "x": 12
+          },
+          {
+            "src": "openultron/ultron-demo.mp4",
+            "texto": "Pensando",
+            "detalle": "Más difícil, más se enrosca",
+            "x": 12,
+            "desdeSeg": 9,
+            "clave": "se enrosca"
+          },
+          {
+            "src": "openultron/ultron-hud.png",
+            "texto": "Casi 3 mil estrellas",
+            "detalle": "codeWithNitish01/OpenUltron",
+            "x": 25,
+            "clave": "tres mil estrellas"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Solo obedece tu voz",
+      "narracion": "Su truco más inteligente es Voice ID. La primera vez te pide leer tres frases, y guarda tu huella de voz en tu PC. Después compara cada cosa que escucha contra esa huella: tu voz saca entre punto treinta y seis y punto cincuenta y cuatro; otras voces, como la tele, apenas punto uno. Si no pasa de punto tres, te ignora.",
+      "archivo": "voice_id.py",
+      "codigo": "THRESHOLD = 0.3  # parecido mínimo\n\ndef is_owner(audio):\n    s = score(audio)  # tu huella\n    if s is None:\n        return True   # muy corto\n    return s >= THRESHOLD",
+      "resaltar": [1, 4, 7],
+      "impacto": { "frase": "te ignora", "resaltar": "ignora" }
+    },
+    {
+      "titulo": "Pilot maneja tu PC",
+      "narracion": "Y ahora lo más impresionante. Le dices: Ultron, modo piloto, suma doce y treinta. Y un cursor de inteligencia artificial abre la calculadora y presiona los botones solo. Nadie toca el mouse. Funciona porque lee los botones por su nombre, como un lector de pantalla, y revisa hasta ocho pantallas por cada petición.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          {
+            "src": "openultron/pilot-demo-loop.mp4",
+            "texto": "Modo Pilot",
+            "detalle": "Demo real del repo",
+            "insignia": "EN VIVO",
+            "x": 50,
+            "velocidad": 0.8
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Contra OpenAI Skydive",
+      "narracion": "Es la misma idea que Skydive, el agente de OpenAI que maneja tu computadora. Pero Skydive viene en planes de pago de ChatGPT. Open Ultron es gratis, de código abierto con licencia Apache, y corre hoy en Windows diez y once.",
+      "visual": {
+        "tipo": "versus",
+        "lados": [
+          { "texto": "OpenAI Skydive", "detalle": "Planes de pago de ChatGPT", "icono": "candado", "clave": "Skydive" },
+          { "texto": "Open Ultron", "detalle": "Gratis y código abierto", "icono": "check", "clave": "Open Ultron es gratis" }
+        ]
+      }
+    },
+    {
+      "titulo": "¿Cómo es gratis?",
+      "narracion": "¿Y cómo es gratis? Todo pasa por OmniRoute, un enrutador que corre en tu PC. Primero intenta con Nemotron, los modelos gratis de NVIDIA. Si se satura, salta a los modelos gratis de OpenRouter. Y si te quedas sin internet, responde con Ollama, un modelo local que cabe en una tarjeta de cuatro gigas.",
+      "visual": {
+        "tipo": "red",
+        "centro": { "texto": "OmniRoute", "detalle": "Enrutador en tu PC", "icono": "servidor", "clave": "OmniRoute" },
+        "nodos": [
+          { "texto": "NVIDIA Nemotron", "detalle": "Gratis en la nube", "icono": "nube", "clave": "Nemotron" },
+          { "texto": "OpenRouter", "detalle": "Modelos :free", "icono": "api", "clave": "OpenRouter" },
+          { "texto": "Ollama local", "detalle": "Sin internet · 4 GB", "icono": "pantalla", "clave": "Ollama" }
+        ]
+      }
+    },
+    {
+      "titulo": "Tú tienes el control",
+      "narracion": "¿Y si hace algo que no querías? Presionas Escape dos veces, o mueves el mouse, y se detiene. Antes de borrar, enviar, comprar o instalar algo, te pide un sí. Nunca escribe contraseñas ni números de tarjeta. Y lo que ve en tu pantalla lo analiza un modelo local: esas capturas no salen de tu PC.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          { "texto": "Esc dos veces", "detalle": "O mueves el mouse", "icono": "alerta", "clave": "Escape dos veces" },
+          { "texto": "Te pide un sí", "detalle": "Antes de comprar o borrar", "icono": "check", "clave": "te pide un sí" },
+          { "texto": "Sin contraseñas", "detalle": "Ni números de tarjeta", "icono": "candado", "clave": "contraseñas" },
+          { "texto": "Visión local", "detalle": "Tus capturas no salen", "icono": "escudo", "clave": "modelo local" }
+        ]
+      }
+    },
+    {
+      "titulo": "Un orbe… o un rostro",
+      "narracion": "Y no se queda ahí. Si dices modo humanoide, el orbe se vuelve un holograma con rostro. Con el modo visión le enseñas cosas a tu cámara y te las explica. Y ya hay una primera versión para Android que se conecta a tu PC con un código QR.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          {
+            "src": "openultron/ultron-humanoide.png",
+            "texto": "Modo humanoide",
+            "detalle": "Di: Ultron, humanoid mode",
+            "x": 55,
+            "clave": "modo humanoide"
+          },
+          {
+            "src": "openultron/ultron-hud.png",
+            "texto": "Modo visión",
+            "detalle": "Le enseñas algo a tu cámara",
+            "x": 50,
+            "foco": { "x": 50, "y": 78, "zoom": 2, "etiqueta": "Vision mode" },
+            "clave": "modo visión"
+          }
+        ]
+      }
+    }
+  ],
+  "cierre": {
+    "titulo": "¿Le darías tu mouse?",
+    "narracion": "El repo es Open Ultron, en GitHub, y te dejo el enlace en la descripción. Pero dime: ¿tú le darías el control de tu mouse a una inteligencia artificial? Te leo en los comentarios."
+  },
+  "descripcion": "Open Ultron convierte a OpenJarvis (de Stanford) en un asistente de voz gratis para Windows: solo responde a tu voz (Voice ID), tiene modo Pilot para manejar tu PC por voz y usa modelos gratis de NVIDIA y OpenRouter, o Ollama sin internet.\nRepo: github.com/codeWithNitish01/OpenUltron",
+  "hashtags": ["#inteligenciaartificial", "#ia", "#opensource", "#python", "#github", "#programacion", "#devmorado"]
+}

@@ -85,7 +85,8 @@ export const Portada: React.FC<PortadaProps> = ({ guion, marca }) => {
 
   const marcaTech =
     buscarMarca([titulo, guion.tema, guion.etiqueta].filter(Boolean).join(' ')) ??
-    (fuenteCodigo ? buscarMarca([archivoCodigo, primeraMorph?.tipo === 'morph' ? primeraMorph.lenguaje : undefined, guion.lenguaje].filter(Boolean).join(' ')) : null);
+    // El lenguaje del archivo (voice_id.py → python) gana sobre el lenguaje por defecto del canal
+    (fuenteCodigo ? buscarMarca(lenguaje) ?? buscarMarca([archivoCodigo, primeraMorph?.tipo === 'morph' ? primeraMorph.lenguaje : undefined, guion.lenguaje].filter(Boolean).join(' ')) : null);
 
   const vg = guion.gancho.visual;
   const fotoGala = vg?.tipo === 'gala' ? vg.tomas.find((x) => !ES_VIDEO(x.src))?.src : undefined;
