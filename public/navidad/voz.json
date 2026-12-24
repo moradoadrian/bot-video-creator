@@ -1,0 +1,260 @@
+{
+  "modelo": "eleven_v4",
+  "palabras": [
+    {
+      "texto": "¿Te",
+      "inicio": 0,
+      "fin": 0.08
+    },
+    {
+      "texto": "acuerdas",
+      "inicio": 0.16,
+      "fin": 0.48
+    },
+    {
+      "texto": "de",
+      "inicio": 0.52,
+      "fin": 0.56
+    },
+    {
+      "texto": "tu",
+      "inicio": 0.64,
+      "fin": 0.72
+    },
+    {
+      "texto": "primer",
+      "inicio": 0.92,
+      "fin": 1.12
+    },
+    {
+      "texto": "árbol",
+      "inicio": 1.16,
+      "fin": 1.36
+    },
+    {
+      "texto": "de",
+      "inicio": 1.44,
+      "fin": 1.48
+    },
+    {
+      "texto": "asteriscos",
+      "inicio": 1.52,
+      "fin": 2
+    },
+    {
+      "texto": "en",
+      "inicio": 2.04,
+      "fin": 2.08
+    },
+    {
+      "texto": "la",
+      "inicio": 2.12,
+      "fin": 2.16
+    },
+    {
+      "texto": "consola?",
+      "inicio": 2.24,
+      "fin": 3.12
+    },
+    {
+      "texto": "Este",
+      "inicio": 3.24,
+      "fin": 3.36
+    },
+    {
+      "texto": "año",
+      "inicio": 3.44,
+      "fin": 3.6
+    },
+    {
+      "texto": "lo",
+      "inicio": 3.68,
+      "fin": 3.76
+    },
+    {
+      "texto": "construimos",
+      "inicio": 3.84,
+      "fin": 4.32
+    },
+    {
+      "texto": "juntos,",
+      "inicio": 4.453,
+      "fin": 5.04
+    },
+    {
+      "texto": "línea",
+      "inicio": 5.12,
+      "fin": 5.44
+    },
+    {
+      "texto": "por",
+      "inicio": 5.6,
+      "fin": 5.76
+    },
+    {
+      "texto": "línea.",
+      "inicio": 5.84,
+      "fin": 6.48
+    },
+    {
+      "texto": "Y",
+      "inicio": 6.56,
+      "fin": 6.64
+    },
+    {
+      "texto": "hoy",
+      "inicio": 6.68,
+      "fin": 6.8
+    },
+    {
+      "texto": "te",
+      "inicio": 6.96,
+      "fin": 7.04
+    },
+    {
+      "texto": "escribo",
+      "inicio": 7.08,
+      "fin": 7.36
+    },
+    {
+      "texto": "una",
+      "inicio": 7.44,
+      "fin": 7.52
+    },
+    {
+      "texto": "carta:",
+      "inicio": 7.6,
+      "fin": 8.32
+    },
+    {
+      "texto": "gracias",
+      "inicio": 8.4,
+      "fin": 8.8
+    },
+    {
+      "texto": "por",
+      "inicio": 8.84,
+      "fin": 8.88
+    },
+    {
+      "texto": "aprender",
+      "inicio": 8.96,
+      "fin": 9.28
+    },
+    {
+      "texto": "conmigo,",
+      "inicio": 9.36,
+      "fin": 10.08
+    },
+    {
+      "texto": "por",
+      "inicio": 10.2,
+      "fin": 10.32
+    },
+    {
+      "texto": "cada",
+      "inicio": 10.4,
+      "fin": 10.56
+    },
+    {
+      "texto": "comentario",
+      "inicio": 10.64,
+      "fin": 11.2
+    },
+    {
+      "texto": "y",
+      "inicio": 11.28,
+      "fin": 11.36
+    },
+    {
+      "texto": "por",
+      "inicio": 11.44,
+      "fin": 11.6
+    },
+    {
+      "texto": "cada",
+      "inicio": 11.68,
+      "fin": 11.84
+    },
+    {
+      "texto": "bug",
+      "inicio": 11.92,
+      "fin": 12.16
+    },
+    {
+      "texto": "que",
+      "inicio": 12.2,
+      "fin": 12.24
+    },
+    {
+      "texto": "arreglamos",
+      "inicio": 12.28,
+      "fin": 12.72
+    },
+    {
+      "texto": "juntos.",
+      "inicio": 12.8,
+      "fin": 13.6
+    },
+    {
+      "texto": "¡Feliz",
+      "inicio": 13.653,
+      "fin": 13.84
+    },
+    {
+      "texto": "Navidad,",
+      "inicio": 13.92,
+      "fin": 14.32
+    },
+    {
+      "texto": "comunidad!",
+      "inicio": 14.4,
+      "fin": 15.12
+    },
+    {
+      "texto": "Que",
+      "inicio": 15.16,
+      "fin": 15.2
+    },
+    {
+      "texto": "el",
+      "inicio": 15.28,
+      "fin": 15.36
+    },
+    {
+      "texto": "próximo",
+      "inicio": 15.4,
+      "fin": 15.76
+    },
+    {
+      "texto": "año",
+      "inicio": 15.8,
+      "fin": 16.16
+    },
+    {
+      "texto": "todo",
+      "inicio": 16.28,
+      "fin": 16.4
+    },
+    {
+      "texto": "compile",
+      "inicio": 16.48,
+      "fin": 16.88
+    },
+    {
+      "texto": "a",
+      "inicio": 16.9,
+      "fin": 16.92
+    },
+    {
+      "texto": "la",
+      "inicio": 16.94,
+      "fin": 16.96
+    },
+    {
+      "texto": "primera.",
+      "inicio": 17.04,
+      "fin": 17.68
+    }
+  ]
+}

@@ -18,7 +18,9 @@ export const CuerpoCompleto: React.FC<{
   acento: string;
   /** Segundo en que aparece el botón de seguir: ahí da un rebote. */
   enBoton: number;
-}> = ({ cuerpo, acento, enBoton }) => {
+  /** Opcional: algo que se lleva puesto, en coordenadas de la imagen original; se mueve junto con la figura. */
+  accesorio?: React.ReactNode;
+}> = ({ cuerpo, acento, enBoton, accesorio }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const t = frame / fps;
@@ -86,6 +88,22 @@ export const CuerpoCompleto: React.FC<{
           filter: `drop-shadow(0 0 2px ${acento}88) drop-shadow(0 18px 26px rgba(0,0,0,0.45))`,
         }}
       />
+      {accesorio && (
+        <svg
+          viewBox={`0 0 ${cuerpo.ancho} ${cuerpo.alto}`}
+          style={{
+            position: 'absolute',
+            inset: 0,
+            width: ancho,
+            height: alto,
+            overflow: 'visible',
+            transformOrigin: '50% 100%',
+            transform: `translateY(${(salto + brinco + respira).toFixed(1)}px) rotate(${(vaiven + inclinaEntrada).toFixed(2)}deg) scale(${rebote.toFixed(4)})`,
+          }}
+        >
+          {accesorio}
+        </svg>
+      )}
     </div>
   );
 };

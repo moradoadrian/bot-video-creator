@@ -1,0 +1,155 @@
+{
+  "slug": "subastan-tus-conversaciones-con-ia-en-quiebra",
+  "tema": "Subastan tus conversaciones con IA en quiebra: el caso de Character.AI",
+  "gancho": {
+    "titulo": "¡Venden tus chats con IA!",
+    "narracion": "Character.AI quebró, y tus conversaciones con sus chatbots salieron a subasta como si fueran un activo más de la empresa. Sí, leíste bien.",
+    "visual": {
+      "tipo": "versus",
+      "lados": [
+        {
+          "texto": "Tus chats",
+          "detalle": "Privados, íntimos",
+          "icono": "candado",
+          "clave": "tus conversaciones"
+        },
+        {
+          "texto": "Activo en subasta",
+          "detalle": "Empresa en quiebra",
+          "icono": "carrito",
+          "clave": "subasta"
+        }
+      ]
+    }
+  },
+  "cierre": {
+    "titulo": "¿Quién cuida tus chats?",
+    "narracion": "Dime en los comentarios: ¿te preocupa lo que le cuentas a una IA, o ya lo piensas dos veces? Aquí te explico la tecnología sin rollos. Síguenos para más noticias."
+  },
+  "descripcion": "Según Wired en español, Character.AI quebró y sus activos, incluidos historiales de chat, salieron a subasta pese a la oposición de 42 fiscales generales. Te explico qué se vende y qué sigue.",
+  "hashtags": [
+    "#characterai",
+    "#privacidad",
+    "#inteligenciaartificial",
+    "#datos",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué pasó?",
+      "narracion": "Según Wired en español, Character Technologies, la empresa detrás de Character.AI, se declaró en quiebra en octubre de dos mil veintiséis. Si no encuentra comprador, la plataforma cierra.",
+      "visual": {
+        "tipo": "titular",
+        "medio": "Wired en español",
+        "titular": "Quiebra de Character.AI: ¿quién protege lo que le cuentas a la IA?",
+        "clave": "Wired en español",
+        "subrayar": "¿quién protege lo que le cuentas a la IA?",
+        "claveSubrayar": "quiebra"
+      }
+    },
+    {
+      "titulo": "Cuánto es",
+      "narracion": "En la subasta, Smirks and Pangs se adjudicó los servicios para el público general por más de treinta y dos millones de dólares. Una filial de Disney fue seleccionada por una parte de los activos, por veinte millones.",
+      "visual": {
+        "tipo": "grafica",
+        "titulo": "Ofertas ganadoras",
+        "unidad": "M USD",
+        "barras": [
+          {
+            "etiqueta": "Smirks&Pangs",
+            "valor": 32,
+            "clave": "treinta y dos millones"
+          },
+          {
+            "etiqueta": "Disney",
+            "valor": 20,
+            "clave": "veinte millones"
+          }
+        ],
+        "destacar": 0
+      }
+    },
+    {
+      "titulo": "Tus datos",
+      "narracion": "El plan de venta incluía historiales de chat de más de veintiún millones de cuentas estadounidenses. Más de dos millones eran de menores. Según fiscales, hay temas de salud mental, relaciones y sufrimiento emocional.",
+      "visual": {
+        "tipo": "cifra",
+        "valor": 21,
+        "decimales": 0,
+        "sufijo": " M",
+        "texto": "Cuentas en venta",
+        "detalle": "Historiales de chat en EE UU",
+        "clave": "veintiún millones"
+      },
+      "impacto": {
+        "frase": "sufrimiento emocional",
+        "resaltar": "sufrimiento"
+      }
+    },
+    {
+      "titulo": "La pelea legal",
+      "narracion": "Cuarenta y dos fiscales generales de cuarenta y un estados y Washington DC se opusieron. La empresa dice que las cuentas de menores no se cederán. Los chats de adultos sí se cederían si el tribunal lo aprueba.",
+      "visual": {
+        "tipo": "verificar",
+        "items": [
+          {
+            "texto": "Datos de menores",
+            "detalle": "No se cederán",
+            "icono": "escudo",
+            "clave": "cuentas de menores",
+            "veredicto": "confirmado",
+            "claveVeredicto": "no se cederán"
+          },
+          {
+            "texto": "Chats de adultos",
+            "detalle": "Se cederían",
+            "icono": "usuario",
+            "clave": "chats de adultos",
+            "veredicto": "confirmado",
+            "claveVeredicto": "se cederían"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "¿Qué sigue?",
+      "narracion": "Ambas ventas necesitan aprobación del tribunal, y la empresa prevé cerrarlas alrededor del treinta y uno de diciembre. La gran duda sigue abierta: quién protege lo que confiaste.",
+      "visual": {
+        "tipo": "recorrido",
+        "pasos": [
+          {
+            "texto": "Subasta",
+            "detalle": "1 y 2 de diciembre",
+            "icono": "carrito",
+            "clave": "ventas"
+          },
+          {
+            "texto": "Tribunal",
+            "detalle": "Debe aprobar",
+            "icono": "escudo",
+            "clave": "aprobación del tribunal"
+          },
+          {
+            "texto": "Cierre",
+            "detalle": "Alrededor del 31 dic",
+            "icono": "reloj",
+            "clave": "treinta y uno de diciembre"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "quién protege lo que confiaste",
+        "resaltar": "protege"
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 23 dic 2026",
+  "portada": {
+    "titulo": "Subastan tus chats con IA",
+    "frase": "Character.AI quebró y vende datos"
+  }
+}

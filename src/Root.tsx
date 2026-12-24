@@ -6,6 +6,8 @@ import { Portada } from './Portada';
 import { PortadaTerror } from './PortadaTerror';
 import { PersonajePoses } from './PersonajePoses';
 import { TerrorVideo } from './TerrorVideo';
+import { DURACION_NAVIDAD, Navidad } from './Navidad';
+import { PortadaNavidad } from './PortadaNavidad';
 import { CodigoProps, GuionCodigo, GuionFiestas, GuionTerror, TerrorProps, Timing, VideoProps } from './types';
 import guionCodigo from '../content/el-ciclo-for-en-javascript-explicado-facil/guion.json';
 import marca from '../config/marca.json';
@@ -68,6 +70,8 @@ export const RemotionRoot: React.FC = () => (
       defaultProps={{ guion: guionTerror as GuionTerror, timing: estimado(guionTerror), marca: marcaTerror }}
       calculateMetadata={calcular<TerrorProps>()}
     />
+    <Composition id="Navidad" component={Navidad} width={1080} height={1920} fps={FPS} durationInFrames={DURACION_NAVIDAD} />
+    <Composition id="PortadaNavidad" component={PortadaNavidad} width={1080} height={1920} fps={FPS} durationInFrames={1} />
     <Composition id="PersonajePoses" component={PersonajePoses} width={720} height={720} fps={FPS} durationInFrames={FPS * 11} />
     <Composition
       id="Portada"

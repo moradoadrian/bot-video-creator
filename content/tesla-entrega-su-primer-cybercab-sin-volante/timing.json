@@ -1,0 +1,1243 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    10.19,
+    13.24,
+    13.56,
+    13.09,
+    17.01,
+    12.93,
+    12.36
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "Un",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "Cybercab",
+        "inicio": 0.24,
+        "fin": 0.72
+      },
+      {
+        "texto": "sin",
+        "inicio": 0.8,
+        "fin": 0.88
+      },
+      {
+        "texto": "volante",
+        "inicio": 0.96,
+        "fin": 1.44
+      },
+      {
+        "texto": "manejó",
+        "inicio": 1.6,
+        "fin": 2
+      },
+      {
+        "texto": "solo",
+        "inicio": 2.08,
+        "fin": 2.32
+      },
+      {
+        "texto": "desde",
+        "inicio": 2.4,
+        "fin": 2.56
+      },
+      {
+        "texto": "la",
+        "inicio": 2.64,
+        "fin": 2.72
+      },
+      {
+        "texto": "fábrica",
+        "inicio": 2.8,
+        "fin": 3.28
+      },
+      {
+        "texto": "hasta",
+        "inicio": 3.32,
+        "fin": 3.52
+      },
+      {
+        "texto": "la",
+        "inicio": 3.6,
+        "fin": 3.68
+      },
+      {
+        "texto": "casa",
+        "inicio": 3.76,
+        "fin": 4
+      },
+      {
+        "texto": "de",
+        "inicio": 4.04,
+        "fin": 4.08
+      },
+      {
+        "texto": "su",
+        "inicio": 4.16,
+        "fin": 4.24
+      },
+      {
+        "texto": "dueño.",
+        "inicio": 4.32,
+        "fin": 4.64
+      },
+      {
+        "texto": "Y",
+        "inicio": 5.04,
+        "fin": 5.12
+      },
+      {
+        "texto": "todo",
+        "inicio": 5.2,
+        "fin": 5.36
+      },
+      {
+        "texto": "empezó",
+        "inicio": 5.44,
+        "fin": 5.76
+      },
+      {
+        "texto": "por",
+        "inicio": 5.84,
+        "fin": 5.92
+      },
+      {
+        "texto": "una",
+        "inicio": 6,
+        "fin": 6.08
+      },
+      {
+        "texto": "apuesta:",
+        "inicio": 6.16,
+        "fin": 7.04
+      },
+      {
+        "texto": "si",
+        "inicio": 7.08,
+        "fin": 7.12
+      },
+      {
+        "texto": "Tesla",
+        "inicio": 7.2,
+        "fin": 7.52
+      },
+      {
+        "texto": "ganaba,",
+        "inicio": 7.6,
+        "fin": 8.16
+      },
+      {
+        "texto": "un",
+        "inicio": 8.24,
+        "fin": 8.32
+      },
+      {
+        "texto": "youtuber",
+        "inicio": 8.36,
+        "fin": 8.8
+      },
+      {
+        "texto": "se",
+        "inicio": 8.88,
+        "fin": 8.96
+      },
+      {
+        "texto": "rapaba",
+        "inicio": 9.08,
+        "fin": 9.36
+      },
+      {
+        "texto": "la",
+        "inicio": 9.44,
+        "fin": 9.52
+      },
+      {
+        "texto": "cabeza.",
+        "inicio": 9.6,
+        "fin": 10.16
+      }
+    ],
+    [
+      {
+        "texto": "Según",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "The",
+        "inicio": 0.36,
+        "fin": 0.4
+      },
+      {
+        "texto": "Verge,",
+        "inicio": 0.48,
+        "fin": 1.04
+      },
+      {
+        "texto": "un",
+        "inicio": 1.12,
+        "fin": 1.2
+      },
+      {
+        "texto": "Cybercab",
+        "inicio": 1.32,
+        "fin": 1.84
+      },
+      {
+        "texto": "llegó",
+        "inicio": 1.88,
+        "fin": 2.16
+      },
+      {
+        "texto": "por",
+        "inicio": 2.24,
+        "fin": 2.32
+      },
+      {
+        "texto": "su",
+        "inicio": 2.4,
+        "fin": 2.48
+      },
+      {
+        "texto": "cuenta",
+        "inicio": 2.52,
+        "fin": 2.88
+      },
+      {
+        "texto": "a",
+        "inicio": 2.92,
+        "fin": 2.96
+      },
+      {
+        "texto": "la",
+        "inicio": 3.04,
+        "fin": 3.12
+      },
+      {
+        "texto": "casa",
+        "inicio": 3.16,
+        "fin": 3.36
+      },
+      {
+        "texto": "del",
+        "inicio": 3.44,
+        "fin": 3.52
+      },
+      {
+        "texto": "agente",
+        "inicio": 3.6,
+        "fin": 3.84
+      },
+      {
+        "texto": "inmobiliario",
+        "inicio": 3.92,
+        "fin": 4.56
+      },
+      {
+        "texto": "Matt",
+        "inicio": 4.64,
+        "fin": 4.88
+      },
+      {
+        "texto": "Holm,",
+        "inicio": 5.04,
+        "fin": 5.4
+      },
+      {
+        "texto": "en",
+        "inicio": 5.44,
+        "fin": 5.6
+      },
+      {
+        "texto": "Austin,",
+        "inicio": 5.68,
+        "fin": 6.373
+      },
+      {
+        "texto": "Texas.",
+        "inicio": 6.747,
+        "fin": 7.227
+      },
+      {
+        "texto": "Tesla",
+        "inicio": 7.333,
+        "fin": 7.44
+      },
+      {
+        "texto": "lo",
+        "inicio": 7.48,
+        "fin": 7.52
+      },
+      {
+        "texto": "llama",
+        "inicio": 7.6,
+        "fin": 7.92
+      },
+      {
+        "texto": "la",
+        "inicio": 8,
+        "fin": 8.16
+      },
+      {
+        "texto": "primera",
+        "inicio": 8.28,
+        "fin": 8.56
+      },
+      {
+        "texto": "entrega",
+        "inicio": 8.68,
+        "fin": 8.96
+      },
+      {
+        "texto": "de",
+        "inicio": 9.04,
+        "fin": 9.12
+      },
+      {
+        "texto": "un",
+        "inicio": 9.16,
+        "fin": 9.2
+      },
+      {
+        "texto": "vehículo",
+        "inicio": 9.28,
+        "fin": 9.76
+      },
+      {
+        "texto": "totalmente",
+        "inicio": 9.84,
+        "fin": 10.48
+      },
+      {
+        "texto": "autónomo",
+        "inicio": 10.6,
+        "fin": 11.12
+      },
+      {
+        "texto": "a",
+        "inicio": 11.2,
+        "fin": 11.24
+      },
+      {
+        "texto": "un",
+        "inicio": 11.28,
+        "fin": 11.36
+      },
+      {
+        "texto": "comprador",
+        "inicio": 11.44,
+        "fin": 11.92
+      },
+      {
+        "texto": "privado.",
+        "inicio": 12.04,
+        "fin": 13.28
+      }
+    ],
+    [
+      {
+        "texto": "Tesla",
+        "inicio": 0,
+        "fin": 0.4
+      },
+      {
+        "texto": "corría",
+        "inicio": 0.52,
+        "fin": 0.8
+      },
+      {
+        "texto": "contra",
+        "inicio": 0.88,
+        "fin": 1.12
+      },
+      {
+        "texto": "el",
+        "inicio": 1.16,
+        "fin": 1.2
+      },
+      {
+        "texto": "reloj.",
+        "inicio": 1.28,
+        "fin": 2.32
+      },
+      {
+        "texto": "Marques",
+        "inicio": 2.4,
+        "fin": 2.72
+      },
+      {
+        "texto": "Brownlee,",
+        "inicio": 2.8,
+        "fin": 3.52
+      },
+      {
+        "texto": "MKBHD,",
+        "inicio": 3.6,
+        "fin": 5.24
+      },
+      {
+        "texto": "dijo",
+        "inicio": 5.28,
+        "fin": 5.44
+      },
+      {
+        "texto": "que",
+        "inicio": 5.52,
+        "fin": 5.6
+      },
+      {
+        "texto": "se",
+        "inicio": 5.64,
+        "fin": 5.68
+      },
+      {
+        "texto": "rapaba",
+        "inicio": 5.76,
+        "fin": 6.16
+      },
+      {
+        "texto": "la",
+        "inicio": 6.2,
+        "fin": 6.24
+      },
+      {
+        "texto": "cabeza",
+        "inicio": 6.32,
+        "fin": 6.8
+      },
+      {
+        "texto": "si",
+        "inicio": 6.88,
+        "fin": 7.04
+      },
+      {
+        "texto": "Tesla",
+        "inicio": 7.16,
+        "fin": 7.28
+      },
+      {
+        "texto": "entregaba",
+        "inicio": 7.36,
+        "fin": 7.76
+      },
+      {
+        "texto": "un",
+        "inicio": 7.84,
+        "fin": 7.92
+      },
+      {
+        "texto": "Cybercab",
+        "inicio": 8,
+        "fin": 8.56
+      },
+      {
+        "texto": "a",
+        "inicio": 8.64,
+        "fin": 8.68
+      },
+      {
+        "texto": "un",
+        "inicio": 8.72,
+        "fin": 8.8
+      },
+      {
+        "texto": "dueño",
+        "inicio": 8.88,
+        "fin": 9.04
+      },
+      {
+        "texto": "privado",
+        "inicio": 9.12,
+        "fin": 9.6
+      },
+      {
+        "texto": "por",
+        "inicio": 9.72,
+        "fin": 9.84
+      },
+      {
+        "texto": "menos",
+        "inicio": 9.92,
+        "fin": 10.16
+      },
+      {
+        "texto": "de",
+        "inicio": 10.24,
+        "fin": 10.32
+      },
+      {
+        "texto": "treinta",
+        "inicio": 10.36,
+        "fin": 10.64
+      },
+      {
+        "texto": "mil",
+        "inicio": 10.72,
+        "fin": 10.88
+      },
+      {
+        "texto": "dólares",
+        "inicio": 10.92,
+        "fin": 11.44
+      },
+      {
+        "texto": "antes",
+        "inicio": 11.52,
+        "fin": 11.76
+      },
+      {
+        "texto": "de",
+        "inicio": 11.84,
+        "fin": 11.92
+      },
+      {
+        "texto": "dos",
+        "inicio": 12,
+        "fin": 12.08
+      },
+      {
+        "texto": "mil",
+        "inicio": 12.16,
+        "fin": 12.24
+      },
+      {
+        "texto": "veintisiete.",
+        "inicio": 12.28,
+        "fin": 13.6
+      }
+    ],
+    [
+      {
+        "texto": "Ojo:",
+        "inicio": 0,
+        "fin": 0.8
+      },
+      {
+        "texto": "es",
+        "inicio": 0.88,
+        "fin": 0.96
+      },
+      {
+        "texto": "un",
+        "inicio": 1,
+        "fin": 1.04
+      },
+      {
+        "texto": "auto",
+        "inicio": 1.12,
+        "fin": 1.36
+      },
+      {
+        "texto": "de",
+        "inicio": 1.44,
+        "fin": 1.52
+      },
+      {
+        "texto": "dos",
+        "inicio": 1.6,
+        "fin": 1.76
+      },
+      {
+        "texto": "asientos,",
+        "inicio": 1.84,
+        "fin": 2.64
+      },
+      {
+        "texto": "sin",
+        "inicio": 2.76,
+        "fin": 2.88
+      },
+      {
+        "texto": "controles",
+        "inicio": 3,
+        "fin": 3.36
+      },
+      {
+        "texto": "tradicionales.",
+        "inicio": 3.48,
+        "fin": 4.64
+      },
+      {
+        "texto": "Necesita",
+        "inicio": 4.68,
+        "fin": 5.04
+      },
+      {
+        "texto": "una",
+        "inicio": 5.12,
+        "fin": 5.28
+      },
+      {
+        "texto": "suscripción",
+        "inicio": 5.36,
+        "fin": 5.84
+      },
+      {
+        "texto": "de",
+        "inicio": 5.92,
+        "fin": 6
+      },
+      {
+        "texto": "doscientos",
+        "inicio": 6.12,
+        "fin": 6.56
+      },
+      {
+        "texto": "noventa",
+        "inicio": 6.64,
+        "fin": 6.88
+      },
+      {
+        "texto": "y",
+        "inicio": 6.96,
+        "fin": 7
+      },
+      {
+        "texto": "nueve",
+        "inicio": 7.04,
+        "fin": 7.2
+      },
+      {
+        "texto": "dólares",
+        "inicio": 7.28,
+        "fin": 7.6
+      },
+      {
+        "texto": "al",
+        "inicio": 7.68,
+        "fin": 7.76
+      },
+      {
+        "texto": "mes,",
+        "inicio": 7.84,
+        "fin": 8.48
+      },
+      {
+        "texto": "solo",
+        "inicio": 8.56,
+        "fin": 8.8
+      },
+      {
+        "texto": "opera",
+        "inicio": 8.88,
+        "fin": 9.12
+      },
+      {
+        "texto": "en",
+        "inicio": 9.2,
+        "fin": 9.28
+      },
+      {
+        "texto": "el",
+        "inicio": 9.32,
+        "fin": 9.36
+      },
+      {
+        "texto": "área",
+        "inicio": 9.44,
+        "fin": 9.6
+      },
+      {
+        "texto": "del",
+        "inicio": 9.68,
+        "fin": 9.76
+      },
+      {
+        "texto": "robotaxi",
+        "inicio": 9.92,
+        "fin": 10.28
+      },
+      {
+        "texto": "de",
+        "inicio": 10.32,
+        "fin": 10.4
+      },
+      {
+        "texto": "Tesla",
+        "inicio": 10.48,
+        "fin": 10.96
+      },
+      {
+        "texto": "y",
+        "inicio": 11.04,
+        "fin": 11.2
+      },
+      {
+        "texto": "no",
+        "inicio": 11.28,
+        "fin": 11.36
+      },
+      {
+        "texto": "se",
+        "inicio": 11.44,
+        "fin": 11.52
+      },
+      {
+        "texto": "puede",
+        "inicio": 11.6,
+        "fin": 11.76
+      },
+      {
+        "texto": "revender.",
+        "inicio": 11.84,
+        "fin": 13.12
+      }
+    ],
+    [
+      {
+        "texto": "La",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "promesa",
+        "inicio": 0.28,
+        "fin": 0.72
+      },
+      {
+        "texto": "era",
+        "inicio": 0.8,
+        "fin": 0.96
+      },
+      {
+        "texto": "que",
+        "inicio": 1,
+        "fin": 1.04
+      },
+      {
+        "texto": "el",
+        "inicio": 1.12,
+        "fin": 1.2
+      },
+      {
+        "texto": "auto",
+        "inicio": 1.28,
+        "fin": 1.52
+      },
+      {
+        "texto": "ganara",
+        "inicio": 1.64,
+        "fin": 1.92
+      },
+      {
+        "texto": "dinero",
+        "inicio": 2.04,
+        "fin": 2.48
+      },
+      {
+        "texto": "solo",
+        "inicio": 2.56,
+        "fin": 2.8
+      },
+      {
+        "texto": "mientras",
+        "inicio": 2.88,
+        "fin": 3.2
+      },
+      {
+        "texto": "duermes.",
+        "inicio": 3.28,
+        "fin": 4.52
+      },
+      {
+        "texto": "Pero",
+        "inicio": 4.56,
+        "fin": 4.64
+      },
+      {
+        "texto": "el",
+        "inicio": 4.72,
+        "fin": 4.8
+      },
+      {
+        "texto": "contrato",
+        "inicio": 4.92,
+        "fin": 5.12
+      },
+      {
+        "texto": "inicial",
+        "inicio": 5.2,
+        "fin": 5.76
+      },
+      {
+        "texto": "lo",
+        "inicio": 5.84,
+        "fin": 5.92
+      },
+      {
+        "texto": "limita",
+        "inicio": 6.08,
+        "fin": 6.4
+      },
+      {
+        "texto": "a",
+        "inicio": 6.48,
+        "fin": 6.52
+      },
+      {
+        "texto": "uso",
+        "inicio": 6.56,
+        "fin": 6.8
+      },
+      {
+        "texto": "personal:",
+        "inicio": 7.28,
+        "fin": 7.8
+      },
+      {
+        "texto": "nada",
+        "inicio": 7.84,
+        "fin": 8.08
+      },
+      {
+        "texto": "de",
+        "inicio": 8.16,
+        "fin": 8.24
+      },
+      {
+        "texto": "Uber,",
+        "inicio": 8.32,
+        "fin": 8.84
+      },
+      {
+        "texto": "DoorDash",
+        "inicio": 8.88,
+        "fin": 9.52
+      },
+      {
+        "texto": "ni",
+        "inicio": 9.6,
+        "fin": 9.68
+      },
+      {
+        "texto": "la",
+        "inicio": 9.76,
+        "fin": 9.84
+      },
+      {
+        "texto": "red",
+        "inicio": 9.92,
+        "fin": 10
+      },
+      {
+        "texto": "de",
+        "inicio": 10.08,
+        "fin": 10.16
+      },
+      {
+        "texto": "robotaxis",
+        "inicio": 10.32,
+        "fin": 10.72
+      },
+      {
+        "texto": "de",
+        "inicio": 10.8,
+        "fin": 10.88
+      },
+      {
+        "texto": "Tesla.",
+        "inicio": 11.48,
+        "fin": 12.12
+      },
+      {
+        "texto": "Holm",
+        "inicio": 12.16,
+        "fin": 12.48
+      },
+      {
+        "texto": "dijo",
+        "inicio": 12.52,
+        "fin": 12.72
+      },
+      {
+        "texto": "en",
+        "inicio": 12.8,
+        "fin": 12.88
+      },
+      {
+        "texto": "X",
+        "inicio": 13.12,
+        "fin": 13.2
+      },
+      {
+        "texto": "que",
+        "inicio": 13.24,
+        "fin": 13.28
+      },
+      {
+        "texto": "llevará",
+        "inicio": 13.36,
+        "fin": 13.68
+      },
+      {
+        "texto": "clientes,",
+        "inicio": 14.08,
+        "fin": 14.52
+      },
+      {
+        "texto": "y",
+        "inicio": 14.56,
+        "fin": 14.72
+      },
+      {
+        "texto": "no",
+        "inicio": 14.8,
+        "fin": 14.88
+      },
+      {
+        "texto": "respondió",
+        "inicio": 15.08,
+        "fin": 15.36
+      },
+      {
+        "texto": "si",
+        "inicio": 15.44,
+        "fin": 15.52
+      },
+      {
+        "texto": "tiene",
+        "inicio": 15.56,
+        "fin": 15.76
+      },
+      {
+        "texto": "permiso.",
+        "inicio": 15.88,
+        "fin": 17.04
+      }
+    ],
+    [
+      {
+        "texto": "Según",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "The",
+        "inicio": 0.32,
+        "fin": 0.4
+      },
+      {
+        "texto": "Verge,",
+        "inicio": 0.44,
+        "fin": 1.04
+      },
+      {
+        "texto": "no",
+        "inicio": 1.12,
+        "fin": 1.2
+      },
+      {
+        "texto": "está",
+        "inicio": 1.28,
+        "fin": 1.44
+      },
+      {
+        "texto": "claro",
+        "inicio": 1.52,
+        "fin": 1.84
+      },
+      {
+        "texto": "cuántas",
+        "inicio": 1.92,
+        "fin": 2.24
+      },
+      {
+        "texto": "personas",
+        "inicio": 2.4,
+        "fin": 2.64
+      },
+      {
+        "texto": "recibieron",
+        "inicio": 2.72,
+        "fin": 3.12
+      },
+      {
+        "texto": "invitación",
+        "inicio": 3.2,
+        "fin": 3.76
+      },
+      {
+        "texto": "para",
+        "inicio": 3.84,
+        "fin": 3.92
+      },
+      {
+        "texto": "comprar",
+        "inicio": 4,
+        "fin": 4.24
+      },
+      {
+        "texto": "uno.",
+        "inicio": 4.32,
+        "fin": 5.173
+      },
+      {
+        "texto": "Los",
+        "inicio": 5.227,
+        "fin": 5.28
+      },
+      {
+        "texto": "dos",
+        "inicio": 5.36,
+        "fin": 5.44
+      },
+      {
+        "texto": "compradores",
+        "inicio": 5.52,
+        "fin": 5.92
+      },
+      {
+        "texto": "identificados",
+        "inicio": 6,
+        "fin": 6.8
+      },
+      {
+        "texto": "son",
+        "inicio": 6.88,
+        "fin": 7.12
+      },
+      {
+        "texto": "Holm",
+        "inicio": 7.24,
+        "fin": 7.6
+      },
+      {
+        "texto": "y",
+        "inicio": 7.64,
+        "fin": 7.68
+      },
+      {
+        "texto": "Brownlee,",
+        "inicio": 7.76,
+        "fin": 8.52
+      },
+      {
+        "texto": "quien",
+        "inicio": 8.56,
+        "fin": 8.64
+      },
+      {
+        "texto": "espera",
+        "inicio": 8.76,
+        "fin": 8.933
+      },
+      {
+        "texto": "el",
+        "inicio": 8.987,
+        "fin": 9.04
+      },
+      {
+        "texto": "suyo",
+        "inicio": 9.08,
+        "fin": 9.28
+      },
+      {
+        "texto": "la",
+        "inicio": 9.36,
+        "fin": 9.52
+      },
+      {
+        "texto": "próxima",
+        "inicio": 9.56,
+        "fin": 9.92
+      },
+      {
+        "texto": "semana.",
+        "inicio": 10,
+        "fin": 11.08
+      },
+      {
+        "texto": "Aún",
+        "inicio": 11.12,
+        "fin": 11.36
+      },
+      {
+        "texto": "quedan",
+        "inicio": 11.4,
+        "fin": 11.76
+      },
+      {
+        "texto": "muchas",
+        "inicio": 11.88,
+        "fin": 12.08
+      },
+      {
+        "texto": "dudas.",
+        "inicio": 12.16,
+        "fin": 12.96
+      }
+    ],
+    [
+      {
+        "texto": "Un",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "coche",
+        "inicio": 0.16,
+        "fin": 0.4
+      },
+      {
+        "texto": "sin",
+        "inicio": 0.48,
+        "fin": 0.56
+      },
+      {
+        "texto": "volante,",
+        "inicio": 0.68,
+        "fin": 1.36
+      },
+      {
+        "texto": "pero",
+        "inicio": 1.44,
+        "fin": 1.56
+      },
+      {
+        "texto": "con",
+        "inicio": 1.6,
+        "fin": 1.84
+      },
+      {
+        "texto": "tantas",
+        "inicio": 1.92,
+        "fin": 2.24
+      },
+      {
+        "texto": "restricciones.",
+        "inicio": 2.32,
+        "fin": 3.56
+      },
+      {
+        "texto": "Dime",
+        "inicio": 3.6,
+        "fin": 3.68
+      },
+      {
+        "texto": "en",
+        "inicio": 3.72,
+        "fin": 3.76
+      },
+      {
+        "texto": "los",
+        "inicio": 3.8,
+        "fin": 3.84
+      },
+      {
+        "texto": "comentarios:",
+        "inicio": 3.92,
+        "fin": 4.827
+      },
+      {
+        "texto": "¿te",
+        "inicio": 4.853,
+        "fin": 4.92
+      },
+      {
+        "texto": "subirías",
+        "inicio": 4.96,
+        "fin": 5.36
+      },
+      {
+        "texto": "a",
+        "inicio": 5.4,
+        "fin": 5.44
+      },
+      {
+        "texto": "un",
+        "inicio": 5.48,
+        "fin": 5.52
+      },
+      {
+        "texto": "Cybercab",
+        "inicio": 5.6,
+        "fin": 6.4
+      },
+      {
+        "texto": "o",
+        "inicio": 6.48,
+        "fin": 6.72
+      },
+      {
+        "texto": "todavía",
+        "inicio": 6.8,
+        "fin": 7.04
+      },
+      {
+        "texto": "no?",
+        "inicio": 7.12,
+        "fin": 7.88
+      },
+      {
+        "texto": "Soy",
+        "inicio": 7.92,
+        "fin": 8
+      },
+      {
+        "texto": "DevMorado,",
+        "inicio": 8.08,
+        "fin": 8.76
+      },
+      {
+        "texto": "y",
+        "inicio": 8.8,
+        "fin": 8.853
+      },
+      {
+        "texto": "aquí",
+        "inicio": 8.907,
+        "fin": 9
+      },
+      {
+        "texto": "te",
+        "inicio": 9.04,
+        "fin": 9.12
+      },
+      {
+        "texto": "explico",
+        "inicio": 9.2,
+        "fin": 9.44
+      },
+      {
+        "texto": "la",
+        "inicio": 9.48,
+        "fin": 9.52
+      },
+      {
+        "texto": "tecnología",
+        "inicio": 9.56,
+        "fin": 10.32
+      },
+      {
+        "texto": "sin",
+        "inicio": 10.44,
+        "fin": 10.56
+      },
+      {
+        "texto": "rollos.",
+        "inicio": 10.64,
+        "fin": 11.36
+      },
+      {
+        "texto": "Síguenos",
+        "inicio": 11.4,
+        "fin": 11.76
+      },
+      {
+        "texto": "para",
+        "inicio": 11.84,
+        "fin": 11.92
+      },
+      {
+        "texto": "más.",
+        "inicio": 11.96,
+        "fin": 12.4
+      }
+    ]
+  ]
+}

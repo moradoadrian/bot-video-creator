@@ -1,0 +1,164 @@
+{
+  "slug": "tesla-entrega-su-primer-cybercab-sin-volante",
+  "tema": "Tesla entrega su primer Cybercab sin volante a un comprador privado en Austin",
+  "gancho": {
+    "titulo": "¡Un Tesla llegó solito!",
+    "narracion": "Un Cybercab sin volante manejó solo desde la fábrica hasta la casa de su dueño. Y todo empezó por una apuesta: si Tesla ganaba, un youtuber se rapaba la cabeza.",
+    "visual": {
+      "tipo": "versus",
+      "lados": [
+        {
+          "texto": "Tesla",
+          "detalle": "Cybercab sin volante",
+          "icono": "rayo",
+          "clave": "Cybercab"
+        },
+        {
+          "texto": "MKBHD",
+          "detalle": "Apuesta: rapar su cabeza",
+          "icono": "usuario",
+          "clave": "youtuber"
+        }
+      ]
+    }
+  },
+  "cierre": {
+    "titulo": "¿Te subirías?",
+    "narracion": "Un coche sin volante, pero con tantas restricciones. Dime en los comentarios: ¿te subirías a un Cybercab o todavía no? Soy DevMorado, y aquí te explico la tecnología sin rollos. Síguenos para más."
+  },
+  "descripcion": "Según The Verge, un Tesla Cybercab sin volante llegó solo a la casa de su comprador en Austin, en la primera entrega de este tipo a un particular. Te cuento las restricciones y la apuesta con MKBHD.",
+  "hashtags": [
+    "#tesla",
+    "#cybercab",
+    "#autonomos",
+    "#mkbhd",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué pasó?",
+      "narracion": "Según The Verge, un Cybercab llegó por su cuenta a la casa del agente inmobiliario Matt Holm, en Austin, Texas. Tesla lo llama la primera entrega de un vehículo totalmente autónomo a un comprador privado.",
+      "visual": {
+        "tipo": "titular",
+        "medio": "The Verge",
+        "titular": "Tesla entrega el primer Cybercab sin volante a un comprador privado",
+        "resumen": "Se manejó solo desde la Gigafactory hasta la casa de su dueño en Austin.",
+        "clave": "The Verge",
+        "subrayar": "primer Cybercab sin volante",
+        "claveSubrayar": "primera entrega"
+      }
+    },
+    {
+      "titulo": "La apuesta",
+      "narracion": "Tesla corría contra el reloj. Marques Brownlee, MKBHD, dijo que se rapaba la cabeza si Tesla entregaba un Cybercab a un dueño privado por menos de treinta mil dólares antes de dos mil veintisiete.",
+      "visual": {
+        "tipo": "cifra",
+        "valor": 29995,
+        "decimales": 0,
+        "prefijo": "$",
+        "sufijo": "",
+        "texto": "Precio del Cybercab",
+        "detalle": "Apuesta: menos de $30,000 antes de 2027",
+        "clave": "treinta mil dólares"
+      },
+      "impacto": {
+        "frase": "se rapaba la cabeza",
+        "resaltar": "rapaba"
+      }
+    },
+    {
+      "titulo": "Las letras chiquitas",
+      "narracion": "Ojo: es un auto de dos asientos, sin controles tradicionales. Necesita una suscripción de doscientos noventa y nueve dólares al mes, solo opera en el área del robotaxi de Tesla y no se puede revender.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          {
+            "texto": "Dos asientos",
+            "detalle": "Sin controles tradicionales",
+            "icono": "pantalla",
+            "clave": "dos asientos"
+          },
+          {
+            "texto": "$299 al mes",
+            "detalle": "Suscripción de autonomía",
+            "icono": "carrito",
+            "clave": "doscientos noventa y nueve dólares"
+          },
+          {
+            "texto": "Zona limitada",
+            "detalle": "Área del robotaxi",
+            "icono": "antena",
+            "clave": "área del robotaxi"
+          },
+          {
+            "texto": "No se revende",
+            "detalle": "Según The Verge",
+            "icono": "candado",
+            "clave": "revender"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Uso comercial",
+      "narracion": "La promesa era que el auto ganara dinero solo mientras duermes. Pero el contrato inicial lo limita a uso personal: nada de Uber, DoorDash ni la red de robotaxis de Tesla. Holm dijo en X que llevará clientes, y no respondió si tiene permiso.",
+      "visual": {
+        "tipo": "versus",
+        "lados": [
+          {
+            "texto": "La promesa",
+            "detalle": "Ganar dinero solo",
+            "icono": "carrito",
+            "clave": "ganara dinero"
+          },
+          {
+            "texto": "El contrato",
+            "detalle": "Solo uso personal",
+            "icono": "candado",
+            "clave": "uso personal"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "nada de Uber",
+        "resaltar": "Uber"
+      }
+    },
+    {
+      "titulo": "¿Qué sigue?",
+      "narracion": "Según The Verge, no está claro cuántas personas recibieron invitación para comprar uno. Los dos compradores identificados son Holm y Brownlee, quien espera el suyo la próxima semana. Aún quedan muchas dudas.",
+      "visual": {
+        "tipo": "recorrido",
+        "pasos": [
+          {
+            "texto": "Matt Holm",
+            "detalle": "Ya recibió el suyo",
+            "icono": "check",
+            "clave": "Holm"
+          },
+          {
+            "texto": "Brownlee",
+            "detalle": "Entrega la próxima semana",
+            "icono": "reloj",
+            "clave": "próxima semana"
+          },
+          {
+            "texto": "Dudas",
+            "detalle": "Sin respuestas aún",
+            "icono": "alerta",
+            "clave": "dudas"
+          }
+        ]
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 23 dic 2026",
+  "portada": {
+    "titulo": "Cybercab llegó solito",
+    "frase": "Sin volante y con letras chiquitas"
+  }
+}

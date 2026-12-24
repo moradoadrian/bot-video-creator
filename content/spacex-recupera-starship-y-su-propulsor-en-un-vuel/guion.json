@@ -1,0 +1,158 @@
+{
+  "slug": "spacex-recupera-starship-y-su-propulsor-en-un-vuel",
+  "tema": "SpaceX recupera Starship y su propulsor en un mismo vuelo: el vuelo 16 hace historia",
+  "gancho": {
+    "titulo": "¡SpaceX hizo historia!",
+    "narracion": "SpaceX recuperó las dos partes de Starship en un mismo vuelo, y las atrapó en el aire con brazos gigantes. Te cuento.",
+    "visual": {
+      "tipo": "versus",
+      "lados": [
+        {
+          "texto": "Propulsor",
+          "detalle": "Primera etapa",
+          "icono": "rayo",
+          "clave": "dos partes"
+        },
+        {
+          "texto": "Nave",
+          "detalle": "Segunda etapa",
+          "icono": "avion",
+          "clave": "atrapó en el aire"
+        }
+      ]
+    }
+  },
+  "cierre": {
+    "titulo": "¿Ya es rutina espacial?",
+    "narracion": "Dime en los comentarios: ¿crees que SpaceX logre repetirlo en Florida? Aquí te explico la tecnología sin rollos. Síguenos para no perderte el siguiente lanzamiento."
+  },
+  "descripcion": "Según Xataka, el vuelo 16 de Starship recuperó propulsor y nave en un mismo vuelo, además de desplegar 24 satélites V3 de Starlink. Te cuento por qué importa y qué sigue.",
+  "hashtags": [
+    "#spacex",
+    "#starship",
+    "#espacio",
+    "#starlink",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué pasó?",
+      "narracion": "Según Xataka, el vuelo dieciséis de Starship cumplió sus tres objetivos: recuperar el propulsor, desplegar los veinticuatro satélites V3 de Starlink que llevaba y recuperar también la nave.",
+      "visual": {
+        "tipo": "titular",
+        "medio": "Xataka",
+        "titular": "SpaceX lo ha conseguido: Starship recupera sus dos etapas en un mismo vuelo",
+        "clave": "Xataka",
+        "subrayar": "recupera sus dos etapas",
+        "claveSubrayar": "recuperar el propulsor"
+      }
+    },
+    {
+      "titulo": "Atrapados en el aire",
+      "narracion": "Las dos etapas se cazaron en el aire con los brazos de la torre Mechazilla. Xataka lo describe como una muestra de lo que será rutina para el cohete más grande del mundo.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          {
+            "src": "noticias/spacex-recupera-starship-y-su-propulsor-en-un-vuel/foto-1.jpg",
+            "texto": "Torre Mechazilla",
+            "detalle": "Brazos que atrapan",
+            "foco": {
+              "x": 50,
+              "y": 45,
+              "zoom": 1.35,
+              "etiqueta": "Atrapado al vuelo"
+            }
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "será rutina",
+        "resaltar": "rutina"
+      }
+    },
+    {
+      "titulo": "Antes y ahora",
+      "narracion": "El propulsor Super Heavy ya se había recuperado en varios vuelos anteriores. La nave, la Ship cuarenta y tres, solo en el vuelo quince. Esta vez se lograron las dos juntas, aunque en otro vuelo hubo explosión controlada.",
+      "visual": {
+        "tipo": "timeline",
+        "titulo": "Recuperaciones",
+        "hitos": [
+          {
+            "fecha": "Antes",
+            "texto": "Super Heavy recuperado",
+            "detalle": "En varios vuelos anteriores",
+            "clave": "varios vuelos anteriores"
+          },
+          {
+            "fecha": "Vuelo 15",
+            "texto": "Ship 43 recuperada",
+            "detalle": "La segunda etapa",
+            "clave": "vuelo quince"
+          },
+          {
+            "fecha": "Vuelo 16",
+            "texto": "Las dos etapas",
+            "detalle": "En un mismo vuelo",
+            "clave": "las dos juntas"
+          }
+        ],
+        "destacar": 2
+      }
+    },
+    {
+      "titulo": "¿Por qué importa?",
+      "narracion": "SpaceX dice que quiere llegar a diez mil despegues de Starship al año. Si se confirma que son reutilizables, no habrá que fabricar piezas nuevas cada vez. Eso abarata costos y permite lanzar más seguido.",
+      "visual": {
+        "tipo": "cifra",
+        "valor": 10000,
+        "decimales": 0,
+        "prefijo": "",
+        "sufijo": "",
+        "texto": "Despegues al año",
+        "detalle": "Meta declarada por SpaceX",
+        "clave": "diez mil"
+      },
+      "impacto": {
+        "frase": "abarata costos",
+        "resaltar": "abarata"
+      }
+    },
+    {
+      "titulo": "¿Qué sigue?",
+      "narracion": "Primero hay que comprobar que las etapas sí se pueden reutilizar. Después, el vuelo diecisiete será el primero desde Florida y no desde Texas. La meta: repetir la hazaña de recuperar las dos etapas.",
+      "visual": {
+        "tipo": "recorrido",
+        "pasos": [
+          {
+            "texto": "Comprobar reuso",
+            "detalle": "Revisar las etapas",
+            "icono": "check",
+            "clave": "comprobar"
+          },
+          {
+            "texto": "Vuelo 17",
+            "detalle": "Primero desde Florida",
+            "icono": "torre",
+            "clave": "Florida"
+          },
+          {
+            "texto": "Repetir hazaña",
+            "detalle": "Recuperar las dos etapas",
+            "icono": "rayo",
+            "clave": "repetir"
+          }
+        ]
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 22 dic 2026",
+  "portada": {
+    "titulo": "SpaceX recupera todo Starship",
+    "frase": "Las dos etapas, en un solo vuelo"
+  }
+}

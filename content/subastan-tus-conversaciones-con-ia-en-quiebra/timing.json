@@ -1,0 +1,1123 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    9.25,
+    13.01,
+    12.51,
+    14.76,
+    12.67,
+    11,
+    10.45
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "Character.AI",
+        "inicio": 0,
+        "fin": 1.36
+      },
+      {
+        "texto": "quebró,",
+        "inicio": 1.44,
+        "fin": 2.24
+      },
+      {
+        "texto": "y",
+        "inicio": 2.28,
+        "fin": 2.32
+      },
+      {
+        "texto": "tus",
+        "inicio": 2.36,
+        "fin": 2.48
+      },
+      {
+        "texto": "conversaciones",
+        "inicio": 2.56,
+        "fin": 3.12
+      },
+      {
+        "texto": "con",
+        "inicio": 3.16,
+        "fin": 3.2
+      },
+      {
+        "texto": "sus",
+        "inicio": 3.28,
+        "fin": 3.44
+      },
+      {
+        "texto": "chatbots",
+        "inicio": 3.52,
+        "fin": 4
+      },
+      {
+        "texto": "salieron",
+        "inicio": 4.08,
+        "fin": 4.4
+      },
+      {
+        "texto": "a",
+        "inicio": 4.44,
+        "fin": 4.48
+      },
+      {
+        "texto": "subasta",
+        "inicio": 4.56,
+        "fin": 4.96
+      },
+      {
+        "texto": "como",
+        "inicio": 5.04,
+        "fin": 5.2
+      },
+      {
+        "texto": "si",
+        "inicio": 5.24,
+        "fin": 5.28
+      },
+      {
+        "texto": "fueran",
+        "inicio": 5.36,
+        "fin": 5.6
+      },
+      {
+        "texto": "un",
+        "inicio": 5.64,
+        "fin": 5.68
+      },
+      {
+        "texto": "activo",
+        "inicio": 5.92,
+        "fin": 6.16
+      },
+      {
+        "texto": "más",
+        "inicio": 6.24,
+        "fin": 6.4
+      },
+      {
+        "texto": "de",
+        "inicio": 6.44,
+        "fin": 6.48
+      },
+      {
+        "texto": "la",
+        "inicio": 6.56,
+        "fin": 6.6
+      },
+      {
+        "texto": "empresa.",
+        "inicio": 6.64,
+        "fin": 7.4
+      },
+      {
+        "texto": "Sí,",
+        "inicio": 7.76,
+        "fin": 8.24
+      },
+      {
+        "texto": "leíste",
+        "inicio": 8.32,
+        "fin": 8.72
+      },
+      {
+        "texto": "bien.",
+        "inicio": 8.8,
+        "fin": 9.2
+      }
+    ],
+    [
+      {
+        "texto": "Según",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "Wired",
+        "inicio": 0.48,
+        "fin": 0.8
+      },
+      {
+        "texto": "en",
+        "inicio": 0.84,
+        "fin": 0.88
+      },
+      {
+        "texto": "español,",
+        "inicio": 0.96,
+        "fin": 1.84
+      },
+      {
+        "texto": "Character",
+        "inicio": 1.92,
+        "fin": 2.24
+      },
+      {
+        "texto": "Technologies,",
+        "inicio": 2.32,
+        "fin": 3.28
+      },
+      {
+        "texto": "la",
+        "inicio": 3.36,
+        "fin": 3.4
+      },
+      {
+        "texto": "empresa",
+        "inicio": 3.44,
+        "fin": 3.84
+      },
+      {
+        "texto": "detrás",
+        "inicio": 3.92,
+        "fin": 4.16
+      },
+      {
+        "texto": "de",
+        "inicio": 4.24,
+        "fin": 4.4
+      },
+      {
+        "texto": "Character.AI,",
+        "inicio": 4.6,
+        "fin": 6.12
+      },
+      {
+        "texto": "se",
+        "inicio": 6.16,
+        "fin": 6.24
+      },
+      {
+        "texto": "declaró",
+        "inicio": 6.4,
+        "fin": 6.6
+      },
+      {
+        "texto": "en",
+        "inicio": 6.64,
+        "fin": 6.8
+      },
+      {
+        "texto": "quiebra",
+        "inicio": 6.84,
+        "fin": 7.12
+      },
+      {
+        "texto": "en",
+        "inicio": 7.16,
+        "fin": 7.2
+      },
+      {
+        "texto": "octubre",
+        "inicio": 7.28,
+        "fin": 7.76
+      },
+      {
+        "texto": "de",
+        "inicio": 7.8,
+        "fin": 7.84
+      },
+      {
+        "texto": "dos",
+        "inicio": 7.92,
+        "fin": 8.08
+      },
+      {
+        "texto": "mil",
+        "inicio": 8.16,
+        "fin": 8.24
+      },
+      {
+        "texto": "veintiséis.",
+        "inicio": 8.28,
+        "fin": 9.64
+      },
+      {
+        "texto": "Si",
+        "inicio": 9.68,
+        "fin": 9.76
+      },
+      {
+        "texto": "no",
+        "inicio": 9.8,
+        "fin": 9.84
+      },
+      {
+        "texto": "encuentra",
+        "inicio": 9.92,
+        "fin": 10.24
+      },
+      {
+        "texto": "comprador,",
+        "inicio": 10.32,
+        "fin": 11.08
+      },
+      {
+        "texto": "la",
+        "inicio": 11.12,
+        "fin": 11.2
+      },
+      {
+        "texto": "plataforma",
+        "inicio": 11.24,
+        "fin": 11.84
+      },
+      {
+        "texto": "cierra.",
+        "inicio": 11.92,
+        "fin": 13.04
+      }
+    ],
+    [
+      {
+        "texto": "En",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "la",
+        "inicio": 0.16,
+        "fin": 0.24
+      },
+      {
+        "texto": "subasta,",
+        "inicio": 0.36,
+        "fin": 1
+      },
+      {
+        "texto": "Smirks",
+        "inicio": 1.04,
+        "fin": 1.36
+      },
+      {
+        "texto": "and",
+        "inicio": 1.44,
+        "fin": 1.6
+      },
+      {
+        "texto": "Pangs",
+        "inicio": 1.64,
+        "fin": 2
+      },
+      {
+        "texto": "se",
+        "inicio": 2.08,
+        "fin": 2.12
+      },
+      {
+        "texto": "adjudicó",
+        "inicio": 2.16,
+        "fin": 2.6
+      },
+      {
+        "texto": "los",
+        "inicio": 2.64,
+        "fin": 2.72
+      },
+      {
+        "texto": "servicios",
+        "inicio": 2.84,
+        "fin": 3.2
+      },
+      {
+        "texto": "para",
+        "inicio": 3.28,
+        "fin": 3.36
+      },
+      {
+        "texto": "el",
+        "inicio": 3.44,
+        "fin": 3.52
+      },
+      {
+        "texto": "público",
+        "inicio": 3.56,
+        "fin": 3.84
+      },
+      {
+        "texto": "general",
+        "inicio": 3.92,
+        "fin": 4.4
+      },
+      {
+        "texto": "por",
+        "inicio": 4.48,
+        "fin": 4.56
+      },
+      {
+        "texto": "más",
+        "inicio": 4.6,
+        "fin": 4.72
+      },
+      {
+        "texto": "de",
+        "inicio": 4.8,
+        "fin": 4.88
+      },
+      {
+        "texto": "treinta",
+        "inicio": 4.96,
+        "fin": 5.28
+      },
+      {
+        "texto": "y",
+        "inicio": 5.36,
+        "fin": 5.44
+      },
+      {
+        "texto": "dos",
+        "inicio": 5.56,
+        "fin": 5.68
+      },
+      {
+        "texto": "millones",
+        "inicio": 5.76,
+        "fin": 6.16
+      },
+      {
+        "texto": "de",
+        "inicio": 6.2,
+        "fin": 6.24
+      },
+      {
+        "texto": "dólares.",
+        "inicio": 6.28,
+        "fin": 7.493
+      },
+      {
+        "texto": "Una",
+        "inicio": 7.547,
+        "fin": 7.6
+      },
+      {
+        "texto": "filial",
+        "inicio": 7.68,
+        "fin": 7.92
+      },
+      {
+        "texto": "de",
+        "inicio": 7.96,
+        "fin": 8
+      },
+      {
+        "texto": "Disney",
+        "inicio": 8.08,
+        "fin": 8.48
+      },
+      {
+        "texto": "fue",
+        "inicio": 8.533,
+        "fin": 8.64
+      },
+      {
+        "texto": "seleccionada",
+        "inicio": 8.68,
+        "fin": 9.2
+      },
+      {
+        "texto": "por",
+        "inicio": 9.28,
+        "fin": 9.36
+      },
+      {
+        "texto": "una",
+        "inicio": 9.48,
+        "fin": 9.6
+      },
+      {
+        "texto": "parte",
+        "inicio": 9.68,
+        "fin": 9.84
+      },
+      {
+        "texto": "de",
+        "inicio": 9.88,
+        "fin": 9.92
+      },
+      {
+        "texto": "los",
+        "inicio": 10,
+        "fin": 10.08
+      },
+      {
+        "texto": "activos,",
+        "inicio": 10.24,
+        "fin": 10.8
+      },
+      {
+        "texto": "por",
+        "inicio": 10.88,
+        "fin": 10.96
+      },
+      {
+        "texto": "veinte",
+        "inicio": 11,
+        "fin": 11.28
+      },
+      {
+        "texto": "millones.",
+        "inicio": 11.4,
+        "fin": 12.56
+      }
+    ],
+    [
+      {
+        "texto": "El",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "plan",
+        "inicio": 0.24,
+        "fin": 0.32
+      },
+      {
+        "texto": "de",
+        "inicio": 0.36,
+        "fin": 0.4
+      },
+      {
+        "texto": "venta",
+        "inicio": 0.48,
+        "fin": 0.88
+      },
+      {
+        "texto": "incluía",
+        "inicio": 0.96,
+        "fin": 1.36
+      },
+      {
+        "texto": "historiales",
+        "inicio": 1.44,
+        "fin": 2
+      },
+      {
+        "texto": "de",
+        "inicio": 2.08,
+        "fin": 2.16
+      },
+      {
+        "texto": "chat",
+        "inicio": 2.24,
+        "fin": 2.48
+      },
+      {
+        "texto": "de",
+        "inicio": 2.56,
+        "fin": 2.64
+      },
+      {
+        "texto": "más",
+        "inicio": 2.68,
+        "fin": 2.8
+      },
+      {
+        "texto": "de",
+        "inicio": 2.88,
+        "fin": 2.96
+      },
+      {
+        "texto": "veintiún",
+        "inicio": 3,
+        "fin": 3.6
+      },
+      {
+        "texto": "millones",
+        "inicio": 3.76,
+        "fin": 4.16
+      },
+      {
+        "texto": "de",
+        "inicio": 4.24,
+        "fin": 4.32
+      },
+      {
+        "texto": "cuentas",
+        "inicio": 4.36,
+        "fin": 4.64
+      },
+      {
+        "texto": "estadounidenses.",
+        "inicio": 4.72,
+        "fin": 6.347
+      },
+      {
+        "texto": "Más",
+        "inicio": 6.373,
+        "fin": 6.48
+      },
+      {
+        "texto": "de",
+        "inicio": 6.6,
+        "fin": 6.72
+      },
+      {
+        "texto": "dos",
+        "inicio": 6.84,
+        "fin": 6.96
+      },
+      {
+        "texto": "millones",
+        "inicio": 7.04,
+        "fin": 7.68
+      },
+      {
+        "texto": "eran",
+        "inicio": 7.76,
+        "fin": 7.92
+      },
+      {
+        "texto": "de",
+        "inicio": 7.96,
+        "fin": 8
+      },
+      {
+        "texto": "menores.",
+        "inicio": 8.12,
+        "fin": 9.24
+      },
+      {
+        "texto": "Según",
+        "inicio": 9.28,
+        "fin": 9.52
+      },
+      {
+        "texto": "fiscales,",
+        "inicio": 9.56,
+        "fin": 10.293
+      },
+      {
+        "texto": "hay",
+        "inicio": 10.347,
+        "fin": 10.4
+      },
+      {
+        "texto": "temas",
+        "inicio": 10.48,
+        "fin": 10.64
+      },
+      {
+        "texto": "de",
+        "inicio": 10.68,
+        "fin": 10.72
+      },
+      {
+        "texto": "salud",
+        "inicio": 10.8,
+        "fin": 11.04
+      },
+      {
+        "texto": "mental,",
+        "inicio": 11.4,
+        "fin": 11.84
+      },
+      {
+        "texto": "relaciones",
+        "inicio": 11.92,
+        "fin": 12.56
+      },
+      {
+        "texto": "y",
+        "inicio": 12.64,
+        "fin": 12.72
+      },
+      {
+        "texto": "sufrimiento",
+        "inicio": 12.8,
+        "fin": 13.28
+      },
+      {
+        "texto": "emocional.",
+        "inicio": 13.36,
+        "fin": 14.8
+      }
+    ],
+    [
+      {
+        "texto": "Cuarenta",
+        "inicio": 0,
+        "fin": 0.28
+      },
+      {
+        "texto": "y",
+        "inicio": 0.32,
+        "fin": 0.36
+      },
+      {
+        "texto": "dos",
+        "inicio": 0.4,
+        "fin": 0.48
+      },
+      {
+        "texto": "fiscales",
+        "inicio": 0.56,
+        "fin": 0.96
+      },
+      {
+        "texto": "generales",
+        "inicio": 1.04,
+        "fin": 1.52
+      },
+      {
+        "texto": "de",
+        "inicio": 1.6,
+        "fin": 1.68
+      },
+      {
+        "texto": "cuarenta",
+        "inicio": 1.72,
+        "fin": 2.04
+      },
+      {
+        "texto": "y",
+        "inicio": 2.08,
+        "fin": 2.16
+      },
+      {
+        "texto": "un",
+        "inicio": 2.2,
+        "fin": 2.24
+      },
+      {
+        "texto": "estados",
+        "inicio": 2.32,
+        "fin": 2.8
+      },
+      {
+        "texto": "y",
+        "inicio": 2.88,
+        "fin": 2.96
+      },
+      {
+        "texto": "Washington",
+        "inicio": 3.04,
+        "fin": 3.52
+      },
+      {
+        "texto": "DC",
+        "inicio": 3.6,
+        "fin": 4.08
+      },
+      {
+        "texto": "se",
+        "inicio": 4.16,
+        "fin": 4.24
+      },
+      {
+        "texto": "opusieron.",
+        "inicio": 4.4,
+        "fin": 5.547
+      },
+      {
+        "texto": "La",
+        "inicio": 5.573,
+        "fin": 5.6
+      },
+      {
+        "texto": "empresa",
+        "inicio": 5.8,
+        "fin": 6
+      },
+      {
+        "texto": "dice",
+        "inicio": 6.12,
+        "fin": 6.24
+      },
+      {
+        "texto": "que",
+        "inicio": 6.28,
+        "fin": 6.32
+      },
+      {
+        "texto": "las",
+        "inicio": 6.4,
+        "fin": 6.56
+      },
+      {
+        "texto": "cuentas",
+        "inicio": 6.64,
+        "fin": 6.88
+      },
+      {
+        "texto": "de",
+        "inicio": 6.92,
+        "fin": 6.96
+      },
+      {
+        "texto": "menores",
+        "inicio": 7.08,
+        "fin": 7.52
+      },
+      {
+        "texto": "no",
+        "inicio": 7.6,
+        "fin": 7.76
+      },
+      {
+        "texto": "se",
+        "inicio": 7.8,
+        "fin": 7.84
+      },
+      {
+        "texto": "cederán.",
+        "inicio": 7.92,
+        "fin": 8.84
+      },
+      {
+        "texto": "Los",
+        "inicio": 8.88,
+        "fin": 9.04
+      },
+      {
+        "texto": "chats",
+        "inicio": 9.08,
+        "fin": 9.28
+      },
+      {
+        "texto": "de",
+        "inicio": 9.32,
+        "fin": 9.36
+      },
+      {
+        "texto": "adultos",
+        "inicio": 9.56,
+        "fin": 10
+      },
+      {
+        "texto": "sí",
+        "inicio": 10.08,
+        "fin": 10.2
+      },
+      {
+        "texto": "se",
+        "inicio": 10.24,
+        "fin": 10.32
+      },
+      {
+        "texto": "cederían",
+        "inicio": 10.4,
+        "fin": 10.96
+      },
+      {
+        "texto": "si",
+        "inicio": 11,
+        "fin": 11.04
+      },
+      {
+        "texto": "el",
+        "inicio": 11.12,
+        "fin": 11.2
+      },
+      {
+        "texto": "tribunal",
+        "inicio": 11.28,
+        "fin": 11.6
+      },
+      {
+        "texto": "lo",
+        "inicio": 11.653,
+        "fin": 11.707
+      },
+      {
+        "texto": "aprueba.",
+        "inicio": 11.76,
+        "fin": 12.72
+      }
+    ],
+    [
+      {
+        "texto": "Ambas",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "ventas",
+        "inicio": 0.32,
+        "fin": 0.64
+      },
+      {
+        "texto": "necesitan",
+        "inicio": 0.68,
+        "fin": 1.12
+      },
+      {
+        "texto": "aprobación",
+        "inicio": 1.2,
+        "fin": 1.68
+      },
+      {
+        "texto": "del",
+        "inicio": 1.72,
+        "fin": 1.76
+      },
+      {
+        "texto": "tribunal,",
+        "inicio": 1.84,
+        "fin": 2.6
+      },
+      {
+        "texto": "y",
+        "inicio": 2.64,
+        "fin": 2.68
+      },
+      {
+        "texto": "la",
+        "inicio": 2.72,
+        "fin": 2.88
+      },
+      {
+        "texto": "empresa",
+        "inicio": 3.04,
+        "fin": 3.2
+      },
+      {
+        "texto": "prevé",
+        "inicio": 3.28,
+        "fin": 3.52
+      },
+      {
+        "texto": "cerrarlas",
+        "inicio": 3.64,
+        "fin": 4
+      },
+      {
+        "texto": "alrededor",
+        "inicio": 4.08,
+        "fin": 4.64
+      },
+      {
+        "texto": "del",
+        "inicio": 4.72,
+        "fin": 4.8
+      },
+      {
+        "texto": "treinta",
+        "inicio": 4.84,
+        "fin": 5.12
+      },
+      {
+        "texto": "y",
+        "inicio": 5.16,
+        "fin": 5.2
+      },
+      {
+        "texto": "uno",
+        "inicio": 5.28,
+        "fin": 5.36
+      },
+      {
+        "texto": "de",
+        "inicio": 5.44,
+        "fin": 5.52
+      },
+      {
+        "texto": "diciembre.",
+        "inicio": 5.56,
+        "fin": 6.84
+      },
+      {
+        "texto": "La",
+        "inicio": 6.88,
+        "fin": 6.96
+      },
+      {
+        "texto": "gran",
+        "inicio": 7.04,
+        "fin": 7.2
+      },
+      {
+        "texto": "duda",
+        "inicio": 7.28,
+        "fin": 7.52
+      },
+      {
+        "texto": "sigue",
+        "inicio": 7.6,
+        "fin": 7.72
+      },
+      {
+        "texto": "abierta:",
+        "inicio": 7.76,
+        "fin": 8.68
+      },
+      {
+        "texto": "quién",
+        "inicio": 8.72,
+        "fin": 8.96
+      },
+      {
+        "texto": "protege",
+        "inicio": 9.08,
+        "fin": 9.44
+      },
+      {
+        "texto": "lo",
+        "inicio": 9.48,
+        "fin": 9.52
+      },
+      {
+        "texto": "que",
+        "inicio": 9.6,
+        "fin": 9.68
+      },
+      {
+        "texto": "confiaste.",
+        "inicio": 9.8,
+        "fin": 11.04
+      }
+    ],
+    [
+      {
+        "texto": "Dime",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "en",
+        "inicio": 0.28,
+        "fin": 0.32
+      },
+      {
+        "texto": "los",
+        "inicio": 0.4,
+        "fin": 0.48
+      },
+      {
+        "texto": "comentarios:",
+        "inicio": 0.56,
+        "fin": 1.52
+      },
+      {
+        "texto": "¿te",
+        "inicio": 1.573,
+        "fin": 1.68
+      },
+      {
+        "texto": "preocupa",
+        "inicio": 1.72,
+        "fin": 2.08
+      },
+      {
+        "texto": "lo",
+        "inicio": 2.16,
+        "fin": 2.24
+      },
+      {
+        "texto": "que",
+        "inicio": 2.28,
+        "fin": 2.32
+      },
+      {
+        "texto": "le",
+        "inicio": 2.4,
+        "fin": 2.48
+      },
+      {
+        "texto": "cuentas",
+        "inicio": 2.56,
+        "fin": 2.88
+      },
+      {
+        "texto": "a",
+        "inicio": 2.92,
+        "fin": 2.96
+      },
+      {
+        "texto": "una",
+        "inicio": 3.04,
+        "fin": 3.2
+      },
+      {
+        "texto": "IA,",
+        "inicio": 3.28,
+        "fin": 3.88
+      },
+      {
+        "texto": "o",
+        "inicio": 3.92,
+        "fin": 4.24
+      },
+      {
+        "texto": "ya",
+        "inicio": 4.32,
+        "fin": 4.4
+      },
+      {
+        "texto": "lo",
+        "inicio": 4.48,
+        "fin": 4.56
+      },
+      {
+        "texto": "piensas",
+        "inicio": 4.6,
+        "fin": 4.88
+      },
+      {
+        "texto": "dos",
+        "inicio": 4.96,
+        "fin": 5.12
+      },
+      {
+        "texto": "veces?",
+        "inicio": 5.2,
+        "fin": 6.133
+      },
+      {
+        "texto": "Aquí",
+        "inicio": 6.187,
+        "fin": 6.28
+      },
+      {
+        "texto": "te",
+        "inicio": 6.32,
+        "fin": 6.36
+      },
+      {
+        "texto": "explico",
+        "inicio": 6.4,
+        "fin": 6.72
+      },
+      {
+        "texto": "la",
+        "inicio": 6.76,
+        "fin": 6.8
+      },
+      {
+        "texto": "tecnología",
+        "inicio": 6.88,
+        "fin": 7.52
+      },
+      {
+        "texto": "sin",
+        "inicio": 7.6,
+        "fin": 7.76
+      },
+      {
+        "texto": "rollos.",
+        "inicio": 7.84,
+        "fin": 8.6
+      },
+      {
+        "texto": "Síguenos",
+        "inicio": 8.64,
+        "fin": 9.12
+      },
+      {
+        "texto": "para",
+        "inicio": 9.24,
+        "fin": 9.36
+      },
+      {
+        "texto": "más",
+        "inicio": 9.4,
+        "fin": 9.52
+      },
+      {
+        "texto": "noticias.",
+        "inicio": 9.64,
+        "fin": 10.48
+      }
+    ]
+  ]
+}

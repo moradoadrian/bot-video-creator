@@ -1,0 +1,1103 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    7.63,
+    12.51,
+    10.27,
+    14.29,
+    13.17,
+    13.4,
+    10.45
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "SpaceX",
+        "inicio": 0,
+        "fin": 0.64
+      },
+      {
+        "texto": "recuperó",
+        "inicio": 0.72,
+        "fin": 1.12
+      },
+      {
+        "texto": "las",
+        "inicio": 1.24,
+        "fin": 1.36
+      },
+      {
+        "texto": "dos",
+        "inicio": 1.44,
+        "fin": 1.6
+      },
+      {
+        "texto": "partes",
+        "inicio": 1.76,
+        "fin": 2
+      },
+      {
+        "texto": "de",
+        "inicio": 2.08,
+        "fin": 2.12
+      },
+      {
+        "texto": "Starship",
+        "inicio": 2.16,
+        "fin": 2.72
+      },
+      {
+        "texto": "en",
+        "inicio": 2.84,
+        "fin": 2.96
+      },
+      {
+        "texto": "un",
+        "inicio": 3.04,
+        "fin": 3.12
+      },
+      {
+        "texto": "mismo",
+        "inicio": 3.2,
+        "fin": 3.44
+      },
+      {
+        "texto": "vuelo,",
+        "inicio": 3.52,
+        "fin": 4.08
+      },
+      {
+        "texto": "y",
+        "inicio": 4.12,
+        "fin": 4.16
+      },
+      {
+        "texto": "las",
+        "inicio": 4.24,
+        "fin": 4.32
+      },
+      {
+        "texto": "atrapó",
+        "inicio": 4.4,
+        "fin": 4.68
+      },
+      {
+        "texto": "en",
+        "inicio": 4.72,
+        "fin": 4.76
+      },
+      {
+        "texto": "el",
+        "inicio": 4.8,
+        "fin": 4.88
+      },
+      {
+        "texto": "aire",
+        "inicio": 5,
+        "fin": 5.12
+      },
+      {
+        "texto": "con",
+        "inicio": 5.2,
+        "fin": 5.36
+      },
+      {
+        "texto": "brazos",
+        "inicio": 5.44,
+        "fin": 5.76
+      },
+      {
+        "texto": "gigantes.",
+        "inicio": 5.84,
+        "fin": 6.8
+      },
+      {
+        "texto": "Te",
+        "inicio": 7.04,
+        "fin": 7.12
+      },
+      {
+        "texto": "cuento.",
+        "inicio": 7.16,
+        "fin": 7.6
+      }
+    ],
+    [
+      {
+        "texto": "Según",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "Xataka,",
+        "inicio": 0.36,
+        "fin": 1.04
+      },
+      {
+        "texto": "el",
+        "inicio": 1.12,
+        "fin": 1.2
+      },
+      {
+        "texto": "vuelo",
+        "inicio": 1.24,
+        "fin": 1.44
+      },
+      {
+        "texto": "dieciséis",
+        "inicio": 1.52,
+        "fin": 2.04
+      },
+      {
+        "texto": "de",
+        "inicio": 2.08,
+        "fin": 2.16
+      },
+      {
+        "texto": "Starship",
+        "inicio": 2.24,
+        "fin": 2.8
+      },
+      {
+        "texto": "cumplió",
+        "inicio": 2.92,
+        "fin": 3.28
+      },
+      {
+        "texto": "sus",
+        "inicio": 3.4,
+        "fin": 3.52
+      },
+      {
+        "texto": "tres",
+        "inicio": 3.6,
+        "fin": 3.76
+      },
+      {
+        "texto": "objetivos:",
+        "inicio": 3.84,
+        "fin": 4.88
+      },
+      {
+        "texto": "recuperar",
+        "inicio": 4.96,
+        "fin": 5.36
+      },
+      {
+        "texto": "el",
+        "inicio": 5.44,
+        "fin": 5.52
+      },
+      {
+        "texto": "propulsor,",
+        "inicio": 5.64,
+        "fin": 6.48
+      },
+      {
+        "texto": "desplegar",
+        "inicio": 6.6,
+        "fin": 6.96
+      },
+      {
+        "texto": "los",
+        "inicio": 7.04,
+        "fin": 7.2
+      },
+      {
+        "texto": "veinticuatro",
+        "inicio": 7.24,
+        "fin": 7.84
+      },
+      {
+        "texto": "satélites",
+        "inicio": 7.92,
+        "fin": 8.48
+      },
+      {
+        "texto": "V3",
+        "inicio": 8.56,
+        "fin": 8.88
+      },
+      {
+        "texto": "de",
+        "inicio": 8.96,
+        "fin": 9.04
+      },
+      {
+        "texto": "Starlink",
+        "inicio": 9.12,
+        "fin": 9.6
+      },
+      {
+        "texto": "que",
+        "inicio": 9.68,
+        "fin": 9.76
+      },
+      {
+        "texto": "llevaba",
+        "inicio": 9.84,
+        "fin": 10.48
+      },
+      {
+        "texto": "y",
+        "inicio": 10.56,
+        "fin": 10.64
+      },
+      {
+        "texto": "recuperar",
+        "inicio": 10.76,
+        "fin": 11.2
+      },
+      {
+        "texto": "también",
+        "inicio": 11.24,
+        "fin": 11.52
+      },
+      {
+        "texto": "la",
+        "inicio": 11.56,
+        "fin": 11.6
+      },
+      {
+        "texto": "nave.",
+        "inicio": 11.68,
+        "fin": 12.56
+      }
+    ],
+    [
+      {
+        "texto": "Las",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "dos",
+        "inicio": 0.32,
+        "fin": 0.4
+      },
+      {
+        "texto": "etapas",
+        "inicio": 0.48,
+        "fin": 0.8
+      },
+      {
+        "texto": "se",
+        "inicio": 0.88,
+        "fin": 0.96
+      },
+      {
+        "texto": "cazaron",
+        "inicio": 1.04,
+        "fin": 1.36
+      },
+      {
+        "texto": "en",
+        "inicio": 1.4,
+        "fin": 1.44
+      },
+      {
+        "texto": "el",
+        "inicio": 1.52,
+        "fin": 1.6
+      },
+      {
+        "texto": "aire",
+        "inicio": 1.68,
+        "fin": 1.92
+      },
+      {
+        "texto": "con",
+        "inicio": 1.96,
+        "fin": 2
+      },
+      {
+        "texto": "los",
+        "inicio": 2.08,
+        "fin": 2.16
+      },
+      {
+        "texto": "brazos",
+        "inicio": 2.24,
+        "fin": 2.56
+      },
+      {
+        "texto": "de",
+        "inicio": 2.6,
+        "fin": 2.64
+      },
+      {
+        "texto": "la",
+        "inicio": 2.72,
+        "fin": 2.8
+      },
+      {
+        "texto": "torre",
+        "inicio": 2.88,
+        "fin": 3.04
+      },
+      {
+        "texto": "Mechazilla.",
+        "inicio": 3.12,
+        "fin": 4.52
+      },
+      {
+        "texto": "Xataka",
+        "inicio": 4.56,
+        "fin": 4.88
+      },
+      {
+        "texto": "lo",
+        "inicio": 4.92,
+        "fin": 4.96
+      },
+      {
+        "texto": "describe",
+        "inicio": 5.2,
+        "fin": 5.44
+      },
+      {
+        "texto": "como",
+        "inicio": 5.52,
+        "fin": 5.76
+      },
+      {
+        "texto": "una",
+        "inicio": 5.88,
+        "fin": 6
+      },
+      {
+        "texto": "muestra",
+        "inicio": 6.04,
+        "fin": 6.4
+      },
+      {
+        "texto": "de",
+        "inicio": 6.48,
+        "fin": 6.56
+      },
+      {
+        "texto": "lo",
+        "inicio": 6.6,
+        "fin": 6.64
+      },
+      {
+        "texto": "que",
+        "inicio": 6.72,
+        "fin": 6.8
+      },
+      {
+        "texto": "será",
+        "inicio": 6.88,
+        "fin": 7.04
+      },
+      {
+        "texto": "rutina",
+        "inicio": 7.12,
+        "fin": 7.6
+      },
+      {
+        "texto": "para",
+        "inicio": 7.68,
+        "fin": 7.76
+      },
+      {
+        "texto": "el",
+        "inicio": 7.84,
+        "fin": 7.92
+      },
+      {
+        "texto": "cohete",
+        "inicio": 7.96,
+        "fin": 8.4
+      },
+      {
+        "texto": "más",
+        "inicio": 8.44,
+        "fin": 8.64
+      },
+      {
+        "texto": "grande",
+        "inicio": 8.72,
+        "fin": 9.04
+      },
+      {
+        "texto": "del",
+        "inicio": 9.12,
+        "fin": 9.2
+      },
+      {
+        "texto": "mundo.",
+        "inicio": 9.24,
+        "fin": 10.32
+      }
+    ],
+    [
+      {
+        "texto": "El",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "propulsor",
+        "inicio": 0.28,
+        "fin": 0.64
+      },
+      {
+        "texto": "Super",
+        "inicio": 0.72,
+        "fin": 0.96
+      },
+      {
+        "texto": "Heavy",
+        "inicio": 1.04,
+        "fin": 1.44
+      },
+      {
+        "texto": "ya",
+        "inicio": 1.52,
+        "fin": 1.6
+      },
+      {
+        "texto": "se",
+        "inicio": 1.68,
+        "fin": 1.72
+      },
+      {
+        "texto": "había",
+        "inicio": 1.76,
+        "fin": 1.92
+      },
+      {
+        "texto": "recuperado",
+        "inicio": 2.04,
+        "fin": 2.48
+      },
+      {
+        "texto": "en",
+        "inicio": 2.56,
+        "fin": 2.64
+      },
+      {
+        "texto": "varios",
+        "inicio": 2.76,
+        "fin": 2.96
+      },
+      {
+        "texto": "vuelos",
+        "inicio": 3.04,
+        "fin": 3.28
+      },
+      {
+        "texto": "anteriores.",
+        "inicio": 3.44,
+        "fin": 4.587
+      },
+      {
+        "texto": "La",
+        "inicio": 4.613,
+        "fin": 4.64
+      },
+      {
+        "texto": "nave,",
+        "inicio": 4.72,
+        "fin": 5.28
+      },
+      {
+        "texto": "la",
+        "inicio": 5.36,
+        "fin": 5.44
+      },
+      {
+        "texto": "Ship",
+        "inicio": 5.52,
+        "fin": 5.68
+      },
+      {
+        "texto": "cuarenta",
+        "inicio": 5.76,
+        "fin": 6.027
+      },
+      {
+        "texto": "y",
+        "inicio": 6.053,
+        "fin": 6.08
+      },
+      {
+        "texto": "tres,",
+        "inicio": 6.16,
+        "fin": 6.68
+      },
+      {
+        "texto": "solo",
+        "inicio": 6.72,
+        "fin": 6.96
+      },
+      {
+        "texto": "en",
+        "inicio": 7,
+        "fin": 7.04
+      },
+      {
+        "texto": "el",
+        "inicio": 7.12,
+        "fin": 7.2
+      },
+      {
+        "texto": "vuelo",
+        "inicio": 7.253,
+        "fin": 7.44
+      },
+      {
+        "texto": "quince.",
+        "inicio": 7.52,
+        "fin": 8.6
+      },
+      {
+        "texto": "Esta",
+        "inicio": 8.64,
+        "fin": 8.88
+      },
+      {
+        "texto": "vez",
+        "inicio": 9,
+        "fin": 9.12
+      },
+      {
+        "texto": "se",
+        "inicio": 9.2,
+        "fin": 9.28
+      },
+      {
+        "texto": "lograron",
+        "inicio": 9.36,
+        "fin": 9.68
+      },
+      {
+        "texto": "las",
+        "inicio": 9.8,
+        "fin": 9.92
+      },
+      {
+        "texto": "dos",
+        "inicio": 10.04,
+        "fin": 10.16
+      },
+      {
+        "texto": "juntas,",
+        "inicio": 10.2,
+        "fin": 11
+      },
+      {
+        "texto": "aunque",
+        "inicio": 11.04,
+        "fin": 11.44
+      },
+      {
+        "texto": "en",
+        "inicio": 11.48,
+        "fin": 11.52
+      },
+      {
+        "texto": "otro",
+        "inicio": 11.6,
+        "fin": 11.76
+      },
+      {
+        "texto": "vuelo",
+        "inicio": 11.84,
+        "fin": 12.16
+      },
+      {
+        "texto": "hubo",
+        "inicio": 12.24,
+        "fin": 12.4
+      },
+      {
+        "texto": "explosión",
+        "inicio": 12.52,
+        "fin": 12.88
+      },
+      {
+        "texto": "controlada.",
+        "inicio": 12.96,
+        "fin": 14.32
+      }
+    ],
+    [
+      {
+        "texto": "SpaceX",
+        "inicio": 0,
+        "fin": 0.72
+      },
+      {
+        "texto": "dice",
+        "inicio": 0.84,
+        "fin": 0.96
+      },
+      {
+        "texto": "que",
+        "inicio": 1.04,
+        "fin": 1.12
+      },
+      {
+        "texto": "quiere",
+        "inicio": 1.2,
+        "fin": 1.36
+      },
+      {
+        "texto": "llegar",
+        "inicio": 1.44,
+        "fin": 1.76
+      },
+      {
+        "texto": "a",
+        "inicio": 1.84,
+        "fin": 1.92
+      },
+      {
+        "texto": "diez",
+        "inicio": 2.04,
+        "fin": 2.24
+      },
+      {
+        "texto": "mil",
+        "inicio": 2.32,
+        "fin": 2.48
+      },
+      {
+        "texto": "despegues",
+        "inicio": 2.6,
+        "fin": 2.96
+      },
+      {
+        "texto": "de",
+        "inicio": 3.04,
+        "fin": 3.12
+      },
+      {
+        "texto": "Starship",
+        "inicio": 3.2,
+        "fin": 3.68
+      },
+      {
+        "texto": "al",
+        "inicio": 3.76,
+        "fin": 3.84
+      },
+      {
+        "texto": "año.",
+        "inicio": 3.92,
+        "fin": 4.92
+      },
+      {
+        "texto": "Si",
+        "inicio": 4.96,
+        "fin": 5.04
+      },
+      {
+        "texto": "se",
+        "inicio": 5.08,
+        "fin": 5.12
+      },
+      {
+        "texto": "confirma",
+        "inicio": 5.2,
+        "fin": 5.52
+      },
+      {
+        "texto": "que",
+        "inicio": 5.6,
+        "fin": 5.68
+      },
+      {
+        "texto": "son",
+        "inicio": 5.76,
+        "fin": 5.84
+      },
+      {
+        "texto": "reutilizables,",
+        "inicio": 5.92,
+        "fin": 6.907
+      },
+      {
+        "texto": "no",
+        "inicio": 6.933,
+        "fin": 6.96
+      },
+      {
+        "texto": "habrá",
+        "inicio": 7.04,
+        "fin": 7.28
+      },
+      {
+        "texto": "que",
+        "inicio": 7.32,
+        "fin": 7.36
+      },
+      {
+        "texto": "fabricar",
+        "inicio": 7.44,
+        "fin": 7.84
+      },
+      {
+        "texto": "piezas",
+        "inicio": 7.92,
+        "fin": 8.16
+      },
+      {
+        "texto": "nuevas",
+        "inicio": 8.24,
+        "fin": 8.56
+      },
+      {
+        "texto": "cada",
+        "inicio": 8.6,
+        "fin": 8.72
+      },
+      {
+        "texto": "vez.",
+        "inicio": 8.8,
+        "fin": 9.56
+      },
+      {
+        "texto": "Eso",
+        "inicio": 9.6,
+        "fin": 9.84
+      },
+      {
+        "texto": "abarata",
+        "inicio": 9.92,
+        "fin": 10.32
+      },
+      {
+        "texto": "costos",
+        "inicio": 10.44,
+        "fin": 10.8
+      },
+      {
+        "texto": "y",
+        "inicio": 10.88,
+        "fin": 10.96
+      },
+      {
+        "texto": "permite",
+        "inicio": 11.08,
+        "fin": 11.36
+      },
+      {
+        "texto": "lanzar",
+        "inicio": 11.44,
+        "fin": 11.76
+      },
+      {
+        "texto": "más",
+        "inicio": 11.8,
+        "fin": 11.92
+      },
+      {
+        "texto": "seguido.",
+        "inicio": 12,
+        "fin": 13.2
+      }
+    ],
+    [
+      {
+        "texto": "Primero",
+        "inicio": 0,
+        "fin": 0.56
+      },
+      {
+        "texto": "hay",
+        "inicio": 0.64,
+        "fin": 0.72
+      },
+      {
+        "texto": "que",
+        "inicio": 0.76,
+        "fin": 0.8
+      },
+      {
+        "texto": "comprobar",
+        "inicio": 0.88,
+        "fin": 1.28
+      },
+      {
+        "texto": "que",
+        "inicio": 1.32,
+        "fin": 1.36
+      },
+      {
+        "texto": "las",
+        "inicio": 1.44,
+        "fin": 1.52
+      },
+      {
+        "texto": "etapas",
+        "inicio": 1.6,
+        "fin": 2.16
+      },
+      {
+        "texto": "sí",
+        "inicio": 2.24,
+        "fin": 2.4
+      },
+      {
+        "texto": "se",
+        "inicio": 2.48,
+        "fin": 2.64
+      },
+      {
+        "texto": "pueden",
+        "inicio": 2.693,
+        "fin": 2.88
+      },
+      {
+        "texto": "reutilizar.",
+        "inicio": 2.96,
+        "fin": 4.24
+      },
+      {
+        "texto": "Después,",
+        "inicio": 4.32,
+        "fin": 5
+      },
+      {
+        "texto": "el",
+        "inicio": 5.04,
+        "fin": 5.12
+      },
+      {
+        "texto": "vuelo",
+        "inicio": 5.16,
+        "fin": 5.36
+      },
+      {
+        "texto": "diecisiete",
+        "inicio": 5.44,
+        "fin": 6
+      },
+      {
+        "texto": "será",
+        "inicio": 6.08,
+        "fin": 6.2
+      },
+      {
+        "texto": "el",
+        "inicio": 6.24,
+        "fin": 6.32
+      },
+      {
+        "texto": "primero",
+        "inicio": 6.4,
+        "fin": 6.8
+      },
+      {
+        "texto": "desde",
+        "inicio": 6.88,
+        "fin": 7.04
+      },
+      {
+        "texto": "Florida",
+        "inicio": 7.32,
+        "fin": 7.6
+      },
+      {
+        "texto": "y",
+        "inicio": 7.68,
+        "fin": 7.76
+      },
+      {
+        "texto": "no",
+        "inicio": 7.84,
+        "fin": 7.92
+      },
+      {
+        "texto": "desde",
+        "inicio": 8,
+        "fin": 8.16
+      },
+      {
+        "texto": "Texas.",
+        "inicio": 8.24,
+        "fin": 9.16
+      },
+      {
+        "texto": "La",
+        "inicio": 9.2,
+        "fin": 9.24
+      },
+      {
+        "texto": "meta:",
+        "inicio": 9.28,
+        "fin": 10.04
+      },
+      {
+        "texto": "repetir",
+        "inicio": 10.08,
+        "fin": 10.56
+      },
+      {
+        "texto": "la",
+        "inicio": 10.64,
+        "fin": 10.72
+      },
+      {
+        "texto": "hazaña",
+        "inicio": 10.8,
+        "fin": 11.12
+      },
+      {
+        "texto": "de",
+        "inicio": 11.16,
+        "fin": 11.2
+      },
+      {
+        "texto": "recuperar",
+        "inicio": 11.28,
+        "fin": 11.76
+      },
+      {
+        "texto": "las",
+        "inicio": 11.84,
+        "fin": 12.08
+      },
+      {
+        "texto": "dos",
+        "inicio": 12.16,
+        "fin": 12.24
+      },
+      {
+        "texto": "etapas.",
+        "inicio": 12.32,
+        "fin": 13.44
+      }
+    ],
+    [
+      {
+        "texto": "Dime",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "en",
+        "inicio": 0.267,
+        "fin": 0.293
+      },
+      {
+        "texto": "los",
+        "inicio": 0.32,
+        "fin": 0.4
+      },
+      {
+        "texto": "comentarios:",
+        "inicio": 0.48,
+        "fin": 1.52
+      },
+      {
+        "texto": "¿crees",
+        "inicio": 1.573,
+        "fin": 1.76
+      },
+      {
+        "texto": "que",
+        "inicio": 1.8,
+        "fin": 1.84
+      },
+      {
+        "texto": "SpaceX",
+        "inicio": 1.92,
+        "fin": 2.56
+      },
+      {
+        "texto": "logre",
+        "inicio": 2.64,
+        "fin": 2.88
+      },
+      {
+        "texto": "repetirlo",
+        "inicio": 2.96,
+        "fin": 3.44
+      },
+      {
+        "texto": "en",
+        "inicio": 3.48,
+        "fin": 3.52
+      },
+      {
+        "texto": "Florida?",
+        "inicio": 3.72,
+        "fin": 4.72
+      },
+      {
+        "texto": "Aquí",
+        "inicio": 4.8,
+        "fin": 4.92
+      },
+      {
+        "texto": "te",
+        "inicio": 4.96,
+        "fin": 5
+      },
+      {
+        "texto": "explico",
+        "inicio": 5.04,
+        "fin": 5.36
+      },
+      {
+        "texto": "la",
+        "inicio": 5.44,
+        "fin": 5.52
+      },
+      {
+        "texto": "tecnología",
+        "inicio": 5.56,
+        "fin": 6.24
+      },
+      {
+        "texto": "sin",
+        "inicio": 6.36,
+        "fin": 6.48
+      },
+      {
+        "texto": "rollos.",
+        "inicio": 6.56,
+        "fin": 7.48
+      },
+      {
+        "texto": "Síguenos",
+        "inicio": 7.52,
+        "fin": 8
+      },
+      {
+        "texto": "para",
+        "inicio": 8.12,
+        "fin": 8.24
+      },
+      {
+        "texto": "no",
+        "inicio": 8.32,
+        "fin": 8.4
+      },
+      {
+        "texto": "perderte",
+        "inicio": 8.48,
+        "fin": 8.88
+      },
+      {
+        "texto": "el",
+        "inicio": 8.92,
+        "fin": 8.96
+      },
+      {
+        "texto": "siguiente",
+        "inicio": 9.04,
+        "fin": 9.44
+      },
+      {
+        "texto": "lanzamiento.",
+        "inicio": 9.52,
+        "fin": 10.4
+      }
+    ]
+  ]
+}

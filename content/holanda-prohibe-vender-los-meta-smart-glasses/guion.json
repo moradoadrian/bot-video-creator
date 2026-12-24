@@ -1,0 +1,133 @@
+{
+  "slug": "holanda-prohibe-vender-los-meta-smart-glasses",
+  "tema": "Holanda prohíbe vender los Meta smart glasses por privacidad",
+  "gancho": {
+    "titulo": "¡Holanda frena a Meta!",
+    "narracion": "Un tribunal de Holanda acaba de ordenarle a Meta que deje de vender sus lentes inteligentes en todo el país. ¿La razón? La privacidad.",
+    "visual": {
+      "tipo": "titular",
+      "medio": "The Verge",
+      "titular": "Ordenan a Meta dejar de vender sus lentes inteligentes en Países Bajos",
+      "clave": "Holanda",
+      "subrayar": "dejar de vender",
+      "claveSubrayar": "deje de vender"
+    }
+  },
+  "cierre": {
+    "titulo": "¿Te sentirías cómodo?",
+    "narracion": "¿Tú te sentirías cómodo si alguien te graba con lentes inteligentes? Cuéntame en los comentarios. Soy DevMorado, y aquí te explico la tecnología sin rollos. Síguenos para más noticias."
+  },
+  "descripcion": "Según The Verge, un tribunal holandés ordenó a Meta detener la venta de sus lentes inteligentes en Países Bajos por riesgos a la privacidad y por violar el GDPR. Te cuento qué le exigen y qué multa enfrenta.",
+  "hashtags": [
+    "#meta",
+    "#smartglasses",
+    "#privacidad",
+    "#holanda",
+    "#gdpr",
+    "#tecnologia",
+    "#noticias"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué pasó?",
+      "narracion": "Según The Verge, un juez holandés ordenó frenar de inmediato la venta de los lentes de Meta. Dice que la empresa no puso protecciones para la privacidad de otras personas y que viola el GDPR, la ley europea de datos.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          {
+            "src": "noticias/holanda-prohibe-vender-los-meta-smart-glasses/foto-1.webp",
+            "texto": "Meta Glasses",
+            "detalle": "Venta frenada en Holanda"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "viola el GDPR",
+        "resaltar": "viola"
+      }
+    },
+    {
+      "titulo": "Lo que le ordenan",
+      "narracion": "Además de dejar de vender, Meta debe parar de procesar grabaciones de residentes holandeses y de usarlas para entrenar modelos de IA. Tiene hasta el dieciocho de enero para cumplir.",
+      "visual": {
+        "tipo": "flujo",
+        "pasos": [
+          {
+            "texto": "Dejar de vender",
+            "detalle": "En todo el país",
+            "icono": "carrito",
+            "clave": "dejar de vender"
+          },
+          {
+            "texto": "Frenar grabaciones",
+            "detalle": "De residentes",
+            "icono": "servidor",
+            "clave": "procesar grabaciones"
+          },
+          {
+            "texto": "Sin entrenar IA",
+            "detalle": "Con esos videos",
+            "icono": "engrane",
+            "clave": "entrenar modelos"
+          }
+        ],
+        "final": {
+          "texto": "Plazo: 18 de enero",
+          "detalle": "Para cumplir",
+          "icono": "reloj",
+          "clave": "dieciocho de enero"
+        }
+      }
+    },
+    {
+      "titulo": "La multa",
+      "narracion": "Si no cumple, la multa puede ser de cien mil euros por día, hasta un máximo de diez millones de euros. Ojo: aplica a Meta, pero no a su socio fabricante, Luxottica.",
+      "visual": {
+        "tipo": "cifra",
+        "valor": 100000,
+        "decimales": 0,
+        "prefijo": "€",
+        "sufijo": "",
+        "texto": "Multa por cada día",
+        "detalle": "Máximo diez millones de euros",
+        "clave": "cien mil euros"
+      },
+      "impacto": {
+        "frase": "no a su socio fabricante",
+        "resaltar": "socio"
+      }
+    },
+    {
+      "titulo": "Lo que dijo el juez",
+      "narracion": "El juez señaló que es muy fácil grabar a otros sin que se enteren, y cuestionó qué tan efectivo es el LED de grabación. Además, el diseño discreto obliga a los demás a adivinar si traes lentes inteligentes.",
+      "visual": {
+        "tipo": "dispositivo3d",
+        "forma": "tablet",
+        "imagen": "noticias/holanda-prohibe-vender-los-meta-smart-glasses/foto-2.webp",
+        "titulo": "El LED de grabación",
+        "detalle": "El juez cuestiona si basta",
+        "clave": "LED"
+      }
+    },
+    {
+      "titulo": "Quién lo pidió",
+      "narracion": "Los casos los llevaron la asociación de consumidores Consumentenbond y los grupos Offlimits y The Firewall. Su presidente, Eric Smit, pidió a los legisladores actuar y prohibir todos los dispositivos espía que se llevan puestos.",
+      "visual": {
+        "tipo": "cita",
+        "autor": "Eric Smit",
+        "cargo": "Presidente de The Firewall",
+        "texto": "Empresas privadas como Meta no deberían poder introducir de forma insidiosa un estado de vigilancia.",
+        "resaltar": "estado de vigilancia",
+        "fuente": "The Verge",
+        "clave": "Eric Smit"
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 24 dic 2026",
+  "portada": {
+    "titulo": "Holanda frena a Meta",
+    "frase": "Prohíben vender sus lentes"
+  }
+}

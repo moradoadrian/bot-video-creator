@@ -336,6 +336,38 @@
       "slug": "caida-de-xbox-live-deja-sin-jugar-a-millones",
       "fecha": "2026-12-22 09:00:18",
       "estado": "ok"
+    },
+    {
+      "link": "https://www.xataka.com/espacio/spacex-ha-conseguido-starship-recupera-sus-dos-etapas-vuelo-abre-nueva-era-espacial",
+      "titulo": "SpaceX lo ha conseguido: Starship recupera sus dos etapas en un mismo vuelo y abre una nueva era espacial",
+      "tema": "SpaceX recupera Starship y su propulsor en un vuelo",
+      "slug": "spacex-recupera-starship-y-su-propulsor-en-un-vuel",
+      "fecha": "2026-12-22 18:00:18",
+      "estado": "ok"
+    },
+    {
+      "link": "https://es.wired.com/articulos/la-quiebra-de-characterai-plantea-una-pregunta-incomoda-quien-protege-lo-que-le-cuentas-a-la-ia",
+      "titulo": "La quiebra de Character.AI plantea una pregunta incómoda: ¿quién protege lo que le cuentas a la IA?",
+      "tema": "Subastan tus conversaciones con IA en quiebra",
+      "slug": "subastan-tus-conversaciones-con-ia-en-quiebra",
+      "fecha": "2026-12-23 09:00:22",
+      "estado": "ok"
+    },
+    {
+      "link": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+      "titulo": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+      "tema": "Tesla entrega su primer Cybercab sin volante",
+      "slug": "tesla-entrega-su-primer-cybercab-sin-volante",
+      "fecha": "2026-12-23 18:00:16",
+      "estado": "ok"
+    },
+    {
+      "link": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+      "titulo": "Meta ordered to stop selling smart glasses in the Netherlands",
+      "tema": "Holanda prohíbe vender los Meta smart glasses",
+      "slug": "holanda-prohibe-vender-los-meta-smart-glasses",
+      "fecha": "2026-12-24 09:00:13",
+      "estado": "ok"
     }
   ]
 }
