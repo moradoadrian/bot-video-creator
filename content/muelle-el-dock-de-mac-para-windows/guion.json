@@ -1,0 +1,182 @@
+{
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "slug": "muelle-el-dock-de-mac-para-windows",
+  "tema": "Muelle: el dock de macOS para Windows 10 y 11, hecho en Rust y open source",
+  "etiqueta": "Herramientas para devs",
+  "gancho": {
+    "titulo": "Tu Windows con el dock de Mac",
+    "narracion": "Mira cómo esta ventana se dobla y se mete al dock, como en una Mac. Pero esto es Windows. Se llama Muelle, es gratis, y ya lo descargaron más de ciento cincuenta mil veces.",
+    "visual": {
+      "tipo": "imagen",
+      "imagenes": [
+        {
+          "src": "muelle/genie.mp4",
+          "texto": "Muelle",
+          "detalle": "Gratis y open source",
+          "clave": "se dobla"
+        }
+      ],
+      "logo": {
+        "src": "muelle/icon.png",
+        "clave": "Muelle"
+      }
+    }
+  },
+  "escenas": [
+    {
+      "titulo": "¿Qué es Muelle?",
+      "narracion": "Muelle reemplaza la barra de tareas de Windows por un dock de cristal. Al pasar el cursor, los íconos crecen suavecito, como en macOS. Y arriba puedes activar una barra de menú, con el reloj, el wifi, el volumen y la batería.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          {
+            "src": "muelle/dock.jpg",
+            "texto": "Dock de cristal",
+            "detalle": "Reemplaza la barra de tareas",
+            "clave": "dock de cristal"
+          },
+          {
+            "src": "muelle/dock-zoom.mp4",
+            "texto": "Los íconos crecen",
+            "detalle": "Al pasar el cursor",
+            "clave": "los íconos crecen"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "En números",
+      "narracion": "Y no es un proyecto chiquito: en apenas seis semanas lleva cincuenta y una versiones, casi dos mil estrellas en GitHub, y más de ciento cincuenta y siete mil descargas.",
+      "visual": {
+        "tipo": "cifra",
+        "valor": 157,
+        "sufijo": " mil",
+        "texto": "descargas del instalador",
+        "detalle": "En solo seis semanas",
+        "clave": "seis semanas"
+      }
+    },
+    {
+      "titulo": "Hecho para devs",
+      "narracion": "Y aquí viene lo que más me gustó. En la barra de arriba tiene una isla que te muestra cuánto te queda de tus límites de Claude Code, Codex o Gemini CLI. Y tiene una mascota en pixel art, puedes elegir el cangrejo de Claude, que te avisa cuando algo importa.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          {
+            "src": "muelle/mascota.mp4",
+            "texto": "Mascota pixel art",
+            "detalle": "El cangrejo de Claude",
+            "clave": "isla"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Todo lo que trae",
+      "narracion": "Además, al pasar sobre una app ves sus ventanas en vivo. Trae un buscador con Windows más S, agrupa apps, un monitor de CPU y memoria, y viene en quince idiomas.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          {
+            "texto": "Vistas previas",
+            "detalle": "Ventanas en vivo",
+            "icono": "pantalla",
+            "clave": "ventanas en vivo"
+          },
+          {
+            "texto": "Buscador",
+            "detalle": "Con Win + S",
+            "icono": "cursor",
+            "clave": "buscador"
+          },
+          {
+            "texto": "Grupos de apps",
+            "detalle": "Suelta una sobre otra",
+            "icono": "capas",
+            "clave": "agrupa"
+          },
+          {
+            "texto": "Monitor",
+            "detalle": "CPU, memoria y red",
+            "icono": "servidor",
+            "clave": "monitor"
+          },
+          {
+            "texto": "15 idiomas",
+            "detalle": "Incluido el español",
+            "icono": "lista",
+            "clave": "quince idiomas"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Hecho en Rust",
+      "narracion": "Por dentro está hecho en Rust, por eso el instalador pesa menos de nueve megas. Es código abierto, con licencia MIT, y no recopila ningún dato tuyo.",
+      "visual": {
+        "tipo": "repo",
+        "nombre": "crafter-station/Muelle",
+        "descripcion": "A lightweight, macOS-style dock for Windows 11, with glass visuals, smooth magnification, and Genie effect.",
+        "lenguaje": "Rust",
+        "estrellas": 1999,
+        "tags": [
+          "rust",
+          "tauri",
+          "macos-dock",
+          "MIT"
+        ],
+        "clave": "Rust"
+      }
+    },
+    {
+      "titulo": "¿Cómo lo instalo?",
+      "narracion": "Para instalarlo, bajas Muelle Setup desde los releases del repo: se instala en dos segundos y sin ser administrador. Si eres dev, clonas el repo y corres cargo run. Como es nuevo, Windows puede mostrar un aviso: le das en más información y ejecutar de todas formas.",
+      "visual": {
+        "tipo": "terminal",
+        "clave": "clonas",
+        "lineas": [
+          {
+            "texto": "git clone …/crafter-station/Muelle",
+            "tipo": "comando"
+          },
+          {
+            "texto": "cd Muelle",
+            "tipo": "comando"
+          },
+          {
+            "texto": "cargo run -p muelle",
+            "tipo": "comando"
+          },
+          {
+            "texto": "Compiling muelle v0.1.55",
+            "tipo": "salida"
+          },
+          {
+            "texto": "Dock listo ✓",
+            "tipo": "ok"
+          }
+        ]
+      }
+    }
+  ],
+  "cierre": {
+    "titulo": "¿Lo vas a probar?",
+    "narracion": "Lo encuentras en GitHub como Muelle, de crafter station. ¿Tú le pondrías el dock de Mac a tu Windows? Cuéntame en los comentarios y sígueme en DevMorado para más herramientas."
+  },
+  "descripcion": "Muelle convierte tu Windows 10/11 en un escritorio estilo Mac: dock de cristal con magnificación, efecto Genie al minimizar, barra de menú, buscador con Win+S, vistas previas de ventanas y una isla con tus límites de Claude Code, Codex y Gemini CLI. Hecho en Rust + Tauri, MIT, sin telemetría. +157 mil descargas en 6 semanas. Repo: github.com/crafter-station/Muelle",
+  "hashtags": [
+    "#programacion",
+    "#rust",
+    "#opensource",
+    "#windows11",
+    "#macos",
+    "#setup",
+    "#productividad",
+    "#DevMorado"
+  ],
+  "portada": {
+    "titulo": "El dock de Mac en tu Windows",
+    "frase": "Gratis, open source y hecho en Rust"
+  }
+}
