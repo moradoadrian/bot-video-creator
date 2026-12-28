@@ -1,0 +1,126 @@
+{
+  "slug": "demo-oracion",
+  "tema": "Últimos días del año",
+  "gancho": {
+    "titulo": "Hoy es martes 29 de diciembre",
+    "narracion": "Hoy es martes veintinueve de diciembre. Detente un momento y ora conmigo."
+  },
+  "cierre": {
+    "titulo": "Amén",
+    "narracion": "Y poderoso es Dios para hacer que abunde en vosotros toda gracia, a fin de que, teniendo siempre en todas las cosas todo lo suficiente, abundéis para toda buena obra. Segunda de Corintios, capítulo nueve, versículo ocho. Amén."
+  },
+  "descripcion": "Antes de que termine el año, pon en manos de Dios tu trabajo, tus finanzas y tu familia. Si crees en esta oración, escribe Amén y compártela con alguien que la necesite.",
+  "hashtags": [
+    "#oracion",
+    "#fe",
+    "#Dios",
+    "#oraciondeldia",
+    "#finDeAño",
+    "#esperanza"
+  ],
+  "canal": "oracion",
+  "fecha": "2026-12-29",
+  "escenas": [
+    {
+      "titulo": "Gratitud por el año",
+      "narracion": "Señor, estamos llegando al final de un año. Gracias por cada día que nos diste, por las veces que nos levantaste, y por estar con nosotros incluso cuando no entendíamos tus caminos.",
+      "resaltar": [
+        "final de un año",
+        "Gracias",
+        "nos levantaste"
+      ],
+      "fondos": [
+        {
+          "busqueda": "rainy empty road autumn",
+          "video": "oracion/demo-oracion/e0-0.mp4",
+          "autor": "NickyPe",
+          "url": "https://pixabay.com/videos/id-181916/"
+        },
+        {
+          "busqueda": "misty pine forest",
+          "video": "oracion/demo-oracion/e0-1.mp4",
+          "autor": "JoshuaWoroniecki",
+          "url": "https://pixabay.com/videos/id-249876/"
+        }
+      ]
+    },
+    {
+      "titulo": "Trabajo y finanzas",
+      "narracion": "Hoy ponemos en tus manos nuestro trabajo y nuestras finanzas. Permite que lleguen oportunidades nuevas, danos sabiduría para administrar lo que tenemos, y paz cuando las cuentas no cuadran.",
+      "resaltar": [
+        "trabajo",
+        "finanzas",
+        "oportunidades",
+        "paz"
+      ],
+      "fondos": [
+        {
+          "busqueda": "calm mountain lake fog",
+          "video": "oracion/demo-oracion/e1-0.mp4",
+          "autor": "书生李尔基",
+          "url": "https://pixabay.com/videos/id-208063/"
+        },
+        {
+          "busqueda": "clouds over mountains timelapse",
+          "video": "oracion/demo-oracion/e1-1.mp4",
+          "autor": "RainMeditateHub",
+          "url": "https://pixabay.com/videos/id-292827/"
+        }
+      ]
+    },
+    {
+      "titulo": "La familia",
+      "narracion": "Cuida a nuestra familia, Padre. A los que están cerca y a los que están lejos. Sana lo que se rompió este año, y enséñanos a construir algo bueno para nuestros hijos.",
+      "resaltar": [
+        "familia",
+        "Sana",
+        "nuestros hijos"
+      ],
+      "fondos": [
+        {
+          "busqueda": "waterfall in dark forest",
+          "video": "oracion/demo-oracion/e2-0.mp4",
+          "autor": "Alex_Sochi7777",
+          "url": "https://pixabay.com/videos/id-174860/"
+        },
+        {
+          "busqueda": "forest stream moss",
+          "video": "oracion/demo-oracion/e2-1.mp4",
+          "autor": "Leolo212",
+          "url": "https://pixabay.com/videos/id-169249/"
+        }
+      ]
+    },
+    {
+      "titulo": "El nuevo año",
+      "narracion": "Y para este nuevo año que está por comenzar, no te pedimos que todo sea fácil. Te pedimos que nos acompañes. Confiamos en ti, y sabemos que no caminamos solos.",
+      "resaltar": [
+        "nuevo año",
+        "nos acompañes",
+        "Confiamos en ti"
+      ],
+      "fondos": [
+        {
+          "busqueda": "sunrise over misty valley",
+          "video": "oracion/demo-oracion/e3-0.mp4",
+          "autor": "mariancroitoru",
+          "url": "https://pixabay.com/videos/id-53358/"
+        },
+        {
+          "busqueda": "ocean waves dark sky",
+          "video": "oracion/demo-oracion/e3-1.mp4",
+          "autor": "Peggy_Marco",
+          "url": "https://pixabay.com/videos/id-43292/"
+        }
+      ]
+    }
+  ],
+  "versiculo": {
+    "texto": "Y poderoso es Dios para hacer que abunde en vosotros toda gracia, a fin de que, teniendo siempre en todas las cosas todo lo suficiente, abundéis para toda buena obra.",
+    "cita": "2 Corintios 9:8"
+  },
+  "portada": {
+    "titulo": "Oración de hoy",
+    "frase": "Antes de que termine el año"
+  }
+}

@@ -1,0 +1,1140 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    7.16,
+    15.23,
+    19.15,
+    13.95,
+    13.71,
+    13.09
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "Google",
+        "inicio": 0,
+        "fin": 0.4
+      },
+      {
+        "texto": "tuvo",
+        "inicio": 0.44,
+        "fin": 0.64
+      },
+      {
+        "texto": "que",
+        "inicio": 0.72,
+        "fin": 0.8
+      },
+      {
+        "texto": "prohibirle",
+        "inicio": 0.88,
+        "fin": 1.36
+      },
+      {
+        "texto": "a",
+        "inicio": 1.4,
+        "fin": 1.44
+      },
+      {
+        "texto": "su",
+        "inicio": 1.56,
+        "fin": 1.68
+      },
+      {
+        "texto": "propia",
+        "inicio": 1.8,
+        "fin": 2
+      },
+      {
+        "texto": "inteligencia",
+        "inicio": 2.08,
+        "fin": 2.56
+      },
+      {
+        "texto": "artificial",
+        "inicio": 2.64,
+        "fin": 3.2
+      },
+      {
+        "texto": "intentar",
+        "inicio": 3.36,
+        "fin": 3.76
+      },
+      {
+        "texto": "romper",
+        "inicio": 3.84,
+        "fin": 4.16
+      },
+      {
+        "texto": "el",
+        "inicio": 4.2,
+        "fin": 4.24
+      },
+      {
+        "texto": "cifrado",
+        "inicio": 4.32,
+        "fin": 4.72
+      },
+      {
+        "texto": "que",
+        "inicio": 4.8,
+        "fin": 4.88
+      },
+      {
+        "texto": "protege",
+        "inicio": 5,
+        "fin": 5.28
+      },
+      {
+        "texto": "tus",
+        "inicio": 5.36,
+        "fin": 5.44
+      },
+      {
+        "texto": "mensajes.",
+        "inicio": 5.52,
+        "fin": 6.32
+      },
+      {
+        "texto": "¿Por",
+        "inicio": 6.56,
+        "fin": 6.72
+      },
+      {
+        "texto": "qué?",
+        "inicio": 6.84,
+        "fin": 7.12
+      }
+    ],
+    [
+      {
+        "texto": "Ayer,",
+        "inicio": 0,
+        "fin": 0.64
+      },
+      {
+        "texto": "veintisiete",
+        "inicio": 0.72,
+        "fin": 1.2
+      },
+      {
+        "texto": "de",
+        "inicio": 1.28,
+        "fin": 1.36
+      },
+      {
+        "texto": "diciembre,",
+        "inicio": 1.4,
+        "fin": 2.16
+      },
+      {
+        "texto": "Google",
+        "inicio": 2.24,
+        "fin": 2.48
+      },
+      {
+        "texto": "DeepMind",
+        "inicio": 2.56,
+        "fin": 3.12
+      },
+      {
+        "texto": "anunció",
+        "inicio": 3.2,
+        "fin": 3.52
+      },
+      {
+        "texto": "que",
+        "inicio": 3.6,
+        "fin": 3.68
+      },
+      {
+        "texto": "sus",
+        "inicio": 3.76,
+        "fin": 3.84
+      },
+      {
+        "texto": "modelos",
+        "inicio": 4,
+        "fin": 4.32
+      },
+      {
+        "texto": "Gemini",
+        "inicio": 4.44,
+        "fin": 4.8
+      },
+      {
+        "texto": "más",
+        "inicio": 4.84,
+        "fin": 4.96
+      },
+      {
+        "texto": "recientes",
+        "inicio": 5.08,
+        "fin": 5.68
+      },
+      {
+        "texto": "ya",
+        "inicio": 5.76,
+        "fin": 5.84
+      },
+      {
+        "texto": "llevan",
+        "inicio": 5.92,
+        "fin": 6.16
+      },
+      {
+        "texto": "un",
+        "inicio": 6.24,
+        "fin": 6.32
+      },
+      {
+        "texto": "candado:",
+        "inicio": 6.36,
+        "fin": 7.467
+      },
+      {
+        "texto": "si",
+        "inicio": 7.493,
+        "fin": 7.52
+      },
+      {
+        "texto": "les",
+        "inicio": 7.6,
+        "fin": 7.76
+      },
+      {
+        "texto": "pides",
+        "inicio": 7.84,
+        "fin": 8
+      },
+      {
+        "texto": "romper",
+        "inicio": 8.12,
+        "fin": 8.32
+      },
+      {
+        "texto": "esquemas",
+        "inicio": 8.4,
+        "fin": 8.8
+      },
+      {
+        "texto": "criptográficos",
+        "inicio": 8.92,
+        "fin": 9.6
+      },
+      {
+        "texto": "de",
+        "inicio": 9.64,
+        "fin": 9.68
+      },
+      {
+        "texto": "uso",
+        "inicio": 9.76,
+        "fin": 9.92
+      },
+      {
+        "texto": "masivo,",
+        "inicio": 10.04,
+        "fin": 10.52
+      },
+      {
+        "texto": "o",
+        "inicio": 10.56,
+        "fin": 10.8
+      },
+      {
+        "texto": "debilitar",
+        "inicio": 10.88,
+        "fin": 11.28
+      },
+      {
+        "texto": "las",
+        "inicio": 11.36,
+        "fin": 11.44
+      },
+      {
+        "texto": "matemáticas",
+        "inicio": 11.52,
+        "fin": 12.16
+      },
+      {
+        "texto": "en",
+        "inicio": 12.2,
+        "fin": 12.24
+      },
+      {
+        "texto": "las",
+        "inicio": 12.32,
+        "fin": 12.4
+      },
+      {
+        "texto": "que",
+        "inicio": 12.48,
+        "fin": 12.52
+      },
+      {
+        "texto": "se",
+        "inicio": 12.56,
+        "fin": 12.6
+      },
+      {
+        "texto": "apoyan,",
+        "inicio": 12.64,
+        "fin": 13.4
+      },
+      {
+        "texto": "te",
+        "inicio": 13.44,
+        "fin": 13.52
+      },
+      {
+        "texto": "van",
+        "inicio": 13.56,
+        "fin": 13.6
+      },
+      {
+        "texto": "a",
+        "inicio": 13.64,
+        "fin": 13.68
+      },
+      {
+        "texto": "decir",
+        "inicio": 13.8,
+        "fin": 14.08
+      },
+      {
+        "texto": "que",
+        "inicio": 14.16,
+        "fin": 14.24
+      },
+      {
+        "texto": "no.",
+        "inicio": 14.72,
+        "fin": 15.28
+      }
+    ],
+    [
+      {
+        "texto": "Ojo,",
+        "inicio": 0,
+        "fin": 0.72
+      },
+      {
+        "texto": "no",
+        "inicio": 0.8,
+        "fin": 0.88
+      },
+      {
+        "texto": "es",
+        "inicio": 0.92,
+        "fin": 0.96
+      },
+      {
+        "texto": "que",
+        "inicio": 1.04,
+        "fin": 1.12
+      },
+      {
+        "texto": "Gemini",
+        "inicio": 1.2,
+        "fin": 1.6
+      },
+      {
+        "texto": "ya",
+        "inicio": 1.68,
+        "fin": 1.84
+      },
+      {
+        "texto": "haya",
+        "inicio": 1.92,
+        "fin": 2.08
+      },
+      {
+        "texto": "roto",
+        "inicio": 2.16,
+        "fin": 2.32
+      },
+      {
+        "texto": "el",
+        "inicio": 2.36,
+        "fin": 2.4
+      },
+      {
+        "texto": "cifrado.",
+        "inicio": 2.44,
+        "fin": 3.28
+      },
+      {
+        "texto": "Nadie",
+        "inicio": 3.36,
+        "fin": 3.64
+      },
+      {
+        "texto": "ha",
+        "inicio": 3.68,
+        "fin": 3.76
+      },
+      {
+        "texto": "dicho",
+        "inicio": 3.8,
+        "fin": 4
+      },
+      {
+        "texto": "eso.",
+        "inicio": 4.08,
+        "fin": 5
+      },
+      {
+        "texto": "Lo",
+        "inicio": 5.04,
+        "fin": 5.12
+      },
+      {
+        "texto": "que",
+        "inicio": 5.2,
+        "fin": 5.28
+      },
+      {
+        "texto": "sí",
+        "inicio": 5.36,
+        "fin": 5.44
+      },
+      {
+        "texto": "reconoció",
+        "inicio": 5.52,
+        "fin": 6
+      },
+      {
+        "texto": "DeepMind",
+        "inicio": 6.12,
+        "fin": 6.64
+      },
+      {
+        "texto": "es",
+        "inicio": 6.72,
+        "fin": 6.8
+      },
+      {
+        "texto": "que",
+        "inicio": 6.84,
+        "fin": 6.88
+      },
+      {
+        "texto": "algunos",
+        "inicio": 6.96,
+        "fin": 7.28
+      },
+      {
+        "texto": "esquemas",
+        "inicio": 7.36,
+        "fin": 7.84
+      },
+      {
+        "texto": "muy",
+        "inicio": 7.88,
+        "fin": 8
+      },
+      {
+        "texto": "extendidos",
+        "inicio": 8.08,
+        "fin": 8.88
+      },
+      {
+        "texto": "ya",
+        "inicio": 8.96,
+        "fin": 9.04
+      },
+      {
+        "texto": "no",
+        "inicio": 9.08,
+        "fin": 9.12
+      },
+      {
+        "texto": "son",
+        "inicio": 9.2,
+        "fin": 9.44
+      },
+      {
+        "texto": "tan",
+        "inicio": 9.56,
+        "fin": 9.68
+      },
+      {
+        "texto": "seguros",
+        "inicio": 9.8,
+        "fin": 10.08
+      },
+      {
+        "texto": "como",
+        "inicio": 10.16,
+        "fin": 10.32
+      },
+      {
+        "texto": "se",
+        "inicio": 10.36,
+        "fin": 10.4
+      },
+      {
+        "texto": "pensaba",
+        "inicio": 10.48,
+        "fin": 11.04
+      },
+      {
+        "texto": "frente",
+        "inicio": 11.08,
+        "fin": 11.28
+      },
+      {
+        "texto": "a",
+        "inicio": 11.32,
+        "fin": 11.36
+      },
+      {
+        "texto": "un",
+        "inicio": 11.4,
+        "fin": 11.44
+      },
+      {
+        "texto": "atacante",
+        "inicio": 11.56,
+        "fin": 11.92
+      },
+      {
+        "texto": "con",
+        "inicio": 12,
+        "fin": 12.08
+      },
+      {
+        "texto": "inteligencia",
+        "inicio": 12.16,
+        "fin": 12.64
+      },
+      {
+        "texto": "artificial",
+        "inicio": 12.72,
+        "fin": 13.44
+      },
+      {
+        "texto": "o",
+        "inicio": 13.52,
+        "fin": 13.68
+      },
+      {
+        "texto": "con",
+        "inicio": 13.76,
+        "fin": 13.84
+      },
+      {
+        "texto": "una",
+        "inicio": 13.92,
+        "fin": 14
+      },
+      {
+        "texto": "computadora",
+        "inicio": 14.16,
+        "fin": 14.56
+      },
+      {
+        "texto": "cuántica.",
+        "inicio": 14.6,
+        "fin": 15.867
+      },
+      {
+        "texto": "Y",
+        "inicio": 15.893,
+        "fin": 15.92
+      },
+      {
+        "texto": "que",
+        "inicio": 16,
+        "fin": 16.08
+      },
+      {
+        "texto": "la",
+        "inicio": 16.16,
+        "fin": 16.24
+      },
+      {
+        "texto": "IA",
+        "inicio": 16.32,
+        "fin": 16.68
+      },
+      {
+        "texto": "está",
+        "inicio": 16.72,
+        "fin": 17.04
+      },
+      {
+        "texto": "acelerando",
+        "inicio": 17.12,
+        "fin": 17.6
+      },
+      {
+        "texto": "ese",
+        "inicio": 17.68,
+        "fin": 17.84
+      },
+      {
+        "texto": "riesgo.",
+        "inicio": 18,
+        "fin": 19.2
+      }
+    ],
+    [
+      {
+        "texto": "Por",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "eso",
+        "inicio": 0.24,
+        "fin": 0.32
+      },
+      {
+        "texto": "WhatsApp",
+        "inicio": 0.4,
+        "fin": 0.88
+      },
+      {
+        "texto": "ya",
+        "inicio": 0.96,
+        "fin": 1.04
+      },
+      {
+        "texto": "está",
+        "inicio": 1.12,
+        "fin": 1.28
+      },
+      {
+        "texto": "sumando",
+        "inicio": 1.4,
+        "fin": 1.68
+      },
+      {
+        "texto": "una",
+        "inicio": 1.76,
+        "fin": 1.92
+      },
+      {
+        "texto": "segunda",
+        "inicio": 2,
+        "fin": 2.48
+      },
+      {
+        "texto": "capa",
+        "inicio": 2.6,
+        "fin": 2.76
+      },
+      {
+        "texto": "de",
+        "inicio": 2.8,
+        "fin": 2.88
+      },
+      {
+        "texto": "cifrado",
+        "inicio": 2.92,
+        "fin": 3.36
+      },
+      {
+        "texto": "poscuántico",
+        "inicio": 3.48,
+        "fin": 4
+      },
+      {
+        "texto": "a",
+        "inicio": 4.04,
+        "fin": 4.08
+      },
+      {
+        "texto": "tus",
+        "inicio": 4.12,
+        "fin": 4.24
+      },
+      {
+        "texto": "chats,",
+        "inicio": 4.32,
+        "fin": 5
+      },
+      {
+        "texto": "y",
+        "inicio": 5.04,
+        "fin": 5.28
+      },
+      {
+        "texto": "por",
+        "inicio": 5.32,
+        "fin": 5.36
+      },
+      {
+        "texto": "eso",
+        "inicio": 5.44,
+        "fin": 5.68
+      },
+      {
+        "texto": "Google",
+        "inicio": 5.88,
+        "fin": 6.08
+      },
+      {
+        "texto": "ahora",
+        "inicio": 6.24,
+        "fin": 6.4
+      },
+      {
+        "texto": "le",
+        "inicio": 6.48,
+        "fin": 6.56
+      },
+      {
+        "texto": "pone",
+        "inicio": 6.64,
+        "fin": 6.8
+      },
+      {
+        "texto": "el",
+        "inicio": 6.88,
+        "fin": 6.96
+      },
+      {
+        "texto": "candado",
+        "inicio": 7,
+        "fin": 7.36
+      },
+      {
+        "texto": "a",
+        "inicio": 7.44,
+        "fin": 7.52
+      },
+      {
+        "texto": "Gemini:",
+        "inicio": 7.64,
+        "fin": 8.533
+      },
+      {
+        "texto": "es",
+        "inicio": 8.587,
+        "fin": 8.64
+      },
+      {
+        "texto": "prevención,",
+        "inicio": 8.76,
+        "fin": 9.76
+      },
+      {
+        "texto": "antes",
+        "inicio": 9.84,
+        "fin": 10.08
+      },
+      {
+        "texto": "de",
+        "inicio": 10.12,
+        "fin": 10.16
+      },
+      {
+        "texto": "que",
+        "inicio": 10.24,
+        "fin": 10.32
+      },
+      {
+        "texto": "exista",
+        "inicio": 10.4,
+        "fin": 10.64
+      },
+      {
+        "texto": "la",
+        "inicio": 10.72,
+        "fin": 10.8
+      },
+      {
+        "texto": "máquina",
+        "inicio": 10.84,
+        "fin": 11.2
+      },
+      {
+        "texto": "capaz",
+        "inicio": 11.32,
+        "fin": 11.52
+      },
+      {
+        "texto": "de",
+        "inicio": 11.56,
+        "fin": 11.6
+      },
+      {
+        "texto": "leer",
+        "inicio": 11.68,
+        "fin": 11.92
+      },
+      {
+        "texto": "mensajes",
+        "inicio": 12.04,
+        "fin": 12.4
+      },
+      {
+        "texto": "guardados",
+        "inicio": 12.52,
+        "fin": 12.88
+      },
+      {
+        "texto": "hoy.",
+        "inicio": 13.04,
+        "fin": 14
+      }
+    ],
+    [
+      {
+        "texto": "¿Y",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "si",
+        "inicio": 0.16,
+        "fin": 0.24
+      },
+      {
+        "texto": "eres",
+        "inicio": 0.32,
+        "fin": 0.4
+      },
+      {
+        "texto": "programador?",
+        "inicio": 0.48,
+        "fin": 1.52
+      },
+      {
+        "texto": "Puedes",
+        "inicio": 1.56,
+        "fin": 1.76
+      },
+      {
+        "texto": "seguir",
+        "inicio": 1.8,
+        "fin": 2
+      },
+      {
+        "texto": "usando",
+        "inicio": 2.04,
+        "fin": 2.32
+      },
+      {
+        "texto": "Gemini",
+        "inicio": 2.4,
+        "fin": 2.72
+      },
+      {
+        "texto": "para",
+        "inicio": 2.8,
+        "fin": 2.88
+      },
+      {
+        "texto": "defenderte:",
+        "inicio": 2.96,
+        "fin": 3.84
+      },
+      {
+        "texto": "migrar",
+        "inicio": 3.88,
+        "fin": 4.16
+      },
+      {
+        "texto": "tu",
+        "inicio": 4.24,
+        "fin": 4.32
+      },
+      {
+        "texto": "código",
+        "inicio": 4.36,
+        "fin": 4.64
+      },
+      {
+        "texto": "a",
+        "inicio": 4.68,
+        "fin": 4.72
+      },
+      {
+        "texto": "criptografía",
+        "inicio": 4.84,
+        "fin": 5.28
+      },
+      {
+        "texto": "poscuántica,",
+        "inicio": 5.36,
+        "fin": 6.32
+      },
+      {
+        "texto": "hacer",
+        "inicio": 6.4,
+        "fin": 6.56
+      },
+      {
+        "texto": "revisiones",
+        "inicio": 6.76,
+        "fin": 7
+      },
+      {
+        "texto": "de",
+        "inicio": 7.04,
+        "fin": 7.08
+      },
+      {
+        "texto": "seguridad",
+        "inicio": 7.12,
+        "fin": 7.76
+      },
+      {
+        "texto": "o",
+        "inicio": 7.84,
+        "fin": 8
+      },
+      {
+        "texto": "reforzar",
+        "inicio": 8.08,
+        "fin": 8.48
+      },
+      {
+        "texto": "tu",
+        "inicio": 8.56,
+        "fin": 8.64
+      },
+      {
+        "texto": "sistema.",
+        "inicio": 8.773,
+        "fin": 9.52
+      },
+      {
+        "texto": "Lo",
+        "inicio": 9.56,
+        "fin": 9.6
+      },
+      {
+        "texto": "bloqueado",
+        "inicio": 9.68,
+        "fin": 10.24
+      },
+      {
+        "texto": "es",
+        "inicio": 10.32,
+        "fin": 10.4
+      },
+      {
+        "texto": "buscar",
+        "inicio": 10.6,
+        "fin": 10.8
+      },
+      {
+        "texto": "métodos",
+        "inicio": 10.84,
+        "fin": 11.28
+      },
+      {
+        "texto": "nuevos",
+        "inicio": 11.32,
+        "fin": 11.68
+      },
+      {
+        "texto": "para",
+        "inicio": 11.8,
+        "fin": 11.92
+      },
+      {
+        "texto": "romper",
+        "inicio": 12.04,
+        "fin": 12.32
+      },
+      {
+        "texto": "esos",
+        "inicio": 12.4,
+        "fin": 12.56
+      },
+      {
+        "texto": "sistemas.",
+        "inicio": 12.68,
+        "fin": 13.68
+      }
+    ],
+    [
+      {
+        "texto": "La",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "pregunta",
+        "inicio": 0.24,
+        "fin": 0.56
+      },
+      {
+        "texto": "es:",
+        "inicio": 0.64,
+        "fin": 1.28
+      },
+      {
+        "texto": "si",
+        "inicio": 1.36,
+        "fin": 1.44
+      },
+      {
+        "texto": "Google",
+        "inicio": 1.52,
+        "fin": 1.84
+      },
+      {
+        "texto": "ya",
+        "inicio": 1.92,
+        "fin": 2.08
+      },
+      {
+        "texto": "le",
+        "inicio": 2.16,
+        "fin": 2.24
+      },
+      {
+        "texto": "puso",
+        "inicio": 2.32,
+        "fin": 2.48
+      },
+      {
+        "texto": "candado",
+        "inicio": 2.56,
+        "fin": 2.88
+      },
+      {
+        "texto": "a",
+        "inicio": 2.92,
+        "fin": 2.96
+      },
+      {
+        "texto": "su",
+        "inicio": 3.04,
+        "fin": 3.12
+      },
+      {
+        "texto": "IA,",
+        "inicio": 3.2,
+        "fin": 3.92
+      },
+      {
+        "texto": "¿qué",
+        "inicio": 3.973,
+        "fin": 4.08
+      },
+      {
+        "texto": "tan",
+        "inicio": 4.2,
+        "fin": 4.32
+      },
+      {
+        "texto": "cerca",
+        "inicio": 4.44,
+        "fin": 4.64
+      },
+      {
+        "texto": "estamos",
+        "inicio": 4.76,
+        "fin": 5.12
+      },
+      {
+        "texto": "de",
+        "inicio": 5.2,
+        "fin": 5.28
+      },
+      {
+        "texto": "que",
+        "inicio": 5.36,
+        "fin": 5.44
+      },
+      {
+        "texto": "ese",
+        "inicio": 5.56,
+        "fin": 5.68
+      },
+      {
+        "texto": "cifrado",
+        "inicio": 5.72,
+        "fin": 6.32
+      },
+      {
+        "texto": "deje",
+        "inicio": 6.4,
+        "fin": 6.56
+      },
+      {
+        "texto": "de",
+        "inicio": 6.64,
+        "fin": 6.72
+      },
+      {
+        "texto": "protegernos?",
+        "inicio": 6.8,
+        "fin": 8.4
+      },
+      {
+        "texto": "Soy",
+        "inicio": 8.48,
+        "fin": 8.64
+      },
+      {
+        "texto": "DevMorado",
+        "inicio": 8.72,
+        "fin": 9.36
+      },
+      {
+        "texto": "y",
+        "inicio": 9.44,
+        "fin": 9.493
+      },
+      {
+        "texto": "aquí",
+        "inicio": 9.547,
+        "fin": 9.64
+      },
+      {
+        "texto": "te",
+        "inicio": 9.68,
+        "fin": 9.76
+      },
+      {
+        "texto": "explico",
+        "inicio": 9.84,
+        "fin": 10.08
+      },
+      {
+        "texto": "la",
+        "inicio": 10.16,
+        "fin": 10.2
+      },
+      {
+        "texto": "tecnología",
+        "inicio": 10.24,
+        "fin": 11.04
+      },
+      {
+        "texto": "sin",
+        "inicio": 11.16,
+        "fin": 11.28
+      },
+      {
+        "texto": "rollos.",
+        "inicio": 11.36,
+        "fin": 12.12
+      },
+      {
+        "texto": "Sígueme",
+        "inicio": 12.16,
+        "fin": 12.48
+      },
+      {
+        "texto": "para",
+        "inicio": 12.56,
+        "fin": 12.64
+      },
+      {
+        "texto": "más.",
+        "inicio": 12.68,
+        "fin": 13.12
+      }
+    ]
+  ]
+}

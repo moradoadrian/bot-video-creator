@@ -1,0 +1,125 @@
+{
+  "slug": "oracion-2026-12-28",
+  "tema": "oración del 2026-12-28",
+  "gancho": {
+    "titulo": "Hoy es lunes 28 de diciembre",
+    "narracion": "Hoy es lunes veintiocho de diciembre. Acompáñanos a orar en esta última semana del año."
+  },
+  "cierre": {
+    "titulo": "Amén",
+    "narracion": "Porque yo Jehová soy tu Dios, quien te sostiene de tu mano derecha, y te dice: No temas, yo te ayudo. Isaías, capítulo cuarenta y uno, versículo trece. Amén."
+  },
+  "descripcion": "Cerramos el año entregando a Dios lo que pesa y confiando en lo que viene. Escribe \"Amén\" y comparte esta oración con alguien que la necesite.",
+  "hashtags": [
+    "#oracion",
+    "#fe",
+    "#diosesfiel",
+    "#findeaño",
+    "#oraciondeldia",
+    "#cristianos",
+    "#amen"
+  ],
+  "canal": "oracion",
+  "fecha": "2026-12-28",
+  "escenas": [
+    {
+      "titulo": "Gratitud al cerrar el año",
+      "narracion": "Padre amado, llegamos a la última semana del año con el corazón agradecido. Gracias por cada día vivido, por los momentos buenos, y también por los difíciles. En todo, nos sostuviste. Hoy queremos reconocerlo, Señor.",
+      "resaltar": [
+        "agradecido",
+        "nos sostuviste"
+      ],
+      "fondos": [
+        {
+          "busqueda": "misty pine forest",
+          "video": "oracion/oracion-2026-12-28/e0-0.mp4",
+          "autor": "Matthias_Groeneveld",
+          "url": "https://pixabay.com/videos/id-223574/"
+        },
+        {
+          "busqueda": "calm mountain lake fog",
+          "video": "oracion/oracion-2026-12-28/e0-1.mp4",
+          "autor": "Life-Of-Vids",
+          "url": "https://pixabay.com/videos/id-4750/"
+        }
+      ]
+    },
+    {
+      "titulo": "Entregar lo que pesa",
+      "narracion": "Señor, te entregamos lo que nos pesa. El cansancio del trabajo, las deudas que nos preocupan, las preguntas sin respuesta. Te entregamos la ansiedad, y los miedos que no nos dejan descansar. Toma todo esto en tus manos, Padre.",
+      "resaltar": [
+        "lo que nos pesa",
+        "ansiedad",
+        "tus manos"
+      ],
+      "fondos": [
+        {
+          "busqueda": "rainy empty road autumn",
+          "video": "oracion/oracion-2026-12-28/e1-0.mp4",
+          "autor": "Moos-Media",
+          "url": "https://pixabay.com/videos/id-10747/"
+        },
+        {
+          "busqueda": "waterfall in dark forest",
+          "video": "oracion/oracion-2026-12-28/e1-1.mp4",
+          "autor": "Engin_Akyurt",
+          "url": "https://pixabay.com/videos/id-356398/"
+        }
+      ]
+    },
+    {
+      "titulo": "Familia y salud",
+      "narracion": "Cuida a nuestra familia, Señor. Abraza a los que están lejos, y consuela a quienes extrañan a alguien. Danos salud en el cuerpo, y calma en la mente. Que en nuestro hogar haya paz, aun en medio de lo incierto.",
+      "resaltar": [
+        "familia",
+        "consuela",
+        "paz"
+      ],
+      "fondos": [
+        {
+          "busqueda": "clouds over mountains timelapse",
+          "video": "oracion/oracion-2026-12-28/e2-0.mp4",
+          "autor": "adege",
+          "url": "https://pixabay.com/videos/id-22555/"
+        },
+        {
+          "busqueda": "calm ocean waves sunrise",
+          "video": "oracion/oracion-2026-12-28/e2-1.mp4",
+          "autor": "daniloriba",
+          "url": "https://pixabay.com/videos/id-74888/"
+        }
+      ]
+    },
+    {
+      "titulo": "Confiar en el nuevo año",
+      "narracion": "Antes de que termine este año, Padre, queremos confiar. No sabemos lo que viene, pero sabemos quién camina con nosotros. Guía nuestros planes y metas, enséñanos a esperar en ti. Que el nuevo año comience contigo.",
+      "resaltar": [
+        "confiar",
+        "nuevo año",
+        "camina con nosotros"
+      ],
+      "fondos": [
+        {
+          "busqueda": "sunrise over foggy mountains",
+          "video": "oracion/oracion-2026-12-28/e3-0.mp4",
+          "autor": "Kanenori",
+          "url": "https://pixabay.com/videos/id-289855/"
+        },
+        {
+          "busqueda": "quiet path through autumn forest",
+          "video": "oracion/oracion-2026-12-28/e3-1.mp4",
+          "autor": "tham_ms",
+          "url": "https://pixabay.com/videos/id-305657/"
+        }
+      ]
+    }
+  ],
+  "versiculo": {
+    "texto": "Porque yo Jehová soy tu Dios, quien te sostiene de tu mano derecha, y te dice: No temas, yo te ayudo.",
+    "cita": "Isaías 41:13"
+  },
+  "portada": {
+    "titulo": "Oración del 28 de diciembre",
+    "frase": "Cerramos el año confiando en Dios"
+  }
+}

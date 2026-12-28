@@ -8,12 +8,16 @@ import { PersonajePoses } from './PersonajePoses';
 import { TerrorVideo } from './TerrorVideo';
 import { DURACION_NAVIDAD, Navidad } from './Navidad';
 import { PortadaNavidad } from './PortadaNavidad';
-import { CodigoProps, GuionCodigo, GuionFiestas, GuionTerror, TerrorProps, Timing, VideoProps } from './types';
+import { OracionVideo } from './OracionVideo';
+import { PortadaOracion } from './PortadaOracion';
+import { CodigoProps, GuionCodigo, GuionFiestas, GuionOracion, GuionTerror, OracionProps, TerrorProps, Timing, VideoProps } from './types';
 import guionCodigo from '../content/el-ciclo-for-en-javascript-explicado-facil/guion.json';
 import marca from '../config/marca.json';
 import marcaCodigo from '../config/marca-codigo.json';
 import guionTerror from '../content/demo-terror/guion.json';
 import marcaTerror from '../config/marca-terror.json';
+import guionOracion from '../content/demo-oracion/guion.json';
+import marcaOracion from '../config/marca-oracion.json';
 
 // Solo para abrir la plantilla en Studio; render.ts siempre pasa el guion real.
 const guionFiestas: GuionFiestas = {
@@ -69,6 +73,25 @@ export const RemotionRoot: React.FC = () => (
       durationInFrames={FPS * 60}
       defaultProps={{ guion: guionTerror as GuionTerror, timing: estimado(guionTerror), marca: marcaTerror }}
       calculateMetadata={calcular<TerrorProps>()}
+    />
+    <Composition
+      id="OracionVideo"
+      component={OracionVideo}
+      width={1080}
+      height={1920}
+      fps={FPS}
+      durationInFrames={FPS * 60}
+      defaultProps={{ guion: guionOracion as GuionOracion, timing: estimado(guionOracion), marca: marcaOracion }}
+      calculateMetadata={calcular<OracionProps>()}
+    />
+    <Composition
+      id="PortadaOracion"
+      component={PortadaOracion}
+      width={1080}
+      height={1920}
+      fps={FPS}
+      durationInFrames={1}
+      defaultProps={{ guion: guionOracion as GuionOracion, marca: marcaOracion }}
     />
     <Composition id="Navidad" component={Navidad} width={1080} height={1920} fps={FPS} durationInFrames={DURACION_NAVIDAD} />
     <Composition id="PortadaNavidad" component={PortadaNavidad} width={1080} height={1920} fps={FPS} durationInFrames={1} />

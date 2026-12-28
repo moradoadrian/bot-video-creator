@@ -1,5 +1,5 @@
 /**
- * Genera la portada de un video del canal código o terror.
+ * Genera la portada de un video del canal código, terror u oración.
  * Uso: npm run portada -- <slug>
  * Título y frase opcionales en el guion: "portada": { "titulo": "...", "frase": "..." }
  */
@@ -13,10 +13,10 @@ async function main() {
   const slug = process.argv[2];
   if (!slug) throw new Error('Uso: npm run portada -- <slug>');
   const guion = leerGuion(slug);
-  if (guion.canal !== 'codigo' && guion.canal !== 'terror') {
-    throw new Error('La portada automática existe para los canales código y terror.');
+  if (guion.canal !== 'codigo' && guion.canal !== 'terror' && guion.canal !== 'oracion') {
+    throw new Error('La portada automática existe para los canales código, terror y oración.');
   }
-  const id = guion.canal === 'terror' ? 'PortadaTerror' : 'Portada';
+  const id = guion.canal === 'terror' ? 'PortadaTerror' : guion.canal === 'oracion' ? 'PortadaOracion' : 'Portada';
   const inputProps = { guion, marca: leerMarca(guion.canal) } as Record<string, unknown>;
 
   const serveUrl = await bundle({ entryPoint: path.join(RAIZ, 'src', 'index.ts'), publicDir: path.join(RAIZ, 'public') });

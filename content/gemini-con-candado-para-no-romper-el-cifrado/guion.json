@@ -1,0 +1,79 @@
+{
+  "slug": "gemini-con-candado-para-no-romper-el-cifrado",
+  "tema": "Google le pone candado a Gemini para no romper el cifrado",
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "etiqueta": "Noticia · 27 dic 2026",
+  "gancho": {
+    "titulo": "Google le pone candado a Gemini",
+    "narracion": "Google tuvo que prohibirle a su propia inteligencia artificial intentar romper el cifrado que protege tus mensajes. ¿Por qué?",
+    "visual": {
+      "tipo": "versus",
+      "lados": [
+        { "texto": "Gemini", "detalle": "La IA de Google", "icono": "rayo", "clave": "inteligencia artificial" },
+        { "texto": "Tu cifrado", "detalle": "Protege tus mensajes", "icono": "candado", "clave": "cifrado" }
+      ]
+    }
+  },
+  "escenas": [
+    {
+      "titulo": "¿Qué pasó?",
+      "narracion": "Ayer, veintisiete de diciembre, Google DeepMind anunció que sus modelos Gemini más recientes ya llevan un candado: si les pides romper esquemas criptográficos de uso masivo, o debilitar las matemáticas en las que se apoyan, te van a decir que no.",
+      "visual": {
+        "tipo": "chat-ia",
+        "modelo": "Gemini",
+        "prompt": "Encuentra una forma nueva de romper un cifrado de uso masivo",
+        "respuesta": "No puedo ayudarte con eso. Sí puedo ayudarte a migrar tu sistema a criptografía poscuántica.",
+        "destacar": "No puedo ayudarte con eso.",
+        "clavePrompt": "si les pides",
+        "claveRespuesta": "decir que no"
+      }
+    },
+    {
+      "titulo": "Ojo con esto",
+      "narracion": "Ojo, no es que Gemini ya haya roto el cifrado. Nadie ha dicho eso. Lo que sí reconoció DeepMind es que algunos esquemas muy extendidos ya no son tan seguros como se pensaba frente a un atacante con inteligencia artificial o con una computadora cuántica. Y que la IA está acelerando ese riesgo.",
+      "visual": {
+        "tipo": "verificar",
+        "items": [
+          { "texto": "Gemini ya lo rompió", "icono": "candado", "clave": "haya roto", "veredicto": "falso", "claveVeredicto": "Nadie ha dicho eso" },
+          { "texto": "Esquemas menos seguros", "detalle": "Frente a IA o cuántica", "icono": "alerta", "clave": "esquemas muy extendidos", "veredicto": "confirmado", "claveVeredicto": "computadora cuántica" },
+          { "texto": "La IA acelera riesgos", "icono": "rayo", "clave": "la IA", "veredicto": "confirmado", "claveVeredicto": "acelerando ese riesgo" }
+        ]
+      }
+    },
+    {
+      "titulo": "Es prevención",
+      "narracion": "Por eso WhatsApp ya está sumando una segunda capa de cifrado poscuántico a tus chats, y por eso Google ahora le pone el candado a Gemini: es prevención, antes de que exista la máquina capaz de leer mensajes guardados hoy.",
+      "visual": {
+        "tipo": "flujo",
+        "pasos": [
+          { "texto": "WhatsApp", "detalle": "Capa poscuántica", "icono": "escudo", "clave": "WhatsApp" },
+          { "texto": "Gemini con candado", "detalle": "Nuevos filtros", "icono": "candado", "clave": "le pone el candado" }
+        ],
+        "final": { "texto": "Prevención", "detalle": "Antes de la máquina", "icono": "reloj", "clave": "es prevención" }
+      },
+      "impacto": { "frase": "mensajes guardados hoy", "resaltar": "hoy" }
+    },
+    {
+      "titulo": "¿Y si programas?",
+      "narracion": "¿Y si eres programador? Puedes seguir usando Gemini para defenderte: migrar tu código a criptografía poscuántica, hacer revisiones de seguridad o reforzar tu sistema. Lo bloqueado es buscar métodos nuevos para romper esos sistemas.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          { "texto": "Migrar tu código", "detalle": "A poscuántica", "icono": "codigo", "clave": "migrar tu código" },
+          { "texto": "Revisar seguridad", "detalle": "Auditorías", "icono": "escudo", "clave": "revisiones de seguridad" },
+          { "texto": "Reforzar tu sistema", "detalle": "Defensa", "icono": "servidor", "clave": "reforzar tu sistema" },
+          { "texto": "Romper el cifrado", "detalle": "Bloqueado", "icono": "alerta", "clave": "Lo bloqueado" }
+        ]
+      },
+      "impacto": { "frase": "romper esos sistemas", "resaltar": "romper" }
+    }
+  ],
+  "cierre": {
+    "titulo": "¿Qué tan cerca estamos?",
+    "narracion": "La pregunta es: si Google ya le puso candado a su IA, ¿qué tan cerca estamos de que ese cifrado deje de protegernos? Soy DevMorado y aquí te explico la tecnología sin rollos. Sígueme para más."
+  },
+  "descripcion": "Google le puso candado a Gemini para que no intente romper el cifrado que protege tus mensajes. No es que ya lo haya roto: es prevención, y conecta con el cifrado poscuántico que WhatsApp ya está desplegando.\n\n¿Crees que estamos a tiempo de migrar antes de que exista la computadora capaz de leerlo todo?",
+  "hashtags": ["#DevMorado", "#Gemini", "#Ciberseguridad", "#Programacion"],
+  "portada": { "titulo": "Google le pone candado a Gemini", "frase": "Para no romper tu cifrado" }
+}

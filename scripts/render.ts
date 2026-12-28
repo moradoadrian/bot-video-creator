@@ -9,7 +9,7 @@ import { renderMedia, selectComposition } from '@remotion/renderer';
 import { mkdirSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { chromiumOptions } from './navegador';
-import { COMPOSICION, RAIZ, prepararGuionCodigo, canalDe, leerGuion, leerMarca, leerTiming, timingEstimado, verificarCodigo, verificarTerror, verificarVisuales, choquesDeImpacto } from './lib';
+import { COMPOSICION, RAIZ, prepararGuionCodigo, canalDe, leerGuion, leerMarca, leerTiming, timingEstimado, verificarCodigo, verificarOracion, verificarTerror, verificarVisuales, choquesDeImpacto } from './lib';
 
 async function main() {
   const slug = process.argv.slice(2).find((a) => !a.startsWith('--'));
@@ -26,6 +26,11 @@ async function main() {
     for (const a of [...verificarCodigo(guion.escenas, false, timing.duraciones.slice(1)), ...verificarVisuales(guion), ...choquesDeImpacto(guion)]) console.warn('⚠', a);
   }
   if (guion.canal === 'terror') for (const a of verificarTerror(guion, true)) console.warn('⚠', a);
+  if (guion.canal === 'oracion') {
+    for (const a of verificarOracion(guion)) console.warn('⚠', a);
+    const sinClip = guion.escenas.flatMap((e) => e.fondos).filter((f) => !f.video).length;
+    if (sinClip) console.warn(`⚠ ${sinClip} fondos sin video (se ve niebla). Corre: npm run fondos:oracion -- ${slug}`);
+  }
   const inputProps = {
     guion: guion.canal === 'codigo' ? prepararGuionCodigo(guion) : guion,
     timing,
@@ -86,7 +91,9 @@ async function main() {
     '— Checklist antes de publicar —',
     '[ ] Activar "Contenido generado por IA" en Más opciones (la voz es IA).',
     '[ ] Revisar que el video dure más de 1 minuto' + (seg < 61 ? `  ⚠ ahora dura ${seg.toFixed(1)} s` : ` (dura ${seg.toFixed(1)} s ✔)`),
-    '[ ] Agregar música de la biblioteca comercial de TikTok a volumen bajo (opcional).',
+    ...(canal === 'oracion'
+      ? ['[ ] El video ya trae música propia: no agregues otra encima.', `[ ] Confirmar el versículo (${guion.canal === 'oracion' ? guion.versiculo.cita : ''}) en tu Biblia.`]
+      : ['[ ] Agregar música de la biblioteca comercial de TikTok a volumen bajo (opcional).']),
     ...(canal === 'codigo' ? ['[ ] Revisar que el código y la salida se vean completos en pantalla.'] : []),
     ...(canal === 'terror' ? ['[ ] Si la historia parece real, aclara en la descripción que es ficción.'] : []),
     '[ ] Fijar un comentario con una pregunta para generar conversación.',

@@ -30,6 +30,8 @@ import {
   problemasCreatividadTerror,
   resumenTerrorReciente,
   verificarTerror,
+  verificarOracion,
+  problemaDeLargoOracion,
   ESCENARIOS_CON_PUERTA,
   LARGO_TERROR,
 } from './lib';
@@ -235,19 +237,47 @@ type Fuente = {
   github?: { nombre: string; descripcion: string; lenguaje?: string; estrellas: number; tags?: string[] };
 };
 
+const SISTEMA_ORACION = `Escribes la oración diaria de un canal cristiano de TikTok en español de México. Cada video es una oración corta en primera persona del plural, dirigida a Dios ("Señor", "Padre"), que se lee sobre paisajes tranquilos.
+
+Formato:
+- "gancho": la fecha. "titulo": "Hoy es <día de la semana> <día> de <mes>". "narracion": esa misma fecha dicha en voz alta con el número en letra ("Hoy es martes veintinueve de diciembre.") y una invitación breve a orar (máximo 18 palabras en total).
+- 4 a 5 "escenas": la oración, de 30 a 45 palabras cada una, en frases cortas separadas por comas y puntos (se muestran en pantalla de 3 a 7 palabras a la vez). "titulo": de qué trata la escena (no se muestra; máximo 40 caracteres).
+  - "resaltar": 1 a 4 palabras o frases de 1 a 3 palabras copiadas TAL CUAL de la narración de esa escena; se pintan en amarillo. Elige las que cargan la emoción (ej. "nuevo año", "familia", "paz").
+  - "fondos": 2 clips de paisaje por escena: {"busqueda":"consulta en inglés para Pexels"}. Solo naturaleza o caminos vacíos, ambiente tranquilo y algo sombrío: neblina, bosque, cascada, lago, montañas, lluvia, nubes, mar, amanecer. Nada de personas, ciudades, iglesias, cruces ni texto. Varía los paisajes en todo el video. Ejemplos: "misty pine forest", "waterfall in dark forest", "rainy empty road autumn", "calm mountain lake fog", "clouds over mountains timelapse".
+- "cierre": el versículo leído en voz alta, luego su cita dicha completa ("Segunda de Corintios, capítulo nueve, versículo ocho.") y "Amén." "titulo": "Amén".
+- "versiculo": {"texto":"el versículo exacto de la Reina-Valera 1960, sin comillas","cita":"Libro capítulo:versículo"}. Usa un versículo conocido que conecte con la oración. Cópialo palabra por palabra; si no lo recuerdas con exactitud, elige otro que sí.
+- La narración completa (gancho + escenas + cierre) suma entre 150 y 230 palabras.
+- Tono: cálido, esperanzador y sereno; habla de lo que vive la gente esta semana (trabajo, finanzas, familia, salud, ansiedad, metas). Conecta con la fecha: inicio o fin de semana, de mes o de año, fechas especiales.
+- Pide, agradece y confía; no prometas resultados (nada de "Dios te dará dinero" o "te curará"). Sin política, sin otras religiones, sin temas que dividan a las iglesias.
+- La narración se lee en voz alta: números en letra, sin símbolos ni emojis.
+- "descripcion": 1 a 2 frases para el post, con una invitación a escribir "Amén" o a compartir con alguien. "hashtags": 5 a 7, en español (incluye #oracion y #fe).
+- "portada": {"titulo":"máx 40","frase":"máx 60"}.
+
+Responde SOLO con un objeto JSON válido, sin texto adicional:
+{"canal":"oracion","slug":"...","tema":"...","fecha":"AAAA-MM-DD","gancho":{"titulo":"...","narracion":"..."},"escenas":[{"titulo":"...","narracion":"...","resaltar":["..."],"fondos":[{"busqueda":"..."},{"busqueda":"..."}]}],"cierre":{"titulo":"Amén","narracion":"..."},"versiculo":{"texto":"...","cita":"..."},"descripcion":"...","hashtags":["#..."],"portada":{"titulo":"...","frase":"..."}}`;
+
+/** Fecha local AAAA-MM-DD (la del video de oración; por defecto hoy). */
+const fechaLocal = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+
 async function main() {
   const args = process.argv.slice(2);
   const argNoticia = args.find((a) => a.startsWith('--noticia='))?.slice('--noticia='.length);
-  const canal: Canal = args.includes('--canal=codigo') || argNoticia ? 'codigo' : args.includes('--canal=terror') ? 'terror' : 'fiestas';
+  const canal: Canal = args.includes('--canal=codigo') || argNoticia ? 'codigo' : args.includes('--canal=terror') ? 'terror' : args.includes('--canal=oracion') ? 'oracion' : 'fiestas';
+  const fecha = args.find((a) => a.startsWith('--fecha='))?.slice('--fecha='.length) ?? fechaLocal();
   const avanzado = args.includes('--nivel=avanzado');
-  const tema = args.filter((a) => !a.startsWith('--')).join(' ').trim();
+  // La oración puede ir sin tema: entonces el tema sale de la fecha.
+  const tema = args.filter((a) => !a.startsWith('--')).join(' ').trim() || (canal === 'oracion' ? `oración del ${fecha}` : '');
   if (!tema) throw new Error('Uso: npm run guion -- "tema"   o   npm run guion:codigo -- "tema"   o   npm run guion:avanzado -- "tema"   o   npm run guion:terror -- "tema"');
   const apiKey = requiereEnv('ANTHROPIC_API_KEY');
   const modelo = process.env.CLAUDE_MODEL || 'claude-sonnet-5-5';
-  const slug = slugify(tema);
+  const slug = canal === 'oracion' ? `oracion-${fecha}` : slugify(tema);
 
-  let sistema = canal === 'terror' ? SISTEMA_TERROR : canal !== 'codigo' ? SISTEMA_FIESTAS : avanzado ? SISTEMA_AVANZADO : SISTEMA_CODIGO;
+  let sistema = canal === 'oracion' ? SISTEMA_ORACION : canal === 'terror' ? SISTEMA_TERROR : canal !== 'codigo' ? SISTEMA_FIESTAS : avanzado ? SISTEMA_AVANZADO : SISTEMA_CODIGO;
   let pedido = `Tema: ${tema}\nUsa "${slug}" como slug.`;
+  if (canal === 'oracion') {
+    const d = new Date(`${fecha}T12:00:00`);
+    pedido = `Fecha del video: ${fecha} (${d.toLocaleDateString('es-MX', { dateStyle: 'full' })}).\nTema o intención: ${tema}\nUsa "${slug}" como slug y "${fecha}" como fecha.`;
+  }
   if (canal === 'terror') {
     const recientes = resumenTerrorReciente();
     if (recientes.length) {
@@ -290,7 +320,7 @@ async function main() {
         model: modelo,
         max_tokens: 16000,
         // Sonnet 5.5 piensa antes de responder y eso cuenta como salida: medium basta para un guion y cuesta menos.
-        ...(argNoticia || canal === 'terror' ? { output_config: { effort: "medium" } } : {}),
+        ...(argNoticia || canal === 'terror' || canal === 'oracion' ? { output_config: { effort: "medium" } } : {}),
         system: sistema,
         messages: mensajes,
       }),
@@ -309,6 +339,14 @@ async function main() {
         const largo = problemaDeLargo(guion);
         problema = [
           ...(avisos.length ? [`Corrige estas claves (se copian tal cual de la narración de su bloque):\n${avisos.join('\n')}`] : []),
+          ...(largo ? [largo] : []),
+        ].join('\n\n') || undefined;
+      }
+      if (guion.canal === 'oracion') {
+        const avisos = verificarOracion(guion);
+        const largo = problemaDeLargoOracion(guion);
+        problema = [
+          ...(avisos.length ? [`Corrige "resaltar" (se copia tal cual de la narración de su escena):\n${avisos.join('\n')}`] : []),
           ...(largo ? [largo] : []),
         ].join('\n\n') || undefined;
       }
@@ -354,7 +392,10 @@ async function main() {
   escribirJson(path.join(dirContenido(slug), 'guion.json'), guion);
   console.log(`✔ Guion (${argNoticia ? 'noticia' : canal}) guardado en content/${slug}/guion.json (${palabras} palabras, ${guion.escenas.length} escenas)`);
   console.log('  Revísalo y edítalo antes de generar la voz: ahí está tu toque original.');
-  if (canal === 'terror') console.log(`  Siguiente: npm run visuales:terror -- ${slug}   (y luego npm run voz -- ${slug})`);
+  if (guion.canal === 'oracion') {
+    console.log(`  ⚠ Revisa el versículo contra tu Biblia (${guion.versiculo.cita}): la IA puede citarlo mal.`);
+    console.log(`  Siguiente: npm run fondos:oracion -- ${slug}   (y luego npm run voz -- ${slug})`);
+  } else if (canal === 'terror') console.log(`  Siguiente: npm run visuales:terror -- ${slug}   (y luego npm run voz -- ${slug})`);
   else console.log(`  Siguiente: npm run voz -- ${slug}`);
 }
 

@@ -18,6 +18,8 @@ const INSTRUCCIONES: Record<Canal, string> = {
     'Habla en español de México, como un profesor joven y paciente que explica programación a alguien que empieza. Claro, con energía, sin prisa en los conceptos clave.',
   terror:
     'Habla en español de México, como un narrador de historias de terror a media noche. Voz grave, baja y pausada, casi un susurro en los momentos de tensión. Deja silencios antes de lo que da miedo.',
+  oracion:
+    'Habla en español de México, como quien guía una oración en voz baja: cálido, sereno y pausado, con fe y sin dramatismo. Deja pausas breves entre frases.',
 };
 
 /**

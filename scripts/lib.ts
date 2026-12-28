@@ -8,7 +8,7 @@ import { MAX_COLUMNAS_CONSOLA, inicioDePasos, medidasDepurador, tiemposDePasos }
 import { MAX_COLUMNAS_CONSOLA_ANIMACION, MAX_SALIDA_VISIBLE, medidasEditor } from '../src/medidas';
 import { clavesDe, momentosClave, tiemposFrase, ventanaImpacto } from '../src/momentos';
 import { MAX_CIFRA, textoCifra } from '../src/cifras';
-import { CAMARAS_TERROR, Canal, ESCENARIOS_TERROR, ESTILOS_TERROR, EVENTOS_TERROR, EscenaCodigo, Guion, GuionCodigo, GuionTerror, ICONOS, ICONOS_CODIGO, LUCES_TERROR, Marca, NIVELES_ALERTA, TIPOS_LINEA, TRANSICIONES_TOMA_TERROR, VEREDICTOS, Timing, Visual } from '../src/types';
+import { CAMARAS_TERROR, Canal, ESCENARIOS_TERROR, ESTILOS_TERROR, EVENTOS_TERROR, EscenaCodigo, Guion, GuionCodigo, GuionOracion, GuionTerror, ICONOS, ICONOS_CODIGO, LUCES_TERROR, Marca, NIVELES_ALERTA, TIPOS_LINEA, TRANSICIONES_TOMA_TERROR, VEREDICTOS, Timing, Visual } from '../src/types';
 import { TEMATICAS } from '../src/tematica';
 import { calcularAnimacion, verificarAnimacion } from './animaciones';
 import { trazar } from './traza';
@@ -40,6 +40,7 @@ export const fetchConReintentos = async (url: string, init: RequestInit): Promis
 export const RAIZ = path.resolve(__dirname, '..');
 export const dirContenido = (slug: string) => path.join(RAIZ, 'content', slug);
 export const dirAudio = (slug: string) => path.join(RAIZ, 'public', 'audio', slug);
+export const dirOracionFondos = (slug: string) => path.join(RAIZ, 'public', 'oracion', slug);
 export const dirTerrorVisuales = (slug: string) => path.join(RAIZ, 'public', 'terror', slug);
 
 /** Límites del editor en pantalla (fuente de 38 px en 1080 de ancho, sin invadir la zona de TikTok). */
@@ -493,7 +494,46 @@ export const GuionTerrorSchema = z.object({
     .optional(),
 });
 
+const FondoOracionSchema = z.object({
+  busqueda: z.string().min(3).max(80),
+  video: z.string().optional(),
+  autor: z.string().optional(),
+  url: z.string().optional(),
+});
+
+export const GuionOracionSchema = z.object({
+  ...Comun,
+  canal: z.literal('oracion'),
+  fecha: z.string().regex(/^\d{4}-\d{2}-\d{2}$/, 'fecha en formato AAAA-MM-DD'),
+  escenas: z
+    .array(
+      Bloque(40).extend({
+        resaltar: z.array(z.string().min(2).max(30)).max(6).optional(),
+        fondos: z.array(FondoOracionSchema).min(1).max(3),
+      }),
+    )
+    .min(3)
+    .max(7),
+  versiculo: z.object({ texto: z.string().min(10).max(320), cita: z.string().min(3).max(40) }),
+  portada: z.object({ titulo: z.string().max(40).optional(), frase: z.string().max(60).optional() }).optional(),
+});
+
+/** Avisos de una oración: cada palabra a resaltar debe decirse tal cual en su escena. */
+export const verificarOracion = (g: GuionOracion): string[] => {
+  const norm = (s: string) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  return g.escenas.flatMap((e, i) =>
+    (e.resaltar ?? []).filter((r) => !norm(e.narracion).includes(norm(r))).map((r) => `escena ${i + 1}: "${r}" no aparece en su narración`),
+  );
+};
+
+/** Largo de una oración diaria: 150–230 palabras (60–90 s de voz pausada). */
+export const problemaDeLargoOracion = (g: GuionOracion) => {
+  const n = palabrasNarracion(g);
+  return n < 150 || n > 230 ? `La narración completa tiene ${n} palabras; debe tener entre 150 y 230.` : undefined;
+};
+
 export const parsearGuion = (data: any): Guion =>
+  data?.canal === 'oracion' ? GuionOracionSchema.parse(data) :
   data?.canal === 'codigo'
     ? GuionCodigoSchema.parse(data)
     : data?.canal === 'terror'
@@ -515,9 +555,9 @@ export const leerGuion = (slug: string): Guion => {
   return parsearGuion(JSON.parse(readFileSync(f, 'utf8')));
 };
 
-export const canalDe = (g: Guion): Canal => (g.canal === 'codigo' || g.canal === 'terror' ? g.canal : 'fiestas');
+export const canalDe = (g: Guion): Canal => (g.canal === 'codigo' || g.canal === 'terror' || g.canal === 'oracion' ? g.canal : 'fiestas');
 
-const ARCHIVO_MARCA: Record<Canal, string> = { fiestas: 'marca.json', codigo: 'marca-codigo.json', terror: 'marca-terror.json' };
+const ARCHIVO_MARCA: Record<Canal, string> = { fiestas: 'marca.json', codigo: 'marca-codigo.json', terror: 'marca-terror.json', oracion: 'marca-oracion.json' };
 export const leerMarca = (canal: Canal): Marca => {
   const marca: Marca = JSON.parse(readFileSync(path.join(RAIZ, 'config', ARCHIVO_MARCA[canal]), 'utf8'));
   return canal === 'terror' ? { ...marca, efectos: efectosEleven() } : marca;
@@ -530,7 +570,7 @@ export const efectosEleven = (dir = path.join(RAIZ, 'public', 'sfx', 'eleven')):
     : {};
 
 /** Composición de Remotion que dibuja cada canal. */
-export const COMPOSICION: Record<Canal, string> = { fiestas: 'FiestaVideo', codigo: 'CodigoVideo', terror: 'TerrorVideo' };
+export const COMPOSICION: Record<Canal, string> = { fiestas: 'FiestaVideo', codigo: 'CodigoVideo', terror: 'TerrorVideo', oracion: 'OracionVideo' };
 
 /** Acepta el ID o la URL de la voz (https://elevenlabs.io/voices/<id>): se queda con el último tramo. */
 const idDeVoz = (v: string) => v.trim().replace(/[?#].*$/, '').replace(/\/+$/, '').split('/').pop()!;
@@ -539,9 +579,14 @@ const idDeVoz = (v: string) => v.trim().replace(/[?#].*$/, '').replace(/\/+$/, '
  * Voz de ElevenLabs por canal.
  * - terror: siempre ELEVENLABS_VOICE_ID_TERROR. Sin ella se detiene: la voz misteriosa nunca se cambia por otra.
  * - codigo (programación y noticias): ELEVENLABS_VOICE_ID_CODIGO si existe; si no, la general. Nunca la de terror.
+ * - oracion: siempre ELEVENLABS_VOICE_ID_ORACION, una voz calmada distinta a la de DevMorado. Sin ella se detiene.
  * - fiestas: la general.
  */
 export const vozDeCanal = (canal: Canal, env: Record<string, string | undefined> = process.env) => {
+  if (canal === 'oracion') {
+    if (!env.ELEVENLABS_VOICE_ID_ORACION) throw new Error('Falta ELEVENLABS_VOICE_ID_ORACION en .env: las oraciones usan su propia voz, nunca la de DevMorado.');
+    return idDeVoz(env.ELEVENLABS_VOICE_ID_ORACION);
+  }
   if (canal === 'terror') {
     if (!env.ELEVENLABS_VOICE_ID_TERROR) throw new Error('Falta ELEVENLABS_VOICE_ID_TERROR en .env: los videos de terror solo usan esa voz.');
     return idDeVoz(env.ELEVENLABS_VOICE_ID_TERROR);

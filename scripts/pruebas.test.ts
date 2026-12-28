@@ -30,7 +30,7 @@ import { golpesDeCamara, SEPARACION_MIN, ZOOM_ENTRADA, ZOOM_GOLPE, ZOOM_LENTO, z
 import { CicloCalculado, EscenaCodigo, FuncionCalculada, GuionCodigo, PasoTraza, Traza } from '../src/types';
 import { efectosEleven } from './lib';
 import { EFECTOS_TERROR } from './efectos';
-import { agregarTrazas, canalDe, choquesDeImpacto, conReintentos, ejecutar, leerGuion, palabrasNarracion, parsearGuion, problemaDeLargoTerror, slugify, verificarCodigo, verificarTerror, verificarVisuales, vozDeCanal, COMPOSICION } from './lib';
+import { agregarTrazas, canalDe, choquesDeImpacto, conReintentos, ejecutar, leerGuion, palabrasNarracion, parsearGuion, problemaDeLargoTerror, slugify, verificarCodigo, verificarOracion, verificarTerror, verificarVisuales, vozDeCanal, COMPOSICION } from './lib';
 import { formatoValor, trazar } from './traza';
 import { camaraEn, geometria, llavesCamara, paqueteEn, planoCerrado, planoGeneral, tiemposRecorrido } from '../src/recorrido';
 
@@ -1034,6 +1034,19 @@ test('voz por canal: terror solo usa su voz y programación nunca la usa', () =>
   assert.equal(vozDeCanal('codigo', { ELEVENLABS_VOICE_ID: 'general', ELEVENLABS_VOICE_ID_TERROR: 'misteriosa' }), 'general');
   // Sin voz de terror, el canal de terror se detiene en lugar de usar otra
   assert.throws(() => vozDeCanal('terror', { ELEVENLABS_VOICE_ID: 'general', ELEVENLABS_VOICE_ID_CODIGO: 'codigo' }), /ELEVENLABS_VOICE_ID_TERROR/);
+});
+
+test('voz por canal: la oración solo usa su voz y nunca cae a la de DevMorado', () => {
+  assert.equal(vozDeCanal('oracion', { ELEVENLABS_VOICE_ID: 'general', ELEVENLABS_VOICE_ID_ORACION: 'serena' }), 'serena');
+  assert.throws(() => vozDeCanal('oracion', { ELEVENLABS_VOICE_ID: 'general', ELEVENLABS_VOICE_ID_CODIGO: 'codigo' }), /ELEVENLABS_VOICE_ID_ORACION/);
+});
+
+test('guion de oración: el ejemplo es válido y sus palabras resaltadas se dicen', () => {
+  const g = leerGuion('demo-oracion');
+  assert.equal(g.canal, 'oracion');
+  assert.equal(canalDe(g), 'oracion');
+  assert.equal(COMPOSICION.oracion, 'OracionVideo');
+  if (g.canal === 'oracion') assert.deepEqual(verificarOracion(g), []);
 });
 
 test('guion de terror: el ejemplo es válido, de buen largo y sus claves se dicen', () => {

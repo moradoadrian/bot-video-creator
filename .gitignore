@@ -2,3 +2,6 @@ node_modules
 out
 public/audio
 .env
+# Paisajes descargados de la oración (pesados; se vuelven a bajar con npm run fondos:oracion)
+public/oracion/*/
+!public/oracion/biblioteca/

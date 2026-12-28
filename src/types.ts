@@ -3,7 +3,7 @@ import type { Tematica } from './tematica';
 export const ICONOS = ['globo', 'pastel', 'regalo', 'estrella', 'gorro', 'pinata', 'vela', 'dulce'] as const;
 export type Icono = (typeof ICONOS)[number];
 
-export type Canal = 'fiestas' | 'codigo' | 'terror';
+export type Canal = 'fiestas' | 'codigo' | 'terror' | 'oracion';
 
 /** Lugares que la plantilla de terror sabe dibujar (siluetas en capas, sin imágenes). */
 export const ESCENARIOS_TERROR = ['bosque', 'casa', 'pasillo', 'cuarto', 'carretera', 'cementerio'] as const;
@@ -415,7 +415,30 @@ export type GuionTerror = Comun & {
   /** Opcional: por defecto la portada usa el título del gancho. */
   portada?: { titulo?: string; frase?: string };
 };
-export type Guion = GuionFiestas | GuionCodigo | GuionTerror;
+/** Un clip de paisaje de fondo (Pexels). `video` lo llena npm run fondos:oracion (ruta dentro de public/). */
+export type FondoOracion = { busqueda: string; video?: string; autor?: string; url?: string };
+
+/** Parte de la oración: frases que se escriben al centro sobre paisajes reales oscuros. */
+export type EscenaOracion = Bloque & {
+  /** Palabras o frases cortas de la narración que se pintan en amarillo. */
+  resaltar?: string[];
+  fondos: FondoOracion[];
+};
+
+/**
+ * Oración diaria: fecha en negro, oración sobre paisajes y versículo final en negro.
+ * El contador "Día [N/365]" sale de `fecha`.
+ */
+export type GuionOracion = Comun & {
+  canal: 'oracion';
+  /** Fecha del video, AAAA-MM-DD. */
+  fecha: string;
+  escenas: EscenaOracion[];
+  /** Versículo que se escribe en negro durante el cierre. */
+  versiculo: { texto: string; cita: string };
+  portada?: { titulo?: string; frase?: string };
+};
+export type Guion = GuionFiestas | GuionCodigo | GuionTerror | GuionOracion;
 
 /** Duración en segundos de cada bloque de audio, en orden: gancho, escenas..., cierre */
 export type Timing = {
@@ -458,6 +481,12 @@ export type Marca = {
 
 export type VideoProps = {
   guion: GuionFiestas;
+  timing: Timing;
+  marca: Marca;
+};
+
+export type OracionProps = {
+  guion: GuionOracion;
   timing: Timing;
   marca: Marca;
 };

@@ -111,6 +111,28 @@ npm run render -- la-nina-del-pasillo
 - En el modo fotorrealista, cada `golpe` provoca silencio previo en el ambiente, sacudida y aberración cromática.
 - El guion se pide de 190 a 260 palabras (75 a 100 s). Las historias son ficción: sin gore, sin personas ni crímenes reales.
 
+## Oración diaria
+
+Canal aparte (otra cuenta, otra voz). Cada video abre con la fecha en negro ("Hoy es martes 29 de diciembre"), sigue con la oración frase por frase en letra de máquina de escribir sobre paisajes reales oscuros, y cierra con un versículo en negro. "Día [N/365]" acompaña todo el video y sale de la fecha.
+
+```bash
+npm run guion:oracion                                  # oración de hoy (tema según la fecha)
+npm run guion:oracion -- "por los que buscan trabajo"  # con una intención
+npm run guion:oracion -- --fecha=2026-12-31            # para otro día
+npm run fondos:oracion -- oracion-2026-12-31           # baja los paisajes de Pexels
+npm run voz -- oracion-2026-12-31
+npm run render -- oracion-2026-12-31
+npm run portada -- oracion-2026-12-31
+npm run todo -- --canal=oracion                        # todo lo anterior de una vez
+```
+
+- **Voz:** `ELEVENLABS_VOICE_ID_ORACION` en `.env`, obligatoria. Sin ella, `npm run voz` se detiene en lugar de usar la de DevMorado.
+- **Fondos:** la primera fuente disponible: `PEXELS_API_KEY`, `PIXABAY_API_KEY` (gratis al crear cuenta en pixabay.com/api/docs) o tus propios clips en `public/oracion/biblioteca/` (nómbralos con lo que muestran, por ejemplo `cascada-bosque.mp4`; se eligen por parecido con la búsqueda). Cada escena pide 2 clips con su `busqueda` en inglés; `public/oracion/usados.json` evita repetir paisajes entre días. Sin clip, el fondo es niebla oscura (sirve para la vista previa).
+- **Música:** `public/oracion/musica.wav`, piano y cuerdas sintetizados con `npm run musica:oracion` (sin derechos de terceros). No agregues otra en TikTok.
+- **Versículo:** Reina-Valera 1960. La IA puede citarlo mal: compáralo con tu Biblia antes de generar la voz.
+- **Nombre de la cuenta:** `handle` en `config/marca-oracion.json` (sale en la portada).
+- Plantilla: `src/OracionVideo.tsx` y `src/PortadaOracion.tsx`; ejemplo en `content/demo-oracion/guion.json`.
+
 ## Noticias automáticas
 
 `npm run noticias` busca noticias de tecnología nuevas y hace sus videos sin que intervengas:
