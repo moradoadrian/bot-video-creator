@@ -1,0 +1,167 @@
+{
+  "slug": "ciberataques-y-fraudes-en-navidad-iberia-e-ikea",
+  "tema": "Ciberataques y fraudes en Navidad: Iberia e Ikea avisan a clientes por accesos no autorizados",
+  "gancho": {
+    "titulo": "¡Ciberataques en plena Navidad!",
+    "narracion": "Iberia e Ikea avisaron a clientes de ciberataques. Una maleta perdida o una reseña pueden terminar en fraude esta Navidad.",
+    "visual": {
+      "tipo": "versus",
+      "lados": [
+        {
+          "texto": "Iberia",
+          "detalle": "Equipaje perdido",
+          "icono": "avion",
+          "clave": "Iberia"
+        },
+        {
+          "texto": "Ikea",
+          "detalle": "Reseñas de clientes",
+          "icono": "carrito",
+          "clave": "Ikea"
+        }
+      ]
+    }
+  },
+  "cierre": {
+    "titulo": "¿Has recibido algo raro?",
+    "narracion": "¿Te ha llegado algún mensaje sospechoso con tus datos? Cuéntame en los comentarios. Soy DevMorado, y aquí te explico la tecnología sin rollos. Síguenos para más noticias."
+  },
+  "descripcion": "Según Xataka, Iberia e Ikea avisaron a clientes de accesos no autorizados a datos en proveedores externos. Te explico a quién afecta, qué datos están expuestos y por qué facilita fraudes.",
+  "hashtags": [
+    "#ciberseguridad",
+    "#iberia",
+    "#ikea",
+    "#fraude",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué pasó?",
+      "narracion": "Según Xataka, Ikea sufrió un incidente de seguridad en el sistema de reseñas de su proveedor Yotpo, confirmado desde el diecisiete. Lo nuevo es el aviso a clientes en España. Iberia también avisó de un acceso no autorizado.",
+      "visual": {
+        "tipo": "titular",
+        "medio": "Xataka",
+        "titular": "Iberia e Ikea confirman la pesadilla en Navidad por los ciberataques",
+        "clave": "Xataka",
+        "subrayar": "pesadilla en Navidad",
+        "claveSubrayar": "acceso no autorizado"
+      }
+    },
+    {
+      "titulo": "¿A quién afecta?",
+      "narracion": "En Iberia, el sistema de equipaje perdido; la compañía dice que los afectados son muy limitados. En Ikea, quienes dejaron reseña de artículos comprados en dos mil veinticuatro o antes. Todavía no se sabe cuántos son.",
+      "visual": {
+        "tipo": "versus",
+        "lados": [
+          {
+            "texto": "Iberia",
+            "detalle": "Equipaje perdido",
+            "icono": "avion",
+            "clave": "Iberia"
+          },
+          {
+            "texto": "Ikea",
+            "detalle": "Reseñas de 2024 o antes",
+            "icono": "usuario",
+            "clave": "Ikea"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "no se sabe cuántos",
+        "resaltar": "sabe"
+      }
+    },
+    {
+      "titulo": "Datos expuestos",
+      "narracion": "En Iberia pueden estar expuestos nombre, correo, teléfono, número de billete, origen y destino, y etiquetas de equipaje. En Ikea, el nombre usado en la reseña, el correo y datos del pedido.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          {
+            "texto": "Datos del pasajero",
+            "detalle": "Nombre, correo, teléfono",
+            "icono": "usuario",
+            "clave": "nombre"
+          },
+          {
+            "texto": "Billete y ruta",
+            "detalle": "Origen y destino",
+            "icono": "avion",
+            "clave": "número de billete"
+          },
+          {
+            "texto": "Etiquetas de equipaje",
+            "detalle": "Iberia",
+            "icono": "lista",
+            "clave": "etiquetas de equipaje"
+          },
+          {
+            "texto": "Reseña y correo",
+            "detalle": "Ikea",
+            "icono": "formulario",
+            "clave": "reseña"
+          },
+          {
+            "texto": "Datos del pedido",
+            "detalle": "Producto valorado",
+            "icono": "carrito",
+            "clave": "datos del pedido"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Por qué importa",
+      "narracion": "Y aquí está el truco: un mensaje que cite tu vuelo o un pedido real se ve mucho más creíble que un engaño genérico. Por eso, desconfía de mensajes con tus datos, aunque parezcan legítimos.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          {
+            "src": "noticias/ciberataques-y-fraudes-en-navidad-iberia-e-ikea/foto-1.jpg",
+            "texto": "Fraude más creíble",
+            "detalle": "Con datos reales"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "desconfía de mensajes",
+        "resaltar": "desconfía"
+      }
+    },
+    {
+      "titulo": "Lo que falta saber",
+      "narracion": "Falta saber cómo entraron los atacantes al proveedor de Iberia y a los sistemas de Yotpo. Iberia ya había tenido otro incidente de un proveedor en noviembre de dos mil veinticinco, según Euronews.",
+      "visual": {
+        "tipo": "verificar",
+        "items": [
+          {
+            "texto": "Cómo entraron",
+            "detalle": "Atacantes y proveedores",
+            "icono": "candado",
+            "clave": "Falta saber",
+            "veredicto": "sin-pruebas",
+            "claveVeredicto": "cómo entraron los atacantes"
+          },
+          {
+            "texto": "Incidente previo",
+            "detalle": "Iberia, nov 2025",
+            "icono": "alerta",
+            "clave": "Iberia ya había",
+            "veredicto": "confirmado",
+            "claveVeredicto": "tenido otro incidente"
+          }
+        ]
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 26 dic 2026",
+  "portada": {
+    "titulo": "Ciberataques en Navidad",
+    "frase": "Iberia e Ikea exponen datos"
+  }
+}

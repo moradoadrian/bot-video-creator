@@ -1,0 +1,154 @@
+{
+  "slug": "330-mil-bots-en-la-preventa-de-una-gira",
+  "tema": "330 mil bots en la preventa de una gira: el nuevo campo de batalla por los boletos",
+  "gancho": {
+    "titulo": "¡Eran bots, no fans!",
+    "narracion": "De quinientos diez mil registros para la preventa de una gira, trescientos treinta mil no eran personas. Eran bots.",
+    "visual": {
+      "tipo": "cifra",
+      "valor": 330000,
+      "decimales": 0,
+      "prefijo": "",
+      "sufijo": "",
+      "texto": "Registros que eran bots",
+      "detalle": "De 510,000 en la preventa",
+      "maximo": 510000,
+      "clave": "trescientos treinta mil"
+    }
+  },
+  "cierre": {
+    "titulo": "¿Te han ganado los bots?",
+    "narracion": "¿Alguna vez intentaste comprar boletos de preventa y los bots te ganaron? Cuéntame en los comentarios. Soy DevMorado, y aquí te explico la tecnología sin rollos. Síguenos para más noticias."
+  },
+  "descripcion": "Según Xataka, que cita el informe 2026 State of Bots de Laylo, 330.000 de 510.000 registros para la preventa de una gira eran sospechosos de ser bots. Te explico las cifras, la letra pequeña y por qué esto complica el negocio de los conciertos.",
+  "hashtags": [
+    "#bots",
+    "#preventa",
+    "#conciertos",
+    "#ticketmaster",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué pasó?",
+      "narracion": "Según Xataka, que cita el informe de Laylo, una plataforma con la que los artistas avisan a sus fans, casi dos tercios de los registros de esa preventa fueron bloqueados por sospechosos. El artista no ha sido identificado.",
+      "visual": {
+        "tipo": "titular",
+        "medio": "Xataka",
+        "titular": "510.000 personas se inscribieron para la preventa de una gira. 300.000 no eran humanos",
+        "resumen": "Laylo contó 510.000 intentos de alta y bloqueó 330.000 por sospechosos.",
+        "clave": "Xataka",
+        "subrayar": "300.000 no eran humanos",
+        "claveSubrayar": "casi dos tercios"
+      }
+    },
+    {
+      "titulo": "Del registro al clic",
+      "narracion": "De los quinientos diez mil intentos, Laylo bloqueó trescientos treinta mil. Pasaron ciento ochenta mil, que dejaron unos ciento diez mil clics en el enlace de compra. Ojo: un clic no es una venta.",
+      "visual": {
+        "tipo": "grafica",
+        "titulo": "Preventa de la gira",
+        "unidad": "personas",
+        "barras": [
+          {
+            "etiqueta": "Intentos",
+            "valor": 510000,
+            "clave": "quinientos diez mil"
+          },
+          {
+            "etiqueta": "Bloqueados",
+            "valor": 330000,
+            "clave": "trescientos treinta mil"
+          },
+          {
+            "etiqueta": "Pasaron",
+            "valor": 180000,
+            "clave": "ciento ochenta mil"
+          },
+          {
+            "etiqueta": "Clics",
+            "valor": 110000,
+            "clave": "ciento diez mil"
+          }
+        ],
+        "destacar": 1
+      },
+      "impacto": {
+        "frase": "no es una venta",
+        "resaltar": "venta"
+      }
+    },
+    {
+      "titulo": "La letra pequeña",
+      "narracion": "Ahora, la letra pequeña: son sesenta campañas muy atacadas de Laylo, con cuarenta y siete por ciento de bots, no todo el mercado. Y Laylo usa estas cifras para promocionar RealFan, su filtro antibots.",
+      "visual": {
+        "tipo": "versus",
+        "lados": [
+          {
+            "texto": "No es el mercado",
+            "detalle": "60 campañas, 47% bots",
+            "icono": "lista",
+            "clave": "sesenta campañas"
+          },
+          {
+            "texto": "Promueve RealFan",
+            "detalle": "Su filtro antibots",
+            "icono": "escudo",
+            "clave": "RealFan"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Las giras lo empeoran",
+      "narracion": "Las giras empeoran todo: Laylo bloqueó sesenta y cuatro intentos por cada cien registros legítimos en giras, contra veintisiete en conciertos sueltos. Unas dos punto cuatro veces más. Y el tamaño del artista casi no cambia nada.",
+      "visual": {
+        "tipo": "grafica",
+        "titulo": "Bloqueos por 100 registros",
+        "unidad": "intentos",
+        "barras": [
+          {
+            "etiqueta": "Giras",
+            "valor": 64,
+            "clave": "sesenta y cuatro"
+          },
+          {
+            "etiqueta": "Conciertos",
+            "valor": 27,
+            "clave": "veintisiete"
+          }
+        ],
+        "destacar": 0
+      },
+      "impacto": {
+        "frase": "no cambia nada",
+        "resaltar": "nada"
+      }
+    },
+    {
+      "titulo": "¿Qué se hace?",
+      "narracion": "Ticketmaster creó Verified Fan, con registro y código. En Estados Unidos demandaron a REPS and Company por burlar límites y comprar más de dieciocho millones y medio de entradas. Y con tantos bots, medir la demanda real se complica.",
+      "visual": {
+        "tipo": "dispositivo3d",
+        "forma": "celular",
+        "imagen": "noticias/330-mil-bots-en-la-preventa-de-una-gira/foto-1.jpg",
+        "titulo": "Verified Fan",
+        "detalle": "Registro y código para comprar",
+        "clave": "Verified Fan"
+      },
+      "impacto": {
+        "frase": "se complica",
+        "resaltar": "complica"
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 27 dic 2026",
+  "portada": {
+    "titulo": "330 mil bots en una preventa",
+    "frase": "Casi dos tercios no eran fans"
+  }
+}

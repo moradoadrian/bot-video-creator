@@ -1,0 +1,154 @@
+{
+  "slug": "el-misterioso-boton-turbo-de-los-pc-de-los-90",
+  "tema": "El misterioso botón Turbo de los PC de los 90: su función original era hacerlos más lentos",
+  "gancho": {
+    "titulo": "El botón Turbo mentía",
+    "narracion": "¿Recuerdas el botón Turbo de las compus de los noventa? Todos creíamos que las hacía más rápidas. Resulta que su trabajo original era el contrario.",
+    "visual": {
+      "tipo": "versus",
+      "lados": [
+        {
+          "texto": "Lo que creías",
+          "detalle": "Más velocidad",
+          "icono": "rayo",
+          "clave": "más rápidas"
+        },
+        {
+          "texto": "La realidad",
+          "detalle": "Hacía más lenta la PC",
+          "icono": "reloj",
+          "clave": "el contrario"
+        }
+      ]
+    }
+  },
+  "cierre": {
+    "titulo": "¿Tú lo usabas?",
+    "narracion": "¿Alguna vez presionaste el Turbo creyendo que aceleraba tu compu? Cuéntame en los comentarios. Soy DevMorado, y aquí te explico la tecnología sin rollos. Síguenos."
+  },
+  "descripcion": "Según Xataka, el botón Turbo de los PC de los noventa nació para hacerlos más lentos y mantener la compatibilidad con programas viejos. Te cuento la historia de Eagle Computer y la torre retro de SilverStone.",
+  "hashtags": [
+    "#tecnologia",
+    "#noticias",
+    "#retro",
+    "#pc",
+    "#historiatecnologica",
+    "#xataka",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "Un botón en la torre",
+      "narracion": "Según Xataka, si tienes más de treinta y cinco años quizá lo recuerdes: casi todos los PC antiguos traían un botón Turbo en el frente de la torre. No era solo adorno, aunque sí tenía algo de marketing.",
+      "visual": {
+        "tipo": "titular",
+        "medio": "Xataka",
+        "titular": "Los PC de los 90 tenían un botón \"Turbo\": su función original era hacerlos más lentos",
+        "clave": "Xataka",
+        "subrayar": "función original",
+        "claveSubrayar": "botón Turbo"
+      }
+    },
+    {
+      "titulo": "El problema de la velocidad",
+      "narracion": "A mediados de los ochenta, los clones de IBM llevaban procesadores más veloces. Pero los programas y juegos hechos para el Intel ocho mil ochenta y ocho de IBM se ponían inestables, o corrían tan rápido que no podías jugarlos.",
+      "visual": {
+        "tipo": "versus",
+        "lados": [
+          {
+            "texto": "IBM PC",
+            "detalle": "Intel 8088, 4.77 MHz",
+            "icono": "servidor",
+            "clave": "IBM"
+          },
+          {
+            "texto": "Clones rápidos",
+            "detalle": "Juegos se descontrolaban",
+            "icono": "alerta",
+            "clave": "tan rápido"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "no podías jugarlos",
+        "resaltar": "jugarlos"
+      }
+    },
+    {
+      "titulo": "La solución de Eagle",
+      "narracion": "Según How-To Geek, la empresa Eagle Computer lanzó el Eagle PC Turbo, con un procesador de ocho megahercios y un botón en la torre. Al presionarlo, la máquina bajaba su rendimiento para parecerse a un IBM PC.",
+      "visual": {
+        "tipo": "flujo",
+        "pasos": [
+          {
+            "texto": "Eagle PC Turbo",
+            "detalle": "Intel 8086, 8 MHz",
+            "icono": "servidor",
+            "clave": "Eagle PC Turbo"
+          },
+          {
+            "texto": "Presionas el botón",
+            "detalle": "Modo compatible",
+            "icono": "cursor",
+            "clave": "presionarlo"
+          },
+          {
+            "texto": "Baja el rendimiento",
+            "detalle": "Igual que un IBM PC",
+            "icono": "reloj",
+            "clave": "bajaba su rendimiento"
+          }
+        ],
+        "final": {
+          "texto": "Software funciona",
+          "icono": "check",
+          "clave": "IBM PC"
+        }
+      }
+    },
+    {
+      "titulo": "El truco de marketing",
+      "narracion": "Llamarlo \"slow\" no vendía. Así que lo bautizaron Turbo. PC Magazine, en mil novecientos ochenta y cuatro, dijo que era tan rápido que Eagle tuvo que poner un botón para ralentizarlo. El marketing funcionó.",
+      "visual": {
+        "tipo": "cita",
+        "autor": "PC Magazine",
+        "cargo": "Reseña del Eagle PC Turbo, 1984",
+        "texto": "Es tan rápido que Eagle tuvo que incluir un botón en el panel frontal para ralentizarlo.",
+        "resaltar": "ralentizarlo",
+        "fuente": "Xataka",
+        "clave": "PC Magazine"
+      },
+      "impacto": {
+        "frase": "El marketing funcionó",
+        "resaltar": "funcionó"
+      }
+    },
+    {
+      "titulo": "Foto: la torre moderna",
+      "narracion": "El botón se volvió estándar entre los clones y desapareció a mediados de los noventa. Pero a finales de dos mil veinticinco, SilverStone lanzó la FLP02, una torre retro con botón Turbo que ahora sí acelera los ventiladores.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          {
+            "src": "noticias/el-misterioso-boton-turbo-de-los-pc-de-los-90/foto-1.jpg",
+            "texto": "SilverStone FLP02",
+            "detalle": "Torre retro",
+            "foco": {
+              "x": 50,
+              "y": 45,
+              "zoom": 1.35,
+              "etiqueta": "Botón Turbo"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 26 dic 2026",
+  "portada": {
+    "titulo": "El botón Turbo mentía",
+    "frase": "Su función era frenar tu PC"
+  }
+}

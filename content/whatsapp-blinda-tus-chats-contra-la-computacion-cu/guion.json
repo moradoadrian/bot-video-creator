@@ -1,0 +1,176 @@
+{
+  "slug": "whatsapp-blinda-tus-chats-contra-la-computacion-cu",
+  "tema": "WhatsApp blinda tus chats contra la computación cuántica",
+  "gancho": {
+    "titulo": "¡WhatsApp blinda tus chats!",
+    "narracion": "WhatsApp está cambiando el cifrado de tus chats para protegerlos de una amenaza que todavía ni existe: el ordenador cuántico. Y ya es oficial.",
+    "visual": {
+      "tipo": "versus",
+      "lados": [
+        {
+          "texto": "Cifrado actual",
+          "detalle": "Tus chats hoy",
+          "icono": "candado",
+          "clave": "cifrado"
+        },
+        {
+          "texto": "Ordenador cuántico",
+          "detalle": "Aún no existe",
+          "icono": "rayo",
+          "clave": "cuántico"
+        }
+      ]
+    }
+  },
+  "cierre": {
+    "titulo": "¿Te preocupa el futuro?",
+    "narracion": "Una amenaza que aún no existe y ya la están frenando. Dime en los comentarios: ¿te sentías seguro en WhatsApp? Soy DevMorado, y aquí te explico la tecnología sin rollos. Síguenos para más."
+  },
+  "descripcion": "Según Xataka, Meta ya despliega protección poscuántica híbrida en el cifrado de WhatsApp para blindar tus chats contra futuros ordenadores cuánticos. Te explico cómo funciona y qué debes hacer.",
+  "hashtags": [
+    "#whatsapp",
+    "#meta",
+    "#ciberseguridad",
+    "#cifrado",
+    "#computacioncuantica",
+    "#tecnologia",
+    "#noticias"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué pasó?",
+      "narracion": "Según Xataka, Meta anunció que está desplegando protección poscuántica híbrida en el cifrado de extremo a extremo de WhatsApp. De momento empezó por los mensajes individuales, en móvil y en la versión web.",
+      "visual": {
+        "tipo": "titular",
+        "medio": "Xataka",
+        "titular": "WhatsApp cambia el cifrado de tus chats para blindarlos contra el ordenador cuántico",
+        "clave": "Xataka",
+        "subrayar": "blindarlos contra el ordenador cuántico",
+        "claveSubrayar": "protección poscuántica híbrida"
+      }
+    },
+    {
+      "titulo": "¿Por qué importa?",
+      "narracion": "Hoy no hay un ordenador cuántico capaz de romper el cifrado actual. Pero alguien podría guardar chats cifrados y, años después, intentar descifrarlos. Meta se adelanta, en línea con la recomendación de la NSA.",
+      "visual": {
+        "tipo": "flujo",
+        "pasos": [
+          {
+            "texto": "Guardan chats",
+            "detalle": "Cifrados, hoy",
+            "icono": "base-datos",
+            "clave": "guardar"
+          },
+          {
+            "texto": "Pasan los años",
+            "detalle": "Llega más poder",
+            "icono": "reloj",
+            "clave": "años después"
+          },
+          {
+            "texto": "Intentan descifrar",
+            "detalle": "Riesgo a futuro",
+            "icono": "alerta",
+            "clave": "descifrarlos"
+          }
+        ],
+        "final": {
+          "texto": "Meta se adelanta",
+          "detalle": "Según Xataka",
+          "icono": "escudo",
+          "clave": "se adelanta"
+        }
+      },
+      "impacto": {
+        "frase": "Meta se adelanta",
+        "resaltar": "adelanta"
+      }
+    },
+    {
+      "titulo": "Cómo funciona",
+      "narracion": "La solución es híbrida: combina criptografía clásica con poscuántica. Para romper la protección no basta con vencer una, hay que superar ambas. Y funciona en celulares normales, no necesitas un móvil cuántico.",
+      "visual": {
+        "tipo": "suma",
+        "partes": [
+          {
+            "texto": "Clásica",
+            "detalle": "Cifrado de siempre",
+            "icono": "candado",
+            "clave": "clásica"
+          },
+          {
+            "texto": "Poscuántica",
+            "detalle": "Problemas matemáticos",
+            "icono": "codigo",
+            "clave": "poscuántica"
+          }
+        ],
+        "resultado": {
+          "texto": "Doble protección",
+          "detalle": "Hay que vencer ambas",
+          "icono": "escudo",
+          "clave": "superar ambas"
+        }
+      }
+    },
+    {
+      "titulo": "¿Qué tengo que hacer?",
+      "narracion": "Nada especial. Según WABetaInfo, la activación es gradual y solo necesitas tener la app actualizada. Llegará a tu celular sin que toques ningún ajuste.",
+      "visual": {
+        "tipo": "celular",
+        "app": "WhatsApp",
+        "notificaciones": [
+          {
+            "titulo": "Activación gradual",
+            "texto": "Llega sin tocar ningún ajuste",
+            "clave": "gradual"
+          },
+          {
+            "titulo": "Actualiza la app",
+            "texto": "Es lo único que necesitas",
+            "clave": "actualizada"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "sin que toques ningún ajuste",
+        "resaltar": "ningún"
+      }
+    },
+    {
+      "titulo": "¿Qué sigue?",
+      "narracion": "Meta prevé llevar esta protección a más plataformas en el primer semestre del año que viene y completar sus medidas poscuánticas antes de que acabe dos mil veintisiete. Falta la autenticación.",
+      "visual": {
+        "tipo": "timeline",
+        "titulo": "El plan de Meta",
+        "hitos": [
+          {
+            "fecha": "Hoy",
+            "texto": "Mensajes individuales",
+            "detalle": "En móvil y web",
+            "clave": "más plataformas"
+          },
+          {
+            "fecha": "1er semestre",
+            "texto": "Más plataformas",
+            "detalle": "Del año que viene",
+            "clave": "primer semestre"
+          },
+          {
+            "fecha": "Fin de 2027",
+            "texto": "Medidas completas",
+            "detalle": "Poscuánticas planificadas",
+            "clave": "dos mil veintisiete"
+          }
+        ]
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 27 dic 2026",
+  "portada": {
+    "titulo": "WhatsApp blinda tus chats",
+    "frase": "Contra el ordenador cuántico"
+  }
+}

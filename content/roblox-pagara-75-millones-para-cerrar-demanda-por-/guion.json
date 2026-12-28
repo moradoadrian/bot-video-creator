@@ -1,0 +1,121 @@
+{
+  "slug": "roblox-pagara-75-millones-para-cerrar-demanda-por-",
+  "tema": "Roblox pagará 75 millones para cerrar demanda por seguridad infantil",
+  "gancho": {
+    "titulo": "¡Roblox pagará 75 millones!",
+    "narracion": "Roblox acaba de aceptar pagar setenta y cinco millones de dólares para cerrar una demanda de Texas por la seguridad de los niños.",
+    "visual": {
+      "tipo": "cifra",
+      "valor": 75,
+      "decimales": 0,
+      "prefijo": "$",
+      "sufijo": " M",
+      "texto": "Acuerdo con Texas",
+      "detalle": "Millones de dólares",
+      "clave": "setenta y cinco"
+    }
+  },
+  "cierre": {
+    "titulo": "¿Bastan estos cambios?",
+    "narracion": "Ahora dime en los comentarios: ¿crees que estos cambios bastan para proteger a los niños en internet? Soy DevMorado, y aquí te explico la tecnología sin rollos. Síguenos para más noticias."
+  },
+  "descripcion": "Según TechCrunch, Roblox pagará setenta y cinco millones de dólares para cerrar la demanda de Texas por seguridad infantil. Te cuento qué cambios tendrá que hacer la plataforma.",
+  "hashtags": [
+    "#roblox",
+    "#seguridadinfantil",
+    "#texas",
+    "#demanda",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué pasó?",
+      "narracion": "Según TechCrunch, el fiscal general de Texas, Ken Paxton, anunció el acuerdo. La demanda se presentó en noviembre de dos mil veinticinco y acusaba a Roblox de engañar sobre la eficacia de sus medidas de seguridad.",
+      "visual": {
+        "tipo": "titular",
+        "medio": "TechCrunch",
+        "titular": "Roblox pagará $75M para cerrar demanda de Texas por seguridad infantil",
+        "clave": "TechCrunch",
+        "subrayar": "$75M",
+        "claveSubrayar": "acuerdo"
+      }
+    },
+    {
+      "titulo": "Lo que exige Texas",
+      "narracion": "Roblox tendrá que reforzar la verificación de edad, limitar más la comunicación entre adultos y niños, y sumar protecciones contra la explotación sexual y el contenido inapropiado.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          {
+            "texto": "Verificar edad",
+            "detalle": "Medidas más fuertes",
+            "icono": "escudo",
+            "clave": "verificación de edad"
+          },
+          {
+            "texto": "Adultos y niños",
+            "detalle": "Más restricciones",
+            "icono": "usuario",
+            "clave": "comunicación entre adultos y niños"
+          },
+          {
+            "texto": "Explotación sexual",
+            "detalle": "Más protecciones",
+            "icono": "alerta",
+            "clave": "explotación sexual"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Más control para papás",
+      "narracion": "También tendrá que ampliar el control parental, poner límites de tiempo en pantalla por defecto a menores de trece años y avisar a los padres de interacciones potencialmente peligrosas. Y habrá auditorías independientes.",
+      "visual": {
+        "tipo": "dispositivo3d",
+        "forma": "celular",
+        "imagen": "noticias/roblox-pagara-75-millones-para-cerrar-demanda-por-/foto-1.webp",
+        "titulo": "Roblox y los menores",
+        "detalle": "Controles parentales ampliados",
+        "clave": "control parental"
+      },
+      "impacto": {
+        "frase": "auditorías independientes",
+        "resaltar": "independientes"
+      }
+    },
+    {
+      "titulo": "Otra demanda en camino",
+      "narracion": "El acuerdo llega pocos días después de que la FTC, junto con Pensilvania y Utah, demandara a Roblox y a su director David Baszucki. Roblox le dijo a TechCrunch que no está de acuerdo con esos reclamos.",
+      "visual": {
+        "tipo": "versus",
+        "lados": [
+          {
+            "texto": "FTC, Pensilvania, Utah",
+            "detalle": "Demandan a Roblox",
+            "icono": "escudo",
+            "clave": "demandara"
+          },
+          {
+            "texto": "Roblox",
+            "detalle": "Rechaza los reclamos",
+            "icono": "alerta",
+            "clave": "TechCrunch"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "no está de acuerdo",
+        "resaltar": "acuerdo"
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 24 dic 2026",
+  "portada": {
+    "titulo": "Roblox paga 75 millones",
+    "frase": "Por la seguridad de los niños"
+  }
+}

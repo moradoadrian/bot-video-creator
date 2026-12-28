@@ -1,0 +1,153 @@
+{
+  "slug": "anthropic-espiaba-a-sus-usuarios-de-claude",
+  "tema": "Anthropic espiaba a sus usuarios de Claude: el módulo escondido Umber Finch",
+  "gancho": {
+    "titulo": "¿Claude te espiaba?",
+    "narracion": "Un programador chino quiso saber por qué Claude le cerró sus cuentas. Y encontró un módulo escondido dentro de la app de Anthropic.",
+    "visual": {
+      "tipo": "versus",
+      "lados": [
+        {
+          "texto": "Cuentas cerradas",
+          "detalle": "Claude lo bloqueó",
+          "icono": "candado",
+          "clave": "cerró sus cuentas"
+        },
+        {
+          "texto": "Módulo escondido",
+          "detalle": "Dentro de la app",
+          "icono": "alerta",
+          "clave": "módulo escondido"
+        }
+      ]
+    }
+  },
+  "cierre": {
+    "titulo": "¿Debieron avisarte?",
+    "narracion": "¿Te parece bien que una app con acceso a tu computadora no avise antes de recopilar datos? Cuéntame en los comentarios. Soy DevMorado, y aquí te explico la tecnología sin rollos. Síguenos para más."
+  },
+  "descripcion": "Según Xataka, un desarrollador descubrió Umber Finch, un módulo antifraude cifrado dentro de Claude Desktop. Anthropic confirmó que existía y que hoy está desactivado. Te cuento qué se sabe y qué no.",
+  "hashtags": [
+    "#anthropic",
+    "#claude",
+    "#privacidad",
+    "#inteligenciaartificial",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué pasó?",
+      "narracion": "Según Xataka, el desarrollador conocido como WJZ-P estaba harto de que le cancelaran sus cuentas de pago de Claude. Se puso a investigar la app por dentro y publicó un estudio en GitHub.",
+      "visual": {
+        "tipo": "titular",
+        "medio": "Xataka",
+        "titular": "Un programador quiso averiguar por qué Claude le cerró dos cuentas",
+        "clave": "Xataka",
+        "subrayar": "Claude le cerró dos cuentas",
+        "claveSubrayar": "cancelaran sus cuentas"
+      }
+    },
+    {
+      "titulo": "Umber Finch",
+      "narracion": "Lo que halló se llama Umber Finch: un módulo antifraude cifrado dentro de Claude Desktop para Windows. Podía leer datos del ordenador, y también hay referencias a Mac y Linux.",
+      "visual": {
+        "tipo": "dispositivo3d",
+        "forma": "laptop",
+        "imagen": "noticias/anthropic-espiaba-a-sus-usuarios-de-claude/foto-1.jpg",
+        "titulo": "Umber Finch en Claude Desktop",
+        "detalle": "Módulo antifraude cifrado",
+        "clave": "Claude Desktop"
+      }
+    },
+    {
+      "titulo": "Lo más grave",
+      "narracion": "Lo más grave, según Xataka: el grueso del informe enviado a Anthropic iba cifrado. Qué información exacta recibía la empresa de sus usuarios, se desconoce.",
+      "visual": {
+        "tipo": "verificar",
+        "items": [
+          {
+            "texto": "Informe cifrado",
+            "detalle": "El grueso de los datos",
+            "icono": "candado",
+            "clave": "grueso del informe",
+            "veredicto": "confirmado",
+            "claveVeredicto": "iba cifrado"
+          },
+          {
+            "texto": "Datos exactos",
+            "detalle": "Qué recibía Anthropic",
+            "icono": "base-datos",
+            "clave": "información exacta",
+            "veredicto": "sin-pruebas",
+            "claveVeredicto": "se desconoce"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Anthropic responde",
+      "narracion": "Anthropic confirmó que el módulo existía y recopilaba información de algunos usuarios. Hoy está desactivado, pero según Xataka la empresa deja la puerta abierta a recuperarlo y solo promete más detalles si lo hace.",
+      "visual": {
+        "tipo": "flujo",
+        "pasos": [
+          {
+            "texto": "Lo confirmó",
+            "detalle": "Recopilaba datos",
+            "icono": "check",
+            "clave": "confirmó"
+          },
+          {
+            "texto": "Hoy desactivado",
+            "detalle": "Por ahora",
+            "icono": "engrane",
+            "clave": "desactivado"
+          },
+          {
+            "texto": "Puerta abierta",
+            "detalle": "Podría volver",
+            "icono": "alerta",
+            "clave": "recuperarlo"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "solo promete más detalles",
+        "resaltar": "detalles"
+      }
+    },
+    {
+      "titulo": "Por qué importa",
+      "narracion": "Según Xataka, frenar la reventa es comprensible: hay un mercado negro de tokens de Claude. Pero los usuarios se enteraron por un desarrollador, no por la empresa. Y a esta app le damos permiso de manejar la computadora.",
+      "visual": {
+        "tipo": "versus",
+        "lados": [
+          {
+            "texto": "Se entiende",
+            "detalle": "Frenar la reventa",
+            "icono": "escudo",
+            "clave": "comprensible"
+          },
+          {
+            "texto": "No se entiende",
+            "detalle": "Sin avisar antes",
+            "icono": "usuario",
+            "clave": "desarrollador"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "manejar la computadora",
+        "resaltar": "computadora"
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 28 dic 2026",
+  "portada": {
+    "titulo": "¿Claude te espiaba?",
+    "frase": "El módulo escondido de Anthropic"
+  }
+}

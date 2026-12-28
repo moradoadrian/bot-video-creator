@@ -1,0 +1,175 @@
+{
+  "slug": "paises-bajos-prohibe-las-gafas-inteligentes-de-met",
+  "tema": "Países Bajos prohíbe las gafas inteligentes de Meta por privacidad",
+  "gancho": {
+    "titulo": "¡Prohíben las gafas de Meta!",
+    "narracion": "Un tribunal de Ámsterdam prohibió vender las gafas inteligentes de Meta. La razón te va a hacer pensar en tu privacidad.",
+    "visual": {
+      "tipo": "titular",
+      "medio": "Xataka",
+      "titular": "Países Bajos prohíbe la venta de las gafas inteligentes de Meta por vulnerar la privacidad",
+      "resumen": "Un tribunal de Ámsterdam lo ordenó de forma cautelar y con efecto inmediato.",
+      "clave": "Ámsterdam",
+      "subrayar": "prohíbe la venta",
+      "claveSubrayar": "prohibió vender"
+    }
+  },
+  "cierre": {
+    "titulo": "¿Tú qué opinas?",
+    "narracion": "¿Crees que las gafas con cámara deberían prohibirse o basta con mejores avisos? Cuéntame en los comentarios. Soy DevMorado, y aquí te explico la tecnología sin rollos. Síguenos para más noticias."
+  },
+  "descripcion": "Según Xataka, un tribunal de Ámsterdam prohibió de forma cautelar la venta de las gafas inteligentes de Meta en Países Bajos por privacidad. Meta ya anunció que recurrirá el fallo.",
+  "hashtags": [
+    "#meta",
+    "#gafasinteligentes",
+    "#privacidad",
+    "#paisesbajos",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué pasó?",
+      "narracion": "Según Xataka, el tribunal prohibió de forma cautelar a Meta comercializar sus gafas, tanto las propias como las de Ray-Ban y Oakley. Además, vetó usar grabaciones de residentes del país para entrenar su inteligencia artificial.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          {
+            "texto": "Meta",
+            "detalle": "Modelos propios",
+            "icono": "escudo",
+            "clave": "propias"
+          },
+          {
+            "texto": "Ray-Ban",
+            "detalle": "Con Meta",
+            "icono": "pantalla",
+            "clave": "Ray-Ban"
+          },
+          {
+            "texto": "Oakley",
+            "detalle": "Con Meta",
+            "icono": "pantalla",
+            "clave": "Oakley"
+          },
+          {
+            "texto": "Entrenar IA",
+            "detalle": "Prohibido con grabaciones",
+            "icono": "candado",
+            "clave": "inteligencia artificial"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "El problema",
+      "narracion": "Parecen unas gafas normales, así que los demás deben adivinar si los graban. El aviso es una lucecita LED blanca que, si hay mucha luz o estás lejos, apenas se nota.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          {
+            "src": "noticias/paises-bajos-prohibe-las-gafas-inteligentes-de-met/foto-1.jpg",
+            "texto": "Parecen normales",
+            "detalle": "Luz LED blanca",
+            "foco": {
+              "x": 50,
+              "y": 45,
+              "zoom": 1.35,
+              "etiqueta": "El LED"
+            }
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "apenas se nota",
+        "resaltar": "apenas"
+      }
+    },
+    {
+      "titulo": "Lo que dijo el tribunal",
+      "narracion": "La luz de aviso, dice el tribunal, es insuficiente. Sobre el consentimiento, no considera creíble que todos lo den. Y con Meta AI, al pedir que describa lo que ves, el LED sigue apagado.",
+      "visual": {
+        "tipo": "verificar",
+        "items": [
+          {
+            "texto": "Luz de aviso",
+            "detalle": "Insuficiente",
+            "icono": "alerta",
+            "clave": "luz de aviso",
+            "veredicto": "confirmado",
+            "claveVeredicto": "es insuficiente"
+          },
+          {
+            "texto": "Consentimiento",
+            "detalle": "No es creíble",
+            "icono": "usuario",
+            "clave": "consentimiento",
+            "veredicto": "confirmado",
+            "claveVeredicto": "no considera creíble"
+          },
+          {
+            "texto": "LED con Meta AI",
+            "detalle": "Permanece apagado",
+            "icono": "candado",
+            "clave": "Meta AI",
+            "veredicto": "confirmado",
+            "claveVeredicto": "el LED sigue apagado"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Respuesta de Meta",
+      "narracion": "Meta rechaza el fallo y dice que lo recurrirá. Argumenta que sus gafas tienen salvaguardas de privacidad y cumplen la regulación. También defiende su utilidad para personas con discapacidad visual.",
+      "visual": {
+        "tipo": "cita",
+        "autor": "Meta",
+        "cargo": "Respuesta a The Associated Press",
+        "texto": "Las conclusiones se basaron en una evaluación incorrecta de cómo funcionan nuestros productos y protecciones de privacidad.",
+        "resaltar": "evaluación incorrecta",
+        "fuente": "AP News, vía Xataka",
+        "clave": "recurrirá"
+      }
+    },
+    {
+      "titulo": "¿Qué sigue?",
+      "narracion": "La decisión es provisional y no toca las gafas ya vendidas. Si Meta incumple a partir del dieciocho de enero, arriesga multas de cien mil euros diarios, hasta diez millones. Habrá que ver si otros países lo imitan.",
+      "visual": {
+        "tipo": "timeline",
+        "titulo": "Lo que viene",
+        "hitos": [
+          {
+            "fecha": "Ya",
+            "texto": "Veto a la venta",
+            "detalle": "Decisión provisional",
+            "clave": "provisional"
+          },
+          {
+            "fecha": "18 ene",
+            "texto": "Posibles multas",
+            "detalle": "Si Meta incumple",
+            "clave": "dieciocho de enero"
+          },
+          {
+            "fecha": "Tope",
+            "texto": "10 millones de euros",
+            "detalle": "100 mil euros diarios",
+            "clave": "diez millones"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "Habrá que ver",
+        "resaltar": "ver"
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 24 dic 2026",
+  "portada": {
+    "titulo": "Prohíben las gafas de Meta",
+    "frase": "Un tribunal habla de tu privacidad"
+  }
+}

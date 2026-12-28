@@ -368,6 +368,76 @@
       "slug": "holanda-prohibe-vender-los-meta-smart-glasses",
       "fecha": "2026-12-24 09:00:13",
       "estado": "ok"
+    },
+    {
+      "link": "https://www.xataka.com/otros-dispositivos/paises-bajos-prohibe-gafas-inteligentes-meta-vulnerar-privacidad",
+      "titulo": "Países Bajos prohíbe la venta de las gafas inteligentes de Meta por vulnerar la privacidad",
+      "tema": "Países Bajos prohíbe las gafas inteligentes de Meta",
+      "slug": "paises-bajos-prohibe-las-gafas-inteligentes-de-met",
+      "fecha": "2026-12-24 18:00:22",
+      "estado": "ok"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+      "titulo": "Roblox to pay $75M to settle Texas child safety lawsuit",
+      "tema": "Roblox pagará 75 millones para cerrar demanda por seguridad infantil",
+      "slug": "roblox-pagara-75-millones-para-cerrar-demanda-por-",
+      "fecha": "2026-12-25 09:00:22",
+      "estado": "ok"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "titulo": "2026 was the year AI pace-quitting became a thing",
+      "tema": "Investigadores de IA renuncian por seguridad",
+      "slug": "investigadores-de-ia-renuncian-por-seguridad",
+      "fecha": "2026-12-25 18:00:12",
+      "estado": "error",
+      "error": "Command failed: npx tsx --env-file-if-exists=.env scripts/voz.ts investigadores-de-ia-renuncian-por-seguridad"
+    },
+    {
+      "link": "https://www.xataka.com/seguridad/iberia-e-ikea-confirman-pesadilla-navidad-ambos-ciberataques-dejan-expuestos-datos-clientes",
+      "titulo": "Iberia e Ikea confirman la pesadilla en Navidad por los ciberataques: una maleta perdida o una reseña pueden acabar en fraude",
+      "tema": "Ciberataques y fraudes en Navidad: Iberia e Ikea",
+      "slug": "ciberataques-y-fraudes-en-navidad-iberia-e-ikea",
+      "fecha": "2026-12-26 09:00:21",
+      "estado": "error",
+      "error": "Command failed: npx tsx --env-file-if-exists=.env scripts/voz.ts ciberataques-y-fraudes-en-navidad-iberia-e-ikea"
+    },
+    {
+      "link": "https://www.xataka.com/historia-tecnologica/casi-todos-pc-90-tenian-boton-turbo-su-funcion-original-era-hacerlos-lentos",
+      "titulo": "Casi todos los PC de los 90 tenían un botón \"Turbo\". Su función original era hacerlos más lentos",
+      "tema": "El misterioso botón Turbo de los PC de los 90",
+      "slug": "el-misterioso-boton-turbo-de-los-pc-de-los-90",
+      "fecha": "2026-12-26 18:00:17",
+      "estado": "error",
+      "error": "Command failed: npx tsx --env-file-if-exists=.env scripts/voz.ts el-misterioso-boton-turbo-de-los-pc-de-los-90"
+    },
+    {
+      "link": "https://www.xataka.com/aplicaciones/whatsapp-cambia-cifrado-sus-mensajes-para-amenaza-que-no-existe-ordenador-cuantico",
+      "titulo": "Ya es oficial: WhatsApp está cambiando el cifrado de tus chats para blindarlos contra el ordenador cuántico",
+      "tema": "WhatsApp blinda tus chats contra la computación cuántica",
+      "slug": "whatsapp-blinda-tus-chats-contra-la-computacion-cu",
+      "fecha": "2026-12-27 09:00:22",
+      "estado": "error",
+      "error": "Command failed: npx tsx --env-file-if-exists=.env scripts/voz.ts whatsapp-blinda-tus-chats-contra-la-computacion-cu"
+    },
+    {
+      "link": "https://www.xataka.com/musica/510-000-personas-se-inscribieron-para-preventa-gira-300-000-no-eran-humanos",
+      "titulo": "510.000 personas se inscribieron para la preventa de una gira. 300.000 no eran humanos",
+      "tema": "330 mil bots en la preventa de una gira",
+      "slug": "330-mil-bots-en-la-preventa-de-una-gira",
+      "fecha": "2026-12-27 18:00:17",
+      "estado": "error",
+      "error": "Command failed: npx tsx --env-file-if-exists=.env scripts/voz.ts 330-mil-bots-en-la-preventa-de-una-gira"
+    },
+    {
+      "link": "https://www.xataka.com/robotica-e-ia/programador-quiso-averiguar-que-claude-le-cerro-dos-cuentas-termino-descubriendo-como-anthropic-espiaba-a-sus-usuarios",
+      "titulo": "Un programador quiso averiguar por qué Claude le cerró dos cuentas. Terminó descubriendo cómo Anthropic espiaba a sus usuarios",
+      "tema": "Anthropic espiaba a sus usuarios de Claude",
+      "slug": "anthropic-espiaba-a-sus-usuarios-de-claude",
+      "fecha": "2026-12-28 09:00:21",
+      "estado": "error",
+      "error": "Command failed: npx tsx --env-file-if-exists=.env scripts/voz.ts anthropic-espiaba-a-sus-usuarios-de-claude"
     }
   ]
 }

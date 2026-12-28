@@ -1,0 +1,19 @@
+{
+  "titulo": "Un programador quiso averiguar por qué Claude le cerró dos cuentas. Terminó descubriendo cómo Anthropic espiaba a sus usuarios",
+  "medio": "Xataka",
+  "link": "https://www.xataka.com/robotica-e-ia/programador-quiso-averiguar-que-claude-le-cerro-dos-cuentas-termino-descubriendo-como-anthropic-espiaba-a-sus-usuarios",
+  "fecha": "28 de diciembre de 2026",
+  "resumen": "Anthropic es uno de los laboratorios de IA más importantes del mundo y también de los más criticados; no en vano, se está ganando opiniones contrarias debido a sus últimos movimientos: desde el boicot de Claude a los investigadores a la prohibición de entrenar con su IA a otros modelos . No solo eso, una creciente ola de bloqueos en Claude ha enfurecido a una buena cantidad de usuarios. Como a un ",
+  "texto": "Anthropic es uno de los laboratorios de IA más importantes del mundo y también de los más criticados; no en vano, se está ganando opiniones contrarias debido a sus últimos movimientos: desde el boicot de Claude a los investigadores a la prohibición de entrenar con su IA a otros modelos . No solo eso, una creciente ola de bloqueos en Claude ha enfurecido a una buena cantidad de usuarios. Como a un popular desarrollador chino conocido como WJZ-P . Cansado de que le cancelasen sus cuentas de pago, se puso a investigar cómo funcionaba por dentro la app de Claude. Y descubrió un curioso malware.\n\nUmber Finch, un módulo antifraude cifrado e integrado en Claude Desktop . Cuando se instalaba el software de Anthropic en un ordenador Windows, este no solo incluía las herramientas de gestión y control del PC para que la IA interactuase con él: venía con un módulo de malware directamente integrado por Anthropic. WJZ-P analizó su código y publicó un extenso estudio con su localización y funcionamiento. Está disponible en GitHub y como código abierto .\n\nUmber Finch, nombre que recibía el módulo, podía leer los datos del ordenador donde estaba instalado Claude. Entre dichos datos estaban:\n\nWJZ-P constató que Claude para Windows incluía ese software escondido, aunque también halló referencias a Mac y Linux. Lo más grave no es que Anthropic ocultase la herramienta de análisis, es que el grueso del informe que se enviaba a Anthropic estaba cifrado, por lo que se desconoce la información exacta que recibía la empresa de sus usuarios. Esto coincide con el bloqueo creciente de cuentas, como las del propio desarrollador que descubrió el pastel.\n\nAnthropic lo confirma, pero se defiende . Tras el análisis y la publicación de los resultados, Anthropic confirmó que el módulo existía y que recopilaba información de algunos usuarios. Según explicó Addy Osmani , miembro del equipo técnico de Claude Code:\n\nActualmente está desactivado . Que Anthropic quiera frenar la reventa de cuentas es comprensible: existe todo un mercado negro de tokens alrededor de Claude. Lo que no se puede defender es que los usuarios se enterasen por un desarrollador que destripó la aplicación y no por la propia empresa. La prueba está desactivada, pero Anthropic deja la puerta abierta a recuperarla y solo promete más detalles si lo hace. Para una app a la que damos permiso para manejar nuestro ordenador, avisar antes de mirar debería ser lo mínimo.\n\nEn Xataka | Cada vez le contamos más intimidades a la IA pensando que todo es privado. Claude acaba de recordarnos que no lo es",
+  "imagenes": [
+    "noticias/anthropic-espiaba-a-sus-usuarios-de-claude/foto-1.jpg",
+    "noticias/anthropic-espiaba-a-sus-usuarios-de-claude/foto-2.jpg"
+  ],
+  "github": {
+    "nombre": "LiteLoaderCC/LiteloaderCC",
+    "descripcion": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
+    "lenguaje": "JavaScript",
+    "estrellas": 2186,
+    "tags": []
+  }
+}

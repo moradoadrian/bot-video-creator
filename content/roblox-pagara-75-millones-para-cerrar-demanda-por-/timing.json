@@ -1,0 +1,960 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    7.16,
+    13.4,
+    10.84,
+    12.75,
+    12.43,
+    11.23
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "Roblox",
+        "inicio": 0,
+        "fin": 0.48
+      },
+      {
+        "texto": "acaba",
+        "inicio": 0.56,
+        "fin": 0.8
+      },
+      {
+        "texto": "de",
+        "inicio": 0.84,
+        "fin": 0.88
+      },
+      {
+        "texto": "aceptar",
+        "inicio": 0.96,
+        "fin": 1.28
+      },
+      {
+        "texto": "pagar",
+        "inicio": 1.36,
+        "fin": 1.6
+      },
+      {
+        "texto": "setenta",
+        "inicio": 1.68,
+        "fin": 2.16
+      },
+      {
+        "texto": "y",
+        "inicio": 2.24,
+        "fin": 2.32
+      },
+      {
+        "texto": "cinco",
+        "inicio": 2.4,
+        "fin": 2.64
+      },
+      {
+        "texto": "millones",
+        "inicio": 2.72,
+        "fin": 3.12
+      },
+      {
+        "texto": "de",
+        "inicio": 3.2,
+        "fin": 3.24
+      },
+      {
+        "texto": "dólares",
+        "inicio": 3.28,
+        "fin": 3.76
+      },
+      {
+        "texto": "para",
+        "inicio": 3.84,
+        "fin": 4
+      },
+      {
+        "texto": "cerrar",
+        "inicio": 4.08,
+        "fin": 4.32
+      },
+      {
+        "texto": "una",
+        "inicio": 4.4,
+        "fin": 4.48
+      },
+      {
+        "texto": "demanda",
+        "inicio": 4.56,
+        "fin": 4.88
+      },
+      {
+        "texto": "de",
+        "inicio": 4.96,
+        "fin": 5.04
+      },
+      {
+        "texto": "Texas",
+        "inicio": 5.12,
+        "fin": 5.52
+      },
+      {
+        "texto": "por",
+        "inicio": 5.6,
+        "fin": 5.68
+      },
+      {
+        "texto": "la",
+        "inicio": 5.72,
+        "fin": 5.76
+      },
+      {
+        "texto": "seguridad",
+        "inicio": 5.84,
+        "fin": 6.24
+      },
+      {
+        "texto": "de",
+        "inicio": 6.32,
+        "fin": 6.36
+      },
+      {
+        "texto": "los",
+        "inicio": 6.4,
+        "fin": 6.48
+      },
+      {
+        "texto": "niños.",
+        "inicio": 6.56,
+        "fin": 7.12
+      }
+    ],
+    [
+      {
+        "texto": "Según",
+        "inicio": 0,
+        "fin": 0.4
+      },
+      {
+        "texto": "TechCrunch,",
+        "inicio": 0.56,
+        "fin": 1.28
+      },
+      {
+        "texto": "el",
+        "inicio": 1.36,
+        "fin": 1.44
+      },
+      {
+        "texto": "fiscal",
+        "inicio": 1.547,
+        "fin": 1.76
+      },
+      {
+        "texto": "general",
+        "inicio": 1.96,
+        "fin": 2.16
+      },
+      {
+        "texto": "de",
+        "inicio": 2.24,
+        "fin": 2.32
+      },
+      {
+        "texto": "Texas,",
+        "inicio": 2.56,
+        "fin": 2.88
+      },
+      {
+        "texto": "Ken",
+        "inicio": 3,
+        "fin": 3.12
+      },
+      {
+        "texto": "Paxton,",
+        "inicio": 3.2,
+        "fin": 3.88
+      },
+      {
+        "texto": "anunció",
+        "inicio": 3.92,
+        "fin": 4.32
+      },
+      {
+        "texto": "el",
+        "inicio": 4.36,
+        "fin": 4.4
+      },
+      {
+        "texto": "acuerdo.",
+        "inicio": 4.48,
+        "fin": 5.467
+      },
+      {
+        "texto": "La",
+        "inicio": 5.493,
+        "fin": 5.52
+      },
+      {
+        "texto": "demanda",
+        "inicio": 5.6,
+        "fin": 5.92
+      },
+      {
+        "texto": "se",
+        "inicio": 5.96,
+        "fin": 6
+      },
+      {
+        "texto": "presentó",
+        "inicio": 6.08,
+        "fin": 6.48
+      },
+      {
+        "texto": "en",
+        "inicio": 6.52,
+        "fin": 6.56
+      },
+      {
+        "texto": "noviembre",
+        "inicio": 6.68,
+        "fin": 7.04
+      },
+      {
+        "texto": "de",
+        "inicio": 7.12,
+        "fin": 7.2
+      },
+      {
+        "texto": "dos",
+        "inicio": 7.28,
+        "fin": 7.36
+      },
+      {
+        "texto": "mil",
+        "inicio": 7.44,
+        "fin": 7.52
+      },
+      {
+        "texto": "veinticinco",
+        "inicio": 7.56,
+        "fin": 8.4
+      },
+      {
+        "texto": "y",
+        "inicio": 8.48,
+        "fin": 8.587
+      },
+      {
+        "texto": "acusaba",
+        "inicio": 8.693,
+        "fin": 8.96
+      },
+      {
+        "texto": "a",
+        "inicio": 9,
+        "fin": 9.04
+      },
+      {
+        "texto": "Roblox",
+        "inicio": 9.12,
+        "fin": 9.52
+      },
+      {
+        "texto": "de",
+        "inicio": 9.56,
+        "fin": 9.6
+      },
+      {
+        "texto": "engañar",
+        "inicio": 9.72,
+        "fin": 10.16
+      },
+      {
+        "texto": "sobre",
+        "inicio": 10.24,
+        "fin": 10.48
+      },
+      {
+        "texto": "la",
+        "inicio": 10.52,
+        "fin": 10.56
+      },
+      {
+        "texto": "eficacia",
+        "inicio": 10.64,
+        "fin": 11.12
+      },
+      {
+        "texto": "de",
+        "inicio": 11.16,
+        "fin": 11.2
+      },
+      {
+        "texto": "sus",
+        "inicio": 11.28,
+        "fin": 11.36
+      },
+      {
+        "texto": "medidas",
+        "inicio": 11.44,
+        "fin": 11.76
+      },
+      {
+        "texto": "de",
+        "inicio": 11.84,
+        "fin": 11.92
+      },
+      {
+        "texto": "seguridad.",
+        "inicio": 12,
+        "fin": 13.44
+      }
+    ],
+    [
+      {
+        "texto": "Roblox",
+        "inicio": 0,
+        "fin": 0.56
+      },
+      {
+        "texto": "tendrá",
+        "inicio": 0.613,
+        "fin": 0.88
+      },
+      {
+        "texto": "que",
+        "inicio": 0.92,
+        "fin": 0.96
+      },
+      {
+        "texto": "reforzar",
+        "inicio": 1.08,
+        "fin": 1.52
+      },
+      {
+        "texto": "la",
+        "inicio": 1.56,
+        "fin": 1.6
+      },
+      {
+        "texto": "verificación",
+        "inicio": 1.68,
+        "fin": 2.32
+      },
+      {
+        "texto": "de",
+        "inicio": 2.36,
+        "fin": 2.4
+      },
+      {
+        "texto": "edad,",
+        "inicio": 2.56,
+        "fin": 3.12
+      },
+      {
+        "texto": "limitar",
+        "inicio": 3.2,
+        "fin": 3.76
+      },
+      {
+        "texto": "más",
+        "inicio": 3.8,
+        "fin": 3.92
+      },
+      {
+        "texto": "la",
+        "inicio": 4,
+        "fin": 4.08
+      },
+      {
+        "texto": "comunicación",
+        "inicio": 4.16,
+        "fin": 4.72
+      },
+      {
+        "texto": "entre",
+        "inicio": 4.84,
+        "fin": 4.96
+      },
+      {
+        "texto": "adultos",
+        "inicio": 5.12,
+        "fin": 5.36
+      },
+      {
+        "texto": "y",
+        "inicio": 5.44,
+        "fin": 5.48
+      },
+      {
+        "texto": "niños,",
+        "inicio": 5.52,
+        "fin": 6.2
+      },
+      {
+        "texto": "y",
+        "inicio": 6.24,
+        "fin": 6.32
+      },
+      {
+        "texto": "sumar",
+        "inicio": 6.4,
+        "fin": 6.56
+      },
+      {
+        "texto": "protecciones",
+        "inicio": 6.64,
+        "fin": 7.28
+      },
+      {
+        "texto": "contra",
+        "inicio": 7.4,
+        "fin": 7.52
+      },
+      {
+        "texto": "la",
+        "inicio": 7.6,
+        "fin": 7.64
+      },
+      {
+        "texto": "explotación",
+        "inicio": 7.68,
+        "fin": 8.24
+      },
+      {
+        "texto": "sexual",
+        "inicio": 8.32,
+        "fin": 8.8
+      },
+      {
+        "texto": "y",
+        "inicio": 8.88,
+        "fin": 8.92
+      },
+      {
+        "texto": "el",
+        "inicio": 8.96,
+        "fin": 9.04
+      },
+      {
+        "texto": "contenido",
+        "inicio": 9.28,
+        "fin": 9.52
+      },
+      {
+        "texto": "inapropiado.",
+        "inicio": 9.56,
+        "fin": 10.88
+      }
+    ],
+    [
+      {
+        "texto": "También",
+        "inicio": 0,
+        "fin": 0.4
+      },
+      {
+        "texto": "tendrá",
+        "inicio": 0.44,
+        "fin": 0.72
+      },
+      {
+        "texto": "que",
+        "inicio": 0.76,
+        "fin": 0.8
+      },
+      {
+        "texto": "ampliar",
+        "inicio": 0.88,
+        "fin": 1.2
+      },
+      {
+        "texto": "el",
+        "inicio": 1.24,
+        "fin": 1.28
+      },
+      {
+        "texto": "control",
+        "inicio": 1.36,
+        "fin": 1.68
+      },
+      {
+        "texto": "parental,",
+        "inicio": 1.84,
+        "fin": 2.48
+      },
+      {
+        "texto": "poner",
+        "inicio": 2.56,
+        "fin": 2.8
+      },
+      {
+        "texto": "límites",
+        "inicio": 2.88,
+        "fin": 3.2
+      },
+      {
+        "texto": "de",
+        "inicio": 3.28,
+        "fin": 3.36
+      },
+      {
+        "texto": "tiempo",
+        "inicio": 3.44,
+        "fin": 3.68
+      },
+      {
+        "texto": "en",
+        "inicio": 3.72,
+        "fin": 3.76
+      },
+      {
+        "texto": "pantalla",
+        "inicio": 3.84,
+        "fin": 4.24
+      },
+      {
+        "texto": "por",
+        "inicio": 4.32,
+        "fin": 4.4
+      },
+      {
+        "texto": "defecto",
+        "inicio": 4.52,
+        "fin": 4.84
+      },
+      {
+        "texto": "a",
+        "inicio": 4.88,
+        "fin": 4.92
+      },
+      {
+        "texto": "menores",
+        "inicio": 4.96,
+        "fin": 5.28
+      },
+      {
+        "texto": "de",
+        "inicio": 5.36,
+        "fin": 5.44
+      },
+      {
+        "texto": "trece",
+        "inicio": 5.52,
+        "fin": 5.68
+      },
+      {
+        "texto": "años",
+        "inicio": 5.76,
+        "fin": 6.4
+      },
+      {
+        "texto": "y",
+        "inicio": 6.48,
+        "fin": 6.52
+      },
+      {
+        "texto": "avisar",
+        "inicio": 6.56,
+        "fin": 6.84
+      },
+      {
+        "texto": "a",
+        "inicio": 6.88,
+        "fin": 6.92
+      },
+      {
+        "texto": "los",
+        "inicio": 6.96,
+        "fin": 7.12
+      },
+      {
+        "texto": "padres",
+        "inicio": 7.2,
+        "fin": 7.44
+      },
+      {
+        "texto": "de",
+        "inicio": 7.48,
+        "fin": 7.52
+      },
+      {
+        "texto": "interacciones",
+        "inicio": 7.64,
+        "fin": 8.16
+      },
+      {
+        "texto": "potencialmente",
+        "inicio": 8.24,
+        "fin": 9.04
+      },
+      {
+        "texto": "peligrosas.",
+        "inicio": 9.12,
+        "fin": 10.2
+      },
+      {
+        "texto": "Y",
+        "inicio": 10.24,
+        "fin": 10.32
+      },
+      {
+        "texto": "habrá",
+        "inicio": 10.4,
+        "fin": 10.64
+      },
+      {
+        "texto": "auditorías",
+        "inicio": 10.72,
+        "fin": 11.28
+      },
+      {
+        "texto": "independientes.",
+        "inicio": 11.32,
+        "fin": 12.8
+      }
+    ],
+    [
+      {
+        "texto": "El",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "acuerdo",
+        "inicio": 0.16,
+        "fin": 0.48
+      },
+      {
+        "texto": "llega",
+        "inicio": 0.533,
+        "fin": 0.8
+      },
+      {
+        "texto": "pocos",
+        "inicio": 0.84,
+        "fin": 1.12
+      },
+      {
+        "texto": "días",
+        "inicio": 1.16,
+        "fin": 1.36
+      },
+      {
+        "texto": "después",
+        "inicio": 1.48,
+        "fin": 1.76
+      },
+      {
+        "texto": "de",
+        "inicio": 1.8,
+        "fin": 1.84
+      },
+      {
+        "texto": "que",
+        "inicio": 1.92,
+        "fin": 2
+      },
+      {
+        "texto": "la",
+        "inicio": 2.08,
+        "fin": 2.16
+      },
+      {
+        "texto": "FTC,",
+        "inicio": 2.32,
+        "fin": 2.987
+      },
+      {
+        "texto": "junto",
+        "inicio": 3.013,
+        "fin": 3.2
+      },
+      {
+        "texto": "con",
+        "inicio": 3.28,
+        "fin": 3.36
+      },
+      {
+        "texto": "Pensilvania",
+        "inicio": 3.44,
+        "fin": 4.08
+      },
+      {
+        "texto": "y",
+        "inicio": 4.16,
+        "fin": 4.24
+      },
+      {
+        "texto": "Utah,",
+        "inicio": 4.32,
+        "fin": 4.92
+      },
+      {
+        "texto": "demandara",
+        "inicio": 4.96,
+        "fin": 5.44
+      },
+      {
+        "texto": "a",
+        "inicio": 5.48,
+        "fin": 5.52
+      },
+      {
+        "texto": "Roblox",
+        "inicio": 5.6,
+        "fin": 6
+      },
+      {
+        "texto": "y",
+        "inicio": 6.08,
+        "fin": 6.12
+      },
+      {
+        "texto": "a",
+        "inicio": 6.16,
+        "fin": 6.2
+      },
+      {
+        "texto": "su",
+        "inicio": 6.24,
+        "fin": 6.32
+      },
+      {
+        "texto": "director",
+        "inicio": 6.56,
+        "fin": 6.8
+      },
+      {
+        "texto": "David",
+        "inicio": 6.96,
+        "fin": 7.2
+      },
+      {
+        "texto": "Baszucki.",
+        "inicio": 7.28,
+        "fin": 8.36
+      },
+      {
+        "texto": "Roblox",
+        "inicio": 8.4,
+        "fin": 8.8
+      },
+      {
+        "texto": "le",
+        "inicio": 8.84,
+        "fin": 8.88
+      },
+      {
+        "texto": "dijo",
+        "inicio": 8.96,
+        "fin": 9.12
+      },
+      {
+        "texto": "a",
+        "inicio": 9.16,
+        "fin": 9.2
+      },
+      {
+        "texto": "TechCrunch",
+        "inicio": 9.32,
+        "fin": 9.76
+      },
+      {
+        "texto": "que",
+        "inicio": 9.88,
+        "fin": 10
+      },
+      {
+        "texto": "no",
+        "inicio": 10.08,
+        "fin": 10.16
+      },
+      {
+        "texto": "está",
+        "inicio": 10.28,
+        "fin": 10.427
+      },
+      {
+        "texto": "de",
+        "inicio": 10.453,
+        "fin": 10.48
+      },
+      {
+        "texto": "acuerdo",
+        "inicio": 10.56,
+        "fin": 10.88
+      },
+      {
+        "texto": "con",
+        "inicio": 10.92,
+        "fin": 10.96
+      },
+      {
+        "texto": "esos",
+        "inicio": 11.04,
+        "fin": 11.2
+      },
+      {
+        "texto": "reclamos.",
+        "inicio": 11.28,
+        "fin": 12.48
+      }
+    ],
+    [
+      {
+        "texto": "Ahora",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "dime",
+        "inicio": 0.28,
+        "fin": 0.48
+      },
+      {
+        "texto": "en",
+        "inicio": 0.52,
+        "fin": 0.56
+      },
+      {
+        "texto": "los",
+        "inicio": 0.6,
+        "fin": 0.64
+      },
+      {
+        "texto": "comentarios:",
+        "inicio": 0.72,
+        "fin": 1.76
+      },
+      {
+        "texto": "¿crees",
+        "inicio": 1.813,
+        "fin": 2
+      },
+      {
+        "texto": "que",
+        "inicio": 2.04,
+        "fin": 2.08
+      },
+      {
+        "texto": "estos",
+        "inicio": 2.16,
+        "fin": 2.4
+      },
+      {
+        "texto": "cambios",
+        "inicio": 2.48,
+        "fin": 2.88
+      },
+      {
+        "texto": "bastan",
+        "inicio": 2.96,
+        "fin": 3.36
+      },
+      {
+        "texto": "para",
+        "inicio": 3.44,
+        "fin": 3.52
+      },
+      {
+        "texto": "proteger",
+        "inicio": 3.6,
+        "fin": 3.92
+      },
+      {
+        "texto": "a",
+        "inicio": 3.96,
+        "fin": 4
+      },
+      {
+        "texto": "los",
+        "inicio": 4.08,
+        "fin": 4.16
+      },
+      {
+        "texto": "niños",
+        "inicio": 4.24,
+        "fin": 4.48
+      },
+      {
+        "texto": "en",
+        "inicio": 4.52,
+        "fin": 4.56
+      },
+      {
+        "texto": "internet?",
+        "inicio": 5.16,
+        "fin": 5.8
+      },
+      {
+        "texto": "Soy",
+        "inicio": 5.84,
+        "fin": 6
+      },
+      {
+        "texto": "DevMorado,",
+        "inicio": 6.08,
+        "fin": 6.76
+      },
+      {
+        "texto": "y",
+        "inicio": 6.8,
+        "fin": 6.84
+      },
+      {
+        "texto": "aquí",
+        "inicio": 6.88,
+        "fin": 7.04
+      },
+      {
+        "texto": "te",
+        "inicio": 7.08,
+        "fin": 7.12
+      },
+      {
+        "texto": "explico",
+        "inicio": 7.2,
+        "fin": 7.52
+      },
+      {
+        "texto": "la",
+        "inicio": 7.56,
+        "fin": 7.6
+      },
+      {
+        "texto": "tecnología",
+        "inicio": 7.68,
+        "fin": 8.4
+      },
+      {
+        "texto": "sin",
+        "inicio": 8.48,
+        "fin": 8.64
+      },
+      {
+        "texto": "rollos.",
+        "inicio": 8.72,
+        "fin": 9.48
+      },
+      {
+        "texto": "Síguenos",
+        "inicio": 9.52,
+        "fin": 9.92
+      },
+      {
+        "texto": "para",
+        "inicio": 10,
+        "fin": 10.16
+      },
+      {
+        "texto": "más",
+        "inicio": 10.2,
+        "fin": 10.32
+      },
+      {
+        "texto": "noticias.",
+        "inicio": 10.4,
+        "fin": 11.28
+      }
+    ]
+  ]
+}
