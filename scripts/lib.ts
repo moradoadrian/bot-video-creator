@@ -1007,6 +1007,33 @@ export const problemasCreatividadTerror = (g: GuionTerror): string[] => {
 };
 
 /** Lee temas y estéticas de historias de terror ya guardadas para evitar repetir fórmulas. */
+/**
+ * Oraciones de días anteriores (sin la de `excepto`), de la más reciente a la más vieja: versículo, temas y
+ * frases, para que la del día no repita lo mismo. Solo cuenta las fechas anteriores a `antesDe`.
+ */
+export const oracionesRecientes = (antesDe: string, excepto?: string, dirContent = path.join(RAIZ, 'content'), max = 10) => {
+  if (!existsSync(dirContent)) return [];
+  const items: { fecha: string; cita: string; temas: string[]; frases: string }[] = [];
+  for (const entrada of readdirSync(dirContent)) {
+    if (!entrada.startsWith('oracion-') || entrada === excepto) continue;
+    const f = path.join(dirContent, entrada, 'guion.json');
+    if (!existsSync(f)) continue;
+    try {
+      const raw = JSON.parse(readFileSync(f, 'utf8'));
+      if (raw?.canal !== 'oracion' || !(raw.fecha < antesDe)) continue;
+      items.push({
+        fecha: raw.fecha,
+        cita: raw.versiculo?.cita ?? '',
+        temas: (raw.escenas ?? []).map((e: { titulo: string }) => e.titulo),
+        frases: (raw.escenas ?? []).map((e: { narracion: string }) => e.narracion).join(' '),
+      });
+    } catch {
+      // Ignora archivos corruptos o incompletos
+    }
+  }
+  return items.sort((a, b) => b.fecha.localeCompare(a.fecha)).slice(0, max);
+};
+
 export const resumenTerrorReciente = (dirContent = path.join(RAIZ, 'content'), max = 6): string[] => {
   if (!existsSync(dirContent)) return [];
   const items: string[] = [];

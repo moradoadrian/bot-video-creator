@@ -1,0 +1,122 @@
+{
+  "slug": "oracion-2026-12-29",
+  "tema": "Soltar lo que quedó pendiente y confiar en la misericordia nueva cada mañana",
+  "gancho": {
+    "titulo": "Hoy es martes 29 de diciembre",
+    "narracion": "Hoy es martes veintinueve de diciembre. Ven, oremos juntos antes de que termine el año."
+  },
+  "cierre": {
+    "titulo": "Amén",
+    "narracion": "Por la misericordia de Jehová no hemos sido consumidos, porque nunca decayeron sus misericordias. Nuevas son cada mañana; grande es tu fidelidad. Lamentaciones, capítulo tres, versículos veintidós y veintitrés. Amén."
+  },
+  "descripcion": "Si este año quedaron metas a medias, hoy puedes soltarlas en oración. Escribe \"Amén\" y comparte este video con alguien que lo necesite.",
+  "hashtags": [
+    "#oracion",
+    "#fe",
+    "#diosesfiel",
+    "#findeaño",
+    "#oraciondeldia",
+    "#cristianos",
+    "#esperanza"
+  ],
+  "canal": "oracion",
+  "fecha": "2026-12-29",
+  "escenas": [
+    {
+      "titulo": "Metas que quedaron a medias",
+      "narracion": "Padre, nos acercamos a ti con las manos vacías. Este año no logramos todo lo que soñábamos. Algunas metas se quedaron a medias, y algunas puertas no se abrieron. Hoy no venimos a justificarnos, Señor. Venimos a ser honestos contigo.",
+      "resaltar": [
+        "metas",
+        "manos vacías"
+      ],
+      "fondos": [
+        {
+          "busqueda": "misty pine forest",
+          "video": "oracion/oracion-2026-12-29/e0-0.mp4",
+          "autor": "Matthias_Groeneveld",
+          "url": "https://pixabay.com/videos/id-147626/"
+        },
+        {
+          "busqueda": "rainy empty road autumn",
+          "video": "oracion/oracion-2026-12-29/e0-1.mp4",
+          "autor": "adege",
+          "url": "https://pixabay.com/videos/id-118271/"
+        }
+      ]
+    },
+    {
+      "titulo": "Perdón y soltar cargas",
+      "narracion": "Enséñanos a soltar lo que no pudimos cambiar. Perdónanos por las veces que fallamos, y ayúdanos a perdonar a quienes nos hirieron. Que no cargue nuestro corazón rencores viejos, ni culpas que ya pusimos en tus manos. Queremos terminar el año ligeros.",
+      "resaltar": [
+        "perdonar",
+        "rencores viejos"
+      ],
+      "fondos": [
+        {
+          "busqueda": "waterfall in dark forest",
+          "video": "oracion/oracion-2026-12-29/e1-0.mp4",
+          "autor": "McPix22",
+          "url": "https://pixabay.com/videos/id-271161/"
+        },
+        {
+          "busqueda": "calm mountain lake fog",
+          "video": "oracion/oracion-2026-12-29/e1-1.mp4",
+          "autor": "Ambient_Nature_Atmosphere",
+          "url": "https://pixabay.com/videos/id-378937/"
+        }
+      ]
+    },
+    {
+      "titulo": "Gratitud por lo que sí llegó",
+      "narracion": "Gracias por lo que sí llegó. Por el pan en la mesa, por el trabajo, por las personas que nos acompañaron. A veces solo vemos lo que falta, Señor. Abre nuestros ojos para ver lo que ya nos diste, y aprender a descansar en eso.",
+      "resaltar": [
+        "pan en la mesa",
+        "descansar"
+      ],
+      "fondos": [
+        {
+          "busqueda": "sunrise over foggy valley",
+          "video": "oracion/oracion-2026-12-29/e2-0.mp4",
+          "autor": "adege",
+          "url": "https://pixabay.com/videos/id-179481/"
+        },
+        {
+          "busqueda": "calm sea waves at dawn",
+          "video": "oracion/oracion-2026-12-29/e2-1.mp4",
+          "autor": "Natures_Embrace",
+          "url": "https://pixabay.com/videos/id-138588/"
+        }
+      ]
+    },
+    {
+      "titulo": "Calma y misericordia",
+      "narracion": "Mientras terminan estos días, Padre, calma nuestra mente. Que la ansiedad por lo que falta no robe nuestra paz. Tu misericordia nos alcanzó hoy, y nos alcanzará mañana. Queremos descansar en tu fidelidad, y caminar los últimos días del año con calma.",
+      "resaltar": [
+        "ansiedad",
+        "misericordia"
+      ],
+      "fondos": [
+        {
+          "busqueda": "clouds over mountains timelapse",
+          "video": "oracion/oracion-2026-12-29/e3-0.mp4",
+          "autor": "adege",
+          "url": "https://pixabay.com/videos/id-343300/"
+        },
+        {
+          "busqueda": "rain falling on quiet lake",
+          "video": "oracion/oracion-2026-12-29/e3-1.mp4",
+          "autor": "ghasoub",
+          "url": "https://pixabay.com/videos/id-152801/"
+        }
+      ]
+    }
+  ],
+  "versiculo": {
+    "texto": "Por la misericordia de Jehová no hemos sido consumidos, porque nunca decayeron sus misericordias. Nuevas son cada mañana; grande es tu fidelidad.",
+    "cita": "Lamentaciones 3:22-23"
+  },
+  "portada": {
+    "titulo": "Misericordias nuevas",
+    "frase": "Suelta lo pendiente antes de que acabe el año"
+  }
+}

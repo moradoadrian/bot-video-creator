@@ -31,6 +31,7 @@ import {
   resumenTerrorReciente,
   verificarTerror,
   verificarOracion,
+  oracionesRecientes,
   problemaDeLargoOracion,
   ESCENARIOS_CON_PUERTA,
   LARGO_TERROR,
@@ -277,6 +278,16 @@ async function main() {
   if (canal === 'oracion') {
     const d = new Date(`${fecha}T12:00:00`);
     pedido = `Fecha del video: ${fecha} (${d.toLocaleDateString('es-MX', { dateStyle: 'full' })}).\nTema o intención: ${tema}\nUsa "${slug}" como slug y "${fecha}" como fecha.`;
+    // La misma gente ve la oración cada día: no puede sonar a la de ayer.
+    const recientes = oracionesRecientes(fecha, slug);
+    if (recientes.length) {
+      pedido +=
+        `\n\nORACIONES DE LOS DÍAS ANTERIORES (tus seguidores ya las escucharon):\n` +
+        recientes.map((r, i) => `- ${r.fecha} · ${r.cita} · temas: ${r.temas.join(', ')}${i < 3 ? `\n  Texto: ${r.frases}` : ''}`).join('\n') +
+        `\n\nNo repitas ninguno de esos versículos ni sus frases o imágenes (por ejemplo "los días buenos y los difíciles", "no sabemos qué traerá, pero sabemos quién camina con nosotros"). ` +
+        `Elige un enfoque distinto para hoy: otra intención principal, otro orden y otras palabras. Puedes tocar temas parecidos solo desde un ángulo nuevo. ` +
+        `Tampoco uses 2 Corintios 9:8.`;
+    }
   }
   if (canal === 'terror') {
     const recientes = resumenTerrorReciente();
