@@ -1,0 +1,164 @@
+{
+  "slug": "claude-desktop-136-datos-ocultos",
+  "tema": "Cuidado con Claude Desktop: la herramienta oculta que recopilaba 136 datos de tu PC",
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "tematica": "ciberseguridad",
+  "etiqueta": "Noticia · 28 dic 2026",
+  "gancho": {
+    "titulo": "¡Cuidado con Claude Desktop!",
+    "narracion": "¡Cuidado con la última versión de Claude Desktop! Investigadores descubrieron una herramienta oculta dentro de la app que recopila datos profundos de tu computadora.",
+    "visual": {
+      "tipo": "alerta",
+      "nivel": "peligro",
+      "titulo": "Módulo oculto en Claude",
+      "texto": "Herramienta cifrada que recopila 136 datos profundos de tu PC",
+      "boton": "Ver hallazgo",
+      "clave": "herramienta oculta"
+    }
+  },
+  "escenas": [
+    {
+      "titulo": "136 datos de tu PC",
+      "narracion": "Según reportes de Xataka y BleepingComputer, todo salió a la luz cuando un desarrollador destripó la app tras perder sus cuentas. Encontró un módulo cifrado llamado Umber Finch capaz de recopilar ciento treinta y seis datos distintos de tu computadora, sin avisarte.",
+      "visual": {
+        "tipo": "cifra",
+        "valor": 136,
+        "texto": "Datos de tu PC",
+        "detalle": "Módulo cifrado Umber Finch",
+        "clave": "ciento treinta y seis"
+      },
+      "impacto": {
+        "frase": "sin avisarte",
+        "resaltar": "avisarte"
+      }
+    },
+    {
+      "titulo": "Qué leía de tu equipo",
+      "narracion": "Mira la tabla del análisis publicado en GitHub: consultaba identificadores únicos de tu equipo y llaves del chip de seguridad, revisaba si usabas Defender o BitLocker, escaneaba puertos de red y hasta contaba clics y teclas cada cinco segundos.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          {
+            "src": "noticias/claude-desktop-136-datos-ocultos/tabla-datos.jpg",
+            "texto": "Hardware y TPM",
+            "detalle": "MachineGuid y llaves únicas",
+            "foco": {
+              "x": 56,
+              "y": 36,
+              "zoom": 1.48,
+              "etiqueta": "IDs y llaves TPM"
+            }
+          },
+          {
+            "src": "noticias/claude-desktop-136-datos-ocultos/tabla-datos.jpg",
+            "texto": "Seguridad y red",
+            "detalle": "Defender, BitLocker y red",
+            "clave": "revisaba",
+            "foco": {
+              "x": 55,
+              "y": 69,
+              "zoom": 1.55,
+              "etiqueta": "Defender y BitLocker"
+            }
+          },
+          {
+            "src": "noticias/claude-desktop-136-datos-ocultos/tabla-datos.jpg",
+            "texto": "Teclado y mouse",
+            "detalle": "Conteo cada 5 segundos",
+            "clave": "hasta contaba",
+            "foco": {
+              "x": 30,
+              "y": 87,
+              "zoom": 1.65,
+              "etiqueta": "5s teclas y mouse"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "La defensa de Anthropic",
+      "narracion": "Tras el escándalo, Anthropic confirmó su existencia. Desde el equipo de Claude explicaron que era un test para cazar revendedores de cuentas, aseguraron que no leía tus chats y dijeron que la herramienta ya está desactivada.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          {
+            "texto": "Cazar revendedores",
+            "detalle": "Test antifraude de cuentas",
+            "icono": "escudo",
+            "clave": "cazar revendedores"
+          },
+          {
+            "texto": "No leía tus chats",
+            "detalle": "Según Anthropic",
+            "icono": "candado",
+            "clave": "no leía tus chats"
+          },
+          {
+            "texto": "Ya desactivada",
+            "detalle": "Apagada tras el escándalo",
+            "icono": "check",
+            "clave": "ya está desactivada"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Lo que no ha dicho",
+      "narracion": "Pero todavía faltan respuestas clave. Aunque el módulo está confirmado, el reporte viajaba cifrado a sus servidores. Anthropic no ha dicho a cuántos usuarios afectó esta prueba ni qué datos exactos guardó. Dos dudas enormes que siguen sin respuesta.",
+      "visual": {
+        "tipo": "verificar",
+        "items": [
+          {
+            "texto": "El módulo existió",
+            "detalle": "Confirmado por Anthropic",
+            "icono": "alerta",
+            "clave": "módulo",
+            "veredicto": "confirmado",
+            "claveVeredicto": "confirmado"
+          },
+          {
+            "texto": "A cuántos afectó",
+            "detalle": "Sin cifra oficial",
+            "icono": "usuario",
+            "clave": "cuántos usuarios",
+            "veredicto": "sin-pruebas",
+            "claveVeredicto": "esta prueba"
+          },
+          {
+            "texto": "Qué datos guardó",
+            "detalle": "No lo han aclarado",
+            "icono": "base-datos",
+            "clave": "qué datos exactos",
+            "veredicto": "sin-pruebas",
+            "claveVeredicto": "guardó"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "siguen sin respuesta",
+        "resaltar": "respuesta"
+      }
+    }
+  ],
+  "cierre": {
+    "titulo": "¿La sigues usando o te cambias?",
+    "narracion": "¿Confiarías en una app con acceso a tu PC que no avisa qué recopila? ¿La sigues usando o te cambias? Cuéntame en los comentarios. Soy DevMorado, tecnología sin rollos. Sígueme para más."
+  },
+  "descripcion": "¡Cuidado con la última versión de Claude Desktop! Según reportes de Xataka y BleepingComputer, investigadores hallaron un módulo oculto llamado Umber Finch que recopilaba 136 datos de tu PC. Anthropic dice que era un test para cazar revendedores, que no leía los chats y que ya está desactivada, pero aún no dice a cuántos afectó ni qué datos guardó.",
+  "hashtags": [
+    "#claude",
+    "#anthropic",
+    "#ciberseguridad",
+    "#privacidad",
+    "#inteligenciaartificial",
+    "#tecnologia",
+    "#noticias"
+  ],
+  "portada": {
+    "titulo": "¡Cuidado con Claude Desktop!",
+    "frase": "Recopilaba 136 datos ocultos de tu PC",
+    "imagen": "noticias/claude-desktop-136-datos-ocultos/tabla-datos.jpg"
+  }
+}
