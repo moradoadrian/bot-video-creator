@@ -438,6 +438,22 @@
       "fecha": "2026-12-28 09:00:21",
       "estado": "error",
       "error": "Command failed: npx tsx --env-file-if-exists=.env scripts/voz.ts anthropic-espiaba-a-sus-usuarios-de-claude"
+    },
+    {
+      "link": "https://hipertextual.com/inteligencia-artificial/anthropic-desactiva-polemica-funcion-umber-finch-apps-escritorio-claude/",
+      "titulo": "Claude desactiva una función oculta de su app de escritorio tras acusaciones de spyware",
+      "tema": "Claude desactiva función oculta tras acusación de spyware",
+      "slug": "claude-desactiva-funcion-oculta-tras-acusacion-de-",
+      "fecha": "2026-12-28 18:00:16",
+      "estado": "ok"
+    },
+    {
+      "link": "https://www.xataka.com/consolas-de-sobremesa/nueva-letra-pequena-playstation-permite-entrenar-ia-tus-datos-no-incluye-boton-para-decir-que-no",
+      "titulo": "La nueva letra pequeña de PlayStation permite entrenar IA con tus datos. Y no incluye un botón para decir que no",
+      "tema": "PlayStation entrena IA con tus datos y no te deja decir no",
+      "slug": "playstation-entrena-ia-con-tus-datos-y-no-te-deja-",
+      "fecha": "2026-12-29 09:00:20",
+      "estado": "ok"
     }
   ]
 }

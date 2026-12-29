@@ -1,0 +1,120 @@
+{
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "slug": "blood-el-lenguaje-que-le-gana-a-ripgrep",
+  "tema": "Blood: el nuevo lenguaje de programación que juntó 21 mil estrellas en 17 días",
+  "etiqueta": "Nuevo lenguaje",
+  "gancho": {
+    "titulo": "21 mil estrellas en 17 días",
+    "narracion": "Este lenguaje de programación salió hace diecisiete días y ya tiene más de veintiún mil estrellas en GitHub. Se llama Blood, y promete ser más rápido que las herramientas que tú ya usas.",
+    "visual": {
+      "tipo": "cifra",
+      "valor": 21.7,
+      "decimales": 1,
+      "sufijo": " mil",
+      "texto": "estrellas en GitHub",
+      "detalle": "En solo 17 días",
+      "clave": "veintiún mil"
+    }
+  },
+  "escenas": [
+    {
+      "titulo": "Le gana a ripgrep",
+      "narracion": "Según sus propias pruebas, buscando texto en un log de cincuenta megas, Blood tarda treinta y seis milisegundos. ripgrep, la herramienta de búsqueda más rápida que conoces, tarda ochenta y seis. Más del doble.",
+      "visual": {
+        "tipo": "grafica",
+        "titulo": "Buscar en un log de 50 MB",
+        "unidad": "ms",
+        "barras": [
+          { "etiqueta": "Blood", "valor": 36.3, "clave": "treinta y seis" },
+          { "etiqueta": "ripgrep", "valor": 86.2, "clave": "ochenta y seis" }
+        ],
+        "destacar": 0
+      }
+    },
+    {
+      "titulo": "Y no solo eso",
+      "narracion": "Filtrando JSON dice ser quince veces más rápido que jq. Y también afirma ganarle a simdjson, a libdeflate comprimiendo, y a libjpeg-turbo abriendo una foto en 4K.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          { "texto": "15× más rápido", "detalle": "que jq filtrando JSON", "icono": "rayo", "clave": "quince veces" },
+          { "texto": "1.42× vs simdjson", "detalle": "Leyendo JSON", "icono": "codigo", "clave": "simdjson" },
+          { "texto": "1.38× vs libdeflate", "detalle": "Comprimiendo archivos", "icono": "capas", "clave": "libdeflate" },
+          { "texto": "1.23× vs libjpeg", "detalle": "Abriendo una foto 4K", "icono": "imagen", "clave": "libjpeg" }
+        ]
+      }
+    },
+    {
+      "titulo": "Seguro, sin sufrir",
+      "narracion": "Lo más loco: es seguro con la memoria como Rust, pero sin garbage collector y sin escribir lifetimes. El compilador revisa solo que nada apunte a memoria que ya no existe.",
+      "visual": {
+        "tipo": "versus",
+        "lados": [
+          { "texto": "Rust", "detalle": "Seguro, pero con lifetimes", "icono": "candado", "clave": "como Rust" },
+          { "texto": "Blood", "detalle": "Seguro y sin lifetimes", "icono": "escudo", "clave": "sin escribir lifetimes" }
+        ]
+      }
+    },
+    {
+      "titulo": "Errores antes de correr",
+      "narracion": "Y sus tipos te cuidan. Por ejemplo, defines que un mes solo puede ir del uno al doce. Si escribes un trece, el programa ni siquiera compila.",
+      "visual": {
+        "tipo": "diff",
+        "archivo": "mes.blood",
+        "clave": "del uno al doce",
+        "lineas": [
+          { "tipo": "contexto", "texto": "type Month = u8" },
+          { "tipo": "contexto", "texto": "  where self >= 1 && self <= 12" },
+          { "tipo": "despues", "texto": "Month 12  ✓ compila" },
+          { "tipo": "antes", "texto": "Month 13  ✗ error al compilar" }
+        ]
+      }
+    },
+    {
+      "titulo": "Trae de todo",
+      "narracion": "Además compila a código nativo y a WebAssembly, trae su propia librería para hacer interfaces gráficas, y viene con HTTP, SQL y pruebas incluidas. Hasta su propio compilador está escrito en Blood.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          { "src": "blood/ui.png", "texto": "UI nativa incluida", "detalle": "macOS, Linux y navegador", "clave": "interfaces gráficas" }
+        ]
+      }
+    },
+    {
+      "titulo": "Antes de emocionarte",
+      "narracion": "Pero ojo: está en pre alfa. Va a cambiar mucho, las pruebas de velocidad son de sus creadores, y su criptografía no está auditada. Para jugar sí, para producción todavía no.",
+      "visual": {
+        "tipo": "alerta",
+        "nivel": "aviso",
+        "titulo": "Pre-alfa",
+        "texto": "Benchmarks de sus creadores. No lo uses en producción todavía.",
+        "clave": "pre alfa"
+      }
+    },
+    {
+      "titulo": "¿Cómo lo pruebo?",
+      "narracion": "Si quieres probarlo, en Mac o Linux lo instalas con una línea desde blood lang punto org, creas un proyecto con blood new, y lo corres con blood run.",
+      "visual": {
+        "tipo": "terminal",
+        "clave": "una línea",
+        "lineas": [
+          { "texto": "curl blood-lang.org/install.sh|sh", "tipo": "comando" },
+          { "texto": "blood new hola && cd hola", "tipo": "comando" },
+          { "texto": "blood run", "tipo": "comando" },
+          { "texto": "Hola desde Blood ✓", "tipo": "ok" }
+        ]
+      }
+    }
+  ],
+  "cierre": {
+    "titulo": "¿Le ganará a Rust?",
+    "narracion": "Entonces dime: ¿Blood puede quitarle el trono a Rust, o es puro hype? Te leo en los comentarios, y sígueme en DevMorado para más."
+  },
+  "descripcion": "Blood, el nuevo lenguaje de anomaly: 21.7 mil estrellas en GitHub en 17 días. Promete ser 2.37× más rápido que ripgrep y 15× más que jq (benchmarks de sus creadores), memoria segura sin garbage collector ni lifetimes, tipos con rangos, WebAssembly y UI nativa. Está en pre-alfa: no es para producción. blood-lang.org",
+  "hashtags": ["#programacion", "#blood", "#rust", "#lenguajesdeprogramacion", "#opensource", "#desarrollador", "#DevMorado"],
+  "portada": {
+    "titulo": "¿El nuevo Rust?",
+    "frase": "21 mil estrellas en 17 días"
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "slug": "playstation-entrena-ia-con-tus-datos-y-no-te-deja-",
+  "tema": "PlayStation entrena IA con tus datos y no te deja decir no",
+  "gancho": {
+    "titulo": "PlayStation usará tus datos",
+    "narracion": "Sony cambió la letra pequeña de PlayStation: ahora puede usar tus datos para entrenar inteligencia artificial. Y no hay un botón para decir que no.",
+    "visual": {
+      "tipo": "versus",
+      "lados": [
+        {
+          "texto": "Tus datos",
+          "detalle": "Para entrenar IA",
+          "icono": "base-datos",
+          "clave": "tus datos"
+        },
+        {
+          "texto": "Sin botón",
+          "detalle": "No hay opción",
+          "icono": "candado",
+          "clave": "decir que no"
+        }
+      ]
+    }
+  },
+  "cierre": {
+    "titulo": "¿Te late este cambio?",
+    "narracion": "¿Te late que una empresa entrene IA con tus datos sin preguntarte? Cuéntame en los comentarios. Soy DevMorado, y aquí te explico la tecnología sin rollos. Síguenos para más noticias."
+  },
+  "descripcion": "Según Xataka, la nueva política de privacidad de PlayStation permite usar datos de los usuarios para entrenar IA, y no incluye un botón para negarse. Te explico qué dice y qué puedes revisar en tu cuenta.",
+  "hashtags": [
+    "#playstation",
+    "#sony",
+    "#privacidad",
+    "#inteligenciaartificial",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "El correo de Navidad",
+      "narracion": "Según Xataka, el veintiséis de diciembre muchos usuarios recibieron un correo sobre una actualización de privacidad. Dice que los cambios entraron en vigor el veintinueve de septiembre de dos mil veintiséis y que no tienes que hacer nada.",
+      "visual": {
+        "tipo": "titular",
+        "medio": "Xataka",
+        "titular": "La nueva letra pequeña de PlayStation permite entrenar IA con tus datos",
+        "clave": "Xataka",
+        "subrayar": "entrenar IA con tus datos",
+        "claveSubrayar": "actualización de privacidad"
+      }
+    },
+    {
+      "titulo": "Lo que cambió",
+      "narracion": "La política ahora dice que Sony puede usar tu información para desarrollar y entrenar inteligencia artificial y aprendizaje automático. La versión de marzo no mencionaba nada de eso. Eso sí, no aclara si el entrenamiento ya empezó.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          {
+            "src": "noticias/playstation-entrena-ia-con-tus-datos-y-no-te-deja-/foto-1.jpg",
+            "texto": "Política de privacidad",
+            "detalle": "Ahora incluye IA"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "ya empezó",
+        "resaltar": "empezó"
+      }
+    },
+    {
+      "titulo": "¿Qué datos abarca?",
+      "narracion": "La definición incluye datos de cuenta, facturación y perfil, llamadas grabadas con soporte, mensajes de voz y texto, reseñas, trofeos, grabaciones de juego, capturas e informes de errores.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          {
+            "texto": "Cuenta y perfil",
+            "detalle": "Y facturación",
+            "icono": "usuario",
+            "clave": "cuenta"
+          },
+          {
+            "texto": "Llamadas a soporte",
+            "detalle": "Grabadas",
+            "icono": "antena",
+            "clave": "llamadas grabadas"
+          },
+          {
+            "texto": "Mensajes",
+            "detalle": "De voz y texto",
+            "icono": "menu",
+            "clave": "mensajes de voz"
+          },
+          {
+            "texto": "Trofeos",
+            "detalle": "Y reseñas",
+            "icono": "check",
+            "clave": "trofeos"
+          },
+          {
+            "texto": "Grabaciones de juego",
+            "detalle": "Y capturas",
+            "icono": "pantalla",
+            "clave": "grabaciones de juego"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "¿Puedes negarte?",
+      "narracion": "En los ajustes solo puedes limitar datos del dispositivo, anuncios personalizados y datos de voz. En Europa sí existe el derecho de oposición; en América, solo puedes excluirte de compartir con terceros para publicidad.",
+      "visual": {
+        "tipo": "versus",
+        "lados": [
+          {
+            "texto": "Europa",
+            "detalle": "Derecho de oposición",
+            "icono": "escudo",
+            "clave": "derecho de oposición"
+          },
+          {
+            "texto": "América",
+            "detalle": "Solo publicidad",
+            "icono": "alerta",
+            "clave": "publicidad"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "¿Qué sigue?",
+      "narracion": "Sony no se ha pronunciado sobre si ya entrena modelos ni si habrá forma de negarse. Y seguir usando sus servicios implica aceptar la versión revisada. Conviene revisar los ajustes de tu cuenta.",
+      "visual": {
+        "tipo": "verificar",
+        "items": [
+          {
+            "texto": "Ya entrena con datos",
+            "detalle": "Sony no responde",
+            "icono": "servidor",
+            "clave": "ya entrena modelos",
+            "veredicto": "sin-pruebas",
+            "claveVeredicto": "no se ha pronunciado"
+          },
+          {
+            "texto": "Botón para negarte",
+            "detalle": "No hay para la IA",
+            "icono": "candado",
+            "clave": "forma de negarse",
+            "veredicto": "sin-pruebas",
+            "claveVeredicto": "forma de negarse"
+          },
+          {
+            "texto": "Usar es aceptar",
+            "detalle": "Versión revisada",
+            "icono": "check",
+            "clave": "seguir usando sus servicios",
+            "veredicto": "confirmado",
+            "claveVeredicto": "implica aceptar"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "revisar los ajustes",
+        "resaltar": "revisar"
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 29 dic 2026",
+  "portada": {
+    "titulo": "PlayStation y tus datos",
+    "frase": "Entrena IA y no hay botón"
+  }
+}

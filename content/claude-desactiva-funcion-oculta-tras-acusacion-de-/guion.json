@@ -1,0 +1,153 @@
+{
+  "slug": "claude-desactiva-funcion-oculta-tras-acusacion-de-",
+  "tema": "Claude desactiva función oculta tras acusación de spyware",
+  "gancho": {
+    "titulo": "¿Claude te espiaba?",
+    "narracion": "Claude traía una función oculta que hacía cientos de consultas a tu computadora. Usuarios la acusaron de spyware, y Anthropic ya la apagó.",
+    "visual": {
+      "tipo": "titular",
+      "medio": "Hipertextual",
+      "titular": "Claude desactiva una función oculta de su app de escritorio tras acusaciones de spyware",
+      "clave": "función oculta",
+      "subrayar": "acusaciones de spyware",
+      "claveSubrayar": "spyware"
+    }
+  },
+  "cierre": {
+    "titulo": "¿Tú qué opinas?",
+    "narracion": "¿Tú dejarías que una app revise tu compu para detectar abusos? Cuéntame en los comentarios. Soy DevMorado, y aquí te explico la tecnología sin rollos. Síguenos para más noticias."
+  },
+  "descripcion": "Según Hipertextual, Anthropic desactivó Umber Finch, un módulo oculto de las apps de escritorio de Claude acusado de recopilar demasiados datos. Te cuento qué recopilaba, qué dice la empresa y qué falta por aclarar.",
+  "hashtags": [
+    "#claude",
+    "#anthropic",
+    "#privacidad",
+    "#spyware",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué es Umber Finch?",
+      "narracion": "Según Hipertextual, un módulo oculto llamado Umber Finch hacía cientos de consultas al sistema y generaba reportes de telemetría de los equipos. Lo hallaron con LiteLoaderCC, una herramienta de código abierto.",
+      "visual": {
+        "tipo": "flujo",
+        "pasos": [
+          {
+            "texto": "Umber Finch",
+            "detalle": "Módulo oculto",
+            "icono": "codigo",
+            "clave": "Umber Finch"
+          },
+          {
+            "texto": "Consultas",
+            "detalle": "Al sistema",
+            "icono": "engrane",
+            "clave": "consultas"
+          },
+          {
+            "texto": "Reportes",
+            "detalle": "Telemetría del equipo",
+            "icono": "lista",
+            "clave": "reportes"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "No solo en Windows",
+      "narracion": "Los hallazgos se centran en Windows, pero también hay referencias a Umber Finch en las apps para macOS y Linux. Así que no solo es cosa de Windows.",
+      "visual": {
+        "tipo": "dispositivo3d",
+        "forma": "laptop",
+        "imagen": "noticias/claude-desactiva-funcion-oculta-tras-acusacion-de-/foto-1.jpg",
+        "titulo": "Claude de escritorio",
+        "detalle": "Windows, macOS y Linux",
+        "clave": "macOS"
+      }
+    },
+    {
+      "titulo": "¿Qué recopilaba?",
+      "narracion": "En Windows obtenía idioma y datos geográficos, identificadores únicos del dispositivo, hardware y redes. Lo que más molestó: registraba cuántas acciones hacías con teclado o ratón en cinco segundos, y si usabas batería.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          {
+            "texto": "Idioma y ubicación",
+            "detalle": "Datos geográficos",
+            "icono": "antena",
+            "clave": "idioma"
+          },
+          {
+            "texto": "Identificadores",
+            "detalle": "Únicos del dispositivo",
+            "icono": "candado",
+            "clave": "identificadores"
+          },
+          {
+            "texto": "Teclado y ratón",
+            "detalle": "Acciones en 5 segundos",
+            "icono": "cursor",
+            "clave": "teclado"
+          },
+          {
+            "texto": "Batería",
+            "detalle": "Si usabas batería",
+            "icono": "rayo",
+            "clave": "batería"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "La defensa de Anthropic",
+      "narracion": "Addy Osmani, del equipo de Claude Code, dice que era una prueba en algunas cuentas para cazar granjas de cuentas y reventa de acceso. Asegura que no leía tus chats. Ojo: es la versión de Anthropic.",
+      "visual": {
+        "tipo": "cita",
+        "autor": "Addy Osmani",
+        "cargo": "Equipo de Claude Code",
+        "texto": "Esto fue una prueba en algunas cuentas de Claude Desktop para ayudarnos a detectar granjas de cuentas y personas que revenden el acceso a Claude.",
+        "resaltar": "granjas de cuentas",
+        "fuente": "Hipertextual",
+        "clave": "Addy Osmani"
+      },
+      "impacto": {
+        "frase": "versión de Anthropic",
+        "resaltar": "versión"
+      }
+    },
+    {
+      "titulo": "¿Y ahora qué?",
+      "narracion": "Este lunes Anthropic lanzó un parche y Umber Finch quedó desactivado. Pero Tom's Hardware indica que la telemetría sigue instalada. Todavía se desconoce qué hará la compañía.",
+      "visual": {
+        "tipo": "versus",
+        "lados": [
+          {
+            "texto": "Umber Finch",
+            "detalle": "Desactivado",
+            "icono": "check",
+            "clave": "desactivado"
+          },
+          {
+            "texto": "Telemetría",
+            "detalle": "Sigue instalada",
+            "icono": "alerta",
+            "clave": "sigue instalada"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "se desconoce",
+        "resaltar": "desconoce"
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 28 dic 2026",
+  "portada": {
+    "titulo": "¿Claude te espiaba?",
+    "frase": "Anthropic apagó Umber Finch"
+  }
+}

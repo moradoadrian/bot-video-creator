@@ -1,0 +1,1153 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    8.91,
+    13.79,
+    15.07,
+    13.09,
+    14.21,
+    12.12,
+    11.31
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "Sony",
+        "inicio": 0,
+        "fin": 0.4
+      },
+      {
+        "texto": "cambió",
+        "inicio": 0.453,
+        "fin": 0.64
+      },
+      {
+        "texto": "la",
+        "inicio": 0.72,
+        "fin": 0.8
+      },
+      {
+        "texto": "letra",
+        "inicio": 0.88,
+        "fin": 1.04
+      },
+      {
+        "texto": "pequeña",
+        "inicio": 1.12,
+        "fin": 1.52
+      },
+      {
+        "texto": "de",
+        "inicio": 1.6,
+        "fin": 1.68
+      },
+      {
+        "texto": "PlayStation:",
+        "inicio": 1.76,
+        "fin": 2.8
+      },
+      {
+        "texto": "ahora",
+        "inicio": 2.88,
+        "fin": 3.2
+      },
+      {
+        "texto": "puede",
+        "inicio": 3.28,
+        "fin": 3.44
+      },
+      {
+        "texto": "usar",
+        "inicio": 3.52,
+        "fin": 3.68
+      },
+      {
+        "texto": "tus",
+        "inicio": 3.76,
+        "fin": 3.92
+      },
+      {
+        "texto": "datos",
+        "inicio": 4.12,
+        "fin": 4.32
+      },
+      {
+        "texto": "para",
+        "inicio": 4.4,
+        "fin": 4.48
+      },
+      {
+        "texto": "entrenar",
+        "inicio": 4.56,
+        "fin": 4.96
+      },
+      {
+        "texto": "inteligencia",
+        "inicio": 5.04,
+        "fin": 5.6
+      },
+      {
+        "texto": "artificial.",
+        "inicio": 5.68,
+        "fin": 6.48
+      },
+      {
+        "texto": "Y",
+        "inicio": 6.72,
+        "fin": 6.88
+      },
+      {
+        "texto": "no",
+        "inicio": 7.04,
+        "fin": 7.12
+      },
+      {
+        "texto": "hay",
+        "inicio": 7.2,
+        "fin": 7.36
+      },
+      {
+        "texto": "un",
+        "inicio": 7.4,
+        "fin": 7.44
+      },
+      {
+        "texto": "botón",
+        "inicio": 7.56,
+        "fin": 7.84
+      },
+      {
+        "texto": "para",
+        "inicio": 7.92,
+        "fin": 8
+      },
+      {
+        "texto": "decir",
+        "inicio": 8.08,
+        "fin": 8.24
+      },
+      {
+        "texto": "que",
+        "inicio": 8.32,
+        "fin": 8.4
+      },
+      {
+        "texto": "no.",
+        "inicio": 8.48,
+        "fin": 8.88
+      }
+    ],
+    [
+      {
+        "texto": "Según",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "Xataka,",
+        "inicio": 0.4,
+        "fin": 1.12
+      },
+      {
+        "texto": "el",
+        "inicio": 1.2,
+        "fin": 1.28
+      },
+      {
+        "texto": "veintiséis",
+        "inicio": 1.32,
+        "fin": 1.72
+      },
+      {
+        "texto": "de",
+        "inicio": 1.76,
+        "fin": 1.84
+      },
+      {
+        "texto": "diciembre",
+        "inicio": 1.92,
+        "fin": 2.48
+      },
+      {
+        "texto": "muchos",
+        "inicio": 2.56,
+        "fin": 2.88
+      },
+      {
+        "texto": "usuarios",
+        "inicio": 2.96,
+        "fin": 3.44
+      },
+      {
+        "texto": "recibieron",
+        "inicio": 3.56,
+        "fin": 3.92
+      },
+      {
+        "texto": "un",
+        "inicio": 4,
+        "fin": 4.08
+      },
+      {
+        "texto": "correo",
+        "inicio": 4.16,
+        "fin": 4.56
+      },
+      {
+        "texto": "sobre",
+        "inicio": 4.6,
+        "fin": 4.88
+      },
+      {
+        "texto": "una",
+        "inicio": 4.96,
+        "fin": 5.04
+      },
+      {
+        "texto": "actualización",
+        "inicio": 5.2,
+        "fin": 5.76
+      },
+      {
+        "texto": "de",
+        "inicio": 5.8,
+        "fin": 5.84
+      },
+      {
+        "texto": "privacidad.",
+        "inicio": 5.96,
+        "fin": 7.24
+      },
+      {
+        "texto": "Dice",
+        "inicio": 7.28,
+        "fin": 7.44
+      },
+      {
+        "texto": "que",
+        "inicio": 7.48,
+        "fin": 7.52
+      },
+      {
+        "texto": "los",
+        "inicio": 7.6,
+        "fin": 7.76
+      },
+      {
+        "texto": "cambios",
+        "inicio": 7.8,
+        "fin": 8.08
+      },
+      {
+        "texto": "entraron",
+        "inicio": 8.16,
+        "fin": 8.48
+      },
+      {
+        "texto": "en",
+        "inicio": 8.56,
+        "fin": 8.64
+      },
+      {
+        "texto": "vigor",
+        "inicio": 8.68,
+        "fin": 8.96
+      },
+      {
+        "texto": "el",
+        "inicio": 9,
+        "fin": 9.04
+      },
+      {
+        "texto": "veintinueve",
+        "inicio": 9.12,
+        "fin": 9.68
+      },
+      {
+        "texto": "de",
+        "inicio": 9.76,
+        "fin": 9.84
+      },
+      {
+        "texto": "septiembre",
+        "inicio": 9.92,
+        "fin": 10.32
+      },
+      {
+        "texto": "de",
+        "inicio": 10.4,
+        "fin": 10.48
+      },
+      {
+        "texto": "dos",
+        "inicio": 10.56,
+        "fin": 10.64
+      },
+      {
+        "texto": "mil",
+        "inicio": 10.72,
+        "fin": 10.8
+      },
+      {
+        "texto": "veintiséis",
+        "inicio": 10.84,
+        "fin": 11.52
+      },
+      {
+        "texto": "y",
+        "inicio": 11.6,
+        "fin": 11.76
+      },
+      {
+        "texto": "que",
+        "inicio": 11.88,
+        "fin": 12
+      },
+      {
+        "texto": "no",
+        "inicio": 12.08,
+        "fin": 12.16
+      },
+      {
+        "texto": "tienes",
+        "inicio": 12.24,
+        "fin": 12.48
+      },
+      {
+        "texto": "que",
+        "inicio": 12.52,
+        "fin": 12.56
+      },
+      {
+        "texto": "hacer",
+        "inicio": 12.64,
+        "fin": 12.8
+      },
+      {
+        "texto": "nada.",
+        "inicio": 12.84,
+        "fin": 13.84
+      }
+    ],
+    [
+      {
+        "texto": "La",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "política",
+        "inicio": 0.16,
+        "fin": 0.72
+      },
+      {
+        "texto": "ahora",
+        "inicio": 0.8,
+        "fin": 1.04
+      },
+      {
+        "texto": "dice",
+        "inicio": 1.2,
+        "fin": 1.36
+      },
+      {
+        "texto": "que",
+        "inicio": 1.44,
+        "fin": 1.52
+      },
+      {
+        "texto": "Sony",
+        "inicio": 1.6,
+        "fin": 1.92
+      },
+      {
+        "texto": "puede",
+        "inicio": 2,
+        "fin": 2.16
+      },
+      {
+        "texto": "usar",
+        "inicio": 2.24,
+        "fin": 2.48
+      },
+      {
+        "texto": "tu",
+        "inicio": 2.52,
+        "fin": 2.56
+      },
+      {
+        "texto": "información",
+        "inicio": 2.72,
+        "fin": 3.2
+      },
+      {
+        "texto": "para",
+        "inicio": 3.28,
+        "fin": 3.44
+      },
+      {
+        "texto": "desarrollar",
+        "inicio": 3.56,
+        "fin": 4.16
+      },
+      {
+        "texto": "y",
+        "inicio": 4.24,
+        "fin": 4.28
+      },
+      {
+        "texto": "entrenar",
+        "inicio": 4.32,
+        "fin": 4.72
+      },
+      {
+        "texto": "inteligencia",
+        "inicio": 4.8,
+        "fin": 5.36
+      },
+      {
+        "texto": "artificial",
+        "inicio": 5.44,
+        "fin": 6.16
+      },
+      {
+        "texto": "y",
+        "inicio": 6.187,
+        "fin": 6.213
+      },
+      {
+        "texto": "aprendizaje",
+        "inicio": 6.24,
+        "fin": 6.8
+      },
+      {
+        "texto": "automático.",
+        "inicio": 6.88,
+        "fin": 8.28
+      },
+      {
+        "texto": "La",
+        "inicio": 8.32,
+        "fin": 8.36
+      },
+      {
+        "texto": "versión",
+        "inicio": 8.4,
+        "fin": 8.64
+      },
+      {
+        "texto": "de",
+        "inicio": 8.72,
+        "fin": 8.8
+      },
+      {
+        "texto": "marzo",
+        "inicio": 8.92,
+        "fin": 9.28
+      },
+      {
+        "texto": "no",
+        "inicio": 9.36,
+        "fin": 9.44
+      },
+      {
+        "texto": "mencionaba",
+        "inicio": 9.48,
+        "fin": 10.08
+      },
+      {
+        "texto": "nada",
+        "inicio": 10.12,
+        "fin": 10.32
+      },
+      {
+        "texto": "de",
+        "inicio": 10.4,
+        "fin": 10.48
+      },
+      {
+        "texto": "eso.",
+        "inicio": 10.92,
+        "fin": 11.4
+      },
+      {
+        "texto": "Eso",
+        "inicio": 11.44,
+        "fin": 11.6
+      },
+      {
+        "texto": "sí,",
+        "inicio": 11.64,
+        "fin": 12.2
+      },
+      {
+        "texto": "no",
+        "inicio": 12.24,
+        "fin": 12.32
+      },
+      {
+        "texto": "aclara",
+        "inicio": 12.44,
+        "fin": 12.72
+      },
+      {
+        "texto": "si",
+        "inicio": 12.8,
+        "fin": 12.84
+      },
+      {
+        "texto": "el",
+        "inicio": 12.88,
+        "fin": 12.92
+      },
+      {
+        "texto": "entrenamiento",
+        "inicio": 12.96,
+        "fin": 13.6
+      },
+      {
+        "texto": "ya",
+        "inicio": 13.64,
+        "fin": 13.68
+      },
+      {
+        "texto": "empezó.",
+        "inicio": 13.76,
+        "fin": 15.12
+      }
+    ],
+    [
+      {
+        "texto": "La",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "definición",
+        "inicio": 0.16,
+        "fin": 0.64
+      },
+      {
+        "texto": "incluye",
+        "inicio": 0.72,
+        "fin": 1.12
+      },
+      {
+        "texto": "datos",
+        "inicio": 1.28,
+        "fin": 1.44
+      },
+      {
+        "texto": "de",
+        "inicio": 1.52,
+        "fin": 1.6
+      },
+      {
+        "texto": "cuenta,",
+        "inicio": 1.64,
+        "fin": 2.2
+      },
+      {
+        "texto": "facturación",
+        "inicio": 2.24,
+        "fin": 3.04
+      },
+      {
+        "texto": "y",
+        "inicio": 3.12,
+        "fin": 3.2
+      },
+      {
+        "texto": "perfil,",
+        "inicio": 3.64,
+        "fin": 4.107
+      },
+      {
+        "texto": "llamadas",
+        "inicio": 4.133,
+        "fin": 4.48
+      },
+      {
+        "texto": "grabadas",
+        "inicio": 4.6,
+        "fin": 4.88
+      },
+      {
+        "texto": "con",
+        "inicio": 4.96,
+        "fin": 5.04
+      },
+      {
+        "texto": "soporte,",
+        "inicio": 5.12,
+        "fin": 5.88
+      },
+      {
+        "texto": "mensajes",
+        "inicio": 5.92,
+        "fin": 6.32
+      },
+      {
+        "texto": "de",
+        "inicio": 6.4,
+        "fin": 6.48
+      },
+      {
+        "texto": "voz",
+        "inicio": 6.56,
+        "fin": 6.68
+      },
+      {
+        "texto": "y",
+        "inicio": 6.72,
+        "fin": 6.8
+      },
+      {
+        "texto": "texto,",
+        "inicio": 7.2,
+        "fin": 7.64
+      },
+      {
+        "texto": "reseñas,",
+        "inicio": 7.68,
+        "fin": 8.56
+      },
+      {
+        "texto": "trofeos,",
+        "inicio": 8.64,
+        "fin": 9.36
+      },
+      {
+        "texto": "grabaciones",
+        "inicio": 9.44,
+        "fin": 9.84
+      },
+      {
+        "texto": "de",
+        "inicio": 9.88,
+        "fin": 9.92
+      },
+      {
+        "texto": "juego,",
+        "inicio": 10,
+        "fin": 10.667
+      },
+      {
+        "texto": "capturas",
+        "inicio": 10.773,
+        "fin": 11.2
+      },
+      {
+        "texto": "e",
+        "inicio": 11.28,
+        "fin": 11.32
+      },
+      {
+        "texto": "informes",
+        "inicio": 11.36,
+        "fin": 11.84
+      },
+      {
+        "texto": "de",
+        "inicio": 11.88,
+        "fin": 11.92
+      },
+      {
+        "texto": "errores.",
+        "inicio": 12,
+        "fin": 13.12
+      }
+    ],
+    [
+      {
+        "texto": "En",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "los",
+        "inicio": 0.16,
+        "fin": 0.24
+      },
+      {
+        "texto": "ajustes",
+        "inicio": 0.32,
+        "fin": 0.88
+      },
+      {
+        "texto": "solo",
+        "inicio": 0.96,
+        "fin": 1.2
+      },
+      {
+        "texto": "puedes",
+        "inicio": 1.253,
+        "fin": 1.44
+      },
+      {
+        "texto": "limitar",
+        "inicio": 1.6,
+        "fin": 1.92
+      },
+      {
+        "texto": "datos",
+        "inicio": 2.08,
+        "fin": 2.24
+      },
+      {
+        "texto": "del",
+        "inicio": 2.32,
+        "fin": 2.4
+      },
+      {
+        "texto": "dispositivo,",
+        "inicio": 2.48,
+        "fin": 3.4
+      },
+      {
+        "texto": "anuncios",
+        "inicio": 3.44,
+        "fin": 3.76
+      },
+      {
+        "texto": "personalizados",
+        "inicio": 4,
+        "fin": 4.72
+      },
+      {
+        "texto": "y",
+        "inicio": 4.8,
+        "fin": 4.88
+      },
+      {
+        "texto": "datos",
+        "inicio": 5.04,
+        "fin": 5.2
+      },
+      {
+        "texto": "de",
+        "inicio": 5.24,
+        "fin": 5.28
+      },
+      {
+        "texto": "voz.",
+        "inicio": 5.36,
+        "fin": 6.44
+      },
+      {
+        "texto": "En",
+        "inicio": 6.48,
+        "fin": 6.56
+      },
+      {
+        "texto": "Europa",
+        "inicio": 6.6,
+        "fin": 7.12
+      },
+      {
+        "texto": "sí",
+        "inicio": 7.2,
+        "fin": 7.32
+      },
+      {
+        "texto": "existe",
+        "inicio": 7.36,
+        "fin": 7.76
+      },
+      {
+        "texto": "el",
+        "inicio": 7.8,
+        "fin": 7.84
+      },
+      {
+        "texto": "derecho",
+        "inicio": 7.92,
+        "fin": 8.16
+      },
+      {
+        "texto": "de",
+        "inicio": 8.24,
+        "fin": 8.293
+      },
+      {
+        "texto": "oposición;",
+        "inicio": 8.347,
+        "fin": 9.48
+      },
+      {
+        "texto": "en",
+        "inicio": 9.52,
+        "fin": 9.56
+      },
+      {
+        "texto": "América,",
+        "inicio": 9.6,
+        "fin": 10.267
+      },
+      {
+        "texto": "solo",
+        "inicio": 10.293,
+        "fin": 10.48
+      },
+      {
+        "texto": "puedes",
+        "inicio": 10.533,
+        "fin": 10.72
+      },
+      {
+        "texto": "excluirte",
+        "inicio": 10.8,
+        "fin": 11.36
+      },
+      {
+        "texto": "de",
+        "inicio": 11.4,
+        "fin": 11.44
+      },
+      {
+        "texto": "compartir",
+        "inicio": 11.56,
+        "fin": 12
+      },
+      {
+        "texto": "con",
+        "inicio": 12.08,
+        "fin": 12.16
+      },
+      {
+        "texto": "terceros",
+        "inicio": 12.24,
+        "fin": 12.64
+      },
+      {
+        "texto": "para",
+        "inicio": 12.72,
+        "fin": 12.88
+      },
+      {
+        "texto": "publicidad.",
+        "inicio": 13.04,
+        "fin": 14.24
+      }
+    ],
+    [
+      {
+        "texto": "Sony",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "no",
+        "inicio": 0.48,
+        "fin": 0.64
+      },
+      {
+        "texto": "se",
+        "inicio": 0.72,
+        "fin": 0.8
+      },
+      {
+        "texto": "ha",
+        "inicio": 0.84,
+        "fin": 0.88
+      },
+      {
+        "texto": "pronunciado",
+        "inicio": 1,
+        "fin": 1.52
+      },
+      {
+        "texto": "sobre",
+        "inicio": 1.6,
+        "fin": 1.84
+      },
+      {
+        "texto": "si",
+        "inicio": 1.92,
+        "fin": 2
+      },
+      {
+        "texto": "ya",
+        "inicio": 2.08,
+        "fin": 2.16
+      },
+      {
+        "texto": "entrena",
+        "inicio": 2.24,
+        "fin": 2.56
+      },
+      {
+        "texto": "modelos",
+        "inicio": 2.64,
+        "fin": 3.2
+      },
+      {
+        "texto": "ni",
+        "inicio": 3.28,
+        "fin": 3.44
+      },
+      {
+        "texto": "si",
+        "inicio": 3.48,
+        "fin": 3.52
+      },
+      {
+        "texto": "habrá",
+        "inicio": 3.6,
+        "fin": 3.84
+      },
+      {
+        "texto": "forma",
+        "inicio": 4,
+        "fin": 4.16
+      },
+      {
+        "texto": "de",
+        "inicio": 4.2,
+        "fin": 4.24
+      },
+      {
+        "texto": "negarse.",
+        "inicio": 4.36,
+        "fin": 5.32
+      },
+      {
+        "texto": "Y",
+        "inicio": 5.36,
+        "fin": 5.52
+      },
+      {
+        "texto": "seguir",
+        "inicio": 5.6,
+        "fin": 5.84
+      },
+      {
+        "texto": "usando",
+        "inicio": 5.92,
+        "fin": 6.16
+      },
+      {
+        "texto": "sus",
+        "inicio": 6.24,
+        "fin": 6.32
+      },
+      {
+        "texto": "servicios",
+        "inicio": 6.44,
+        "fin": 6.96
+      },
+      {
+        "texto": "implica",
+        "inicio": 7.04,
+        "fin": 7.44
+      },
+      {
+        "texto": "aceptar",
+        "inicio": 7.56,
+        "fin": 7.92
+      },
+      {
+        "texto": "la",
+        "inicio": 8,
+        "fin": 8.08
+      },
+      {
+        "texto": "versión",
+        "inicio": 8.2,
+        "fin": 8.4
+      },
+      {
+        "texto": "revisada.",
+        "inicio": 8.48,
+        "fin": 9.48
+      },
+      {
+        "texto": "Conviene",
+        "inicio": 9.52,
+        "fin": 9.84
+      },
+      {
+        "texto": "revisar",
+        "inicio": 9.92,
+        "fin": 10.24
+      },
+      {
+        "texto": "los",
+        "inicio": 10.32,
+        "fin": 10.4
+      },
+      {
+        "texto": "ajustes",
+        "inicio": 10.48,
+        "fin": 10.8
+      },
+      {
+        "texto": "de",
+        "inicio": 10.84,
+        "fin": 10.88
+      },
+      {
+        "texto": "tu",
+        "inicio": 10.96,
+        "fin": 11.04
+      },
+      {
+        "texto": "cuenta.",
+        "inicio": 11.08,
+        "fin": 12.16
+      }
+    ],
+    [
+      {
+        "texto": "¿Te",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "late",
+        "inicio": 0.16,
+        "fin": 0.4
+      },
+      {
+        "texto": "que",
+        "inicio": 0.44,
+        "fin": 0.48
+      },
+      {
+        "texto": "una",
+        "inicio": 0.56,
+        "fin": 0.64
+      },
+      {
+        "texto": "empresa",
+        "inicio": 0.84,
+        "fin": 1.04
+      },
+      {
+        "texto": "entrene",
+        "inicio": 1.2,
+        "fin": 1.52
+      },
+      {
+        "texto": "IA",
+        "inicio": 1.6,
+        "fin": 2
+      },
+      {
+        "texto": "con",
+        "inicio": 2.08,
+        "fin": 2.16
+      },
+      {
+        "texto": "tus",
+        "inicio": 2.24,
+        "fin": 2.4
+      },
+      {
+        "texto": "datos",
+        "inicio": 2.64,
+        "fin": 2.88
+      },
+      {
+        "texto": "sin",
+        "inicio": 2.96,
+        "fin": 3.12
+      },
+      {
+        "texto": "preguntarte?",
+        "inicio": 3.2,
+        "fin": 4.32
+      },
+      {
+        "texto": "Cuéntame",
+        "inicio": 4.36,
+        "fin": 4.64
+      },
+      {
+        "texto": "en",
+        "inicio": 4.667,
+        "fin": 4.693
+      },
+      {
+        "texto": "los",
+        "inicio": 4.72,
+        "fin": 4.8
+      },
+      {
+        "texto": "comentarios.",
+        "inicio": 4.88,
+        "fin": 5.867
+      },
+      {
+        "texto": "Soy",
+        "inicio": 5.893,
+        "fin": 6
+      },
+      {
+        "texto": "DevMorado,",
+        "inicio": 6.12,
+        "fin": 6.84
+      },
+      {
+        "texto": "y",
+        "inicio": 6.88,
+        "fin": 6.92
+      },
+      {
+        "texto": "aquí",
+        "inicio": 6.96,
+        "fin": 7.12
+      },
+      {
+        "texto": "te",
+        "inicio": 7.16,
+        "fin": 7.2
+      },
+      {
+        "texto": "explico",
+        "inicio": 7.28,
+        "fin": 7.6
+      },
+      {
+        "texto": "la",
+        "inicio": 7.64,
+        "fin": 7.68
+      },
+      {
+        "texto": "tecnología",
+        "inicio": 7.76,
+        "fin": 8.48
+      },
+      {
+        "texto": "sin",
+        "inicio": 8.56,
+        "fin": 8.72
+      },
+      {
+        "texto": "rollos.",
+        "inicio": 8.84,
+        "fin": 9.547
+      },
+      {
+        "texto": "Síguenos",
+        "inicio": 9.573,
+        "fin": 10
+      },
+      {
+        "texto": "para",
+        "inicio": 10.12,
+        "fin": 10.24
+      },
+      {
+        "texto": "más",
+        "inicio": 10.28,
+        "fin": 10.4
+      },
+      {
+        "texto": "noticias.",
+        "inicio": 10.52,
+        "fin": 11.36
+      }
+    ]
+  ]
+}

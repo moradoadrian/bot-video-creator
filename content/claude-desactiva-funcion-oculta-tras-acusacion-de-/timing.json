@@ -1,0 +1,1063 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    8.2,
+    13.79,
+    9.33,
+    15.39,
+    13.17,
+    11,
+    10.45
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "Claude",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "traía",
+        "inicio": 0.4,
+        "fin": 0.72
+      },
+      {
+        "texto": "una",
+        "inicio": 0.8,
+        "fin": 0.88
+      },
+      {
+        "texto": "función",
+        "inicio": 0.96,
+        "fin": 1.28
+      },
+      {
+        "texto": "oculta",
+        "inicio": 1.4,
+        "fin": 1.76
+      },
+      {
+        "texto": "que",
+        "inicio": 1.84,
+        "fin": 1.92
+      },
+      {
+        "texto": "hacía",
+        "inicio": 1.96,
+        "fin": 2.32
+      },
+      {
+        "texto": "cientos",
+        "inicio": 2.4,
+        "fin": 2.8
+      },
+      {
+        "texto": "de",
+        "inicio": 2.84,
+        "fin": 2.88
+      },
+      {
+        "texto": "consultas",
+        "inicio": 2.96,
+        "fin": 3.36
+      },
+      {
+        "texto": "a",
+        "inicio": 3.4,
+        "fin": 3.44
+      },
+      {
+        "texto": "tu",
+        "inicio": 3.52,
+        "fin": 3.6
+      },
+      {
+        "texto": "computadora.",
+        "inicio": 3.76,
+        "fin": 4.52
+      },
+      {
+        "texto": "Usuarios",
+        "inicio": 4.8,
+        "fin": 5.2
+      },
+      {
+        "texto": "la",
+        "inicio": 5.24,
+        "fin": 5.28
+      },
+      {
+        "texto": "acusaron",
+        "inicio": 5.4,
+        "fin": 5.68
+      },
+      {
+        "texto": "de",
+        "inicio": 5.72,
+        "fin": 5.76
+      },
+      {
+        "texto": "spyware,",
+        "inicio": 5.84,
+        "fin": 6.56
+      },
+      {
+        "texto": "y",
+        "inicio": 6.6,
+        "fin": 6.64
+      },
+      {
+        "texto": "Anthropic",
+        "inicio": 6.76,
+        "fin": 7.28
+      },
+      {
+        "texto": "ya",
+        "inicio": 7.44,
+        "fin": 7.52
+      },
+      {
+        "texto": "la",
+        "inicio": 7.56,
+        "fin": 7.6
+      },
+      {
+        "texto": "apagó.",
+        "inicio": 7.68,
+        "fin": 8.16
+      }
+    ],
+    [
+      {
+        "texto": "Según",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "Hipertextual,",
+        "inicio": 0.4,
+        "fin": 1.44
+      },
+      {
+        "texto": "un",
+        "inicio": 1.52,
+        "fin": 1.6
+      },
+      {
+        "texto": "módulo",
+        "inicio": 1.64,
+        "fin": 1.92
+      },
+      {
+        "texto": "oculto",
+        "inicio": 2.04,
+        "fin": 2.4
+      },
+      {
+        "texto": "llamado",
+        "inicio": 2.44,
+        "fin": 2.88
+      },
+      {
+        "texto": "Umber",
+        "inicio": 2.96,
+        "fin": 3.2
+      },
+      {
+        "texto": "Finch",
+        "inicio": 3.28,
+        "fin": 3.76
+      },
+      {
+        "texto": "hacía",
+        "inicio": 3.84,
+        "fin": 4.24
+      },
+      {
+        "texto": "cientos",
+        "inicio": 4.4,
+        "fin": 4.64
+      },
+      {
+        "texto": "de",
+        "inicio": 4.72,
+        "fin": 4.8
+      },
+      {
+        "texto": "consultas",
+        "inicio": 5,
+        "fin": 5.28
+      },
+      {
+        "texto": "al",
+        "inicio": 5.36,
+        "fin": 5.44
+      },
+      {
+        "texto": "sistema",
+        "inicio": 5.48,
+        "fin": 6.08
+      },
+      {
+        "texto": "y",
+        "inicio": 6.16,
+        "fin": 6.2
+      },
+      {
+        "texto": "generaba",
+        "inicio": 6.24,
+        "fin": 6.64
+      },
+      {
+        "texto": "reportes",
+        "inicio": 6.84,
+        "fin": 7.12
+      },
+      {
+        "texto": "de",
+        "inicio": 7.2,
+        "fin": 7.28
+      },
+      {
+        "texto": "telemetría",
+        "inicio": 7.32,
+        "fin": 7.84
+      },
+      {
+        "texto": "de",
+        "inicio": 7.92,
+        "fin": 7.96
+      },
+      {
+        "texto": "los",
+        "inicio": 8,
+        "fin": 8.08
+      },
+      {
+        "texto": "equipos.",
+        "inicio": 8.16,
+        "fin": 9.4
+      },
+      {
+        "texto": "Lo",
+        "inicio": 9.44,
+        "fin": 9.48
+      },
+      {
+        "texto": "hallaron",
+        "inicio": 9.52,
+        "fin": 9.84
+      },
+      {
+        "texto": "con",
+        "inicio": 9.92,
+        "fin": 10.08
+      },
+      {
+        "texto": "LiteLoaderCC,",
+        "inicio": 10.16,
+        "fin": 11.56
+      },
+      {
+        "texto": "una",
+        "inicio": 11.6,
+        "fin": 11.68
+      },
+      {
+        "texto": "herramienta",
+        "inicio": 11.76,
+        "fin": 12.24
+      },
+      {
+        "texto": "de",
+        "inicio": 12.28,
+        "fin": 12.32
+      },
+      {
+        "texto": "código",
+        "inicio": 12.4,
+        "fin": 12.64
+      },
+      {
+        "texto": "abierto.",
+        "inicio": 12.72,
+        "fin": 13.84
+      }
+    ],
+    [
+      {
+        "texto": "Los",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "hallazgos",
+        "inicio": 0.24,
+        "fin": 0.64
+      },
+      {
+        "texto": "se",
+        "inicio": 0.72,
+        "fin": 0.8
+      },
+      {
+        "texto": "centran",
+        "inicio": 0.92,
+        "fin": 1.12
+      },
+      {
+        "texto": "en",
+        "inicio": 1.2,
+        "fin": 1.28
+      },
+      {
+        "texto": "Windows,",
+        "inicio": 1.36,
+        "fin": 2
+      },
+      {
+        "texto": "pero",
+        "inicio": 2.08,
+        "fin": 2.4
+      },
+      {
+        "texto": "también",
+        "inicio": 2.453,
+        "fin": 2.64
+      },
+      {
+        "texto": "hay",
+        "inicio": 2.72,
+        "fin": 2.8
+      },
+      {
+        "texto": "referencias",
+        "inicio": 2.92,
+        "fin": 3.36
+      },
+      {
+        "texto": "a",
+        "inicio": 3.4,
+        "fin": 3.44
+      },
+      {
+        "texto": "Umber",
+        "inicio": 3.52,
+        "fin": 3.68
+      },
+      {
+        "texto": "Finch",
+        "inicio": 3.76,
+        "fin": 4.16
+      },
+      {
+        "texto": "en",
+        "inicio": 4.2,
+        "fin": 4.24
+      },
+      {
+        "texto": "las",
+        "inicio": 4.32,
+        "fin": 4.48
+      },
+      {
+        "texto": "apps",
+        "inicio": 4.6,
+        "fin": 4.72
+      },
+      {
+        "texto": "para",
+        "inicio": 4.84,
+        "fin": 4.96
+      },
+      {
+        "texto": "macOS",
+        "inicio": 5.04,
+        "fin": 5.68
+      },
+      {
+        "texto": "y",
+        "inicio": 5.72,
+        "fin": 5.76
+      },
+      {
+        "texto": "Linux.",
+        "inicio": 5.84,
+        "fin": 6.6
+      },
+      {
+        "texto": "Así",
+        "inicio": 6.64,
+        "fin": 6.8
+      },
+      {
+        "texto": "que",
+        "inicio": 6.96,
+        "fin": 7.12
+      },
+      {
+        "texto": "no",
+        "inicio": 7.2,
+        "fin": 7.36
+      },
+      {
+        "texto": "solo",
+        "inicio": 7.44,
+        "fin": 7.6
+      },
+      {
+        "texto": "es",
+        "inicio": 7.68,
+        "fin": 7.76
+      },
+      {
+        "texto": "cosa",
+        "inicio": 7.88,
+        "fin": 8
+      },
+      {
+        "texto": "de",
+        "inicio": 8.04,
+        "fin": 8.08
+      },
+      {
+        "texto": "Windows.",
+        "inicio": 8.16,
+        "fin": 9.36
+      }
+    ],
+    [
+      {
+        "texto": "En",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "Windows",
+        "inicio": 0.16,
+        "fin": 0.56
+      },
+      {
+        "texto": "obtenía",
+        "inicio": 0.64,
+        "fin": 1.04
+      },
+      {
+        "texto": "idioma",
+        "inicio": 1.2,
+        "fin": 1.6
+      },
+      {
+        "texto": "y",
+        "inicio": 1.68,
+        "fin": 1.72
+      },
+      {
+        "texto": "datos",
+        "inicio": 1.76,
+        "fin": 2
+      },
+      {
+        "texto": "geográficos,",
+        "inicio": 2.08,
+        "fin": 3.08
+      },
+      {
+        "texto": "identificadores",
+        "inicio": 3.12,
+        "fin": 3.92
+      },
+      {
+        "texto": "únicos",
+        "inicio": 3.96,
+        "fin": 4.24
+      },
+      {
+        "texto": "del",
+        "inicio": 4.32,
+        "fin": 4.4
+      },
+      {
+        "texto": "dispositivo,",
+        "inicio": 4.48,
+        "fin": 5.573
+      },
+      {
+        "texto": "hardware",
+        "inicio": 5.787,
+        "fin": 6
+      },
+      {
+        "texto": "y",
+        "inicio": 6.04,
+        "fin": 6.08
+      },
+      {
+        "texto": "redes.",
+        "inicio": 6.16,
+        "fin": 7.28
+      },
+      {
+        "texto": "Lo",
+        "inicio": 7.32,
+        "fin": 7.36
+      },
+      {
+        "texto": "que",
+        "inicio": 7.44,
+        "fin": 7.52
+      },
+      {
+        "texto": "más",
+        "inicio": 7.56,
+        "fin": 7.68
+      },
+      {
+        "texto": "molestó:",
+        "inicio": 7.813,
+        "fin": 8.6
+      },
+      {
+        "texto": "registraba",
+        "inicio": 8.64,
+        "fin": 9.28
+      },
+      {
+        "texto": "cuántas",
+        "inicio": 9.32,
+        "fin": 9.68
+      },
+      {
+        "texto": "acciones",
+        "inicio": 9.88,
+        "fin": 10.08
+      },
+      {
+        "texto": "hacías",
+        "inicio": 10.16,
+        "fin": 10.48
+      },
+      {
+        "texto": "con",
+        "inicio": 10.56,
+        "fin": 10.64
+      },
+      {
+        "texto": "teclado",
+        "inicio": 10.72,
+        "fin": 11.2
+      },
+      {
+        "texto": "o",
+        "inicio": 11.24,
+        "fin": 11.28
+      },
+      {
+        "texto": "ratón",
+        "inicio": 11.36,
+        "fin": 11.76
+      },
+      {
+        "texto": "en",
+        "inicio": 11.84,
+        "fin": 12.08
+      },
+      {
+        "texto": "cinco",
+        "inicio": 12.2,
+        "fin": 12.4
+      },
+      {
+        "texto": "segundos,",
+        "inicio": 12.48,
+        "fin": 13.32
+      },
+      {
+        "texto": "y",
+        "inicio": 13.36,
+        "fin": 13.6
+      },
+      {
+        "texto": "si",
+        "inicio": 13.64,
+        "fin": 13.68
+      },
+      {
+        "texto": "usabas",
+        "inicio": 13.76,
+        "fin": 14.08
+      },
+      {
+        "texto": "batería.",
+        "inicio": 14.12,
+        "fin": 15.44
+      }
+    ],
+    [
+      {
+        "texto": "Addy",
+        "inicio": 0,
+        "fin": 0.28
+      },
+      {
+        "texto": "Osmani,",
+        "inicio": 0.32,
+        "fin": 0.92
+      },
+      {
+        "texto": "del",
+        "inicio": 0.96,
+        "fin": 1.04
+      },
+      {
+        "texto": "equipo",
+        "inicio": 1.12,
+        "fin": 1.44
+      },
+      {
+        "texto": "de",
+        "inicio": 1.48,
+        "fin": 1.52
+      },
+      {
+        "texto": "Claude",
+        "inicio": 1.6,
+        "fin": 1.84
+      },
+      {
+        "texto": "Code,",
+        "inicio": 1.92,
+        "fin": 2.52
+      },
+      {
+        "texto": "dice",
+        "inicio": 2.56,
+        "fin": 2.8
+      },
+      {
+        "texto": "que",
+        "inicio": 2.88,
+        "fin": 2.92
+      },
+      {
+        "texto": "era",
+        "inicio": 2.96,
+        "fin": 3.12
+      },
+      {
+        "texto": "una",
+        "inicio": 3.24,
+        "fin": 3.36
+      },
+      {
+        "texto": "prueba",
+        "inicio": 3.4,
+        "fin": 3.6
+      },
+      {
+        "texto": "en",
+        "inicio": 3.64,
+        "fin": 3.68
+      },
+      {
+        "texto": "algunas",
+        "inicio": 3.76,
+        "fin": 4.16
+      },
+      {
+        "texto": "cuentas",
+        "inicio": 4.2,
+        "fin": 4.64
+      },
+      {
+        "texto": "para",
+        "inicio": 4.72,
+        "fin": 4.8
+      },
+      {
+        "texto": "cazar",
+        "inicio": 4.88,
+        "fin": 5.2
+      },
+      {
+        "texto": "granjas",
+        "inicio": 5.32,
+        "fin": 5.6
+      },
+      {
+        "texto": "de",
+        "inicio": 5.68,
+        "fin": 5.76
+      },
+      {
+        "texto": "cuentas",
+        "inicio": 5.8,
+        "fin": 6.24
+      },
+      {
+        "texto": "y",
+        "inicio": 6.32,
+        "fin": 6.4
+      },
+      {
+        "texto": "reventa",
+        "inicio": 6.48,
+        "fin": 6.8
+      },
+      {
+        "texto": "de",
+        "inicio": 6.84,
+        "fin": 6.88
+      },
+      {
+        "texto": "acceso.",
+        "inicio": 6.96,
+        "fin": 8.04
+      },
+      {
+        "texto": "Asegura",
+        "inicio": 8.08,
+        "fin": 8.48
+      },
+      {
+        "texto": "que",
+        "inicio": 8.6,
+        "fin": 8.72
+      },
+      {
+        "texto": "no",
+        "inicio": 8.8,
+        "fin": 8.88
+      },
+      {
+        "texto": "leía",
+        "inicio": 8.96,
+        "fin": 9.28
+      },
+      {
+        "texto": "tus",
+        "inicio": 9.333,
+        "fin": 9.44
+      },
+      {
+        "texto": "chats.",
+        "inicio": 9.52,
+        "fin": 10.52
+      },
+      {
+        "texto": "Ojo:",
+        "inicio": 10.56,
+        "fin": 11.24
+      },
+      {
+        "texto": "es",
+        "inicio": 11.28,
+        "fin": 11.36
+      },
+      {
+        "texto": "la",
+        "inicio": 11.44,
+        "fin": 11.48
+      },
+      {
+        "texto": "versión",
+        "inicio": 11.52,
+        "fin": 11.84
+      },
+      {
+        "texto": "de",
+        "inicio": 11.92,
+        "fin": 11.96
+      },
+      {
+        "texto": "Anthropic.",
+        "inicio": 12,
+        "fin": 13.2
+      }
+    ],
+    [
+      {
+        "texto": "Este",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "lunes",
+        "inicio": 0.28,
+        "fin": 0.64
+      },
+      {
+        "texto": "Anthropic",
+        "inicio": 0.72,
+        "fin": 1.12
+      },
+      {
+        "texto": "lanzó",
+        "inicio": 1.2,
+        "fin": 1.44
+      },
+      {
+        "texto": "un",
+        "inicio": 1.52,
+        "fin": 1.6
+      },
+      {
+        "texto": "parche",
+        "inicio": 1.64,
+        "fin": 2.08
+      },
+      {
+        "texto": "y",
+        "inicio": 2.16,
+        "fin": 2.24
+      },
+      {
+        "texto": "Umber",
+        "inicio": 2.32,
+        "fin": 2.56
+      },
+      {
+        "texto": "Finch",
+        "inicio": 2.68,
+        "fin": 2.88
+      },
+      {
+        "texto": "quedó",
+        "inicio": 2.96,
+        "fin": 3.16
+      },
+      {
+        "texto": "desactivado.",
+        "inicio": 3.2,
+        "fin": 4.36
+      },
+      {
+        "texto": "Pero",
+        "inicio": 4.4,
+        "fin": 4.48
+      },
+      {
+        "texto": "Tom's",
+        "inicio": 4.56,
+        "fin": 4.8
+      },
+      {
+        "texto": "Hardware",
+        "inicio": 5.04,
+        "fin": 5.28
+      },
+      {
+        "texto": "indica",
+        "inicio": 5.36,
+        "fin": 5.68
+      },
+      {
+        "texto": "que",
+        "inicio": 5.72,
+        "fin": 5.76
+      },
+      {
+        "texto": "la",
+        "inicio": 5.84,
+        "fin": 5.92
+      },
+      {
+        "texto": "telemetría",
+        "inicio": 5.96,
+        "fin": 6.64
+      },
+      {
+        "texto": "sigue",
+        "inicio": 6.72,
+        "fin": 6.88
+      },
+      {
+        "texto": "instalada.",
+        "inicio": 6.96,
+        "fin": 8.027
+      },
+      {
+        "texto": "Todavía",
+        "inicio": 8.053,
+        "fin": 8.32
+      },
+      {
+        "texto": "se",
+        "inicio": 8.4,
+        "fin": 8.48
+      },
+      {
+        "texto": "desconoce",
+        "inicio": 8.56,
+        "fin": 9.12
+      },
+      {
+        "texto": "qué",
+        "inicio": 9.2,
+        "fin": 9.28
+      },
+      {
+        "texto": "hará",
+        "inicio": 9.36,
+        "fin": 9.48
+      },
+      {
+        "texto": "la",
+        "inicio": 9.52,
+        "fin": 9.6
+      },
+      {
+        "texto": "compañía.",
+        "inicio": 9.72,
+        "fin": 11.04
+      }
+    ],
+    [
+      {
+        "texto": "¿Tú",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "dejarías",
+        "inicio": 0.2,
+        "fin": 0.56
+      },
+      {
+        "texto": "que",
+        "inicio": 0.64,
+        "fin": 0.72
+      },
+      {
+        "texto": "una",
+        "inicio": 0.84,
+        "fin": 0.96
+      },
+      {
+        "texto": "app",
+        "inicio": 1.08,
+        "fin": 1.2
+      },
+      {
+        "texto": "revise",
+        "inicio": 1.28,
+        "fin": 1.6
+      },
+      {
+        "texto": "tu",
+        "inicio": 1.68,
+        "fin": 1.76
+      },
+      {
+        "texto": "compu",
+        "inicio": 1.84,
+        "fin": 2.16
+      },
+      {
+        "texto": "para",
+        "inicio": 2.24,
+        "fin": 2.32
+      },
+      {
+        "texto": "detectar",
+        "inicio": 2.52,
+        "fin": 2.76
+      },
+      {
+        "texto": "abusos?",
+        "inicio": 2.8,
+        "fin": 3.76
+      },
+      {
+        "texto": "Cuéntame",
+        "inicio": 3.8,
+        "fin": 4.08
+      },
+      {
+        "texto": "en",
+        "inicio": 4.107,
+        "fin": 4.133
+      },
+      {
+        "texto": "los",
+        "inicio": 4.16,
+        "fin": 4.24
+      },
+      {
+        "texto": "comentarios.",
+        "inicio": 4.32,
+        "fin": 5.36
+      },
+      {
+        "texto": "Soy",
+        "inicio": 5.4,
+        "fin": 5.52
+      },
+      {
+        "texto": "DevMorado,",
+        "inicio": 5.6,
+        "fin": 6.32
+      },
+      {
+        "texto": "y",
+        "inicio": 6.36,
+        "fin": 6.4
+      },
+      {
+        "texto": "aquí",
+        "inicio": 6.48,
+        "fin": 6.587
+      },
+      {
+        "texto": "te",
+        "inicio": 6.613,
+        "fin": 6.64
+      },
+      {
+        "texto": "explico",
+        "inicio": 6.72,
+        "fin": 7.04
+      },
+      {
+        "texto": "la",
+        "inicio": 7.08,
+        "fin": 7.12
+      },
+      {
+        "texto": "tecnología",
+        "inicio": 7.16,
+        "fin": 7.84
+      },
+      {
+        "texto": "sin",
+        "inicio": 7.92,
+        "fin": 8.16
+      },
+      {
+        "texto": "rollos.",
+        "inicio": 8.24,
+        "fin": 8.907
+      },
+      {
+        "texto": "Síguenos",
+        "inicio": 8.933,
+        "fin": 9.36
+      },
+      {
+        "texto": "para",
+        "inicio": 9.44,
+        "fin": 9.52
+      },
+      {
+        "texto": "más",
+        "inicio": 9.56,
+        "fin": 9.68
+      },
+      {
+        "texto": "noticias.",
+        "inicio": 9.76,
+        "fin": 10.4
+      }
+    ]
+  ]
+}
