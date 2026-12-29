@@ -1,0 +1,93 @@
+{
+  "canal": "comedia",
+  "slug": "demo-comedia",
+  "tema": "Se cayó producción un viernes y el junior jura que no tocó nada",
+  "gancho": {
+    "titulo": "¡Se cayó producción!",
+    "narracion": "¡Jefe, se cayó producción! ¡Y juro por mi teclado que yo no toqué absolutamente nada!",
+    "hablante": "junior",
+    "plano": "punch-junior",
+    "pose": "habla",
+    "sudor": true
+  },
+  "escenas": [
+    {
+      "titulo": "El log no miente",
+      "narracion": "Leo, aquí en el registro dice que hiciste un push a main hace exactamente dos minutos.",
+      "hablante": "pm",
+      "plano": "dos-izq",
+      "pose": "tablet",
+      "pose2": "senala"
+    },
+    {
+      "titulo": "Solo fue un detallito",
+      "narracion": "Bueno, solo borré unas tablas que se veían viejas, reinicié Redis y forcé un pequeño deploy rápido.",
+      "hablante": "junior",
+      "plano": "close-junior",
+      "pose": "dedos",
+      "sudor": true
+    },
+    {
+      "titulo": "En mi compu jalaba",
+      "narracion": "¡Pero en mi compu sí jalaba perfecto! Hasta corrí las pruebas en local.",
+      "hablante": "junior",
+      "plano": "inserto",
+      "inserto": {
+        "titulo": "500 ERROR",
+        "subtitulo": "PRODUCTION DOWN",
+        "comando": "git push --force origin main",
+        "detalle": "CRITICAL ERROR · DEPLOYMENT FAILED"
+      }
+    },
+    {
+      "titulo": "El pánico del PM",
+      "narracion": "Leo, el cliente ya está marcando por teléfono. Dime por favor que hiciste un respaldo antes de borrar.",
+      "hablante": "pm",
+      "plano": "close-pm",
+      "pose": "tablet",
+      "pose2": "senala"
+    },
+    {
+      "titulo": "Respaldo mental",
+      "narracion": "Pues... le tomé captura de pantalla a las columnas antes de darle enter, ¿eso cuenta como respaldo?",
+      "hablante": "junior",
+      "plano": "close-junior",
+      "pose": "habla",
+      "sudor": true
+    },
+    {
+      "titulo": "La calma de Don Rafa",
+      "narracion": "Tranquilo, chavo. Ese servidor que tronaste era el de pruebas. Producción se cayó sola.",
+      "hablante": "senior",
+      "plano": "close-senior",
+      "pose": "cafe"
+    },
+    {
+      "titulo": "El remate",
+      "narracion": "Ah no, espera... sí era producción. Qué bueno que hoy es viernes.",
+      "hablante": "senior",
+      "plano": "general",
+      "pose": "cafe",
+      "pausaAntes": 0.75,
+      "shock": true
+    }
+  ],
+  "cierre": {
+    "titulo": "¡SÍGUENOS!",
+    "narracion": "¿A ti también te ha tocado tumbar producción en viernes? Cuéntanos en los comentarios y síguenos para más comedia dev.",
+    "hablante": "junior"
+  },
+  "descripcion": "Cuando el junior jura que no tocó nada... pero el git log dice otra cosa. ¿Alguna vez tumbaste producción? Cuéntanos en los comentarios.",
+  "hashtags": [
+    "#programacion",
+    "#desarrolladores",
+    "#comedia",
+    "#devhumor",
+    "#software",
+    "#DevMorado"
+  ],
+  "portada": {
+    "titulo": "Se cayó producción en viernes",
+    "frase": "Y el junior jura que no tocó nada"
+  }
+}

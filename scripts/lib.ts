@@ -8,7 +8,7 @@ import { MAX_COLUMNAS_CONSOLA, inicioDePasos, medidasDepurador, tiemposDePasos }
 import { MAX_COLUMNAS_CONSOLA_ANIMACION, MAX_SALIDA_VISIBLE, medidasEditor } from '../src/medidas';
 import { clavesDe, momentosClave, tiemposFrase, ventanaImpacto } from '../src/momentos';
 import { MAX_CIFRA, textoCifra } from '../src/cifras';
-import { CAMARAS_TERROR, Canal, ESCENARIOS_TERROR, ESTILOS_TERROR, EVENTOS_TERROR, EscenaCodigo, Guion, GuionCodigo, GuionOracion, GuionTerror, ICONOS, ICONOS_CODIGO, LUCES_TERROR, Marca, NIVELES_ALERTA, TIPOS_LINEA, TRANSICIONES_TOMA_TERROR, VEREDICTOS, Timing, Visual } from '../src/types';
+import { CAMARAS_TERROR, Canal, ESCENARIOS_TERROR, ESTILOS_TERROR, EVENTOS_TERROR, EscenaCodigo, Guion, GuionCodigo, GuionComedia, GuionOracion, GuionTerror, ICONOS, ICONOS_CODIGO, LUCES_TERROR, Marca, NIVELES_ALERTA, PERSONAJES_COMEDIA, PLANOS_COMEDIA, POSES_COMEDIA, PersonajeComedia, TIPOS_LINEA, TRANSICIONES_TOMA_TERROR, VEREDICTOS, Timing, Visual } from '../src/types';
 import { TEMATICAS } from '../src/tematica';
 import { calcularAnimacion, verificarAnimacion } from './animaciones';
 import { trazar } from './traza';
@@ -532,13 +532,54 @@ export const problemaDeLargoOracion = (g: GuionOracion) => {
   return n < 150 || n > 230 ? `La narración completa tiene ${n} palabras; debe tener entre 150 y 230.` : undefined;
 };
 
+const InsertoComediaSchema = z.object({
+  titulo: z.string().min(1).max(26),
+  subtitulo: z.string().max(32).optional(),
+  comando: z.string().max(48).optional(),
+  detalle: z.string().max(52).optional(),
+});
+
+const EscenaComediaSchema = Bloque(40).extend({
+  hablante: z.enum(PERSONAJES_COMEDIA),
+  plano: z.enum(PLANOS_COMEDIA),
+  pose: z.enum(POSES_COMEDIA).optional(),
+  pose2: z.enum(POSES_COMEDIA).optional(),
+  pausaAntes: z.number().min(0).max(1.5).optional(),
+  sudor: z.boolean().optional(),
+  shock: z.boolean().optional(),
+  inserto: InsertoComediaSchema.optional(),
+});
+
+export const GuionComediaSchema = z.object({
+  ...Comun,
+  canal: z.literal('comedia'),
+  gancho: EscenaComediaSchema,
+  escenas: z.array(EscenaComediaSchema).min(4).max(16),
+  cierre: Bloque(36).extend({ hablante: z.enum(PERSONAJES_COMEDIA).optional() }),
+  portada: z.object({ titulo: z.string().max(40).optional(), frase: z.string().max(60).optional() }).optional(),
+});
+
+/** Largo de un sketch de comedia dev: 60–90 s (~150–240 palabras en turnos rápidos). */
+export const LARGO_COMEDIA = { objetivo: [150, 240] as const, min: 120, max: 265 };
+
+export const problemaDeLargoComedia = (g: GuionComedia): string | undefined => {
+  const n = palabrasNarracion(g);
+  const [min, max] = LARGO_COMEDIA.objetivo;
+  if (n > LARGO_COMEDIA.max) return `El sketch suma ${n} palabras y debe sumar entre ${min} y ${max}. Acorta los turnos para mantener ritmo ágil de sitcom.`;
+  if (n < LARGO_COMEDIA.min) return `El sketch suma ${n} palabras y debe sumar entre ${min} y ${max}. Agrega 2 o 3 réplicas más para construir mejor el remate y pasar del minuto.`;
+  return undefined;
+};
+
 export const parsearGuion = (data: any): Guion =>
-  data?.canal === 'oracion' ? GuionOracionSchema.parse(data) :
-  data?.canal === 'codigo'
-    ? GuionCodigoSchema.parse(data)
-    : data?.canal === 'terror'
-      ? GuionTerrorSchema.parse(data)
-      : GuionFiestasSchema.parse(data);
+  data?.canal === 'comedia'
+    ? GuionComediaSchema.parse(data)
+    : data?.canal === 'oracion'
+      ? GuionOracionSchema.parse(data)
+      : data?.canal === 'codigo'
+        ? GuionCodigoSchema.parse(data)
+        : data?.canal === 'terror'
+          ? GuionTerrorSchema.parse(data)
+          : GuionFiestasSchema.parse(data);
 
 export const slugify = (s: string) =>
   s
@@ -555,9 +596,16 @@ export const leerGuion = (slug: string): Guion => {
   return parsearGuion(JSON.parse(readFileSync(f, 'utf8')));
 };
 
-export const canalDe = (g: Guion): Canal => (g.canal === 'codigo' || g.canal === 'terror' || g.canal === 'oracion' ? g.canal : 'fiestas');
+export const canalDe = (g: Guion): Canal =>
+  g.canal === 'codigo' || g.canal === 'terror' || g.canal === 'oracion' || g.canal === 'comedia' ? g.canal : 'fiestas';
 
-const ARCHIVO_MARCA: Record<Canal, string> = { fiestas: 'marca.json', codigo: 'marca-codigo.json', terror: 'marca-terror.json', oracion: 'marca-oracion.json' };
+const ARCHIVO_MARCA: Record<Canal, string> = {
+  fiestas: 'marca.json',
+  codigo: 'marca-codigo.json',
+  terror: 'marca-terror.json',
+  oracion: 'marca-oracion.json',
+  comedia: 'marca-comedia.json',
+};
 export const leerMarca = (canal: Canal): Marca => {
   const marca: Marca = JSON.parse(readFileSync(path.join(RAIZ, 'config', ARCHIVO_MARCA[canal]), 'utf8'));
   return canal === 'terror' ? { ...marca, efectos: efectosEleven() } : marca;
@@ -570,7 +618,24 @@ export const efectosEleven = (dir = path.join(RAIZ, 'public', 'sfx', 'eleven')):
     : {};
 
 /** Composición de Remotion que dibuja cada canal. */
-export const COMPOSICION: Record<Canal, string> = { fiestas: 'FiestaVideo', codigo: 'CodigoVideo', terror: 'TerrorVideo', oracion: 'OracionVideo' };
+export const COMPOSICION: Record<Canal, string> = {
+  fiestas: 'FiestaVideo',
+  codigo: 'CodigoVideo',
+  terror: 'TerrorVideo',
+  oracion: 'OracionVideo',
+  comedia: 'ComediaVideo',
+};
+
+/** Voz de ElevenLabs por personaje de comedia (usa la propia si está en .env; si no, cae a la de código/general). */
+export const vozDePersonaje = (
+  personaje: PersonajeComedia,
+  env: Record<string, string | undefined> = process.env,
+): { id: string; propia: boolean } => {
+  const clave = personaje === 'junior' ? 'ELEVENLABS_VOICE_ID_JUNIOR' : personaje === 'pm' ? 'ELEVENLABS_VOICE_ID_PM' : 'ELEVENLABS_VOICE_ID_SENIOR';
+  const propia = env[clave];
+  if (propia) return { id: idDeVoz(propia), propia: true };
+  return { id: vozDeCanal('codigo', env), propia: false };
+};
 
 /** Acepta el ID o la URL de la voz (https://elevenlabs.io/voices/<id>): se queda con el último tramo. */
 const idDeVoz = (v: string) => v.trim().replace(/[?#].*$/, '').replace(/\/+$/, '').split('/').pop()!;

@@ -9,7 +9,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import { MAX_COLUMNAS_CONSOLA } from '../src/depurador';
 import { MAX_COLUMNAS_CONSOLA_ANIMACION } from '../src/medidas';
-import { CAMARAS_TERROR, Canal, ESCENARIOS_TERROR, ESTILOS_TERROR, EVENTOS_TERROR, ICONOS, ICONOS_CODIGO, LUCES_TERROR, TRANSICIONES_TOMA_TERROR } from '../src/types';
+import { CAMARAS_TERROR, Canal, ESCENARIOS_TERROR, ESTILOS_TERROR, EVENTOS_TERROR, ICONOS, ICONOS_CODIGO, LUCES_TERROR, PERSONAJES_COMEDIA, PLANOS_COMEDIA, POSES_COMEDIA, TRANSICIONES_TOMA_TERROR } from '../src/types';
 import {
   MAX_COLUMNAS,
   MAX_LINEAS,
@@ -24,8 +24,10 @@ import {
   verificarVisuales,
   choquesDeImpacto,
   LARGO_NOTICIA,
+  LARGO_COMEDIA,
   palabrasNarracion,
   problemaDeLargo,
+  problemaDeLargoComedia,
   problemaDeLargoTerror,
   problemasCreatividadTerror,
   resumenTerrorReciente,
@@ -257,23 +259,67 @@ Formato:
 Responde SOLO con un objeto JSON válido, sin texto adicional:
 {"canal":"oracion","slug":"...","tema":"...","fecha":"AAAA-MM-DD","gancho":{"titulo":"...","narracion":"..."},"escenas":[{"titulo":"...","narracion":"...","resaltar":["..."],"fondos":[{"busqueda":"..."},{"busqueda":"..."}]}],"cierre":{"titulo":"Amén","narracion":"..."},"versiculo":{"texto":"...","cita":"..."},"descripcion":"...","hashtags":["#..."],"portada":{"titulo":"...","frase":"..."}}`;
 
+const SISTEMA_COMEDIA = `Eres guionista de sketches animados cortos de comedia para desarrolladores en español de México (sitcom de oficina estilo caricatura 2D, 60 a 85 segundos).
+
+Tu elenco fijo en la oficina:
+- "junior" (Leo): programador junior entusiasta y nervioso con sudadera morada de </>; se mete en problemas y se justifica diciendo "en mi compu sí jalaba".
+- "pm" (Carlos): Project Manager estresado con camisa azul, corbata y tablet; vive preocupado por el cliente, las fechas y el Jira.
+- "senior" (Don Rafa): arquitecto senior veterano con lentes, barba entrecana, camisa de cuadros y taza de café; sarcástico, imperturbable y suelta los remates más ácidos con total calma.
+
+Reglas del formato:
+- La narración completa (gancho + escenas + cierre) debe sumar entre ${LARGO_COMEDIA.objetivo[0]} y ${LARGO_COMEDIA.objetivo[1]} palabras (para durar más de 62 segundos y calificar en Creator Rewards).
+- Diálogos muy naturales, ágiles, ingeniosos y con modismos mexicanos ligeros. Sin groserías pesadas ni chistes ofensivos; humor 100% relatable de oficina tech.
+- "gancho": primera línea explosiva en 2 segundos que plantea el caos de golpe (suele abrir Leo en pánico o Carlos alarmado).
+- 6 a 12 "escenas": réplicas rápidas de 12 a 26 palabras cada una, alternando entre ${PERSONAJES_COMEDIA.join(', ')}. Construye la comedia en escalada y cierra la última escena con un remate seco e inolvidable de Don Rafa (puedes poner "pausaAntes": 0.7 y "shock": true en el remate).
+- En cada bloque (gancho y escenas) elige:
+  - "hablante": ${PERSONAJES_COMEDIA.join(' | ')}
+  - "plano": ${PLANOS_COMEDIA.join(' | ')}. Varía los encuadres como en una sitcom real; no repitas el mismo plano dos veces seguidas. Usa "inserto" en 1 escena clave para mostrar una pantalla graciosa de error/terminal con "inserto": {"titulo":"máx 22","subtitulo":"máx 28","comando":"máx 44","detalle":"máx 48"}.
+  - "pose" (opcional): ${POSES_COMEDIA.join(' | ')} (para junior: "habla", "dedos", "panico"; para pm: "tablet", "senala"; para senior: "cafe").
+  - "pose2" (opcional): cambia de pose a mitad de la frase (genial para Carlos pasando de "tablet" a "senala").
+  - "sudor": true en los momentos de mayor pánico de Leo.
+  - "shock": true solo en 1 o 2 giros clave (el remate final).
+- "cierre": invitación breve y divertida a comentar si les ha pasado y seguir el canal ("titulo": "¡SÍGUENOS!", máx 20 palabras de narración, "hablante": "junior" o "senior").
+- "descripcion": 1 a 2 frases con gancho y pregunta. "hashtags": 5 a 7 (incluye #programacion y #comedia).
+
+Responde SOLO con un objeto JSON válido, sin texto adicional:
+{"canal":"comedia","slug":"...","tema":"...","gancho":{"titulo":"...","narracion":"...","hablante":"junior","plano":"punch-junior","pose":"habla","sudor":true},"escenas":[{"titulo":"...","narracion":"...","hablante":"pm","plano":"dos-izq","pose":"tablet","pose2":"senala"}],"cierre":{"titulo":"¡SÍGUENOS!","narracion":"...","hablante":"junior"},"descripcion":"...","hashtags":["#..."],"portada":{"titulo":"...","frase":"..."}}`;
+
 /** Fecha local AAAA-MM-DD (la del video de oración; por defecto hoy). */
 const fechaLocal = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 
 async function main() {
   const args = process.argv.slice(2);
   const argNoticia = args.find((a) => a.startsWith('--noticia='))?.slice('--noticia='.length);
-  const canal: Canal = args.includes('--canal=codigo') || argNoticia ? 'codigo' : args.includes('--canal=terror') ? 'terror' : args.includes('--canal=oracion') ? 'oracion' : 'fiestas';
+  const canal: Canal = args.includes('--canal=codigo') || argNoticia
+    ? 'codigo'
+    : args.includes('--canal=terror')
+      ? 'terror'
+      : args.includes('--canal=oracion')
+        ? 'oracion'
+        : args.includes('--canal=comedia')
+          ? 'comedia'
+          : 'fiestas';
   const fecha = args.find((a) => a.startsWith('--fecha='))?.slice('--fecha='.length) ?? fechaLocal();
   const avanzado = args.includes('--nivel=avanzado');
   // La oración puede ir sin tema: entonces el tema sale de la fecha.
   const tema = args.filter((a) => !a.startsWith('--')).join(' ').trim() || (canal === 'oracion' ? `oración del ${fecha}` : '');
-  if (!tema) throw new Error('Uso: npm run guion -- "tema"   o   npm run guion:codigo -- "tema"   o   npm run guion:avanzado -- "tema"   o   npm run guion:terror -- "tema"');
+  if (!tema) throw new Error('Uso: npm run guion -- "tema"   o   npm run guion:codigo -- "tema"   o   npm run guion:comedia -- "tema"   o   npm run guion:terror -- "tema"');
   const apiKey = requiereEnv('ANTHROPIC_API_KEY');
   const modelo = process.env.CLAUDE_MODEL || 'claude-sonnet-5-5';
   const slug = canal === 'oracion' ? `oracion-${fecha}` : slugify(tema);
 
-  let sistema = canal === 'oracion' ? SISTEMA_ORACION : canal === 'terror' ? SISTEMA_TERROR : canal !== 'codigo' ? SISTEMA_FIESTAS : avanzado ? SISTEMA_AVANZADO : SISTEMA_CODIGO;
+  let sistema =
+    canal === 'comedia'
+      ? SISTEMA_COMEDIA
+      : canal === 'oracion'
+        ? SISTEMA_ORACION
+        : canal === 'terror'
+          ? SISTEMA_TERROR
+          : canal !== 'codigo'
+            ? SISTEMA_FIESTAS
+            : avanzado
+              ? SISTEMA_AVANZADO
+              : SISTEMA_CODIGO;
   let pedido = `Tema: ${tema}\nUsa "${slug}" como slug.`;
   if (canal === 'oracion') {
     const d = new Date(`${fecha}T12:00:00`);
@@ -331,7 +377,7 @@ async function main() {
         model: modelo,
         max_tokens: 16000,
         // Sonnet 5.5 piensa antes de responder y eso cuenta como salida: medium basta para un guion y cuesta menos.
-        ...(argNoticia || canal === 'terror' || canal === 'oracion' ? { output_config: { effort: "medium" } } : {}),
+        ...(argNoticia || canal === 'terror' || canal === 'oracion' || canal === 'comedia' ? { output_config: { effort: "medium" } } : {}),
         system: sistema,
         messages: mensajes,
       }),
@@ -360,6 +406,9 @@ async function main() {
           ...(avisos.length ? [`Corrige "resaltar" (se copia tal cual de la narración de su escena):\n${avisos.join('\n')}`] : []),
           ...(largo ? [largo] : []),
         ].join('\n\n') || undefined;
+      }
+      if (guion.canal === 'comedia') {
+        problema = problemaDeLargoComedia(guion);
       }
       if (guion.canal === 'terror') {
         const avisos = verificarTerror(guion);

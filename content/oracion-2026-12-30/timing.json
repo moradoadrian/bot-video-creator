@@ -1,0 +1,1100 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    5.72,
+    19.88,
+    19.41,
+    18.99,
+    20.69,
+    15.65
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "Hoy",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "es",
+        "inicio": 0.24,
+        "fin": 0.32
+      },
+      {
+        "texto": "miércoles",
+        "inicio": 0.4,
+        "fin": 0.96
+      },
+      {
+        "texto": "treinta",
+        "inicio": 1.12,
+        "fin": 1.44
+      },
+      {
+        "texto": "de",
+        "inicio": 1.52,
+        "fin": 1.6
+      },
+      {
+        "texto": "diciembre.",
+        "inicio": 1.68,
+        "fin": 2.32
+      },
+      {
+        "texto": "Detente",
+        "inicio": 2.88,
+        "fin": 3.28
+      },
+      {
+        "texto": "un",
+        "inicio": 3.32,
+        "fin": 3.36
+      },
+      {
+        "texto": "momento",
+        "inicio": 3.44,
+        "fin": 3.92
+      },
+      {
+        "texto": "y",
+        "inicio": 4.4,
+        "fin": 4.48
+      },
+      {
+        "texto": "oremos",
+        "inicio": 4.6,
+        "fin": 4.88
+      },
+      {
+        "texto": "juntos.",
+        "inicio": 4.96,
+        "fin": 5.68
+      }
+    ],
+    [
+      {
+        "texto": "Señor,",
+        "inicio": 0,
+        "fin": 1.12
+      },
+      {
+        "texto": "es",
+        "inicio": 1.2,
+        "fin": 1.36
+      },
+      {
+        "texto": "miércoles,",
+        "inicio": 1.44,
+        "fin": 2.56
+      },
+      {
+        "texto": "y",
+        "inicio": 2.6,
+        "fin": 2.64
+      },
+      {
+        "texto": "el",
+        "inicio": 2.72,
+        "fin": 2.8
+      },
+      {
+        "texto": "año",
+        "inicio": 2.88,
+        "fin": 3.2
+      },
+      {
+        "texto": "casi",
+        "inicio": 3.28,
+        "fin": 3.6
+      },
+      {
+        "texto": "se",
+        "inicio": 3.64,
+        "fin": 3.68
+      },
+      {
+        "texto": "despide.",
+        "inicio": 3.76,
+        "fin": 5.08
+      },
+      {
+        "texto": "Vamos",
+        "inicio": 5.12,
+        "fin": 5.36
+      },
+      {
+        "texto": "de",
+        "inicio": 5.44,
+        "fin": 5.52
+      },
+      {
+        "texto": "prisa,",
+        "inicio": 5.6,
+        "fin": 6.44
+      },
+      {
+        "texto": "con",
+        "inicio": 6.48,
+        "fin": 6.64
+      },
+      {
+        "texto": "la",
+        "inicio": 6.68,
+        "fin": 6.72
+      },
+      {
+        "texto": "agenda",
+        "inicio": 6.8,
+        "fin": 7.2
+      },
+      {
+        "texto": "llena",
+        "inicio": 7.28,
+        "fin": 7.92
+      },
+      {
+        "texto": "y",
+        "inicio": 7.96,
+        "fin": 8
+      },
+      {
+        "texto": "la",
+        "inicio": 8.08,
+        "fin": 8.16
+      },
+      {
+        "texto": "cabeza",
+        "inicio": 8.24,
+        "fin": 8.64
+      },
+      {
+        "texto": "cansada.",
+        "inicio": 8.72,
+        "fin": 9.96
+      },
+      {
+        "texto": "Hoy",
+        "inicio": 10,
+        "fin": 10.16
+      },
+      {
+        "texto": "queremos",
+        "inicio": 10.24,
+        "fin": 10.64
+      },
+      {
+        "texto": "detenernos",
+        "inicio": 10.76,
+        "fin": 11.36
+      },
+      {
+        "texto": "un",
+        "inicio": 11.4,
+        "fin": 11.44
+      },
+      {
+        "texto": "momento.",
+        "inicio": 11.52,
+        "fin": 12.8
+      },
+      {
+        "texto": "Frena",
+        "inicio": 12.88,
+        "fin": 13.2
+      },
+      {
+        "texto": "nuestro",
+        "inicio": 13.24,
+        "fin": 13.6
+      },
+      {
+        "texto": "ritmo,",
+        "inicio": 13.76,
+        "fin": 14.12
+      },
+      {
+        "texto": "Padre.",
+        "inicio": 14.16,
+        "fin": 15.24
+      },
+      {
+        "texto": "Que",
+        "inicio": 15.28,
+        "fin": 15.36
+      },
+      {
+        "texto": "en",
+        "inicio": 15.44,
+        "fin": 15.52
+      },
+      {
+        "texto": "medio",
+        "inicio": 15.6,
+        "fin": 15.84
+      },
+      {
+        "texto": "de",
+        "inicio": 15.92,
+        "fin": 16.08
+      },
+      {
+        "texto": "tanto",
+        "inicio": 16.16,
+        "fin": 16.48
+      },
+      {
+        "texto": "pendiente,",
+        "inicio": 16.56,
+        "fin": 17.6
+      },
+      {
+        "texto": "podamos",
+        "inicio": 17.68,
+        "fin": 18
+      },
+      {
+        "texto": "escuchar",
+        "inicio": 18.08,
+        "fin": 18.56
+      },
+      {
+        "texto": "tu",
+        "inicio": 18.64,
+        "fin": 18.72
+      },
+      {
+        "texto": "voz.",
+        "inicio": 18.8,
+        "fin": 19.92
+      }
+    ],
+    [
+      {
+        "texto": "Pronto",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "vamos",
+        "inicio": 0.4,
+        "fin": 0.64
+      },
+      {
+        "texto": "a",
+        "inicio": 0.68,
+        "fin": 0.72
+      },
+      {
+        "texto": "tomar",
+        "inicio": 0.8,
+        "fin": 1.04
+      },
+      {
+        "texto": "decisiones.",
+        "inicio": 1.12,
+        "fin": 2.4
+      },
+      {
+        "texto": "Qué",
+        "inicio": 2.48,
+        "fin": 2.56
+      },
+      {
+        "texto": "hacer",
+        "inicio": 2.6,
+        "fin": 2.88
+      },
+      {
+        "texto": "con",
+        "inicio": 2.96,
+        "fin": 3.04
+      },
+      {
+        "texto": "el",
+        "inicio": 3.12,
+        "fin": 3.2
+      },
+      {
+        "texto": "trabajo,",
+        "inicio": 3.28,
+        "fin": 4.2
+      },
+      {
+        "texto": "con",
+        "inicio": 4.24,
+        "fin": 4.32
+      },
+      {
+        "texto": "el",
+        "inicio": 4.4,
+        "fin": 4.48
+      },
+      {
+        "texto": "dinero,",
+        "inicio": 4.6,
+        "fin": 5.4
+      },
+      {
+        "texto": "con",
+        "inicio": 5.44,
+        "fin": 5.52
+      },
+      {
+        "texto": "el",
+        "inicio": 5.6,
+        "fin": 5.76
+      },
+      {
+        "texto": "tiempo",
+        "inicio": 5.84,
+        "fin": 6.16
+      },
+      {
+        "texto": "que",
+        "inicio": 6.2,
+        "fin": 6.24
+      },
+      {
+        "texto": "nos",
+        "inicio": 6.32,
+        "fin": 6.48
+      },
+      {
+        "texto": "queda.",
+        "inicio": 7.04,
+        "fin": 7.68
+      },
+      {
+        "texto": "Padre,",
+        "inicio": 7.76,
+        "fin": 8.64
+      },
+      {
+        "texto": "danos",
+        "inicio": 8.76,
+        "fin": 9.04
+      },
+      {
+        "texto": "sabiduría.",
+        "inicio": 9.08,
+        "fin": 10.453
+      },
+      {
+        "texto": "No",
+        "inicio": 10.507,
+        "fin": 10.56
+      },
+      {
+        "texto": "queremos",
+        "inicio": 10.64,
+        "fin": 10.96
+      },
+      {
+        "texto": "decidir",
+        "inicio": 11.08,
+        "fin": 11.6
+      },
+      {
+        "texto": "solo",
+        "inicio": 11.64,
+        "fin": 11.92
+      },
+      {
+        "texto": "por",
+        "inicio": 12.04,
+        "fin": 12.16
+      },
+      {
+        "texto": "miedo,",
+        "inicio": 12.2,
+        "fin": 12.853
+      },
+      {
+        "texto": "ni",
+        "inicio": 12.907,
+        "fin": 12.96
+      },
+      {
+        "texto": "por",
+        "inicio": 13.04,
+        "fin": 13.12
+      },
+      {
+        "texto": "presión.",
+        "inicio": 13.68,
+        "fin": 14.28
+      },
+      {
+        "texto": "Enséñanos",
+        "inicio": 14.32,
+        "fin": 15.04
+      },
+      {
+        "texto": "a",
+        "inicio": 15.08,
+        "fin": 15.12
+      },
+      {
+        "texto": "pensar",
+        "inicio": 15.16,
+        "fin": 15.6
+      },
+      {
+        "texto": "con",
+        "inicio": 15.72,
+        "fin": 15.84
+      },
+      {
+        "texto": "calma,",
+        "inicio": 16,
+        "fin": 16.68
+      },
+      {
+        "texto": "y",
+        "inicio": 16.72,
+        "fin": 16.76
+      },
+      {
+        "texto": "a",
+        "inicio": 16.8,
+        "fin": 16.88
+      },
+      {
+        "texto": "pedir",
+        "inicio": 16.96,
+        "fin": 17.2
+      },
+      {
+        "texto": "consejo",
+        "inicio": 17.28,
+        "fin": 17.92
+      },
+      {
+        "texto": "con",
+        "inicio": 18,
+        "fin": 18.08
+      },
+      {
+        "texto": "humildad.",
+        "inicio": 18.16,
+        "fin": 19.44
+      }
+    ],
+    [
+      {
+        "texto": "Queremos",
+        "inicio": 0,
+        "fin": 0.4
+      },
+      {
+        "texto": "empezar",
+        "inicio": 0.48,
+        "fin": 0.96
+      },
+      {
+        "texto": "con",
+        "inicio": 1.04,
+        "fin": 1.12
+      },
+      {
+        "texto": "un",
+        "inicio": 1.2,
+        "fin": 1.28
+      },
+      {
+        "texto": "corazón",
+        "inicio": 1.36,
+        "fin": 1.92
+      },
+      {
+        "texto": "sencillo.",
+        "inicio": 1.96,
+        "fin": 3.2
+      },
+      {
+        "texto": "Cuida",
+        "inicio": 3.28,
+        "fin": 3.6
+      },
+      {
+        "texto": "a",
+        "inicio": 3.64,
+        "fin": 3.68
+      },
+      {
+        "texto": "nuestra",
+        "inicio": 3.72,
+        "fin": 4.08
+      },
+      {
+        "texto": "familia,",
+        "inicio": 4.213,
+        "fin": 4.8
+      },
+      {
+        "texto": "Señor,",
+        "inicio": 4.88,
+        "fin": 5.76
+      },
+      {
+        "texto": "y",
+        "inicio": 5.8,
+        "fin": 5.84
+      },
+      {
+        "texto": "ayúdanos",
+        "inicio": 5.92,
+        "fin": 6.4
+      },
+      {
+        "texto": "a",
+        "inicio": 6.44,
+        "fin": 6.48
+      },
+      {
+        "texto": "ser",
+        "inicio": 6.56,
+        "fin": 6.8
+      },
+      {
+        "texto": "más",
+        "inicio": 6.88,
+        "fin": 7.12
+      },
+      {
+        "texto": "pacientes",
+        "inicio": 7.24,
+        "fin": 7.76
+      },
+      {
+        "texto": "en",
+        "inicio": 7.84,
+        "fin": 7.92
+      },
+      {
+        "texto": "casa.",
+        "inicio": 7.96,
+        "fin": 8.92
+      },
+      {
+        "texto": "Sana",
+        "inicio": 8.96,
+        "fin": 9.28
+      },
+      {
+        "texto": "lo",
+        "inicio": 9.36,
+        "fin": 9.44
+      },
+      {
+        "texto": "que",
+        "inicio": 9.48,
+        "fin": 9.52
+      },
+      {
+        "texto": "está",
+        "inicio": 9.64,
+        "fin": 9.84
+      },
+      {
+        "texto": "cansado",
+        "inicio": 9.88,
+        "fin": 10.4
+      },
+      {
+        "texto": "en",
+        "inicio": 10.44,
+        "fin": 10.48
+      },
+      {
+        "texto": "nuestro",
+        "inicio": 10.56,
+        "fin": 10.88
+      },
+      {
+        "texto": "cuerpo",
+        "inicio": 10.96,
+        "fin": 11.52
+      },
+      {
+        "texto": "y",
+        "inicio": 11.56,
+        "fin": 11.6
+      },
+      {
+        "texto": "en",
+        "inicio": 11.64,
+        "fin": 11.68
+      },
+      {
+        "texto": "nuestra",
+        "inicio": 11.76,
+        "fin": 12.08
+      },
+      {
+        "texto": "mente.",
+        "inicio": 12.56,
+        "fin": 13.067
+      },
+      {
+        "texto": "Que",
+        "inicio": 13.093,
+        "fin": 13.12
+      },
+      {
+        "texto": "el",
+        "inicio": 13.2,
+        "fin": 13.36
+      },
+      {
+        "texto": "próximo",
+        "inicio": 13.4,
+        "fin": 13.84
+      },
+      {
+        "texto": "año",
+        "inicio": 13.92,
+        "fin": 14.24
+      },
+      {
+        "texto": "nos",
+        "inicio": 14.32,
+        "fin": 14.4
+      },
+      {
+        "texto": "encuentre",
+        "inicio": 14.48,
+        "fin": 15.12
+      },
+      {
+        "texto": "más",
+        "inicio": 15.16,
+        "fin": 15.36
+      },
+      {
+        "texto": "amables,",
+        "inicio": 15.48,
+        "fin": 16.373
+      },
+      {
+        "texto": "y",
+        "inicio": 16.427,
+        "fin": 16.48
+      },
+      {
+        "texto": "más",
+        "inicio": 16.52,
+        "fin": 16.64
+      },
+      {
+        "texto": "atentos",
+        "inicio": 16.72,
+        "fin": 17.28
+      },
+      {
+        "texto": "a",
+        "inicio": 17.32,
+        "fin": 17.36
+      },
+      {
+        "texto": "quien",
+        "inicio": 17.44,
+        "fin": 17.6
+      },
+      {
+        "texto": "nos",
+        "inicio": 17.68,
+        "fin": 17.76
+      },
+      {
+        "texto": "necesita.",
+        "inicio": 17.8,
+        "fin": 19.04
+      }
+    ],
+    [
+      {
+        "texto": "No",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "tenemos",
+        "inicio": 0.16,
+        "fin": 0.64
+      },
+      {
+        "texto": "todas",
+        "inicio": 0.72,
+        "fin": 1.12
+      },
+      {
+        "texto": "las",
+        "inicio": 1.2,
+        "fin": 1.28
+      },
+      {
+        "texto": "respuestas,",
+        "inicio": 1.44,
+        "fin": 2.04
+      },
+      {
+        "texto": "Padre,",
+        "inicio": 2.08,
+        "fin": 2.92
+      },
+      {
+        "texto": "y",
+        "inicio": 2.96,
+        "fin": 3
+      },
+      {
+        "texto": "está",
+        "inicio": 3.04,
+        "fin": 3.32
+      },
+      {
+        "texto": "bien.",
+        "inicio": 3.36,
+        "fin": 4.36
+      },
+      {
+        "texto": "Ponemos",
+        "inicio": 4.4,
+        "fin": 4.8
+      },
+      {
+        "texto": "nuestros",
+        "inicio": 4.84,
+        "fin": 5.28
+      },
+      {
+        "texto": "planes",
+        "inicio": 5.48,
+        "fin": 5.68
+      },
+      {
+        "texto": "en",
+        "inicio": 5.76,
+        "fin": 5.84
+      },
+      {
+        "texto": "tus",
+        "inicio": 5.88,
+        "fin": 6
+      },
+      {
+        "texto": "manos.",
+        "inicio": 6.08,
+        "fin": 7.24
+      },
+      {
+        "texto": "Si",
+        "inicio": 7.28,
+        "fin": 7.44
+      },
+      {
+        "texto": "algo",
+        "inicio": 7.52,
+        "fin": 7.76
+      },
+      {
+        "texto": "no",
+        "inicio": 7.92,
+        "fin": 8.08
+      },
+      {
+        "texto": "sale",
+        "inicio": 8.16,
+        "fin": 8.4
+      },
+      {
+        "texto": "como",
+        "inicio": 8.52,
+        "fin": 8.64
+      },
+      {
+        "texto": "pensamos,",
+        "inicio": 8.68,
+        "fin": 9.72
+      },
+      {
+        "texto": "recuérdanos",
+        "inicio": 9.76,
+        "fin": 10.48
+      },
+      {
+        "texto": "que",
+        "inicio": 10.56,
+        "fin": 10.8
+      },
+      {
+        "texto": "tú",
+        "inicio": 10.88,
+        "fin": 11.04
+      },
+      {
+        "texto": "ves",
+        "inicio": 11.12,
+        "fin": 11.36
+      },
+      {
+        "texto": "más",
+        "inicio": 11.4,
+        "fin": 11.6
+      },
+      {
+        "texto": "lejos.",
+        "inicio": 11.72,
+        "fin": 12.96
+      },
+      {
+        "texto": "Gracias",
+        "inicio": 13.04,
+        "fin": 13.52
+      },
+      {
+        "texto": "por",
+        "inicio": 13.6,
+        "fin": 13.68
+      },
+      {
+        "texto": "este",
+        "inicio": 13.8,
+        "fin": 13.92
+      },
+      {
+        "texto": "día,",
+        "inicio": 14,
+        "fin": 14.84
+      },
+      {
+        "texto": "por",
+        "inicio": 14.88,
+        "fin": 14.96
+      },
+      {
+        "texto": "tu",
+        "inicio": 15.04,
+        "fin": 15.12
+      },
+      {
+        "texto": "paciencia",
+        "inicio": 15.2,
+        "fin": 15.76
+      },
+      {
+        "texto": "con",
+        "inicio": 15.84,
+        "fin": 15.92
+      },
+      {
+        "texto": "nosotros,",
+        "inicio": 16,
+        "fin": 16.987
+      },
+      {
+        "texto": "y",
+        "inicio": 17.013,
+        "fin": 17.04
+      },
+      {
+        "texto": "por",
+        "inicio": 17.12,
+        "fin": 17.2
+      },
+      {
+        "texto": "abrirnos",
+        "inicio": 17.28,
+        "fin": 17.76
+      },
+      {
+        "texto": "el",
+        "inicio": 17.84,
+        "fin": 17.92
+      },
+      {
+        "texto": "camino",
+        "inicio": 18.04,
+        "fin": 18.56
+      },
+      {
+        "texto": "un",
+        "inicio": 18.64,
+        "fin": 18.88
+      },
+      {
+        "texto": "paso",
+        "inicio": 18.96,
+        "fin": 19.2
+      },
+      {
+        "texto": "a",
+        "inicio": 19.28,
+        "fin": 19.307
+      },
+      {
+        "texto": "la",
+        "inicio": 19.333,
+        "fin": 19.36
+      },
+      {
+        "texto": "vez.",
+        "inicio": 19.44,
+        "fin": 20.72
+      }
+    ],
+    [
+      {
+        "texto": "Si",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "alguno",
+        "inicio": 0.24,
+        "fin": 0.56
+      },
+      {
+        "texto": "de",
+        "inicio": 0.6,
+        "fin": 0.64
+      },
+      {
+        "texto": "vosotros",
+        "inicio": 0.72,
+        "fin": 1.36
+      },
+      {
+        "texto": "tiene",
+        "inicio": 1.44,
+        "fin": 1.68
+      },
+      {
+        "texto": "falta",
+        "inicio": 1.76,
+        "fin": 2.08
+      },
+      {
+        "texto": "de",
+        "inicio": 2.12,
+        "fin": 2.16
+      },
+      {
+        "texto": "sabiduría,",
+        "inicio": 2.24,
+        "fin": 3.36
+      },
+      {
+        "texto": "pídala",
+        "inicio": 3.44,
+        "fin": 3.84
+      },
+      {
+        "texto": "a",
+        "inicio": 3.88,
+        "fin": 3.92
+      },
+      {
+        "texto": "Dios,",
+        "inicio": 4,
+        "fin": 4.88
+      },
+      {
+        "texto": "el",
+        "inicio": 4.96,
+        "fin": 5.12
+      },
+      {
+        "texto": "cual",
+        "inicio": 5.2,
+        "fin": 5.44
+      },
+      {
+        "texto": "da",
+        "inicio": 5.52,
+        "fin": 5.68
+      },
+      {
+        "texto": "a",
+        "inicio": 5.76,
+        "fin": 5.84
+      },
+      {
+        "texto": "todos",
+        "inicio": 6.04,
+        "fin": 6.24
+      },
+      {
+        "texto": "abundantemente",
+        "inicio": 6.32,
+        "fin": 7.52
+      },
+      {
+        "texto": "y",
+        "inicio": 7.56,
+        "fin": 7.6
+      },
+      {
+        "texto": "sin",
+        "inicio": 7.68,
+        "fin": 7.84
+      },
+      {
+        "texto": "reproche,",
+        "inicio": 7.92,
+        "fin": 8.92
+      },
+      {
+        "texto": "y",
+        "inicio": 8.96,
+        "fin": 9.04
+      },
+      {
+        "texto": "le",
+        "inicio": 9.12,
+        "fin": 9.2
+      },
+      {
+        "texto": "será",
+        "inicio": 9.32,
+        "fin": 9.52
+      },
+      {
+        "texto": "dada.",
+        "inicio": 9.6,
+        "fin": 10.64
+      },
+      {
+        "texto": "Santiago,",
+        "inicio": 10.72,
+        "fin": 11.84
+      },
+      {
+        "texto": "capítulo",
+        "inicio": 11.92,
+        "fin": 12.32
+      },
+      {
+        "texto": "uno,",
+        "inicio": 12.4,
+        "fin": 13.067
+      },
+      {
+        "texto": "versículo",
+        "inicio": 13.173,
+        "fin": 13.6
+      },
+      {
+        "texto": "cinco.",
+        "inicio": 13.68,
+        "fin": 14.72
+      },
+      {
+        "texto": "Amén.",
+        "inicio": 14.8,
+        "fin": 15.68
+      }
+    ]
+  ]
+}

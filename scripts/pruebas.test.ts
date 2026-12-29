@@ -1496,7 +1496,7 @@ test('agregarMedidas añade el tamaño real de las imágenes y deja intactos los
 // ── Cuerpo completo, cortes nuevos, efectos de fotos y clips, tarjetas de noticias ──
 import { efectoDeMedio, estiloEfecto } from '../src/components/noticia/efectosMedio';
 import { formatoTarjetas } from '../src/components/noticia/TarjetasNoticia';
-import { medidasDeArchivo } from './lib';
+import { medidasDeArchivo, problemaDeLargoComedia, vozDePersonaje } from './lib';
 
 test('planDeCortes reparte los cortes: en 6 cortes no repite ninguno si el tema tiene seis', () => {
   for (const p of Object.values(PERFILES)) {
@@ -1529,4 +1529,20 @@ test('formatoTarjetas: lista y mazo se alternan, mosaico para 4 a 6, etiquetas s
 test('medidasDeArchivo lee el tamaño de los clips de video', () => {
   assert.deepEqual(medidasDeArchivo('gemini-live/arbol.mp4'), { ancho: 1280, alto: 720 });
   assert.equal(medidasDeArchivo('no-existe.mp4'), undefined);
+});
+
+test('canal comedia: valida demo-comedia, composición y voces por personaje', () => {
+  const g = leerGuion('demo-comedia');
+  assert.equal(canalDe(g), 'comedia');
+  assert.equal(COMPOSICION.comedia, 'ComediaVideo');
+  assert.equal(g.canal, 'comedia');
+  assert.equal(problemaDeLargoComedia(g), undefined);
+  assert.deepEqual(vozDePersonaje('senior', { ELEVENLABS_VOICE_ID_SENIOR: 'voz-rafa', ELEVENLABS_VOICE_ID: 'voz-gen' }), {
+    id: 'voz-rafa',
+    propia: true,
+  });
+  assert.deepEqual(vozDePersonaje('junior', { ELEVENLABS_VOICE_ID: 'voz-gen' }), {
+    id: 'voz-gen',
+    propia: false,
+  });
 });

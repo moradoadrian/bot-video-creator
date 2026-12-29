@@ -10,7 +10,7 @@ import { execFileSync } from 'node:child_process';
 import { RAIZ, slugify } from './lib';
 
 const args = process.argv.slice(2);
-const canal = args.filter((a) => a === '--canal=codigo' || a === '--canal=terror' || a === '--canal=oracion').slice(0, 1);
+const canal = args.filter((a) => a === '--canal=codigo' || a === '--canal=terror' || a === '--canal=oracion' || a === '--canal=comedia').slice(0, 1);
 const fecha = args.find((a) => a.startsWith('--fecha='));
 const esOracion = canal[0] === '--canal=oracion';
 const tema = args.filter((a) => !a.startsWith('--')).join(' ').trim();

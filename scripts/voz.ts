@@ -8,8 +8,8 @@ import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { Alineacion, palabrasDeAlineacion } from '../src/subtitulos';
-import { Canal, Palabra } from '../src/types';
-import { canalDe, conReintentos, dirAudio, dirContenido, duracionAudio, escribirJson, leerGuion, narraciones, requiereEnv, vozDeCanal } from './lib';
+import { Canal, Palabra, PersonajeComedia } from '../src/types';
+import { canalDe, conReintentos, dirAudio, dirContenido, duracionAudio, escribirJson, leerGuion, narraciones, requiereEnv, vozDeCanal, vozDePersonaje } from './lib';
 
 const INSTRUCCIONES: Record<Canal, string> = {
   fiestas:
@@ -20,6 +20,20 @@ const INSTRUCCIONES: Record<Canal, string> = {
     'Habla en español de México, como un narrador de historias de terror a media noche. Voz grave, baja y pausada, casi un susurro en los momentos de tensión. Deja silencios antes de lo que da miedo.',
   oracion:
     'Habla en español de México, como quien guía una oración en voz baja: cálido, sereno y pausado, con fe y sin dramatismo. Deja pausas breves entre frases.',
+  comedia:
+    'Habla en español de México, en tono natural de comedia de oficina entre programadores. Expresivo, con buen ritmo cómico.',
+};
+
+const INSTRUCCIONES_COMEDIA: Record<PersonajeComedia, string> = {
+  junior: 'Habla en español de México como un programador junior de 23 años nervioso, acelerado y un poco en pánico tratando de justificarse.',
+  pm: 'Habla en español de México como un Project Manager corporativo estresado, serio y urgente revisando su tablet.',
+  senior: 'Habla en español de México como un programador senior veterano de 50 años, voz grave, cansada, sarcástica y completamente imperturbable.',
+};
+
+const VOZ_OPENAI_COMEDIA: Record<PersonajeComedia, string> = {
+  junior: 'echo',
+  pm: 'alloy',
+  senior: 'onyx',
 };
 
 /**
@@ -58,15 +72,15 @@ const vozOpenAI = (canal: Canal) => (canal === 'terror' ? process.env.OPENAI_TTS
 /** eleven_v4: el que el usuario usaba en sus primeros videos; expresivo y acepta contexto entre bloques. */
 const modeloElevenLabs = () => process.env.ELEVENLABS_MODEL || 'eleven_v4';
 
-async function ttsOpenAI(texto: string, canal: Canal): Promise<Resultado> {
+async function ttsOpenAI(texto: string, canal: Canal, personaje?: PersonajeComedia): Promise<Resultado> {
   const res = await fetch('https://api.openai.com/v1/audio/speech', {
     method: 'POST',
     headers: { Authorization: `Bearer ${requiereEnv('OPENAI_API_KEY')}`, 'Content-Type': 'application/json' },
     body: JSON.stringify({
       model: modeloOpenAI(),
-      voice: vozOpenAI(canal),
+      voice: personaje ? VOZ_OPENAI_COMEDIA[personaje] : vozOpenAI(canal),
       input: texto,
-      instructions: INSTRUCCIONES[canal],
+      instructions: personaje ? INSTRUCCIONES_COMEDIA[personaje] : INSTRUCCIONES[canal],
       response_format: 'mp3',
     }),
   });
@@ -74,18 +88,18 @@ async function ttsOpenAI(texto: string, canal: Canal): Promise<Resultado> {
   return { audio: Buffer.from(await res.arrayBuffer()) };
 }
 
-const pedirElevenLabs = (ruta: string, texto: string, canal: Canal, contexto: Contexto = {}) => {
+const pedirElevenLabs = (ruta: string, texto: string, voiceId: string, contexto: Contexto = {}) => {
   const modelo = modeloElevenLabs();
   const conContexto = aceptaContexto(modelo) ? { previous_text: contexto.antes || undefined, next_text: contexto.despues || undefined } : {};
-  return fetch(`https://api.elevenlabs.io/v1/text-to-speech/${vozElevenLabs(canal)}${ruta}?output_format=mp3_44100_128`, {
+  return fetch(`https://api.elevenlabs.io/v1/text-to-speech/${voiceId}${ruta}?output_format=mp3_44100_128`, {
     method: 'POST',
     headers: { 'xi-api-key': requiereEnv('ELEVENLABS_API_KEY'), 'Content-Type': 'application/json' },
     body: JSON.stringify({ text: texto, model_id: modelo, ...conContexto }),
   });
 };
 
-async function ttsElevenLabs(texto: string, canal: Canal, contexto: Contexto = {}): Promise<Resultado> {
-  const res = await pedirElevenLabs('/with-timestamps', texto, canal, contexto);
+async function ttsElevenLabs(texto: string, voiceId: string, contexto: Contexto = {}): Promise<Resultado> {
+  const res = await pedirElevenLabs('/with-timestamps', texto, voiceId, contexto);
   if (res.ok) {
     const datos: { audio_base64: string; alignment?: Alineacion } = await res.json();
     return {
@@ -97,7 +111,7 @@ async function ttsElevenLabs(texto: string, canal: Canal, contexto: Contexto = {
     throw new ErrorApi(res.status, `ElevenLabs (${res.status}): ${await res.text()}`);
   }
   // Si el modelo no da tiempos por palabra, se genera normal y el subtítulo se reparte por longitud.
-  const simple = await pedirElevenLabs('', texto, canal, contexto);
+  const simple = await pedirElevenLabs('', texto, voiceId, contexto);
   if (!simple.ok) throw new ErrorApi(simple.status, `ElevenLabs (${simple.status}): ${await simple.text()}`);
   return { audio: Buffer.from(await simple.arrayBuffer()) };
 }
@@ -111,12 +125,27 @@ async function main() {
   const canal = canalDe(guion);
   const proveedor = (process.env.TTS_PROVIDER || 'openai').toLowerCase();
   const esEleven = proveedor === 'elevenlabs';
-  const tts = esEleven ? ttsElevenLabs : ttsOpenAI;
-  const firma = esEleven
-    ? [proveedor, vozElevenLabs(canal), modeloElevenLabs(), AJUSTES_ELEVENLABS]
-    : [proveedor, vozOpenAI(canal), modeloOpenAI(), INSTRUCCIONES[canal]];
-  console.log(`  Canal ${canal} · voz ${firma[1]}`);
-  const huellaDe = (texto: string) => createHash('sha256').update(JSON.stringify([...firma, texto])).digest('hex');
+  const hablantes: (PersonajeComedia | undefined)[] =
+    guion.canal === 'comedia'
+      ? [guion.gancho.hablante, ...guion.escenas.map((e) => e.hablante), guion.cierre.hablante ?? 'junior']
+      : narraciones(guion).map(() => undefined);
+
+  if (guion.canal === 'comedia' && esEleven) {
+    const faltan = (['junior', 'pm', 'senior'] as const).filter((p) => !vozDePersonaje(p).propia);
+    console.log(`  Canal comedia · multi-voz ElevenLabs (${3 - faltan.length}/3 voces propias configuradas)`);
+    if (faltan.length) {
+      console.log(`  Tip: agrega ELEVENLABS_VOICE_ID_${faltan.map((p) => p.toUpperCase()).join(' / _')} en .env para dar voz única a cada personaje.`);
+    }
+  } else {
+    const vozBase = esEleven ? vozElevenLabs(canal) : vozOpenAI(canal);
+    console.log(`  Canal ${canal} · voz ${vozBase}`);
+  }
+
+  const firmaDe = (p?: PersonajeComedia) =>
+    esEleven
+      ? [proveedor, p ? vozDePersonaje(p).id : vozElevenLabs(canal), modeloElevenLabs(), AJUSTES_ELEVENLABS]
+      : [proveedor, p ? VOZ_OPENAI_COMEDIA[p] : vozOpenAI(canal), modeloOpenAI(), p ? INSTRUCCIONES_COMEDIA[p] : INSTRUCCIONES[canal]];
+  const huellaDe = (texto: string, p?: PersonajeComedia) => createHash('sha256').update(JSON.stringify([...firmaDe(p), texto])).digest('hex');
 
   const dir = dirAudio(slug);
   mkdirSync(dir, { recursive: true });
@@ -138,9 +167,10 @@ async function main() {
   let ahorrados = 0;
 
   for (let i = 0; i < textos.length; i++) {
-    process.stdout.write(`  Voz bloque ${i + 1}/${textos.length}… `);
+    const p = hablantes[i];
+    process.stdout.write(`  Voz bloque ${i + 1}/${textos.length}${p ? ` (${p})` : ''}… `);
     const archivo = path.join(dir, `bloque-${i}.mp3`);
-    const huella = huellaDe(textos[i]);
+    const huella = huellaDe(textos[i], p);
     const previo = anteriores.find((a) => a.huella === huella);
     let palabras: Palabra[] | undefined;
     if (previo) {
@@ -148,8 +178,14 @@ async function main() {
       palabras = previo.palabras;
       ahorrados += textos[i].length;
     } else {
-      // El bloque de antes y el de después, para que suene a una sola narración (si el modelo lo acepta)
-      const r = await conReintentos(() => tts(textos[i], canal, { antes: textos[i - 1], despues: textos[i + 1] }), esTemporal);
+      // En comedia solo se pasa contexto entre bloques consecutivos del mismo personaje para no mezclar prosodias.
+      const antes = !p || hablantes[i - 1] === p ? textos[i - 1] : undefined;
+      const despues = !p || hablantes[i + 1] === p ? textos[i + 1] : undefined;
+      const voiceId = esEleven ? (p ? vozDePersonaje(p).id : vozElevenLabs(canal)) : '';
+      const r = await conReintentos(
+        () => (esEleven ? ttsElevenLabs(textos[i], voiceId, { antes, despues }) : ttsOpenAI(textos[i], canal, p)),
+        esTemporal,
+      );
       writeFileSync(archivo, r.audio);
       palabras = r.palabras;
     }

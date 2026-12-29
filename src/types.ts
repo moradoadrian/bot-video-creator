@@ -3,7 +3,53 @@ import type { Tematica } from './tematica';
 export const ICONOS = ['globo', 'pastel', 'regalo', 'estrella', 'gorro', 'pinata', 'vela', 'dulce'] as const;
 export type Icono = (typeof ICONOS)[number];
 
-export type Canal = 'fiestas' | 'codigo' | 'terror' | 'oracion';
+export type Canal = 'fiestas' | 'codigo' | 'terror' | 'oracion' | 'comedia';
+
+/** Personajes fijos del canal de comedia dev (sitcom de oficina). */
+export const PERSONAJES_COMEDIA = ['junior', 'pm', 'senior'] as const;
+export type PersonajeComedia = (typeof PERSONAJES_COMEDIA)[number];
+
+/** Encuadres de cámara de sitcom disponibles para cada turno de diálogo. */
+export const PLANOS_COMEDIA = [
+  'general',
+  'punch-junior',
+  'dos-izq',
+  'dos-der',
+  'close-junior',
+  'close-pm',
+  'close-senior',
+  'inserto',
+] as const;
+export type PlanoComedia = (typeof PLANOS_COMEDIA)[number];
+
+/** Poses corporales bloqueadas al píxel de los personajes. */
+export const POSES_COMEDIA = ['panico', 'habla', 'dedos', 'tablet', 'senala', 'cafe'] as const;
+export type PoseComedia = (typeof POSES_COMEDIA)[number];
+
+/** Pantalla de error/terminal personalizada cuando plano === 'inserto'. */
+export type InsertoComedia = {
+  titulo: string;
+  subtitulo?: string;
+  comando?: string;
+  detalle?: string;
+};
+
+/** Un turno de diálogo del sketch de comedia dev. */
+export type EscenaComedia = Bloque & {
+  hablante: PersonajeComedia;
+  plano: PlanoComedia;
+  pose?: PoseComedia;
+  /** Cambia de pose a mitad del turno (p. ej. Carlos pasa de señalar tablet a señalar a Leo). */
+  pose2?: PoseComedia;
+  /** Silencio cómico antes de hablar (en segundos, máx. 1.5 s). */
+  pausaAntes?: number;
+  /** Gota de sudor animada en Leo. */
+  sudor?: boolean;
+  /** Líneas cómicas de shock sobre Leo y Carlos hacia el final del turno. */
+  shock?: boolean;
+  /** Solo si plano === 'inserto': contenido personalizado para la pantalla de error/terminal. */
+  inserto?: InsertoComedia;
+};
 
 /** Lugares que la plantilla de terror sabe dibujar (siluetas en capas, sin imágenes). */
 export const ESCENARIOS_TERROR = ['bosque', 'casa', 'pasillo', 'cuarto', 'carretera', 'cementerio'] as const;
@@ -438,7 +484,15 @@ export type GuionOracion = Comun & {
   versiculo: { texto: string; cita: string };
   portada?: { titulo?: string; frase?: string };
 };
-export type Guion = GuionFiestas | GuionCodigo | GuionTerror | GuionOracion;
+/** Sketch animado de comedia dev en oficina con 3 personajes (Leo, Carlos, Don Rafa). */
+export type GuionComedia = Comun & {
+  canal: 'comedia';
+  gancho: EscenaComedia;
+  escenas: EscenaComedia[];
+  cierre: Bloque & { hablante?: PersonajeComedia };
+  portada?: { titulo?: string; frase?: string };
+};
+export type Guion = GuionFiestas | GuionCodigo | GuionTerror | GuionOracion | GuionComedia;
 
 /** Duración en segundos de cada bloque de audio, en orden: gancho, escenas..., cierre */
 export type Timing = {
@@ -487,6 +541,12 @@ export type VideoProps = {
 
 export type OracionProps = {
   guion: GuionOracion;
+  timing: Timing;
+  marca: Marca;
+};
+
+export type ComediaProps = {
+  guion: GuionComedia;
   timing: Timing;
   marca: Marca;
 };

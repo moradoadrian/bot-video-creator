@@ -10,7 +10,9 @@ import { DURACION_NAVIDAD, Navidad } from './Navidad';
 import { PortadaNavidad } from './PortadaNavidad';
 import { OracionVideo } from './OracionVideo';
 import { PortadaOracion } from './PortadaOracion';
-import { CodigoProps, GuionCodigo, GuionFiestas, GuionOracion, GuionTerror, OracionProps, TerrorProps, Timing, VideoProps } from './types';
+import { ComediaDemo, DURACION_COMEDIA_DEMO, FPS_COMEDIA } from './ComediaDemo';
+import { ComediaVideo } from './ComediaVideo';
+import { CodigoProps, ComediaProps, GuionCodigo, GuionComedia, GuionFiestas, GuionOracion, GuionTerror, OracionProps, TerrorProps, Timing, VideoProps } from './types';
 import guionCodigo from '../content/el-ciclo-for-en-javascript-explicado-facil/guion.json';
 import marca from '../config/marca.json';
 import marcaCodigo from '../config/marca-codigo.json';
@@ -18,6 +20,8 @@ import guionTerror from '../content/demo-terror/guion.json';
 import marcaTerror from '../config/marca-terror.json';
 import guionOracion from '../content/demo-oracion/guion.json';
 import marcaOracion from '../config/marca-oracion.json';
+import guionComedia from '../content/demo-comedia/guion.json';
+import marcaComedia from '../config/marca-comedia.json';
 
 // Solo para abrir la plantilla en Studio; render.ts siempre pasa el guion real.
 const guionFiestas: GuionFiestas = {
@@ -41,6 +45,12 @@ const estimado = (g: { gancho: { narracion: string }; escenas: { narracion: stri
 const calcular = <P extends { timing: Timing }>(): CalculateMetadataFunction<P> => ({ props }) => ({
   durationInFrames: framesPorBloque(props.timing.duraciones).reduce((a, b) => a + b, 0),
 });
+
+const calcularComedia: CalculateMetadataFunction<ComediaProps> = ({ props }) => {
+  const escenas = [props.guion.gancho, ...props.guion.escenas];
+  const durs = props.timing.duraciones.map((d, i) => d + (i < escenas.length ? (escenas[i].pausaAntes ?? 0) : 0));
+  return { durationInFrames: framesPorBloque(durs).reduce((a, b) => a + b, 0) };
+};
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -94,6 +104,17 @@ export const RemotionRoot: React.FC = () => (
       defaultProps={{ guion: guionOracion as GuionOracion, marca: marcaOracion }}
     />
     <Composition id="Navidad" component={Navidad} width={1080} height={1920} fps={FPS} durationInFrames={DURACION_NAVIDAD} />
+    <Composition id="ComediaDemo" component={ComediaDemo} width={1080} height={1920} fps={FPS_COMEDIA} durationInFrames={DURACION_COMEDIA_DEMO} />
+    <Composition
+      id="ComediaVideo"
+      component={ComediaVideo}
+      width={1080}
+      height={1920}
+      fps={FPS}
+      durationInFrames={FPS * 60}
+      defaultProps={{ guion: guionComedia as GuionComedia, timing: estimado(guionComedia), marca: marcaComedia }}
+      calculateMetadata={calcularComedia}
+    />
     <Composition id="PortadaNavidad" component={PortadaNavidad} width={1080} height={1920} fps={FPS} durationInFrames={1} />
     <Composition id="PersonajePoses" component={PersonajePoses} width={720} height={720} fps={FPS} durationInFrames={FPS * 11} />
     <Composition
