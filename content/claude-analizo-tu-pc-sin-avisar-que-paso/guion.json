@@ -1,0 +1,162 @@
+{
+  "slug": "claude-analizo-tu-pc-sin-avisar-que-paso",
+  "tema": "Claude analizó tu PC sin avisar: qué pasó",
+  "gancho": {
+    "titulo": "¡Claude te analizó sin avisar!",
+    "narracion": "Según Xataka, Claude Desktop analizaba tu computadora sin avisarte. Anthropic ya lo admitió. Te cuento qué se llevó y qué dice la empresa.",
+    "visual": {
+      "tipo": "titular",
+      "medio": "Xataka",
+      "titular": "Claude analizó el ordenador de miles de usuarios sin avisar",
+      "resumen": "Ahora Anthropic ha explicado por qué",
+      "clave": "Xataka",
+      "subrayar": "sin avisar",
+      "claveSubrayar": "sin avisarte"
+    }
+  },
+  "cierre": {
+    "titulo": "¿Te parece justo?",
+    "narracion": "¿Te parece bien que una app analice tu equipo sin avisarte, aunque sea contra el fraude? Cuéntame en los comentarios. Soy DevMorado, y aquí te explico la tecnología sin rollos. Síguenos para más noticias."
+  },
+  "descripcion": "Según Xataka, Anthropic admitió que Claude Desktop analizaba equipos sin avisar, en una prueba que dice haber hecho contra el fraude. Te explico qué dijo la empresa y qué sigue sin aclararse.",
+  "hashtags": [
+    "#claude",
+    "#anthropic",
+    "#privacidad",
+    "#inteligenciaartificial",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué pasó?",
+      "narracion": "Un desarrollador descubrió que la app Claude Desktop analizaba datos de los equipos y los enviaba cifrados. Anthropic lo explica como prevención de fraude: detectar abusos, como revender acceso a sus modelos o crear cuentas falsas en bloque.",
+      "visual": {
+        "tipo": "flujo",
+        "pasos": [
+          {
+            "texto": "Claude Desktop",
+            "detalle": "App en tu equipo",
+            "icono": "pantalla",
+            "clave": "Claude Desktop"
+          },
+          {
+            "texto": "Datos cifrados",
+            "detalle": "Enviados en paralelo",
+            "icono": "candado",
+            "clave": "enviaba cifrados"
+          },
+          {
+            "texto": "Prevención de fraude",
+            "detalle": "Explicación de Anthropic",
+            "icono": "escudo",
+            "clave": "prevención de fraude"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "¿Qué se llevaba?",
+      "narracion": "Anthropic dice que no tomaba tus chats, tus documentos ni lo que escribías. Ojo: es su versión. Y admite que el código era más amplio de lo necesario y podría haber accedido a datos que no recolectó.",
+      "visual": {
+        "tipo": "verificar",
+        "items": [
+          {
+            "texto": "Tus chats",
+            "detalle": "Según Anthropic, no",
+            "icono": "usuario",
+            "clave": "tus chats",
+            "veredicto": "sin-pruebas",
+            "claveVeredicto": "tus chats"
+          },
+          {
+            "texto": "Tus documentos",
+            "detalle": "Según Anthropic, no",
+            "icono": "lista",
+            "clave": "tus documentos",
+            "veredicto": "sin-pruebas",
+            "claveVeredicto": "tus documentos"
+          },
+          {
+            "texto": "Código muy amplio",
+            "detalle": "Lo admite la empresa",
+            "icono": "codigo",
+            "clave": "el código era más amplio",
+            "veredicto": "confirmado",
+            "claveVeredicto": "más amplio de lo necesario"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "¿A cuántos afectó?",
+      "narracion": "Según la empresa, el análisis fue una prueba entre el quince y el veintisiete de diciembre y tocó a menos del diez por ciento de las cuentas gratuitas, Pro, Max y Ultra. La versión actual ya viene limpia.",
+      "visual": {
+        "tipo": "cifra",
+        "valor": 10,
+        "decimales": 0,
+        "prefijo": "<",
+        "sufijo": " %",
+        "texto": "De las cuentas analizadas",
+        "detalle": "Gratuitas, Pro, Max y Ultra",
+        "maximo": 100,
+        "clave": "diez por ciento"
+      },
+      "impacto": {
+        "frase": "ya viene limpia",
+        "resaltar": "limpia"
+      }
+    },
+    {
+      "titulo": "Los móviles también",
+      "narracion": "Los móviles tampoco se libran. Las apps de Claude para iOS y Android traían código de una prueba similar. Anthropic dice que está desactivado, pero no explica qué datos sacó ni a cuántos afectó. Se quitará en próximas actualizaciones.",
+      "visual": {
+        "tipo": "dispositivo3d",
+        "forma": "celular",
+        "imagen": "noticias/claude-analizo-tu-pc-sin-avisar-que-paso/foto-2.jpg",
+        "titulo": "Apps de Claude",
+        "detalle": "Código de prueba similar",
+        "clave": "iOS y Android"
+      }
+    },
+    {
+      "titulo": "La duda incómoda",
+      "narracion": "La pregunta incómoda es qué habría pasado sin el descubrimiento. Según Xataka, no se sabe con seguridad todo lo que se llevó ni si esa información sirvió para bloquear cuentas. La transparencia quedó a deber.",
+      "visual": {
+        "tipo": "cascada",
+        "fichas": [
+          {
+            "texto": "Sin descubrirse",
+            "detalle": "Seguiría oculto",
+            "icono": "candado",
+            "clave": "sin el descubrimiento"
+          },
+          {
+            "texto": "Datos inciertos",
+            "detalle": "No se sabe todo",
+            "icono": "base-datos",
+            "clave": "todo lo que se llevó"
+          },
+          {
+            "texto": "¿Bloqueos?",
+            "detalle": "Uso aún sin aclarar",
+            "icono": "alerta",
+            "clave": "bloquear cuentas"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "quedó a deber",
+        "resaltar": "deber"
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 29 dic 2026",
+  "portada": {
+    "titulo": "Claude te analizó sin avisar",
+    "frase": "Esto admitió Anthropic"
+  }
+}
