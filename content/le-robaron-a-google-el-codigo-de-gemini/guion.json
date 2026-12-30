@@ -1,0 +1,87 @@
+{
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "slug": "le-robaron-a-google-el-codigo-de-gemini",
+  "tema": "Le robaron a Google el código de Gemini 4 en Navidad",
+  "etiqueta": "Noticia · 29 dic 2026",
+  "gancho": {
+    "titulo": "Le robaron a Google el código de Gemini",
+    "narracion": "Mientras todos celebraban Navidad, alguien entró a Google y se llevó el código de su inteligencia artificial. Y no, no es un rumor: Google lo acaba de confirmar.",
+    "visual": {
+      "tipo": "imagen",
+      "imagenes": [
+        { "src": "gemini-robo/navidad.mp4", "texto": "24 y 25 de diciembre", "detalle": "Mientras todos celebraban", "clave": "Navidad" },
+        { "src": "gemini-robo/codigo.mp4", "texto": "Código robado", "detalle": "Confirmado por Google", "clave": "se llevó" }
+      ]
+    }
+  },
+  "escenas": [
+    {
+      "titulo": "¿Cómo entró?",
+      "narracion": "Google reveló que el veinticuatro y veinticinco de diciembre, un atacante aprovechó una falla relacionada con las credenciales de un empleado. Con eso entró a un entorno de pruebas en la nube, separado de sus sistemas principales, y copió el código.",
+      "visual": {
+        "tipo": "flujo",
+        "pasos": [
+          { "texto": "Credencial de empleado", "detalle": "Con una falla", "icono": "usuario", "clave": "credenciales" },
+          { "texto": "Entorno de pruebas", "detalle": "En la nube, aislado", "icono": "nube", "clave": "entorno de pruebas" },
+          { "texto": "Copia el código", "detalle": "De dos modelos", "icono": "codigo", "clave": "copió" }
+        ]
+      }
+    },
+    {
+      "titulo": "¿Qué se llevó?",
+      "narracion": "Se llevó código de versiones de Gemini cuatro Hydrogen y Gemini cuatro Carbon. No son prototipos secretos: son modelos que millones ya usan todos los días.",
+      "visual": {
+        "tipo": "tarjetas",
+        "items": [
+          { "texto": "Gemini 4 Hydrogen", "detalle": "Código copiado", "icono": "codigo", "clave": "Hydrogen" },
+          { "texto": "Gemini 4 Carbon", "detalle": "Código copiado", "icono": "codigo", "clave": "Carbon" },
+          { "texto": "Ya disponibles", "detalle": "Los usan millones", "icono": "usuario", "clave": "millones" }
+        ]
+      }
+    },
+    {
+      "titulo": "¿Y tus datos?",
+      "narracion": "La buena noticia: Google dice que no hay señales de que tocaran los modelos, ni de que entraran a datos de clientes, de usuarios o de entrenamiento. Bloqueó el acceso, todo sigue funcionando normal, y ya trabaja con las autoridades.",
+      "visual": {
+        "tipo": "verificar",
+        "items": [
+          { "texto": "Modelos alterados", "veredicto": "sin-pruebas", "claveVeredicto": "tocaran los modelos" },
+          { "texto": "Datos de usuarios", "veredicto": "sin-pruebas", "claveVeredicto": "de usuarios" },
+          { "texto": "Código copiado", "veredicto": "confirmado", "claveVeredicto": "Bloqueó el acceso" }
+        ]
+      }
+    },
+    {
+      "titulo": "La gran pregunta",
+      "narracion": "Pero aquí está lo que nadie sabe. Google no aclaró si también se llevaron los pesos del modelo, que es, básicamente, el cerebro ya entrenado. Con solo el código no puedes copiar a Gemini. Con los pesos, sí podrías correrlo por tu cuenta. Y eso, Google no lo ha dicho.",
+      "visual": {
+        "tipo": "versus",
+        "lados": [
+          { "texto": "El código", "detalle": "Confirmado: se lo llevaron", "icono": "codigo", "clave": "no aclaró" },
+          { "texto": "Los pesos", "detalle": "Google no lo ha aclarado", "icono": "alerta", "clave": "pesos del modelo" }
+        ]
+      }
+    },
+    {
+      "titulo": "La lección para ti",
+      "narracion": "Y fíjate en la lección: no hackearon a Google con algo de película. Bastó una credencial de un empleado. Si a Google le pasa, a tu empresa también. Activa la verificación en dos pasos, no compartas llaves, y da solo los permisos necesarios.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          { "src": "gemini-robo/servidores.mp4", "texto": "Bastó una credencial", "detalle": "Ni Google se salva", "clave": "Bastó una credencial" }
+        ]
+      }
+    }
+  ],
+  "cierre": {
+    "titulo": "¿Quién crees que fue?",
+    "narracion": "Ahora dime tú: ¿quién crees que está detrás, y qué piensas que van a hacer con ese código? Te leo en los comentarios, y sígueme en DevMorado para enterarte primero."
+  },
+  "descripcion": "Google confirmó que el 24 y 25 de diciembre un atacante explotó una falla con la credencial de un empleado, entró a un entorno de pruebas en la nube y copió código de Gemini 4 Hydrogen y Gemini 4 Carbon. Según Google, no hay señales de manipulación de los modelos ni de acceso a datos de clientes, usuarios o entrenamiento, y trabaja con las autoridades. Google no ha aclarado si salieron los pesos de los modelos. ¿Quién crees que fue?",
+  "hashtags": ["#Google", "#Gemini", "#Ciberseguridad", "#IA", "#hackeo", "#noticias", "#DevMorado"],
+  "portada": {
+    "titulo": "Le robaron a Google el código de Gemini",
+    "frase": "Mientras todos celebraban Navidad"
+  }
+}

@@ -12,6 +12,8 @@ import { OracionVideo } from './OracionVideo';
 import { PortadaOracion } from './PortadaOracion';
 import { ComediaDemo, DURACION_COMEDIA_DEMO, FPS_COMEDIA } from './ComediaDemo';
 import { ComediaVideo } from './ComediaVideo';
+import { PortadaComedia } from './PortadaComedia';
+import { DURACION_SAVIA, FPS_SAVIA, SaviaPromo } from './SaviaPromo';
 import { CodigoProps, ComediaProps, GuionCodigo, GuionComedia, GuionFiestas, GuionOracion, GuionTerror, OracionProps, TerrorProps, Timing, VideoProps } from './types';
 import guionCodigo from '../content/el-ciclo-for-en-javascript-explicado-facil/guion.json';
 import marca from '../config/marca.json';
@@ -104,6 +106,7 @@ export const RemotionRoot: React.FC = () => (
       defaultProps={{ guion: guionOracion as GuionOracion, marca: marcaOracion }}
     />
     <Composition id="Navidad" component={Navidad} width={1080} height={1920} fps={FPS} durationInFrames={DURACION_NAVIDAD} />
+    <Composition id="SaviaPromo" component={SaviaPromo} width={1080} height={1920} fps={FPS_SAVIA} durationInFrames={DURACION_SAVIA} />
     <Composition id="ComediaDemo" component={ComediaDemo} width={1080} height={1920} fps={FPS_COMEDIA} durationInFrames={DURACION_COMEDIA_DEMO} />
     <Composition
       id="ComediaVideo"
@@ -114,6 +117,15 @@ export const RemotionRoot: React.FC = () => (
       durationInFrames={FPS * 60}
       defaultProps={{ guion: guionComedia as GuionComedia, timing: estimado(guionComedia), marca: marcaComedia }}
       calculateMetadata={calcularComedia}
+    />
+    <Composition
+      id="PortadaComedia"
+      component={PortadaComedia}
+      width={1080}
+      height={1920}
+      fps={FPS}
+      durationInFrames={1}
+      defaultProps={{ guion: guionComedia as GuionComedia, marca: marcaComedia }}
     />
     <Composition id="PortadaNavidad" component={PortadaNavidad} width={1080} height={1920} fps={FPS} durationInFrames={1} />
     <Composition id="PersonajePoses" component={PersonajePoses} width={720} height={720} fps={FPS} durationInFrames={FPS * 11} />

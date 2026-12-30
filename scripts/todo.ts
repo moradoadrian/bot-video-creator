@@ -32,4 +32,4 @@ if (canal[0] === '--canal=terror') correr('visuales-terror', slug);
 if (esOracion) correr('fondos-oracion', slug);
 correr('voz', slug);
 correr('render', slug);
-if (esOracion) correr('portada', slug);
+if (esOracion || canal[0] === '--canal=comedia') correr('portada', slug);

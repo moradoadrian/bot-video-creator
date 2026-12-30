@@ -1,0 +1,101 @@
+{
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "slug": "react-compiler-ahora-en-rust",
+  "tema": "El React Compiler ahora es de Rust: más de 10 veces más rápido que Babel",
+  "etiqueta": "Noticia · React",
+  "gancho": {
+    "titulo": "React ahora compila con Rust",
+    "narracion": "React acaba de mover su compilador a Rust. Y según sus pruebas, un archivo que tardaba cien milisegundos en compilar, ahora tarda diez.",
+    "visual": {
+      "tipo": "grafica",
+      "titulo": "Compilar un archivo",
+      "unidad": "ms",
+      "barras": [
+        { "etiqueta": "Babel", "valor": 100, "clave": "compilador" },
+        { "etiqueta": "Rust (Oxc)", "valor": 10, "clave": "diez" }
+      ],
+      "destacar": 1
+    }
+  },
+  "escenas": [
+    {
+      "titulo": "¿Qué pasó?",
+      "narracion": "Hace unos días, la cuenta oficial de React anunció que el compilador en Rust del equipo de Oxc pasó a ser parte de React, y que planean lanzarlo como el React Compiler oficial.",
+      "visual": {
+        "tipo": "cita",
+        "autor": "React",
+        "cargo": "Cuenta oficial en X",
+        "texto": "The Oxc React Compiler has been transferred to React, and we plan to release it as the official React Compiler!",
+        "resaltar": "official React Compiler",
+        "fuente": "@reactjs",
+        "clave": "anunció"
+      }
+    },
+    {
+      "titulo": "¿Qué hace el compilador?",
+      "narracion": "Si no lo conoces: el React Compiler memoriza tus componentes por ti. Ya no tienes que llenar tu código de useMemo y useCallback para que no se vuelva a renderizar todo. Tú escribes código normal, y él lo optimiza.",
+      "visual": {
+        "tipo": "diff",
+        "archivo": "Lista.jsx",
+        "titulo": "Sin memorizar a mano",
+        "clave": "useMemo",
+        "lineas": [
+          { "tipo": "antes", "texto": "const items = useMemo(() => filtrar(d), [d])" },
+          { "tipo": "antes", "texto": "const abrir = useCallback(() => ir(id), [id])" },
+          { "tipo": "despues", "texto": "const items = filtrar(d)" },
+          { "tipo": "despues", "texto": "const abrir = () => ir(id)" },
+          { "tipo": "contexto", "texto": "// el compilador memoriza por ti" }
+        ]
+      }
+    },
+    {
+      "titulo": "¿Por qué Rust?",
+      "narracion": "Hasta ahora, ese compilador corría con Babel, en JavaScript. La versión en Rust trabaja directo sobre el árbol de código de Oxc, sin traducir de un formato a otro. Por eso, en sus pruebas preliminares, es más de diez veces más rápido.",
+      "visual": {
+        "tipo": "versus",
+        "lados": [
+          { "texto": "Babel", "detalle": "JavaScript", "icono": "codigo", "clave": "Babel" },
+          { "texto": "Oxc", "detalle": "Rust, +10× más rápido", "icono": "rayo", "clave": "Rust" }
+        ]
+      }
+    },
+    {
+      "titulo": "¿Funciona igual?",
+      "narracion": "Y no es un experimento: para comprobar que da el mismo resultado, lo compararon en más de cien repositorios grandes, con más de cien mil archivos. Oxc ya dice que está listo para producción.",
+      "visual": {
+        "tipo": "cifra",
+        "valor": 100,
+        "prefijo": "+",
+        "sufijo": " mil",
+        "texto": "archivos comparados",
+        "detalle": "En más de 100 repositorios",
+        "clave": "cien mil"
+      }
+    },
+    {
+      "titulo": "¿Cómo lo pruebo?",
+      "narracion": "Si usas Vite ocho, instalas el plugin de React seis punto uno junto con oxc transform react, y activas compiler en true. Ojo, esa integración con Vite todavía es experimental.",
+      "visual": {
+        "tipo": "terminal",
+        "clave": "instalas",
+        "lineas": [
+          { "texto": "pnpm add -D oxc-transform-react", "tipo": "comando" },
+          { "texto": "pnpm add -D @vitejs/plugin-react", "tipo": "comando" },
+          { "texto": "react({ compiler: true })", "tipo": "salida" },
+          { "texto": "Build 10× más rápido ✓", "tipo": "ok" }
+        ]
+      }
+    }
+  ],
+  "cierre": {
+    "titulo": "¿Todo se va a Rust?",
+    "narracion": "Primero Vite, luego los linters, y ahora React. ¿Crees que todo el ecosistema de JavaScript va a terminar en Rust? Te leo en los comentarios, y sígueme en DevMorado para más."
+  },
+  "descripcion": "El React Compiler ahora corre en Rust: el port de Oxc pasó a la organización de React (github.com/react/compiler) y React planea lanzarlo como el compilador oficial. Según las pruebas preliminares de Oxc, es más de 10 veces más rápido que babel-plugin-react-compiler (~100 ms → ~10 ms por archivo). Probado en +100 repos y +100 mil archivos. Vite 8: @vitejs/plugin-react 6.1 + oxc-transform-react (experimental).",
+  "hashtags": ["#react", "#rust", "#javascript", "#programacion", "#frontend", "#vite", "#DevMorado"],
+  "portada": {
+    "titulo": "React ahora compila con Rust",
+    "frase": "Más de 10 veces más rápido que Babel"
+  }
+}

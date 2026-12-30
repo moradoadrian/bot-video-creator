@@ -1,0 +1,107 @@
+{
+  "canal": "comedia",
+  "slug": "cambio-chiquito-de-cinco-minutos",
+  "tema": "El cambio chiquito de cinco minutos que rompe toda producción",
+  "gancho": {
+    "titulo": "El cambio de 5 minutos",
+    "narracion": "¡Carlos! El cambio chiquito de cinco minutos que me pediste acaba de romper todo el sistema de pagos.",
+    "hablante": "junior",
+    "plano": "punch-junior",
+    "pose": "habla",
+    "sudor": true
+  },
+  "escenas": [
+    {
+      "titulo": "Solo era un color",
+      "narracion": "¿Cómo que rompió los pagos, Leo? ¡Solo te pedí cambiar el color de un botón de azul a verde!",
+      "hablante": "pm",
+      "plano": "dos-izq",
+      "pose": "tablet",
+      "pose2": "senala"
+    },
+    {
+      "titulo": "Efecto dominó",
+      "narracion": "Es que para cambiar el color tuve que actualizar una librería, luego falló el compilador, instalé otras doce y borré un comentario viejo.",
+      "hablante": "junior",
+      "plano": "close-junior",
+      "pose": "dedos",
+      "sudor": true
+    },
+    {
+      "titulo": "El archivo prohibido",
+      "narracion": "¿Qué comentario borraste, Leo? Dime por favor que no fue el del archivo de facturación que nadie se atreve a abrir.",
+      "hablante": "pm",
+      "plano": "close-pm",
+      "pose": "tablet",
+      "pose2": "senala"
+    },
+    {
+      "titulo": "No borrar o explota",
+      "narracion": "Decía: no borrar esta variable o explota todo el negocio. ¡Pero ni siquiera se usaba en ninguna función, jefe!",
+      "hablante": "junior",
+      "plano": "inserto",
+      "inserto": {
+        "titulo": "FATAL ERROR",
+        "subtitulo": "NO BORRAR O EXPLOTA",
+        "comando": "// TODO: no tocar (2017)",
+        "detalle": "4,812 ERRORES · PAGOS CAIDOS"
+      }
+    },
+    {
+      "titulo": "Soporte emocional",
+      "narracion": "Esa variable no hacía nada... pero sostenía emocionalmente toda la arquitectura desde dos mil diecisiete. Yo la puse ahí.",
+      "hablante": "senior",
+      "plano": "close-senior",
+      "pose": "cafe"
+    },
+    {
+      "titulo": "Solución de PM",
+      "narracion": "¡Don Rafa, no ayude! El cliente quiere una demo en diez minutos. ¿Ya intentaron borrar la caché o reiniciar el servidor?",
+      "hablante": "pm",
+      "plano": "dos-der",
+      "pose": "senala"
+    },
+    {
+      "titulo": "Hasta la IA se rindió",
+      "narracion": "Sí, jefe, ya reinicié tres veces, abrí modo incógnito y hasta le pregunté a la inteligencia artificial. Me dijo que mejor renuncie.",
+      "hablante": "junior",
+      "plano": "close-junior",
+      "pose": "habla",
+      "sudor": true
+    },
+    {
+      "titulo": "Don Rafa al rescate",
+      "narracion": "Tranquilos. Ya revertí el commit, levanté los pagos y volví a escribir el comentario sagrado. Ya todo funciona normal.",
+      "hablante": "senior",
+      "plano": "close-senior",
+      "pose": "cafe"
+    },
+    {
+      "titulo": "El remate",
+      "narracion": "Eso sí... el botón sigue azul. Y ni se les ocurra tocarlo antes del lunes.",
+      "hablante": "senior",
+      "plano": "general",
+      "pose": "cafe",
+      "pausaAntes": 0.75,
+      "shock": true
+    }
+  ],
+  "cierre": {
+    "titulo": "¡SÍGUENOS!",
+    "narracion": "¿Cuál es el cambio chiquito que más cosas te ha roto? Cuéntanos en los comentarios y síguenos para más comedia dev.",
+    "hablante": "junior"
+  },
+  "descripcion": "Cuando te piden un \"cambio chiquito de 5 minutos\" para cambiar el color de un botón... y terminas borrando el comentario sagrado de 2017. ¿Cuál es el cambio chiquito que más cosas te ha roto?",
+  "hashtags": [
+    "#programacion",
+    "#desarrolladores",
+    "#comedia",
+    "#devhumor",
+    "#software",
+    "#DevMorado"
+  ],
+  "portada": {
+    "titulo": "El cambio de 5 minutos",
+    "frase": "Solo era cambiar el color de un botón"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "marca": "SAVIA",
+  "voz": { "id": "45awEU2ZYXZdWPFsUd43", "nombre": "Tamara - Premium Latin Spanish Voice" },
+  "bloques": [
+    { "id": "pausa", "texto": "¿Hace cuánto que no te regalas una pausa?" },
+    { "id": "marca", "texto": "Savia es un estudio de cosmetología y belleza integral, que cuida tu piel, tu cuerpo y tu alimentación." },
+    { "id": "faciales", "texto": "Un facial para cada tipo de piel. Hidratación, limpieza profunda, control de acné, manchas o piel sensible." },
+    { "id": "cuerpo", "texto": "Rituales corporales que relajan, tonifican y renuevan." },
+    { "id": "nutricion", "texto": "Y un plan de alimentación, diseñado contigo." },
+    { "id": "proceso", "texto": "Primero, te escuchamos. Después, diseñamos tu plan. Y te acompañamos, sesión a sesión." },
+    { "id": "promesa", "texto": "Sin prisas. Sin fórmulas genéricas." },
+    { "id": "cierre", "texto": "Savia. Belleza que nace de adentro hacia afuera. Agenda tu valoración." }
+  ]
+}
