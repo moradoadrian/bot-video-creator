@@ -462,6 +462,14 @@
       "slug": "claude-analizo-tu-pc-sin-avisar-que-paso",
       "fecha": "2026-12-29 18:00:10",
       "estado": "ok"
+    },
+    {
+      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "titulo": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "tema": "Hackeo a Google: robaron código de modelos Gemini",
+      "slug": "hackeo-a-google-robaron-codigo-de-modelos-gemini",
+      "fecha": "2026-12-30 09:00:19",
+      "estado": "ok"
     }
   ]
 }

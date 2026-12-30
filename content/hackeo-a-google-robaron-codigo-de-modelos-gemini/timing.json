@@ -1,0 +1,1203 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    7.97,
+    13.79,
+    13.09,
+    12.83,
+    14.6,
+    12.51,
+    11.96
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "Hackers",
+        "inicio": 0,
+        "fin": 0.56
+      },
+      {
+        "texto": "se",
+        "inicio": 0.64,
+        "fin": 0.72
+      },
+      {
+        "texto": "llevaron",
+        "inicio": 0.8,
+        "fin": 1.12
+      },
+      {
+        "texto": "código",
+        "inicio": 1.2,
+        "fin": 1.52
+      },
+      {
+        "texto": "de",
+        "inicio": 1.6,
+        "fin": 1.76
+      },
+      {
+        "texto": "dos",
+        "inicio": 1.88,
+        "fin": 2
+      },
+      {
+        "texto": "modelos",
+        "inicio": 2.08,
+        "fin": 2.4
+      },
+      {
+        "texto": "Gemini",
+        "inicio": 2.48,
+        "fin": 2.88
+      },
+      {
+        "texto": "de",
+        "inicio": 2.96,
+        "fin": 3
+      },
+      {
+        "texto": "Google.",
+        "inicio": 3.04,
+        "fin": 3.68
+      },
+      {
+        "texto": "Ahora",
+        "inicio": 3.92,
+        "fin": 4.24
+      },
+      {
+        "texto": "el",
+        "inicio": 4.28,
+        "fin": 4.32
+      },
+      {
+        "texto": "FBI",
+        "inicio": 4.48,
+        "fin": 4.8
+      },
+      {
+        "texto": "investiga,",
+        "inicio": 4.88,
+        "fin": 5.76
+      },
+      {
+        "texto": "y",
+        "inicio": 5.84,
+        "fin": 5.92
+      },
+      {
+        "texto": "nadie",
+        "inicio": 6.08,
+        "fin": 6.32
+      },
+      {
+        "texto": "sabe",
+        "inicio": 6.4,
+        "fin": 6.64
+      },
+      {
+        "texto": "qué",
+        "inicio": 6.8,
+        "fin": 6.96
+      },
+      {
+        "texto": "tan",
+        "inicio": 7.04,
+        "fin": 7.12
+      },
+      {
+        "texto": "grave",
+        "inicio": 7.2,
+        "fin": 7.44
+      },
+      {
+        "texto": "fue.",
+        "inicio": 7.52,
+        "fin": 7.92
+      }
+    ],
+    [
+      {
+        "texto": "Según",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "The",
+        "inicio": 0.4,
+        "fin": 0.48
+      },
+      {
+        "texto": "Verge,",
+        "inicio": 0.52,
+        "fin": 1.12
+      },
+      {
+        "texto": "que",
+        "inicio": 1.2,
+        "fin": 1.28
+      },
+      {
+        "texto": "cita",
+        "inicio": 1.32,
+        "fin": 1.52
+      },
+      {
+        "texto": "al",
+        "inicio": 1.6,
+        "fin": 1.68
+      },
+      {
+        "texto": "Financial",
+        "inicio": 1.92,
+        "fin": 2.16
+      },
+      {
+        "texto": "Times,",
+        "inicio": 2.24,
+        "fin": 2.96
+      },
+      {
+        "texto": "el",
+        "inicio": 3.04,
+        "fin": 3.2
+      },
+      {
+        "texto": "FBI",
+        "inicio": 3.36,
+        "fin": 3.92
+      },
+      {
+        "texto": "investiga",
+        "inicio": 4.12,
+        "fin": 4.48
+      },
+      {
+        "texto": "el",
+        "inicio": 4.56,
+        "fin": 4.64
+      },
+      {
+        "texto": "ciberataque",
+        "inicio": 4.68,
+        "fin": 5.28
+      },
+      {
+        "texto": "contra",
+        "inicio": 5.44,
+        "fin": 5.6
+      },
+      {
+        "texto": "Google.",
+        "inicio": 6.12,
+        "fin": 6.68
+      },
+      {
+        "texto": "Los",
+        "inicio": 6.72,
+        "fin": 6.8
+      },
+      {
+        "texto": "hackers",
+        "inicio": 6.88,
+        "fin": 7.2
+      },
+      {
+        "texto": "obtuvieron",
+        "inicio": 7.28,
+        "fin": 7.76
+      },
+      {
+        "texto": "copias",
+        "inicio": 7.88,
+        "fin": 8.08
+      },
+      {
+        "texto": "del",
+        "inicio": 8.16,
+        "fin": 8.32
+      },
+      {
+        "texto": "código",
+        "inicio": 8.36,
+        "fin": 8.64
+      },
+      {
+        "texto": "de",
+        "inicio": 8.72,
+        "fin": 8.8
+      },
+      {
+        "texto": "Gemini",
+        "inicio": 8.92,
+        "fin": 9.28
+      },
+      {
+        "texto": "cuatro",
+        "inicio": 9.32,
+        "fin": 9.68
+      },
+      {
+        "texto": "Hydrogen",
+        "inicio": 9.76,
+        "fin": 10.4
+      },
+      {
+        "texto": "y",
+        "inicio": 10.48,
+        "fin": 10.56
+      },
+      {
+        "texto": "Gemini",
+        "inicio": 10.64,
+        "fin": 10.96
+      },
+      {
+        "texto": "cuatro",
+        "inicio": 11,
+        "fin": 11.36
+      },
+      {
+        "texto": "Carbon,",
+        "inicio": 11.68,
+        "fin": 12.04
+      },
+      {
+        "texto": "lanzados",
+        "inicio": 12.08,
+        "fin": 12.48
+      },
+      {
+        "texto": "en",
+        "inicio": 12.56,
+        "fin": 12.64
+      },
+      {
+        "texto": "noviembre.",
+        "inicio": 12.72,
+        "fin": 13.84
+      }
+    ],
+    [
+      {
+        "texto": "Google",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "dice",
+        "inicio": 0.4,
+        "fin": 0.64
+      },
+      {
+        "texto": "que",
+        "inicio": 0.72,
+        "fin": 0.8
+      },
+      {
+        "texto": "el",
+        "inicio": 0.84,
+        "fin": 0.88
+      },
+      {
+        "texto": "ataque",
+        "inicio": 0.96,
+        "fin": 1.36
+      },
+      {
+        "texto": "fue",
+        "inicio": 1.44,
+        "fin": 1.52
+      },
+      {
+        "texto": "el",
+        "inicio": 1.56,
+        "fin": 1.6
+      },
+      {
+        "texto": "veinticuatro",
+        "inicio": 1.68,
+        "fin": 2.32
+      },
+      {
+        "texto": "y",
+        "inicio": 2.4,
+        "fin": 2.44
+      },
+      {
+        "texto": "veinticinco",
+        "inicio": 2.48,
+        "fin": 2.96
+      },
+      {
+        "texto": "de",
+        "inicio": 3.04,
+        "fin": 3.12
+      },
+      {
+        "texto": "diciembre,",
+        "inicio": 3.16,
+        "fin": 3.867
+      },
+      {
+        "texto": "en",
+        "inicio": 3.893,
+        "fin": 3.92
+      },
+      {
+        "texto": "un",
+        "inicio": 4,
+        "fin": 4.08
+      },
+      {
+        "texto": "entorno",
+        "inicio": 4.2,
+        "fin": 4.48
+      },
+      {
+        "texto": "de",
+        "inicio": 4.56,
+        "fin": 4.64
+      },
+      {
+        "texto": "pruebas",
+        "inicio": 4.72,
+        "fin": 5.04
+      },
+      {
+        "texto": "en",
+        "inicio": 5.08,
+        "fin": 5.12
+      },
+      {
+        "texto": "la",
+        "inicio": 5.2,
+        "fin": 5.28
+      },
+      {
+        "texto": "nube.",
+        "inicio": 5.32,
+        "fin": 6.347
+      },
+      {
+        "texto": "El",
+        "inicio": 6.373,
+        "fin": 6.4
+      },
+      {
+        "texto": "intruso",
+        "inicio": 6.48,
+        "fin": 6.88
+      },
+      {
+        "texto": "aprovechó",
+        "inicio": 6.96,
+        "fin": 7.44
+      },
+      {
+        "texto": "una",
+        "inicio": 7.52,
+        "fin": 7.6
+      },
+      {
+        "texto": "vulnerabilidad",
+        "inicio": 7.68,
+        "fin": 8.48
+      },
+      {
+        "texto": "usando",
+        "inicio": 8.56,
+        "fin": 8.88
+      },
+      {
+        "texto": "credenciales",
+        "inicio": 8.96,
+        "fin": 9.6
+      },
+      {
+        "texto": "de",
+        "inicio": 9.627,
+        "fin": 9.653
+      },
+      {
+        "texto": "empleados",
+        "inicio": 9.68,
+        "fin": 10.16
+      },
+      {
+        "texto": "de",
+        "inicio": 10.2,
+        "fin": 10.24
+      },
+      {
+        "texto": "Google,",
+        "inicio": 10.32,
+        "fin": 10.827
+      },
+      {
+        "texto": "y",
+        "inicio": 10.853,
+        "fin": 10.88
+      },
+      {
+        "texto": "se",
+        "inicio": 10.92,
+        "fin": 10.96
+      },
+      {
+        "texto": "llevó",
+        "inicio": 11.04,
+        "fin": 11.36
+      },
+      {
+        "texto": "copias",
+        "inicio": 11.48,
+        "fin": 11.68
+      },
+      {
+        "texto": "del",
+        "inicio": 11.76,
+        "fin": 11.84
+      },
+      {
+        "texto": "código.",
+        "inicio": 11.92,
+        "fin": 13.12
+      }
+    ],
+    [
+      {
+        "texto": "Google",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "asegura",
+        "inicio": 0.44,
+        "fin": 0.8
+      },
+      {
+        "texto": "que",
+        "inicio": 0.88,
+        "fin": 0.96
+      },
+      {
+        "texto": "bloqueó",
+        "inicio": 1.04,
+        "fin": 1.36
+      },
+      {
+        "texto": "el",
+        "inicio": 1.4,
+        "fin": 1.44
+      },
+      {
+        "texto": "acceso",
+        "inicio": 1.52,
+        "fin": 2.08
+      },
+      {
+        "texto": "y",
+        "inicio": 2.16,
+        "fin": 2.24
+      },
+      {
+        "texto": "que",
+        "inicio": 2.36,
+        "fin": 2.48
+      },
+      {
+        "texto": "no",
+        "inicio": 2.56,
+        "fin": 2.64
+      },
+      {
+        "texto": "hay",
+        "inicio": 2.72,
+        "fin": 2.8
+      },
+      {
+        "texto": "señales",
+        "inicio": 2.88,
+        "fin": 3.2
+      },
+      {
+        "texto": "de",
+        "inicio": 3.24,
+        "fin": 3.28
+      },
+      {
+        "texto": "manipulación",
+        "inicio": 3.36,
+        "fin": 3.92
+      },
+      {
+        "texto": "de",
+        "inicio": 4,
+        "fin": 4.08
+      },
+      {
+        "texto": "modelos,",
+        "inicio": 4.24,
+        "fin": 4.747
+      },
+      {
+        "texto": "ni",
+        "inicio": 4.773,
+        "fin": 4.8
+      },
+      {
+        "texto": "de",
+        "inicio": 4.88,
+        "fin": 4.96
+      },
+      {
+        "texto": "datos",
+        "inicio": 5.12,
+        "fin": 5.28
+      },
+      {
+        "texto": "de",
+        "inicio": 5.307,
+        "fin": 5.333
+      },
+      {
+        "texto": "usuarios,",
+        "inicio": 5.36,
+        "fin": 6.12
+      },
+      {
+        "texto": "clientes",
+        "inicio": 6.16,
+        "fin": 6.72
+      },
+      {
+        "texto": "o",
+        "inicio": 6.76,
+        "fin": 6.8
+      },
+      {
+        "texto": "de",
+        "inicio": 6.84,
+        "fin": 6.88
+      },
+      {
+        "texto": "entrenamiento.",
+        "inicio": 6.96,
+        "fin": 8.347
+      },
+      {
+        "texto": "Tampoco",
+        "inicio": 8.373,
+        "fin": 8.72
+      },
+      {
+        "texto": "ve",
+        "inicio": 8.76,
+        "fin": 8.8
+      },
+      {
+        "texto": "acceso",
+        "inicio": 8.88,
+        "fin": 9.2
+      },
+      {
+        "texto": "a",
+        "inicio": 9.28,
+        "fin": 9.32
+      },
+      {
+        "texto": "sus",
+        "inicio": 9.36,
+        "fin": 9.52
+      },
+      {
+        "texto": "modelos",
+        "inicio": 9.64,
+        "fin": 9.84
+      },
+      {
+        "texto": "sin",
+        "inicio": 9.92,
+        "fin": 10
+      },
+      {
+        "texto": "lanzar.",
+        "inicio": 10.08,
+        "fin": 11
+      },
+      {
+        "texto": "Es",
+        "inicio": 11.04,
+        "fin": 11.12
+      },
+      {
+        "texto": "lo",
+        "inicio": 11.16,
+        "fin": 11.2
+      },
+      {
+        "texto": "que",
+        "inicio": 11.24,
+        "fin": 11.28
+      },
+      {
+        "texto": "dice",
+        "inicio": 11.36,
+        "fin": 11.52
+      },
+      {
+        "texto": "la",
+        "inicio": 11.56,
+        "fin": 11.6
+      },
+      {
+        "texto": "empresa.",
+        "inicio": 12.2,
+        "fin": 12.88
+      }
+    ],
+    [
+      {
+        "texto": "Se",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "confirma",
+        "inicio": 0.16,
+        "fin": 0.56
+      },
+      {
+        "texto": "que",
+        "inicio": 0.64,
+        "fin": 0.72
+      },
+      {
+        "texto": "robaron",
+        "inicio": 0.8,
+        "fin": 1.12
+      },
+      {
+        "texto": "copias",
+        "inicio": 1.2,
+        "fin": 1.52
+      },
+      {
+        "texto": "de",
+        "inicio": 1.56,
+        "fin": 1.6
+      },
+      {
+        "texto": "código.",
+        "inicio": 1.68,
+        "fin": 2.68
+      },
+      {
+        "texto": "Lo",
+        "inicio": 2.72,
+        "fin": 2.8
+      },
+      {
+        "texto": "que",
+        "inicio": 2.88,
+        "fin": 2.96
+      },
+      {
+        "texto": "no",
+        "inicio": 3,
+        "fin": 3.04
+      },
+      {
+        "texto": "está",
+        "inicio": 3.12,
+        "fin": 3.36
+      },
+      {
+        "texto": "claro",
+        "inicio": 3.48,
+        "fin": 3.84
+      },
+      {
+        "texto": "es",
+        "inicio": 3.92,
+        "fin": 4.16
+      },
+      {
+        "texto": "qué",
+        "inicio": 4.28,
+        "fin": 4.4
+      },
+      {
+        "texto": "más",
+        "inicio": 4.44,
+        "fin": 4.64
+      },
+      {
+        "texto": "se",
+        "inicio": 4.68,
+        "fin": 4.72
+      },
+      {
+        "texto": "llevaron.",
+        "inicio": 4.8,
+        "fin": 5.88
+      },
+      {
+        "texto": "En",
+        "inicio": 5.92,
+        "fin": 6
+      },
+      {
+        "texto": "X",
+        "inicio": 6.4,
+        "fin": 6.48
+      },
+      {
+        "texto": "y",
+        "inicio": 6.56,
+        "fin": 6.64
+      },
+      {
+        "texto": "Reddit",
+        "inicio": 6.88,
+        "fin": 7.12
+      },
+      {
+        "texto": "especulan",
+        "inicio": 7.2,
+        "fin": 7.68
+      },
+      {
+        "texto": "que",
+        "inicio": 7.76,
+        "fin": 7.84
+      },
+      {
+        "texto": "podrían",
+        "inicio": 7.92,
+        "fin": 8.24
+      },
+      {
+        "texto": "ser",
+        "inicio": 8.32,
+        "fin": 8.4
+      },
+      {
+        "texto": "los",
+        "inicio": 8.48,
+        "fin": 8.72
+      },
+      {
+        "texto": "pesos",
+        "inicio": 8.84,
+        "fin": 9.04
+      },
+      {
+        "texto": "del",
+        "inicio": 9.12,
+        "fin": 9.2
+      },
+      {
+        "texto": "modelo.",
+        "inicio": 9.76,
+        "fin": 10.36
+      },
+      {
+        "texto": "Google",
+        "inicio": 10.4,
+        "fin": 10.8
+      },
+      {
+        "texto": "no",
+        "inicio": 10.88,
+        "fin": 10.96
+      },
+      {
+        "texto": "respondió",
+        "inicio": 11.04,
+        "fin": 11.44
+      },
+      {
+        "texto": "a",
+        "inicio": 11.52,
+        "fin": 11.56
+      },
+      {
+        "texto": "The",
+        "inicio": 11.6,
+        "fin": 11.68
+      },
+      {
+        "texto": "Verge.",
+        "inicio": 11.72,
+        "fin": 12.52
+      },
+      {
+        "texto": "Todavía",
+        "inicio": 12.56,
+        "fin": 12.96
+      },
+      {
+        "texto": "no",
+        "inicio": 13,
+        "fin": 13.04
+      },
+      {
+        "texto": "está",
+        "inicio": 13.12,
+        "fin": 13.32
+      },
+      {
+        "texto": "confirmado.",
+        "inicio": 13.36,
+        "fin": 14.64
+      }
+    ],
+    [
+      {
+        "texto": "Google",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "trabaja",
+        "inicio": 0.4,
+        "fin": 0.72
+      },
+      {
+        "texto": "con",
+        "inicio": 0.8,
+        "fin": 0.88
+      },
+      {
+        "texto": "las",
+        "inicio": 0.96,
+        "fin": 1.04
+      },
+      {
+        "texto": "autoridades",
+        "inicio": 1.2,
+        "fin": 1.76
+      },
+      {
+        "texto": "para",
+        "inicio": 1.84,
+        "fin": 1.92
+      },
+      {
+        "texto": "identificar",
+        "inicio": 2.04,
+        "fin": 2.48
+      },
+      {
+        "texto": "al",
+        "inicio": 2.56,
+        "fin": 2.64
+      },
+      {
+        "texto": "hacker.",
+        "inicio": 2.68,
+        "fin": 3.64
+      },
+      {
+        "texto": "También",
+        "inicio": 3.68,
+        "fin": 3.92
+      },
+      {
+        "texto": "advierte",
+        "inicio": 4,
+        "fin": 4.4
+      },
+      {
+        "texto": "que",
+        "inicio": 4.44,
+        "fin": 4.48
+      },
+      {
+        "texto": "ha",
+        "inicio": 4.52,
+        "fin": 4.56
+      },
+      {
+        "texto": "visto",
+        "inicio": 4.693,
+        "fin": 4.96
+      },
+      {
+        "texto": "varios",
+        "inicio": 5.08,
+        "fin": 5.28
+      },
+      {
+        "texto": "intentos",
+        "inicio": 5.36,
+        "fin": 5.84
+      },
+      {
+        "texto": "de",
+        "inicio": 5.88,
+        "fin": 5.92
+      },
+      {
+        "texto": "robar",
+        "inicio": 6,
+        "fin": 6.24
+      },
+      {
+        "texto": "código",
+        "inicio": 6.32,
+        "fin": 6.64
+      },
+      {
+        "texto": "de",
+        "inicio": 6.68,
+        "fin": 6.72
+      },
+      {
+        "texto": "modelos",
+        "inicio": 6.8,
+        "fin": 7.12
+      },
+      {
+        "texto": "de",
+        "inicio": 7.2,
+        "fin": 7.36
+      },
+      {
+        "texto": "IA",
+        "inicio": 7.52,
+        "fin": 7.88
+      },
+      {
+        "texto": "en",
+        "inicio": 7.92,
+        "fin": 8
+      },
+      {
+        "texto": "su",
+        "inicio": 8.04,
+        "fin": 8.08
+      },
+      {
+        "texto": "empresa",
+        "inicio": 8.4,
+        "fin": 8.72
+      },
+      {
+        "texto": "y",
+        "inicio": 8.76,
+        "fin": 8.8
+      },
+      {
+        "texto": "otras,",
+        "inicio": 8.88,
+        "fin": 9.56
+      },
+      {
+        "texto": "y",
+        "inicio": 9.6,
+        "fin": 9.68
+      },
+      {
+        "texto": "pide",
+        "inicio": 9.76,
+        "fin": 10
+      },
+      {
+        "texto": "una",
+        "inicio": 10.08,
+        "fin": 10.16
+      },
+      {
+        "texto": "defensa",
+        "inicio": 10.28,
+        "fin": 10.64
+      },
+      {
+        "texto": "colectiva",
+        "inicio": 10.68,
+        "fin": 11.12
+      },
+      {
+        "texto": "en",
+        "inicio": 11.2,
+        "fin": 11.24
+      },
+      {
+        "texto": "la",
+        "inicio": 11.28,
+        "fin": 11.32
+      },
+      {
+        "texto": "industria.",
+        "inicio": 11.36,
+        "fin": 12.56
+      }
+    ],
+    [
+      {
+        "texto": "Si",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "hackean",
+        "inicio": 0.16,
+        "fin": 0.48
+      },
+      {
+        "texto": "a",
+        "inicio": 0.56,
+        "fin": 0.6
+      },
+      {
+        "texto": "una",
+        "inicio": 0.64,
+        "fin": 0.72
+      },
+      {
+        "texto": "empresa",
+        "inicio": 0.96,
+        "fin": 1.2
+      },
+      {
+        "texto": "tan",
+        "inicio": 1.28,
+        "fin": 1.44
+      },
+      {
+        "texto": "grande,",
+        "inicio": 1.52,
+        "fin": 2.24
+      },
+      {
+        "texto": "¿qué",
+        "inicio": 2.293,
+        "fin": 2.4
+      },
+      {
+        "texto": "queda",
+        "inicio": 2.48,
+        "fin": 2.72
+      },
+      {
+        "texto": "para",
+        "inicio": 2.8,
+        "fin": 2.88
+      },
+      {
+        "texto": "los",
+        "inicio": 2.96,
+        "fin": 3.04
+      },
+      {
+        "texto": "demás?",
+        "inicio": 3.16,
+        "fin": 4.08
+      },
+      {
+        "texto": "Cuéntame",
+        "inicio": 4.12,
+        "fin": 4.4
+      },
+      {
+        "texto": "en",
+        "inicio": 4.44,
+        "fin": 4.48
+      },
+      {
+        "texto": "los",
+        "inicio": 4.52,
+        "fin": 4.56
+      },
+      {
+        "texto": "comentarios",
+        "inicio": 4.64,
+        "fin": 5.12
+      },
+      {
+        "texto": "qué",
+        "inicio": 5.16,
+        "fin": 5.2
+      },
+      {
+        "texto": "opinas.",
+        "inicio": 5.28,
+        "fin": 6.48
+      },
+      {
+        "texto": "Soy",
+        "inicio": 6.52,
+        "fin": 6.64
+      },
+      {
+        "texto": "DevMorado,",
+        "inicio": 6.76,
+        "fin": 7.48
+      },
+      {
+        "texto": "y",
+        "inicio": 7.52,
+        "fin": 7.56
+      },
+      {
+        "texto": "aquí",
+        "inicio": 7.6,
+        "fin": 7.76
+      },
+      {
+        "texto": "te",
+        "inicio": 7.8,
+        "fin": 7.84
+      },
+      {
+        "texto": "explico",
+        "inicio": 7.92,
+        "fin": 8.24
+      },
+      {
+        "texto": "la",
+        "inicio": 8.28,
+        "fin": 8.32
+      },
+      {
+        "texto": "tecnología",
+        "inicio": 8.4,
+        "fin": 9.2
+      },
+      {
+        "texto": "sin",
+        "inicio": 9.28,
+        "fin": 9.44
+      },
+      {
+        "texto": "rollos.",
+        "inicio": 9.52,
+        "fin": 10.28
+      },
+      {
+        "texto": "Síguenos",
+        "inicio": 10.32,
+        "fin": 10.72
+      },
+      {
+        "texto": "para",
+        "inicio": 10.8,
+        "fin": 10.96
+      },
+      {
+        "texto": "más",
+        "inicio": 11.04,
+        "fin": 11.2
+      },
+      {
+        "texto": "noticias.",
+        "inicio": 11.32,
+        "fin": 12
+      }
+    ]
+  ]
+}

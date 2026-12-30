@@ -1,0 +1,173 @@
+{
+  "slug": "hackeo-a-google-robaron-codigo-de-modelos-gemini",
+  "tema": "Hackeo a Google: robaron código de modelos Gemini",
+  "gancho": {
+    "titulo": "¡Hackearon a Google!",
+    "narracion": "Hackers se llevaron código de dos modelos Gemini de Google. Ahora el FBI investiga, y nadie sabe qué tan grave fue.",
+    "visual": {
+      "tipo": "versus",
+      "lados": [
+        {
+          "texto": "Hackers",
+          "detalle": "Robaron código",
+          "icono": "alerta",
+          "clave": "Hackers"
+        },
+        {
+          "texto": "Google",
+          "detalle": "Modelos Gemini",
+          "icono": "servidor",
+          "clave": "código"
+        }
+      ]
+    }
+  },
+  "cierre": {
+    "titulo": "¿Te preocupa esto?",
+    "narracion": "Si hackean a una empresa tan grande, ¿qué queda para los demás? Cuéntame en los comentarios qué opinas. Soy DevMorado, y aquí te explico la tecnología sin rollos. Síguenos para más noticias."
+  },
+  "descripcion": "Según The Verge, el FBI investiga el hackeo a Google en el que robaron copias del código de Gemini 4 Hydrogen y Carbon. Te cuento qué dice Google y qué sigue sin confirmarse.",
+  "hashtags": [
+    "#google",
+    "#gemini",
+    "#hackeo",
+    "#ciberseguridad",
+    "#tecnologia",
+    "#noticias",
+    "#DevMorado"
+  ],
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "escenas": [
+    {
+      "titulo": "¿Qué pasó?",
+      "narracion": "Según The Verge, que cita al Financial Times, el FBI investiga el ciberataque contra Google. Los hackers obtuvieron copias del código de Gemini cuatro Hydrogen y Gemini cuatro Carbon, lanzados en noviembre.",
+      "visual": {
+        "tipo": "titular",
+        "medio": "The Verge",
+        "titular": "La brecha de código de Gemini de Google es investigada por el FBI",
+        "clave": "The Verge",
+        "subrayar": "investigada por el FBI",
+        "claveSubrayar": "el FBI investiga"
+      }
+    },
+    {
+      "titulo": "Cómo entraron",
+      "narracion": "Google dice que el ataque fue el veinticuatro y veinticinco de diciembre, en un entorno de pruebas en la nube. El intruso aprovechó una vulnerabilidad usando credenciales de empleados de Google, y se llevó copias del código.",
+      "visual": {
+        "tipo": "recorrido",
+        "pasos": [
+          {
+            "texto": "Entorno de pruebas",
+            "detalle": "En la nube",
+            "icono": "nube",
+            "clave": "pruebas"
+          },
+          {
+            "texto": "Vulnerabilidad",
+            "detalle": "Falla explotada",
+            "icono": "alerta",
+            "clave": "vulnerabilidad"
+          },
+          {
+            "texto": "Credenciales",
+            "detalle": "De empleados",
+            "icono": "candado",
+            "clave": "credenciales"
+          },
+          {
+            "texto": "Código Gemini",
+            "detalle": "Copias robadas",
+            "icono": "codigo",
+            "clave": "código"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Lo que dice Google",
+      "narracion": "Google asegura que bloqueó el acceso y que no hay señales de manipulación de modelos, ni de datos de usuarios, clientes o de entrenamiento. Tampoco ve acceso a sus modelos sin lanzar. Es lo que dice la empresa.",
+      "visual": {
+        "tipo": "verificar",
+        "items": [
+          {
+            "texto": "Acceso bloqueado",
+            "detalle": "Según Google",
+            "icono": "escudo",
+            "clave": "bloqueó el acceso",
+            "veredicto": "confirmado",
+            "claveVeredicto": "bloqueó el acceso"
+          },
+          {
+            "texto": "Datos de usuarios",
+            "detalle": "Sin señales de acceso",
+            "icono": "usuario",
+            "clave": "datos de usuarios",
+            "veredicto": "confirmado",
+            "claveVeredicto": "datos de usuarios"
+          },
+          {
+            "texto": "Modelos sin lanzar",
+            "detalle": "Sin indicios",
+            "icono": "candado",
+            "clave": "sin lanzar",
+            "veredicto": "confirmado",
+            "claveVeredicto": "sin lanzar"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "lo que dice la empresa",
+        "resaltar": "dice"
+      }
+    },
+    {
+      "titulo": "El gran misterio",
+      "narracion": "Se confirma que robaron copias de código. Lo que no está claro es qué más se llevaron. En X y Reddit especulan que podrían ser los pesos del modelo. Google no respondió a The Verge. Todavía no está confirmado.",
+      "visual": {
+        "tipo": "verificar",
+        "items": [
+          {
+            "texto": "Copias de código",
+            "detalle": "Dos modelos Gemini",
+            "icono": "codigo",
+            "clave": "copias de código",
+            "veredicto": "confirmado",
+            "claveVeredicto": "copias de código"
+          },
+          {
+            "texto": "Pesos del modelo",
+            "detalle": "Solo especulación",
+            "icono": "base-datos",
+            "clave": "pesos del modelo",
+            "veredicto": "sin-pruebas",
+            "claveVeredicto": "pesos del modelo"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "Todavía no está confirmado",
+        "resaltar": "confirmado"
+      }
+    },
+    {
+      "titulo": "¿Qué sigue?",
+      "narracion": "Google trabaja con las autoridades para identificar al hacker. También advierte que ha visto varios intentos de robar código de modelos de IA en su empresa y otras, y pide una defensa colectiva en la industria.",
+      "visual": {
+        "tipo": "imagen",
+        "imagenes": [
+          {
+            "src": "noticias/hackeo-a-google-robaron-codigo-de-modelos-gemini/foto-1.webp",
+            "texto": "Caso Gemini",
+            "detalle": "Investigación en curso"
+          }
+        ]
+      }
+    }
+  ],
+  "etiqueta": "Noticia · 30 dic 2026",
+  "portada": {
+    "titulo": "Hackean a Google",
+    "frase": "Robaron código de Gemini"
+  }
+}

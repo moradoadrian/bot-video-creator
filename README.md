@@ -1,10 +1,12 @@
 # fiestas-bot
 
-Fábrica de videos verticales para TikTok con **tres canales**:
+Fábrica de videos verticales para TikTok con **cinco canales**:
 
+- **codigo** (@devmorado): programación desde cero en JavaScript (editor con código, línea resaltada y consola) y noticias de tecnología (diagramas, fotos, verificador de datos).
+- **terror**: historias de terror narradas con una voz propia (escenarios animados con niebla, luz y sustos).
+- **oracion**: oración diaria en una cuenta aparte, con otra voz y paisajes reales.
+- **comedia**: sketches de oficina para programadores con tres personajes y una voz para cada uno.
 - **fiestas**: ideas de fiestas infantiles para papás (plantilla con íconos y confeti).
-- **codigo**: programación desde cero en JavaScript (plantilla de editor con código, línea resaltada y consola).
-- **terror**: historias de terror narradas con una voz propia (escenarios animados con niebla, luz y sustos, sin imágenes).
 
 Claude escribe el guion → voz IA lo narra → Remotion arma el video 9:16 con subtítulos y animaciones.
 El canal sale del campo `canal` del guion; `voz` y `render` lo detectan solos.
@@ -23,9 +25,30 @@ cp .env.example .env      # solo la primera vez: sobrescribe tu .env si ya exist
 ```
 
 Llena en `.env` tu `ANTHROPIC_API_KEY` y la voz (`TTS_PROVIDER=elevenlabs` + `ELEVENLABS_API_KEY` + `ELEVENLABS_VOICE_ID`).
-Para usar otra voz en el canal de programación, agrega `ELEVENLABS_VOICE_ID_CODIGO`.
 
-Edita tu marca por canal: `config/marca.json` (fiestas) y `config/marca-codigo.json` (programación).
+Voces por canal (cada canal usa siempre la suya):
+
+| Variable | Canal | Si falta |
+|---|---|---|
+| `ELEVENLABS_VOICE_ID_CODIGO` | programación y noticias | usa `ELEVENLABS_VOICE_ID` |
+| `ELEVENLABS_VOICE_ID_TERROR` | terror | se detiene |
+| `ELEVENLABS_VOICE_ID_ORACION` | oración | se detiene (nunca usa la de DevMorado) |
+| `ELEVENLABS_VOICE_ID_JUNIOR`, `_PM`, `_SENIOR` | comedia | usa la de código o la general |
+
+Edita tu marca por canal en `config/`: `marca.json` (fiestas), `marca-codigo.json`, `marca-terror.json`, `marca-oracion.json` y `marca-comedia.json`.
+
+## Qué gasta cada cosa
+
+| Servicio | Para qué | Costo aproximado |
+|---|---|---|
+| ElevenLabs (`ELEVENLABS_API_KEY`) | La voz de cada video | **1 crédito por carácter narrado.** Un video de 90–100 s tiene unos 1,300–1,600 caracteres; uno de 60 s, unos 900 |
+| Claude (`ANTHROPIC_API_KEY`) | `npm run guion*` y `todo` escriben el guion (Sonnet); `noticias` elige el titular (Haiku); `visuales:terror` planea las tomas (Sonnet) | Centavos de dólar por guion |
+| Pixabay / Pexels | Paisajes de las oraciones | Gratis |
+
+- **Lo caro es la voz.** Para gastar menos, haz guiones más cortos: el costo crece con cada carácter.
+- `npm run voz` reutiliza los bloques que no cambiaron. Re-renderizar, mover animaciones o cambiar una `clave` **no gasta créditos**; solo cambiar el texto de una narración vuelve a cobrar ese bloque.
+- Un guion que escribes o editas a mano en `content/<slug>/guion.json` no usa la llave de Claude.
+- `npm run preview`, `fotos`, `portada`, `sonidos` y `npm test` no gastan nada.
 
 ## Panel (la forma fácil)
 
@@ -53,7 +76,7 @@ npm run render -- diferencia-entre-while-y-do-while
 - `npm run todo -- "tema"` (o `npm run todo -- --canal=codigo "tema"`) hace los tres pasos seguidos.
 - `npm run voz -- <slug>` reutiliza los bloques cuyo texto no cambió, así que corregir una frase solo cobra esa frase. Con `--forzar` genera todo otra vez. Si se corta, vuelve a correrlo: continúa donde se quedó.
 - `npm run preview -- <slug>` renderiza sin voz en `out/<slug>-preview.mp4`, sin tocar el video final.
-- `npm run portada -- <slug>` crea `out/<slug>-portada.png` (solo canal código).
+- `npm run portada -- <slug>` crea `out/<slug>-portada.png` (canales código, terror, oración y comedia).
 - `npm run studio` abre Remotion Studio para ajustar las plantillas en vivo.
 - `npm test` corre las pruebas de los validadores y los subtítulos, sin red ni créditos.
 - `npm run sonidos` crea los sonidos del canal código en `public/sfx` (tecleo, resultado, éxito, pop, whoosh y, para las animaciones: `vuelta` por cada vuelta de un ciclo, `rama` por cada decisión de un `if`, `caida` cuando un valor aterriza, `morph` en las transiciones y `brillo` con las partículas). Se activan con `"sonidos": true` en `config/marca-codigo.json`.
@@ -119,7 +142,7 @@ Canal aparte (otra cuenta, otra voz). Cada video abre con la fecha en negro ("Ho
 npm run guion:oracion                                  # oración de hoy (tema según la fecha)
 npm run guion:oracion -- "por los que buscan trabajo"  # con una intención
 npm run guion:oracion -- --fecha=2026-12-31            # para otro día
-npm run fondos:oracion -- oracion-2026-12-31           # baja los paisajes de Pexels
+npm run fondos:oracion -- oracion-2026-12-31           # baja los paisajes (Pixabay, Pexels o tu biblioteca)
 npm run voz -- oracion-2026-12-31
 npm run render -- oracion-2026-12-31
 npm run portada -- oracion-2026-12-31
@@ -127,11 +150,44 @@ npm run todo -- --canal=oracion                        # todo lo anterior de una
 ```
 
 - **Voz:** `ELEVENLABS_VOICE_ID_ORACION` en `.env`, obligatoria. Sin ella, `npm run voz` se detiene en lugar de usar la de DevMorado.
-- **Fondos:** la primera fuente disponible: `PEXELS_API_KEY`, `PIXABAY_API_KEY` (gratis al crear cuenta en pixabay.com/api/docs) o tus propios clips en `public/oracion/biblioteca/` (nómbralos con lo que muestran, por ejemplo `cascada-bosque.mp4`; se eligen por parecido con la búsqueda). Cada escena pide 2 clips con su `busqueda` en inglés; `public/oracion/usados.json` evita repetir paisajes entre días. Sin clip, el fondo es niebla oscura (sirve para la vista previa).
+- **Fondos:** la primera fuente disponible: `PEXELS_API_KEY` (Pexels pausó las llaves nuevas), `PIXABAY_API_KEY` (gratis al crear cuenta en pixabay.com/api/docs) o tus propios clips en `public/oracion/biblioteca/` (nómbralos con lo que muestran, por ejemplo `cascada-bosque.mp4`; se eligen por parecido con la búsqueda). Cada escena pide 2 clips con su `busqueda` en inglés; `public/oracion/usados.json` evita repetir paisajes entre días. Solo elige clips de 1080p o más y descarta los que tienen personas, coches o ciudad. Los videos bajados (unos 220 MB por oración) no van a git. Sin clip, el fondo es niebla oscura (sirve para la vista previa).
 - **Música:** `public/oracion/musica.wav`, piano y cuerdas sintetizados con `npm run musica:oracion` (sin derechos de terceros). No agregues otra en TikTok.
 - **Versículo:** Reina-Valera 1960. La IA puede citarlo mal: compáralo con tu Biblia antes de generar la voz.
-- **Nombre de la cuenta:** `handle` en `config/marca-oracion.json` (sale en la portada).
+- **Sin repetir:** el guion lee las oraciones de días anteriores y no repite sus versículos ni frases.
+- **Costo:** cada oración gasta unos 1,100–1,250 créditos de voz.
+- **Nombre de la cuenta:** `handle` en `config/marca-oracion.json` (sale en la portada; mientras diga `@tu-cuenta-de-oracion` se oculta).
 - Plantilla: `src/OracionVideo.tsx` y `src/PortadaOracion.tsx`; ejemplo en `content/demo-oracion/guion.json`.
+
+## Comedia dev
+
+Sketches de 60 a 90 segundos en una oficina de programadores, con tres personajes fijos: Leo (`junior`), Carlos (`pm`) y Don Rafa (`senior`). Cada uno habla con su propia voz.
+
+```bash
+npm run guion:comedia -- "el deploy del viernes"
+npm run voz -- el-deploy-del-viernes
+npm run render -- el-deploy-del-viernes
+npm run portada -- el-deploy-del-viernes
+npm run todo:comedia -- "el deploy del viernes"   # todo de una vez
+```
+
+- Voces: `ELEVENLABS_VOICE_ID_JUNIOR`, `ELEVENLABS_VOICE_ID_PM` y `ELEVENLABS_VOICE_ID_SENIOR`.
+- Plantilla: `src/ComediaVideo.tsx` y `src/PortadaComedia.tsx`; ejemplo en `content/demo-comedia/guion.json`.
+
+## Videos a mano (repos, noticias del día, especiales)
+
+No todo pasa por `npm run guion`. Para un repo de GitHub, una noticia que salió hoy o un especial, el guion se escribe a mano en `content/<slug>/guion.json` y después se corre lo de siempre:
+
+```bash
+npm run preview -- <slug>    # revisar sin gastar voz
+npm run voz -- <slug>
+npm run render -- <slug>
+npm run portada -- <slug>
+```
+
+- Clips e imágenes propios van en `public/<carpeta>/` y se usan con un bloque `imagen`. Los videos no se repiten solos: alarga los clips cortos antes (por ejemplo `ffmpeg -stream_loop 4 -i in.mp4 -c copy -t 14 out.mp4`).
+- Cada `clave` de un visual tiene que aparecer tal cual en la narración: ahí entra en pantalla. Pon la `clave` en una palabra temprana para no dejar la pantalla vacía.
+- Ejemplos: `content/muelle-el-dock-de-mac-para-windows` (repo), `content/le-robaron-a-google-el-codigo-de-gemini` (noticia con clips de Pixabay), `content/react-compiler-ahora-en-rust`.
+- Especiales con composición propia: `src/Navidad.tsx` y `src/PortadaNavidad.tsx` (video de Navidad) y `src/SaviaPromo.tsx` con `scripts/savia-voz.ts` (promocional de SAVIA).
 
 ## Noticias automáticas
 
@@ -333,6 +389,10 @@ La portada siempre usa la foto. La imagen y sus coordenadas siguen ahí: si camb
 | `src/depurador.ts` | Tiempos y medidas del depurador, compartidos con los validadores |
 | `scripts/traza.ts` | Instrumenta el código con acorn y registra cada paso de su ejecución |
 | `src/Portada.tsx` | Portada del canal código |
+| `src/OracionVideo.tsx`, `src/PortadaOracion.tsx` | Video y portada de la oración diaria |
+| `scripts/fondos-oracion.ts` | Descarga los paisajes de cada oración (Pexels, Pixabay o biblioteca propia) |
+| `src/ComediaVideo.tsx`, `src/PortadaComedia.tsx` | Video y portada de comedia dev |
+| `src/Navidad.tsx`, `src/PortadaNavidad.tsx` | Especial de Navidad |
 | `src/medidas.ts` | Tamaño del código en pantalla, compartido con los validadores |
 | `src/subtitulos.ts` | Convierte los tiempos de la voz en subtítulos palabra por palabra |
 | `src/components/` | Personaje, íconos SVG, confeti, resaltado de JavaScript y diagramas animados (`Visual.tsx`) |
