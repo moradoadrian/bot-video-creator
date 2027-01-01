@@ -22,18 +22,24 @@ const INSTRUCCIONES: Record<Canal, string> = {
     'Habla en español de México, como quien guía una oración en voz baja: cálido, sereno y pausado, con fe y sin dramatismo. Deja pausas breves entre frases.',
   comedia:
     'Habla en español de México, en tono natural de comedia de oficina entre programadores. Expresivo, con buen ritmo cómico.',
+  cerrajeria:
+    'Habla en español de México como un maestro cerrajero e ingeniero mecánico en un documental técnico: voz grave, serena, precisa y fascinante, con pausas breves al revelar datos curiosos.',
 };
 
 const INSTRUCCIONES_COMEDIA: Record<PersonajeComedia, string> = {
   junior: 'Habla en español de México como un programador junior de 23 años nervioso, acelerado y un poco en pánico tratando de justificarse.',
   pm: 'Habla en español de México como un Project Manager corporativo estresado, serio y urgente revisando su tablet.',
   senior: 'Habla en español de México como un programador senior veterano de 50 años, voz grave, cansada, sarcástica y completamente imperturbable.',
+  qa: 'Habla en español de México como una ingeniera de QA de 27 años brillante, irónica, tranquila y con una pizca de picardía al encontrar bugs imposibles.',
+  cliente: 'Habla en español de México como un empresario cliente VIP de 48 años excesivamente entusiasta, confiado y desconectado de la realidad técnica.',
 };
 
 const VOZ_OPENAI_COMEDIA: Record<PersonajeComedia, string> = {
   junior: 'echo',
   pm: 'alloy',
   senior: 'onyx',
+  qa: 'nova',
+  cliente: 'fable',
 };
 
 /**
@@ -68,7 +74,12 @@ const vozElevenLabs = (canal: Canal) => vozDeCanal(canal);
 
 const modeloOpenAI = () => process.env.OPENAI_TTS_MODEL || 'gpt-4o-mini-tts';
 /** Con OpenAI, terror puede tener su propia voz (OPENAI_TTS_VOICE_TERROR); por defecto "onyx", la más grave. */
-const vozOpenAI = (canal: Canal) => (canal === 'terror' ? process.env.OPENAI_TTS_VOICE_TERROR || 'onyx' : process.env.OPENAI_TTS_VOICE || 'coral');
+const vozOpenAI = (canal: Canal) =>
+  canal === 'terror'
+    ? process.env.OPENAI_TTS_VOICE_TERROR || 'onyx'
+    : canal === 'cerrajeria'
+      ? process.env.OPENAI_TTS_VOICE_CERRAJERIA || 'onyx'
+      : process.env.OPENAI_TTS_VOICE || 'coral';
 /** eleven_v4: el que el usuario usaba en sus primeros videos; expresivo y acepta contexto entre bloques. */
 const modeloElevenLabs = () => process.env.ELEVENLABS_MODEL || 'eleven_v4';
 
@@ -131,10 +142,11 @@ async function main() {
       : narraciones(guion).map(() => undefined);
 
   if (guion.canal === 'comedia' && esEleven) {
-    const faltan = (['junior', 'pm', 'senior'] as const).filter((p) => !vozDePersonaje(p).propia);
-    console.log(`  Canal comedia · multi-voz ElevenLabs (${3 - faltan.length}/3 voces propias configuradas)`);
+    const usados = [...new Set(hablantes.filter((h): h is PersonajeComedia => Boolean(h)))];
+    const faltan = usados.filter((p) => !vozDePersonaje(p).propia);
+    console.log(`  Canal comedia · multi-voz ElevenLabs (${usados.length} personajes: ${usados.join(', ')})`);
     if (faltan.length) {
-      console.log(`  Tip: agrega ELEVENLABS_VOICE_ID_${faltan.map((p) => p.toUpperCase()).join(' / _')} en .env para dar voz única a cada personaje.`);
+      console.log(`  Tip: puedes personalizar ELEVENLABS_VOICE_ID_${faltan.map((p) => p.toUpperCase()).join(' / _')} en .env (usando voz distinta por defecto para invitados).`);
     }
   } else {
     const vozBase = esEleven ? vozElevenLabs(canal) : vozOpenAI(canal);

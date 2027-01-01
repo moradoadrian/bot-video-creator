@@ -1,0 +1,1015 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    6.53,
+    17.79,
+    16.67,
+    17.16,
+    17.16,
+    16.2
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "Hoy",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "es",
+        "inicio": 0.32,
+        "fin": 0.4
+      },
+      {
+        "texto": "jueves",
+        "inicio": 0.48,
+        "fin": 0.88
+      },
+      {
+        "texto": "treinta",
+        "inicio": 0.96,
+        "fin": 1.28
+      },
+      {
+        "texto": "y",
+        "inicio": 1.36,
+        "fin": 1.44
+      },
+      {
+        "texto": "uno",
+        "inicio": 1.52,
+        "fin": 1.6
+      },
+      {
+        "texto": "de",
+        "inicio": 1.76,
+        "fin": 1.8
+      },
+      {
+        "texto": "diciembre.",
+        "inicio": 1.84,
+        "fin": 2.8
+      },
+      {
+        "texto": "Último",
+        "inicio": 3.12,
+        "fin": 3.6
+      },
+      {
+        "texto": "día",
+        "inicio": 3.68,
+        "fin": 3.92
+      },
+      {
+        "texto": "del",
+        "inicio": 4,
+        "fin": 4.08
+      },
+      {
+        "texto": "año.",
+        "inicio": 4.16,
+        "fin": 4.92
+      },
+      {
+        "texto": "Oremos",
+        "inicio": 5.36,
+        "fin": 5.76
+      },
+      {
+        "texto": "juntos.",
+        "inicio": 5.8,
+        "fin": 6.48
+      }
+    ],
+    [
+      {
+        "texto": "Señor,",
+        "inicio": 0,
+        "fin": 1.12
+      },
+      {
+        "texto": "hoy",
+        "inicio": 1.2,
+        "fin": 1.44
+      },
+      {
+        "texto": "termina",
+        "inicio": 1.68,
+        "fin": 2
+      },
+      {
+        "texto": "este",
+        "inicio": 2.08,
+        "fin": 2.32
+      },
+      {
+        "texto": "año.",
+        "inicio": 2.4,
+        "fin": 3.32
+      },
+      {
+        "texto": "Trescientos",
+        "inicio": 3.36,
+        "fin": 4
+      },
+      {
+        "texto": "sesenta",
+        "inicio": 4.08,
+        "fin": 4.4
+      },
+      {
+        "texto": "y",
+        "inicio": 4.48,
+        "fin": 4.56
+      },
+      {
+        "texto": "cinco",
+        "inicio": 4.64,
+        "fin": 4.96
+      },
+      {
+        "texto": "días",
+        "inicio": 5.04,
+        "fin": 5.36
+      },
+      {
+        "texto": "después,",
+        "inicio": 5.48,
+        "fin": 6.28
+      },
+      {
+        "texto": "seguimos",
+        "inicio": 6.32,
+        "fin": 6.88
+      },
+      {
+        "texto": "de",
+        "inicio": 6.96,
+        "fin": 7.04
+      },
+      {
+        "texto": "pie.",
+        "inicio": 7.56,
+        "fin": 8.12
+      },
+      {
+        "texto": "Gracias",
+        "inicio": 8.16,
+        "fin": 8.64
+      },
+      {
+        "texto": "por",
+        "inicio": 8.72,
+        "fin": 8.8
+      },
+      {
+        "texto": "el",
+        "inicio": 8.88,
+        "fin": 8.96
+      },
+      {
+        "texto": "aire",
+        "inicio": 9.04,
+        "fin": 9.28
+      },
+      {
+        "texto": "de",
+        "inicio": 9.4,
+        "fin": 9.52
+      },
+      {
+        "texto": "cada",
+        "inicio": 9.6,
+        "fin": 9.84
+      },
+      {
+        "texto": "mañana,",
+        "inicio": 9.92,
+        "fin": 10.933
+      },
+      {
+        "texto": "por",
+        "inicio": 10.987,
+        "fin": 11.04
+      },
+      {
+        "texto": "las",
+        "inicio": 11.12,
+        "fin": 11.28
+      },
+      {
+        "texto": "fuerzas",
+        "inicio": 11.32,
+        "fin": 11.84
+      },
+      {
+        "texto": "cuando",
+        "inicio": 11.88,
+        "fin": 12.16
+      },
+      {
+        "texto": "ya",
+        "inicio": 12.24,
+        "fin": 12.32
+      },
+      {
+        "texto": "no",
+        "inicio": 12.4,
+        "fin": 12.48
+      },
+      {
+        "texto": "podíamos,",
+        "inicio": 12.6,
+        "fin": 13.627
+      },
+      {
+        "texto": "y",
+        "inicio": 13.653,
+        "fin": 13.68
+      },
+      {
+        "texto": "por",
+        "inicio": 13.76,
+        "fin": 13.92
+      },
+      {
+        "texto": "guardarnos",
+        "inicio": 14.08,
+        "fin": 14.48
+      },
+      {
+        "texto": "incluso",
+        "inicio": 14.56,
+        "fin": 15.147
+      },
+      {
+        "texto": "en",
+        "inicio": 15.173,
+        "fin": 15.2
+      },
+      {
+        "texto": "las",
+        "inicio": 15.28,
+        "fin": 15.44
+      },
+      {
+        "texto": "batallas",
+        "inicio": 15.6,
+        "fin": 16.08
+      },
+      {
+        "texto": "que",
+        "inicio": 16.16,
+        "fin": 16.32
+      },
+      {
+        "texto": "nadie",
+        "inicio": 16.44,
+        "fin": 16.72
+      },
+      {
+        "texto": "vio.",
+        "inicio": 16.8,
+        "fin": 17.84
+      }
+    ],
+    [
+      {
+        "texto": "Recordamos",
+        "inicio": 0,
+        "fin": 0.64
+      },
+      {
+        "texto": "a",
+        "inicio": 0.72,
+        "fin": 0.8
+      },
+      {
+        "texto": "quienes",
+        "inicio": 0.907,
+        "fin": 1.12
+      },
+      {
+        "texto": "caminaron",
+        "inicio": 1.16,
+        "fin": 1.76
+      },
+      {
+        "texto": "cerca,",
+        "inicio": 1.88,
+        "fin": 2.773
+      },
+      {
+        "texto": "y",
+        "inicio": 2.827,
+        "fin": 2.88
+      },
+      {
+        "texto": "también",
+        "inicio": 2.92,
+        "fin": 3.6
+      },
+      {
+        "texto": "a",
+        "inicio": 3.68,
+        "fin": 3.76
+      },
+      {
+        "texto": "quienes",
+        "inicio": 3.8,
+        "fin": 4.16
+      },
+      {
+        "texto": "hoy",
+        "inicio": 4.24,
+        "fin": 4.4
+      },
+      {
+        "texto": "hacen",
+        "inicio": 4.44,
+        "fin": 4.8
+      },
+      {
+        "texto": "falta",
+        "inicio": 4.84,
+        "fin": 5.12
+      },
+      {
+        "texto": "en",
+        "inicio": 5.16,
+        "fin": 5.2
+      },
+      {
+        "texto": "la",
+        "inicio": 5.28,
+        "fin": 5.36
+      },
+      {
+        "texto": "mesa.",
+        "inicio": 5.52,
+        "fin": 6.6
+      },
+      {
+        "texto": "Abraza",
+        "inicio": 6.64,
+        "fin": 7.2
+      },
+      {
+        "texto": "a",
+        "inicio": 7.28,
+        "fin": 7.36
+      },
+      {
+        "texto": "cada",
+        "inicio": 7.44,
+        "fin": 7.68
+      },
+      {
+        "texto": "hogar",
+        "inicio": 7.76,
+        "fin": 8.16
+      },
+      {
+        "texto": "que",
+        "inicio": 8.24,
+        "fin": 8.32
+      },
+      {
+        "texto": "celebra",
+        "inicio": 8.48,
+        "fin": 8.8
+      },
+      {
+        "texto": "con",
+        "inicio": 8.88,
+        "fin": 8.96
+      },
+      {
+        "texto": "alegría,",
+        "inicio": 9.04,
+        "fin": 9.947
+      },
+      {
+        "texto": "y",
+        "inicio": 9.973,
+        "fin": 10
+      },
+      {
+        "texto": "a",
+        "inicio": 10.04,
+        "fin": 10.08
+      },
+      {
+        "texto": "quien",
+        "inicio": 10.16,
+        "fin": 10.32
+      },
+      {
+        "texto": "despide",
+        "inicio": 10.44,
+        "fin": 10.88
+      },
+      {
+        "texto": "este",
+        "inicio": 10.96,
+        "fin": 11.2
+      },
+      {
+        "texto": "año",
+        "inicio": 11.28,
+        "fin": 11.44
+      },
+      {
+        "texto": "en",
+        "inicio": 11.52,
+        "fin": 11.6
+      },
+      {
+        "texto": "silencio.",
+        "inicio": 11.72,
+        "fin": 13
+      },
+      {
+        "texto": "Que",
+        "inicio": 13.04,
+        "fin": 13.12
+      },
+      {
+        "texto": "tu",
+        "inicio": 13.2,
+        "fin": 13.28
+      },
+      {
+        "texto": "presencia",
+        "inicio": 13.44,
+        "fin": 13.92
+      },
+      {
+        "texto": "llene",
+        "inicio": 14,
+        "fin": 14.4
+      },
+      {
+        "texto": "cada",
+        "inicio": 14.44,
+        "fin": 14.72
+      },
+      {
+        "texto": "rincón",
+        "inicio": 14.76,
+        "fin": 15.28
+      },
+      {
+        "texto": "esta",
+        "inicio": 15.4,
+        "fin": 15.52
+      },
+      {
+        "texto": "noche.",
+        "inicio": 15.6,
+        "fin": 16.72
+      }
+    ],
+    [
+      {
+        "texto": "Al",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "cruzar",
+        "inicio": 0.16,
+        "fin": 0.56
+      },
+      {
+        "texto": "esta",
+        "inicio": 0.68,
+        "fin": 0.8
+      },
+      {
+        "texto": "medianoche,",
+        "inicio": 0.88,
+        "fin": 1.56
+      },
+      {
+        "texto": "Padre,",
+        "inicio": 1.6,
+        "fin": 2.6
+      },
+      {
+        "texto": "danos",
+        "inicio": 2.64,
+        "fin": 2.88
+      },
+      {
+        "texto": "un",
+        "inicio": 2.96,
+        "fin": 3.04
+      },
+      {
+        "texto": "corazón",
+        "inicio": 3.12,
+        "fin": 3.6
+      },
+      {
+        "texto": "despierto",
+        "inicio": 3.76,
+        "fin": 4.32
+      },
+      {
+        "texto": "y",
+        "inicio": 4.36,
+        "fin": 4.4
+      },
+      {
+        "texto": "valiente.",
+        "inicio": 4.48,
+        "fin": 5.72
+      },
+      {
+        "texto": "Renueva",
+        "inicio": 5.76,
+        "fin": 6.24
+      },
+      {
+        "texto": "nuestra",
+        "inicio": 6.28,
+        "fin": 6.56
+      },
+      {
+        "texto": "esperanza",
+        "inicio": 6.76,
+        "fin": 7.2
+      },
+      {
+        "texto": "en",
+        "inicio": 7.24,
+        "fin": 7.28
+      },
+      {
+        "texto": "el",
+        "inicio": 7.36,
+        "fin": 7.44
+      },
+      {
+        "texto": "trabajo,",
+        "inicio": 7.52,
+        "fin": 8.427
+      },
+      {
+        "texto": "en",
+        "inicio": 8.453,
+        "fin": 8.48
+      },
+      {
+        "texto": "la",
+        "inicio": 8.56,
+        "fin": 8.64
+      },
+      {
+        "texto": "salud",
+        "inicio": 8.72,
+        "fin": 9.44
+      },
+      {
+        "texto": "y",
+        "inicio": 9.52,
+        "fin": 9.547
+      },
+      {
+        "texto": "en",
+        "inicio": 9.573,
+        "fin": 9.6
+      },
+      {
+        "texto": "los",
+        "inicio": 9.68,
+        "fin": 9.84
+      },
+      {
+        "texto": "sueños",
+        "inicio": 9.88,
+        "fin": 10.24
+      },
+      {
+        "texto": "que",
+        "inicio": 10.32,
+        "fin": 10.4
+      },
+      {
+        "texto": "pusiste",
+        "inicio": 10.48,
+        "fin": 11.04
+      },
+      {
+        "texto": "dentro",
+        "inicio": 11.16,
+        "fin": 11.36
+      },
+      {
+        "texto": "de",
+        "inicio": 11.44,
+        "fin": 11.52
+      },
+      {
+        "texto": "nosotros.",
+        "inicio": 11.64,
+        "fin": 12.76
+      },
+      {
+        "texto": "Enséñanos",
+        "inicio": 12.8,
+        "fin": 13.44
+      },
+      {
+        "texto": "a",
+        "inicio": 13.52,
+        "fin": 13.56
+      },
+      {
+        "texto": "empezar",
+        "inicio": 13.6,
+        "fin": 14
+      },
+      {
+        "texto": "el",
+        "inicio": 14.08,
+        "fin": 14.16
+      },
+      {
+        "texto": "año",
+        "inicio": 14.24,
+        "fin": 14.48
+      },
+      {
+        "texto": "sirviendo",
+        "inicio": 14.56,
+        "fin": 15.44
+      },
+      {
+        "texto": "y",
+        "inicio": 15.48,
+        "fin": 15.52
+      },
+      {
+        "texto": "amando",
+        "inicio": 15.64,
+        "fin": 16
+      },
+      {
+        "texto": "mejor.",
+        "inicio": 16.08,
+        "fin": 17.2
+      }
+    ],
+    [
+      {
+        "texto": "Bendice",
+        "inicio": 0,
+        "fin": 0.56
+      },
+      {
+        "texto": "nuestra",
+        "inicio": 0.6,
+        "fin": 0.88
+      },
+      {
+        "texto": "salida",
+        "inicio": 0.96,
+        "fin": 1.44
+      },
+      {
+        "texto": "de",
+        "inicio": 1.52,
+        "fin": 1.6
+      },
+      {
+        "texto": "este",
+        "inicio": 1.68,
+        "fin": 1.92
+      },
+      {
+        "texto": "año,",
+        "inicio": 2,
+        "fin": 2.68
+      },
+      {
+        "texto": "y",
+        "inicio": 2.72,
+        "fin": 2.76
+      },
+      {
+        "texto": "nuestra",
+        "inicio": 2.8,
+        "fin": 3.12
+      },
+      {
+        "texto": "entrada",
+        "inicio": 3.2,
+        "fin": 3.76
+      },
+      {
+        "texto": "al",
+        "inicio": 3.84,
+        "fin": 3.92
+      },
+      {
+        "texto": "que",
+        "inicio": 4,
+        "fin": 4.08
+      },
+      {
+        "texto": "comienza.",
+        "inicio": 4.16,
+        "fin": 5.4
+      },
+      {
+        "texto": "Cuida",
+        "inicio": 5.44,
+        "fin": 5.76
+      },
+      {
+        "texto": "nuestros",
+        "inicio": 5.84,
+        "fin": 6.24
+      },
+      {
+        "texto": "pasos,",
+        "inicio": 6.32,
+        "fin": 7.24
+      },
+      {
+        "texto": "guarda",
+        "inicio": 7.28,
+        "fin": 7.68
+      },
+      {
+        "texto": "a",
+        "inicio": 7.72,
+        "fin": 7.76
+      },
+      {
+        "texto": "nuestra",
+        "inicio": 7.8,
+        "fin": 8.16
+      },
+      {
+        "texto": "gente,",
+        "inicio": 8.24,
+        "fin": 9.067
+      },
+      {
+        "texto": "y",
+        "inicio": 9.093,
+        "fin": 9.12
+      },
+      {
+        "texto": "haz",
+        "inicio": 9.2,
+        "fin": 9.36
+      },
+      {
+        "texto": "que",
+        "inicio": 9.44,
+        "fin": 9.52
+      },
+      {
+        "texto": "tu",
+        "inicio": 9.6,
+        "fin": 9.68
+      },
+      {
+        "texto": "paz",
+        "inicio": 9.76,
+        "fin": 10.16
+      },
+      {
+        "texto": "reine",
+        "inicio": 10.24,
+        "fin": 10.64
+      },
+      {
+        "texto": "sobre",
+        "inicio": 10.68,
+        "fin": 10.88
+      },
+      {
+        "texto": "nuestra",
+        "inicio": 10.96,
+        "fin": 11.28
+      },
+      {
+        "texto": "casa.",
+        "inicio": 11.36,
+        "fin": 12.44
+      },
+      {
+        "texto": "Hoy",
+        "inicio": 12.48,
+        "fin": 12.64
+      },
+      {
+        "texto": "cerramos",
+        "inicio": 12.76,
+        "fin": 13.2
+      },
+      {
+        "texto": "este",
+        "inicio": 13.36,
+        "fin": 13.52
+      },
+      {
+        "texto": "ciclo",
+        "inicio": 13.56,
+        "fin": 14
+      },
+      {
+        "texto": "confiando",
+        "inicio": 14.16,
+        "fin": 14.64
+      },
+      {
+        "texto": "nuestra",
+        "inicio": 14.68,
+        "fin": 15.04
+      },
+      {
+        "texto": "vida",
+        "inicio": 15.2,
+        "fin": 15.36
+      },
+      {
+        "texto": "entera",
+        "inicio": 15.44,
+        "fin": 15.96
+      },
+      {
+        "texto": "a",
+        "inicio": 16,
+        "fin": 16.16
+      },
+      {
+        "texto": "ti.",
+        "inicio": 16.64,
+        "fin": 17.2
+      }
+    ],
+    [
+      {
+        "texto": "Jehová",
+        "inicio": 0,
+        "fin": 0.48
+      },
+      {
+        "texto": "te",
+        "inicio": 0.56,
+        "fin": 0.64
+      },
+      {
+        "texto": "guardará",
+        "inicio": 0.72,
+        "fin": 1.2
+      },
+      {
+        "texto": "de",
+        "inicio": 1.28,
+        "fin": 1.36
+      },
+      {
+        "texto": "todo",
+        "inicio": 1.52,
+        "fin": 1.76
+      },
+      {
+        "texto": "mal;",
+        "inicio": 1.84,
+        "fin": 2.72
+      },
+      {
+        "texto": "él",
+        "inicio": 2.8,
+        "fin": 3.04
+      },
+      {
+        "texto": "guardará",
+        "inicio": 3.12,
+        "fin": 3.6
+      },
+      {
+        "texto": "tu",
+        "inicio": 3.68,
+        "fin": 3.84
+      },
+      {
+        "texto": "alma.",
+        "inicio": 3.92,
+        "fin": 4.88
+      },
+      {
+        "texto": "Jehová",
+        "inicio": 4.96,
+        "fin": 5.44
+      },
+      {
+        "texto": "guardará",
+        "inicio": 5.52,
+        "fin": 5.92
+      },
+      {
+        "texto": "tu",
+        "inicio": 6,
+        "fin": 6.16
+      },
+      {
+        "texto": "salida",
+        "inicio": 6.28,
+        "fin": 6.8
+      },
+      {
+        "texto": "y",
+        "inicio": 6.88,
+        "fin": 6.92
+      },
+      {
+        "texto": "tu",
+        "inicio": 6.96,
+        "fin": 7.04
+      },
+      {
+        "texto": "entrada",
+        "inicio": 7.12,
+        "fin": 7.6
+      },
+      {
+        "texto": "desde",
+        "inicio": 7.72,
+        "fin": 7.92
+      },
+      {
+        "texto": "ahora",
+        "inicio": 8,
+        "fin": 8.56
+      },
+      {
+        "texto": "y",
+        "inicio": 8.64,
+        "fin": 8.72
+      },
+      {
+        "texto": "para",
+        "inicio": 8.84,
+        "fin": 8.96
+      },
+      {
+        "texto": "siempre.",
+        "inicio": 9.04,
+        "fin": 10.2
+      },
+      {
+        "texto": "Salmos,",
+        "inicio": 10.24,
+        "fin": 11.12
+      },
+      {
+        "texto": "capítulo",
+        "inicio": 11.2,
+        "fin": 11.6
+      },
+      {
+        "texto": "ciento",
+        "inicio": 11.64,
+        "fin": 11.92
+      },
+      {
+        "texto": "veintiuno,",
+        "inicio": 12,
+        "fin": 12.84
+      },
+      {
+        "texto": "versículos",
+        "inicio": 12.88,
+        "fin": 13.6
+      },
+      {
+        "texto": "siete",
+        "inicio": 13.68,
+        "fin": 14.24
+      },
+      {
+        "texto": "y",
+        "inicio": 14.32,
+        "fin": 14.4
+      },
+      {
+        "texto": "ocho.",
+        "inicio": 14.48,
+        "fin": 15.28
+      },
+      {
+        "texto": "Amén.",
+        "inicio": 15.4,
+        "fin": 16.24
+      }
+    ]
+  ]
+}

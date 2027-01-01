@@ -3,10 +3,80 @@ import type { Tematica } from './tematica';
 export const ICONOS = ['globo', 'pastel', 'regalo', 'estrella', 'gorro', 'pinata', 'vela', 'dulce'] as const;
 export type Icono = (typeof ICONOS)[number];
 
-export type Canal = 'fiestas' | 'codigo' | 'terror' | 'oracion' | 'comedia';
+export type Canal = 'fiestas' | 'codigo' | 'terror' | 'oracion' | 'comedia' | 'cerrajeria';
 
-/** Personajes fijos del canal de comedia dev (sitcom de oficina). */
-export const PERSONAJES_COMEDIA = ['junior', 'pm', 'senior'] as const;
+/** Fases mecánicas animables del corte transversal del cilindro en el canal de cerrajería. */
+export const FASES_CILINDRO = ['reposo', 'llave', 'maestra'] as const;
+export type FaseCilindro = (typeof FASES_CILINDRO)[number];
+
+/** Diagramas técnicos animados específicos del canal de cerrajería avanzada. */
+export type VisualCerrajeria =
+  | {
+      tipo: 'cilindro';
+      fase: FaseCilindro;
+      /** Etiqueta superior del plano técnico (p. ej. "CORTE TRANSVERSAL · 5 PINES"). */
+      etiqueta?: string;
+      /** Alturas relativas de los 5 pines llave (0.2 a 0.85) para dibujar el perfil real de la llave. */
+      alturas?: number[];
+      /** Palabra de la narración en la que entra la llave o se alinea la línea de corte. */
+      claveAccion?: string;
+      /** Anotación destacada al pie del cilindro. */
+      nota?: string;
+    }
+  | {
+      tipo: 'pines';
+      titulo?: string;
+      items: {
+        tipoPin: 'estandar' | 'carrete' | 'aserrado';
+        nombre: string;
+        efecto: string;
+        clave?: string;
+      }[];
+    }
+  | {
+      tipo: 'tolerancias';
+      titulo?: string;
+      medida: string;
+      subtitulo: string;
+      comparacion: string;
+      combinaciones?: { valor: number; sufijo?: string; etiqueta: string; clave?: string };
+      clave?: string;
+    }
+  | {
+      tipo: 'historia';
+      titulo?: string;
+      hitos: { fecha: string; titulo: string; detalle: string; clave?: string }[];
+      destacar?: number;
+    }
+  | {
+      tipo: 'dato';
+      valor: number;
+      prefijo?: string;
+      sufijo?: string;
+      etiqueta: string;
+      detalle: string;
+      notaTecnica?: string;
+      clave?: string;
+    }
+  | {
+      tipo: 'comparativa';
+      titulo?: string;
+      lados: [
+        { titulo: string; subtitulo: string; puntos: string[]; nivel: 'basico' | 'avanzado'; clave?: string },
+        { titulo: string; subtitulo: string; puntos: string[]; nivel: 'basico' | 'avanzado'; clave?: string },
+      ];
+    };
+
+export type EscenaCerrajeria = Bloque & {
+  /** Subtítulo técnico corto de la ficha (p. ej. "MECÁNICA INTERNA"). */
+  etiqueta?: string;
+  visual: VisualCerrajeria;
+  /** Frase clave que cae como golpe de impacto al final del bloque. */
+  impacto?: Impacto;
+};
+
+/** Personajes del canal de comedia dev (sitcom de oficina: elenco base + invitados recurrentes). */
+export const PERSONAJES_COMEDIA = ['junior', 'pm', 'senior', 'qa', 'cliente'] as const;
 export type PersonajeComedia = (typeof PERSONAJES_COMEDIA)[number];
 
 /** Encuadres de cámara de sitcom disponibles para cada turno de diálogo. */
@@ -18,6 +88,10 @@ export const PLANOS_COMEDIA = [
   'close-junior',
   'close-pm',
   'close-senior',
+  'close-qa',
+  'medium-qa',
+  'close-cliente',
+  'medium-cliente',
   'inserto',
 ] as const;
 export type PlanoComedia = (typeof PLANOS_COMEDIA)[number];
@@ -25,6 +99,14 @@ export type PlanoComedia = (typeof PLANOS_COMEDIA)[number];
 /** Poses corporales bloqueadas al píxel de los personajes. */
 export const POSES_COMEDIA = ['panico', 'habla', 'dedos', 'tablet', 'senala', 'cafe'] as const;
 export type PoseComedia = (typeof POSES_COMEDIA)[number];
+
+/** Expresión emocional facial (cejas, ojos, curvatura de boca y energía corporal). */
+export const EMOCIONES_COMEDIA = ['neutral', 'panico', 'enojado', 'sarcastico', 'feliz', 'orgulloso'] as const;
+export type EmocionComedia = (typeof EMOCIONES_COMEDIA)[number];
+
+/** Risas y reacciones de público de sitcom enlatadas (se reproducen justo al rematar el chiste). */
+export const RISAS_COMEDIA = ['corta', 'fuerte', 'ooh'] as const;
+export type RisaComedia = (typeof RISAS_COMEDIA)[number];
 
 /** Pantalla de error/terminal personalizada cuando plano === 'inserto'. */
 export type InsertoComedia = {
@@ -41,12 +123,20 @@ export type EscenaComedia = Bloque & {
   pose?: PoseComedia;
   /** Cambia de pose a mitad del turno (p. ej. Carlos pasa de señalar tablet a señalar a Leo). */
   pose2?: PoseComedia;
+  /** Expresión facial/corporal dominante del hablante en este turno. */
+  emocion?: EmocionComedia;
   /** Silencio cómico antes de hablar (en segundos, máx. 1.5 s). */
   pausaAntes?: number;
-  /** Gota de sudor animada en Leo. */
+  /** Gota de sudor animada. */
   sudor?: boolean;
-  /** Líneas cómicas de shock sobre Leo y Carlos hacia el final del turno. */
+  /** Líneas cómicas de shock hacia el final del turno. */
   shock?: boolean;
+  /** Venita cómica de estrés/enojo latiendo en la sien. */
+  venita?: boolean;
+  /** Chispas cómicas de "brillante idea" o ironía. */
+  chispas?: boolean;
+  /** Risa o reacción de público estilo sitcom al rematar el turno. */
+  risa?: RisaComedia;
   /** Solo si plano === 'inserto': contenido personalizado para la pantalla de error/terminal. */
   inserto?: InsertoComedia;
 };
@@ -492,7 +582,16 @@ export type GuionComedia = Comun & {
   cierre: Bloque & { hablante?: PersonajeComedia };
   portada?: { titulo?: string; frase?: string };
 };
-export type Guion = GuionFiestas | GuionCodigo | GuionTerror | GuionOracion | GuionComedia;
+/** Video educativo avanzado de cerrajería: mecanismos animados, datos curiosos e ingeniería de cerraduras. */
+export type GuionCerrajeria = Comun & {
+  canal: 'cerrajeria';
+  /** Etiqueta de portada/gancho (p. ej. "CERRAJERÍA PRO · NIVEL AVANZADO"). */
+  etiqueta?: string;
+  gancho: EscenaCerrajeria;
+  escenas: EscenaCerrajeria[];
+  portada?: { titulo?: string; frase?: string };
+};
+export type Guion = GuionFiestas | GuionCodigo | GuionTerror | GuionOracion | GuionComedia | GuionCerrajeria;
 
 /** Duración en segundos de cada bloque de audio, en orden: gancho, escenas..., cierre */
 export type Timing = {
@@ -547,6 +646,12 @@ export type OracionProps = {
 
 export type ComediaProps = {
   guion: GuionComedia;
+  timing: Timing;
+  marca: Marca;
+};
+
+export type CerrajeriaProps = {
+  guion: GuionCerrajeria;
   timing: Timing;
   marca: Marca;
 };

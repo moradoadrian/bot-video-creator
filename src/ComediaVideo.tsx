@@ -7,65 +7,119 @@ import React from 'react';
 import { AbsoluteFill, Audio, Img, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 import { FPS, framesPorBloque } from './FiestaVideo';
 import { agruparPalabras, indiceActual } from './subtitulos';
-import { ComediaProps, EscenaComedia, InsertoComedia, Palabra, PersonajeComedia, PlanoComedia, PoseComedia } from './types';
+import { ComediaProps, EmocionComedia, EscenaComedia, InsertoComedia, Palabra, PersonajeComedia, PlanoComedia, PoseComedia, RisaComedia } from './types';
 
 const FUENTE_SUB = '"Bricolage Grotesque", "Plus Jakarta Sans", sans-serif';
 const FUENTE_TAG = '"Plus Jakarta Sans", sans-serif';
 const FUENTE_MONO = '"JetBrains Mono", monospace';
 
 type PoseBase = 'base' | 'junior-habla' | 'junior-dedos' | 'pm-habla-1' | 'pm-habla-2' | 'senior-habla';
-type Visema = 'cerrada' | 'abierta' | 'redonda';
+type EscenarioComedia = 'oficina' | 'qa' | 'cliente';
 type Camara = { x: number; y: number; zoom: number };
 type OjoSpec = { cx: number; cy: number; rx: number; ry: number };
 type CaraSpec = {
   nombre: string;
   color: string;
+  escenario: EscenarioComedia;
   piel: string;
+  escalaCara: number;
   boca: { cx: number; cy: number; rx: number; ry: number };
   ojos: [OjoSpec, OjoSpec];
-  imgAbierta: PoseBase;
-  imgRedonda?: PoseBase;
-  poseDefault: PoseBase;
+  sien: { x: number; y: number };
+  imgCerrada: string;
+  imgAbierta: string;
+  imgRedonda?: string;
+  poseDefault?: PoseBase;
+  emocionDefault: EmocionComedia;
 };
 
-/** Coordenadas calibradas sobre las imágenes 756×1344 de public/comedia/demo/. */
+/** Coordenadas y sprites ilustrados calibrados al píxel sobre las imágenes 756×1344 de public/comedia/. */
 const CARAS: Record<PersonajeComedia, CaraSpec> = {
   junior: {
     nombre: 'LEO · JUNIOR',
     color: '#B79CFF',
-    piel: '#DFA273',
-    boca: { cx: 26.2, cy: 51.3, rx: 4.4, ry: 2.0 },
+    escenario: 'oficina',
+    piel: '#DFA371',
+    escalaCara: 1.0,
+    boca: { cx: 26.2, cy: 51.3, rx: 4.8, ry: 2.3 },
     ojos: [
-      { cx: 22.1, cy: 47.7, rx: 2.45, ry: 1.38 },
-      { cx: 28.9, cy: 47.2, rx: 2.25, ry: 1.38 },
+      { cx: 22.1, cy: 47.5, rx: 2.55, ry: 1.38 },
+      { cx: 28.6, cy: 47.0, rx: 2.25, ry: 1.38 },
     ],
-    imgAbierta: 'junior-habla',
-    imgRedonda: 'junior-dedos',
+    sien: { x: 17.8, y: 44.4 },
+    imgCerrada: 'comedia/demo/base.jpg',
+    imgAbierta: 'comedia/demo/junior-habla.jpg',
+    imgRedonda: 'comedia/demo/junior-dedos.jpg',
     poseDefault: 'junior-habla',
+    emocionDefault: 'panico',
   },
   pm: {
     nombre: 'CARLOS · PM',
     color: '#6CC4FF',
-    piel: '#F8C39B',
-    boca: { cx: 51.5, cy: 40.3, rx: 4.1, ry: 1.95 },
+    escenario: 'oficina',
+    piel: '#F8C49D',
+    escalaCara: 0.92,
+    boca: { cx: 51.5, cy: 40.3, rx: 4.4, ry: 2.2 },
     ojos: [
-      { cx: 47.7, cy: 36.2, rx: 2.15, ry: 1.28 },
-      { cx: 53.9, cy: 36.2, rx: 2.25, ry: 1.28 },
+      { cx: 46.8, cy: 36.1, rx: 2.2, ry: 1.25 },
+      { cx: 53.0, cy: 36.1, rx: 2.3, ry: 1.25 },
     ],
-    imgAbierta: 'pm-habla-1',
+    sien: { x: 56.6, y: 34.2 },
+    imgCerrada: 'comedia/demo/base.jpg',
+    imgAbierta: 'comedia/demo/pm-habla-1.jpg',
     poseDefault: 'pm-habla-1',
+    emocionDefault: 'enojado',
   },
   senior: {
     nombre: 'DON RAFA · SENIOR',
     color: '#7FD1B9',
-    piel: '#DBA684',
-    boca: { cx: 76.2, cy: 52.3, rx: 4.6, ry: 2.0 },
+    escenario: 'oficina',
+    piel: '#F2BE97',
+    escalaCara: 0.95,
+    boca: { cx: 76.2, cy: 52.3, rx: 5.0, ry: 2.35 },
     ojos: [
-      { cx: 73.6, cy: 48.0, rx: 1.85, ry: 0.65 },
-      { cx: 80.4, cy: 48.3, rx: 2.1, ry: 0.68 },
+      { cx: 73.6, cy: 47.9, rx: 1.9, ry: 0.72 },
+      { cx: 80.4, cy: 48.2, rx: 2.1, ry: 0.74 },
     ],
-    imgAbierta: 'senior-habla',
-    poseDefault: 'senior-habla',
+    sien: { x: 84.4, y: 44.2 },
+    imgCerrada: 'comedia/demo/base.jpg',
+    imgAbierta: 'comedia/demo/senior-habla.jpg',
+    poseDefault: 'base',
+    emocionDefault: 'sarcastico',
+  },
+  qa: {
+    nombre: 'SOFÍA · QA',
+    color: '#4CE0B3',
+    escenario: 'qa',
+    piel: '#D99E74',
+    escalaCara: 1.4,
+    boca: { cx: 53.2, cy: 51.8, rx: 11.0, ry: 5.2 },
+    ojos: [
+      { cx: 45.4, cy: 44.4, rx: 3.6, ry: 1.55 },
+      { cx: 60.5, cy: 44.6, rx: 3.1, ry: 1.5 },
+    ],
+    sien: { x: 37.0, y: 38.8 },
+    imgCerrada: 'comedia/qa-sofia.jpg',
+    imgAbierta: 'comedia/qa-sofia-abierta.jpg',
+    imgRedonda: 'comedia/qa-sofia-redonda.jpg',
+    emocionDefault: 'sarcastico',
+  },
+  cliente: {
+    nombre: 'DON BETO · CLIENTE',
+    color: '#FFB454',
+    escenario: 'cliente',
+    piel: '#E3A67A',
+    escalaCara: 1.45,
+    boca: { cx: 50.0, cy: 52.8, rx: 12.0, ry: 5.5 },
+    ojos: [
+      { cx: 43.2, cy: 45.8, rx: 3.5, ry: 1.7 },
+      { cx: 56.9, cy: 45.8, rx: 3.5, ry: 1.7 },
+    ],
+    sien: { x: 63.6, y: 39.2 },
+    imgCerrada: 'comedia/cliente-beto.jpg',
+    imgAbierta: 'comedia/cliente-beto-abierta.jpg',
+    imgRedonda: 'comedia/cliente-beto-redonda.jpg',
+    emocionDefault: 'feliz',
   },
 };
 
@@ -78,6 +132,11 @@ const IMG: Record<PoseBase, string> = {
   'senior-habla': 'comedia/demo/senior-habla.jpg',
 };
 
+const IMG_INVITADO: Record<Exclude<EscenarioComedia, 'oficina'>, string> = {
+  qa: 'comedia/qa-sofia.jpg',
+  cliente: 'comedia/cliente-beto.jpg',
+};
+
 const PLANOS_CAMARA: Record<Exclude<PlanoComedia, 'inserto'>, { inicio: Camara; fin: Camara; punch?: boolean }> = {
   general: { inicio: { x: 50, y: 50, zoom: 1.0 }, fin: { x: 50.8, y: 50, zoom: 1.06 } },
   'punch-junior': { inicio: { x: 50, y: 50, zoom: 1.0 }, fin: { x: 30, y: 52, zoom: 1.38 }, punch: true },
@@ -86,6 +145,10 @@ const PLANOS_CAMARA: Record<Exclude<PlanoComedia, 'inserto'>, { inicio: Camara; 
   'close-junior': { inicio: { x: 25, y: 51, zoom: 1.72 }, fin: { x: 25.5, y: 50.4, zoom: 1.82 } },
   'close-pm': { inicio: { x: 51.5, y: 41.5, zoom: 1.76 }, fin: { x: 51.5, y: 41, zoom: 1.86 } },
   'close-senior': { inicio: { x: 78, y: 53, zoom: 1.78 }, fin: { x: 77.5, y: 52, zoom: 1.94 } },
+  'close-qa': { inicio: { x: 51, y: 46.5, zoom: 1.24 }, fin: { x: 51.8, y: 45.8, zoom: 1.34 } },
+  'medium-qa': { inicio: { x: 50, y: 48, zoom: 1.04 }, fin: { x: 50.6, y: 47.4, zoom: 1.12 } },
+  'close-cliente': { inicio: { x: 50, y: 48.5, zoom: 1.22 }, fin: { x: 50.2, y: 47.8, zoom: 1.32 } },
+  'medium-cliente': { inicio: { x: 50, y: 50, zoom: 1.03 }, fin: { x: 50.4, y: 49.4, zoom: 1.11 } },
 };
 
 const POSE_A_BASE: Record<PoseComedia, PoseBase> = {
@@ -94,19 +157,25 @@ const POSE_A_BASE: Record<PoseComedia, PoseBase> = {
   dedos: 'junior-dedos',
   tablet: 'pm-habla-1',
   senala: 'pm-habla-2',
-  cafe: 'senior-habla',
+  cafe: 'base',
+};
+
+/** Pistas de risas y reacciones de público de sitcom en public/sfx/comedia/. */
+const PISTA_RISA: Record<RisaComedia, { src: string; seg: number; vol: number }> = {
+  corta: { src: 'sfx/comedia/risa-corta.mp3', seg: 2.3, vol: 0.28 },
+  fuerte: { src: 'sfx/comedia/risa-fuerte.mp3', seg: 3.6, vol: 0.36 },
+  ooh: { src: 'sfx/comedia/risa-ooh.mp3', seg: 2.1, vol: 0.3 },
 };
 
 const clamp01 = (v: number) => Math.max(0, Math.min(1, v));
+const lerp = (a: number, b: number, t: number) => a + (b - a) * t;
 const easeInOut = (x: number) => (x < 0.5 ? 2 * x * x : 1 - (-2 * x + 2) ** 2 / 2);
 
-/** Resuelve la imagen corporal a partir de la pose pedida y el hablante. */
 const resolverPose = (hablante: PersonajeComedia, pose?: PoseComedia): PoseBase => {
-  if (!pose) return CARAS[hablante].poseDefault;
-  return POSE_A_BASE[pose] ?? CARAS[hablante].poseDefault;
+  if (!pose) return CARAS[hablante].poseDefault ?? 'base';
+  return POSE_A_BASE[pose] ?? 'base';
 };
 
-/** Divide un texto largo en subtítulos cortos (4 a 7 palabras) cuando no hay tiempos por palabra. */
 const dividirSubtitulos = (texto: string, dur: number): { desde: number; hasta: number; texto: string }[] => {
   const palabras = texto.trim().split(/\s+/).filter(Boolean);
   if (!palabras.length) return [];
@@ -134,30 +203,40 @@ const dividirSubtitulos = (texto: string, dur: number): { desde: number; hasta: 
   });
 };
 
-/** Visema labial en "twos" (15 cambios/s máx): usa volumen real del audio si existe, o cadencia silábica del texto. */
-const visemaActual = (texto: string, progreso: number, frame: number, volumen?: number): Visema => {
-  if (volumen !== undefined) {
-    if (volumen < 0.07) return 'cerrada';
-    const paso = Math.floor(frame / 2);
-    const limpio = texto.toLowerCase();
-    const idx = limpio.length ? Math.min(limpio.length - 1, Math.floor(clamp01(progreso) * limpio.length)) : 0;
-    const ch = limpio[idx] ?? '';
-    if (/[oóuú]/.test(ch) || (volumen < 0.24 && paso % 2 === 0)) return 'redonda';
-    return 'abierta';
-  }
-  const limpio = texto.toLowerCase();
-  if (!limpio.length || progreso <= 0.02 || progreso >= 0.96) return 'cerrada';
-  const paso = Math.floor(frame / 2);
-  const idx = Math.min(limpio.length - 1, Math.floor(progreso * limpio.length));
-  const ch = limpio[idx];
-  if (/[\s.,…¡!¿?:;-]/.test(ch)) return 'cerrada';
-  if (/[oóuú]/.test(ch)) return 'redonda';
-  if (/[aáeéií]/.test(ch)) return paso % 5 === 0 ? 'cerrada' : 'abierta';
-  const mod = (paso + idx) % 4;
-  return mod === 0 ? 'cerrada' : mod === 2 ? 'redonda' : 'abierta';
+// ── Motor de lip-sync por fonema + envolvente suave de audio ─────────────────
+
+type FormaBoca = { openY: number; round: number };
+
+const formaPorCaracter = (ch: string): FormaBoca => {
+  if (/[\s.,…¡!¿?:;"'-]/.test(ch)) return { openY: 0.04, round: 0 };
+  if (/[mbp]/.test(ch)) return { openY: 0.02, round: 0 };
+  if (/[fv]/.test(ch)) return { openY: 0.22, round: 0.1 };
+  if (/[aá]/.test(ch)) return { openY: 1.0, round: 0.22 };
+  if (/[eé]/.test(ch)) return { openY: 0.74, round: 0.1 };
+  if (/[iíy]/.test(ch)) return { openY: 0.46, round: 0.0 };
+  if (/[oó]/.test(ch)) return { openY: 0.82, round: 0.92 };
+  if (/[uúw]/.test(ch)) return { openY: 0.56, round: 1.0 };
+  if (/[ltdnrszc]/.test(ch)) return { openY: 0.42, round: 0.15 };
+  return { openY: 0.48, round: 0.2 };
 };
 
-/** Parpadeo orgánico por personaje. */
+const calcularFormaBoca = (texto: string, progreso: number, t: number, volumen?: number): FormaBoca => {
+  const limpio = texto.toLowerCase();
+  if (!limpio.length) return { openY: 0, round: 0 };
+  const pos = clamp01(progreso) * Math.max(0, limpio.length - 1);
+  const i0 = Math.floor(pos);
+  const i1 = Math.min(limpio.length - 1, i0 + 1);
+  const frac = easeInOut(pos - i0);
+  const f0 = formaPorCaracter(limpio[i0] ?? '');
+  const f1 = formaPorCaracter(limpio[i1] ?? '');
+
+  const modTexto = 0.78 + 0.22 * Math.sin(t * 21);
+  const escalaVol = volumen !== undefined ? clamp01((volumen - 0.035) / 0.42) : progreso > 0.02 && progreso < 0.97 ? modTexto : 0;
+  const baseOpen = lerp(f0.openY, f1.openY, frac);
+  const openY = clamp01(baseOpen * (0.28 + 0.78 * escalaVol) * (volumen !== undefined && volumen < 0.055 ? 0 : 1));
+  return { openY, round: lerp(f0.round, f1.round, frac) };
+};
+
 const nivelParpadeo = (t: number, periodo: number, fase: number, forzarEn?: number): number => {
   const ciclo = (t + fase) % periodo;
   let cierre = 0;
@@ -179,17 +258,14 @@ const nivelParpadeo = (t: number, periodo: number, fase: number, forzarEn?: numb
 export const LogoSudadera: React.FC = () => (
   <svg viewBox="0 0 100 100" preserveAspectRatio="none" style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', pointerEvents: 'none' }}>
     <g transform="translate(23.5, 64.1) rotate(-2.2)">
-      {/* Sombra sutil sobre la tela */}
       <g transform="translate(0.14, 0.14)" opacity={0.45}>
         <polyline points="-2.1,-0.9 -3.3,0 -2.1,0.9" fill="none" stroke="#181312" strokeWidth={0.55} strokeLinecap="round" strokeLinejoin="round" />
         <line x1={-0.7} y1={1.1} x2={0.7} y2={-1.1} stroke="#181312" strokeWidth={0.55} strokeLinecap="round" />
         <polyline points="2.1,-0.9 3.3,0 2.1,0.9" fill="none" stroke="#181312" strokeWidth={0.55} strokeLinecap="round" strokeLinejoin="round" />
       </g>
-      {/* Contorno negro grueso estilo caricatura */}
       <polyline points="-2.1,-0.9 -3.3,0 -2.1,0.9" fill="none" stroke="#181312" strokeWidth={0.62} strokeLinecap="round" strokeLinejoin="round" />
       <line x1={-0.7} y1={1.1} x2={0.7} y2={-1.1} stroke="#181312" strokeWidth={0.62} strokeLinecap="round" />
       <polyline points="2.1,-0.9 3.3,0 2.1,0.9" fill="none" stroke="#181312" strokeWidth={0.62} strokeLinecap="round" strokeLinejoin="round" />
-      {/* Relleno blanco lavanda */}
       <polyline points="-2.1,-0.9 -3.3,0 -2.1,0.9" fill="none" stroke="#F4F1FF" strokeWidth={0.34} strokeLinecap="round" strokeLinejoin="round" />
       <line x1={-0.7} y1={1.1} x2={0.7} y2={-1.1} stroke="#7FD1B9" strokeWidth={0.34} strokeLinecap="round" />
       <polyline points="2.1,-0.9 3.3,0 2.1,0.9" fill="none" stroke="#F4F1FF" strokeWidth={0.34} strokeLinecap="round" strokeLinejoin="round" />
@@ -197,16 +273,96 @@ export const LogoSudadera: React.FC = () => (
   </svg>
 );
 
-const Parpados: React.FC<{ id: PersonajeComedia; cierre: number }> = ({ id, cierre }) => {
-  if (cierre <= 0.02) return null;
+/** Lip-sync fluido con bocas 100 % ilustradas en el mismo trazo caricatura 2D y transición ágil sin doble contorno. */
+const BocaFluida: React.FC<{
+  id: PersonajeComedia;
+  forma: FormaBoca;
+  hablando: boolean;
+  poseActiva?: PoseBase;
+}> = ({ id, forma, hablando, poseActiva }) => {
   const spec = CARAS[id];
+  const { cx, cy, rx, ry } = spec.boca;
+  const imgActual = spec.escenario === 'oficina' && poseActiva ? IMG[poseActiva] : spec.imgCerrada;
+
+  const apertura = hablando ? easeInOut(clamp01((forma.openY - 0.14) / 0.18)) : 0;
+  const pesoRedonda = spec.imgRedonda ? apertura * easeInOut(clamp01((forma.round - 0.42) / 0.22)) : 0;
+  const pesoAbierta = Math.max(0, apertura - pesoRedonda);
+  const pesoCerrada = 1 - apertura;
+
+  const mask = `radial-gradient(ellipse ${rx}% ${ry}% at ${cx}% ${cy}%, #000 58%, transparent 100%)`;
+  const estiloMascara: React.CSSProperties = {
+    position: 'absolute',
+    inset: 0,
+    width: '100%',
+    height: '100%',
+    objectFit: 'cover',
+    WebkitMaskImage: mask,
+    maskImage: mask,
+    pointerEvents: 'none',
+  };
+
+  const escalaAbiertaY = 0.96 + apertura * 0.06;
+  const escalaRedonda = 0.97 + apertura * 0.05;
+
+  return (
+    <>
+      {imgActual !== spec.imgCerrada && (pesoCerrada > 0.02 || pesoRedonda > 0.02 || imgActual !== spec.imgAbierta) && (
+        <Img src={staticFile(spec.imgCerrada)} style={{ ...estiloMascara, opacity: 1 }} />
+      )}
+      {pesoAbierta > 0.02 && (
+        <Img
+          src={staticFile(spec.imgAbierta)}
+          style={{
+            ...estiloMascara,
+            opacity: pesoAbierta,
+            transform: `scaleY(${escalaAbiertaY.toFixed(4)})`,
+            transformOrigin: `${cx}% ${cy}%`,
+          }}
+        />
+      )}
+      {spec.imgRedonda && pesoRedonda > 0.02 && (
+        <Img
+          src={staticFile(spec.imgRedonda)}
+          style={{
+            ...estiloMascara,
+            opacity: pesoRedonda,
+            transform: `scale(${escalaRedonda.toFixed(4)})`,
+            transformOrigin: `${cx}% ${cy}%`,
+          }}
+        />
+      )}
+    </>
+  );
+};
+
+const ParpadosExpresivos: React.FC<{
+  id: PersonajeComedia;
+  cierre: number;
+  emocion: EmocionComedia;
+  hablando: boolean;
+  volumen: number;
+}> = ({ id, cierre, emocion, hablando, volumen }) => {
+  const spec = CARAS[id];
+  const s = spec.escalaCara;
+  const parpadoSupEnojo =
+    id === 'senior'
+      ? 0
+      : hablando && emocion === 'enojado'
+        ? 0.16 + volumen * 0.06
+        : hablando && id === 'qa' && emocion === 'sarcastico'
+          ? 0.14
+          : 0;
+  const cierreSup = Math.max(cierre, parpadoSupEnojo);
+
+  if (cierreSup <= 0.02) return null;
   return (
     <svg viewBox="0 0 100 100" preserveAspectRatio="none" style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', pointerEvents: 'none' }}>
       {spec.ojos.map((ojo, i) => {
         const clipId = `ojo-cv-${id}-${i}`;
         const altoTotal = ojo.ry * 2.15;
         const yTop = ojo.cy - ojo.ry * 1.08;
-        const yBorde = yTop + altoTotal * cierre;
+        const yBordeSup = yTop + altoTotal * cierreSup;
+        const tilt = emocion === 'enojado' && cierre < 0.5 ? (i === 0 ? 0.28 * s : -0.28 * s) : 0;
         return (
           <g key={i}>
             <defs>
@@ -215,8 +371,19 @@ const Parpados: React.FC<{ id: PersonajeComedia; cierre: number }> = ({ id, cier
               </clipPath>
             </defs>
             <g clipPath={`url(#${clipId})`}>
-              <rect x={ojo.cx - ojo.rx * 1.2} y={yTop} width={ojo.rx * 2.4} height={altoTotal * cierre} fill={spec.piel} />
-              <line x1={ojo.cx - ojo.rx * 1.15} y1={yBorde} x2={ojo.cx + ojo.rx * 1.15} y2={yBorde} stroke="#181312" strokeWidth={0.28} strokeLinecap="round" />
+              <polygon
+                points={`${ojo.cx - ojo.rx * 1.25},${yTop - 0.5} ${ojo.cx + ojo.rx * 1.25},${yTop - 0.5} ${ojo.cx + ojo.rx * 1.25},${yBordeSup + tilt} ${ojo.cx - ojo.rx * 1.25},${yBordeSup - tilt}`}
+                fill={spec.piel}
+              />
+              <line
+                x1={ojo.cx - ojo.rx * 1.15}
+                y1={yBordeSup - tilt}
+                x2={ojo.cx + ojo.rx * 1.15}
+                y2={yBordeSup + tilt}
+                stroke="#181312"
+                strokeWidth={0.25 * s}
+                strokeLinecap="round"
+              />
             </g>
           </g>
         );
@@ -248,13 +415,14 @@ const VaporCafe: React.FC<{ t: number }> = ({ t }) => (
   </svg>
 );
 
-const GotaSudor: React.FC<{ local: number }> = ({ local }) => {
+const GotaSudor: React.FC<{ local: number; id: PersonajeComedia }> = ({ local, id }) => {
+  const spec = CARAS[id];
   const ciclo = (local * 0.55) % 1;
   const op = ciclo < 0.15 ? ciclo / 0.15 : ciclo > 0.8 ? (1 - ciclo) / 0.2 : 1;
-  const dy = ciclo * 2.4;
+  const dy = ciclo * 2.4 * spec.escalaCara;
   return (
     <svg viewBox="0 0 100 100" preserveAspectRatio="none" style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', pointerEvents: 'none' }}>
-      <g transform={`translate(17.9, ${44.5 + dy})`} opacity={op * 0.95}>
+      <g transform={`translate(${spec.sien.x}, ${(spec.sien.y + dy).toFixed(2)}) scale(${spec.escalaCara.toFixed(2)})`} opacity={op * 0.95}>
         <path
           d="M 0 -1.2 C 0.65 -0.1 0.95 0.55 0.85 1.15 C 0.75 1.75 0.4 2.0 0 2.0 C -0.4 2.0 -0.75 1.75 -0.85 1.15 C -0.95 0.55 -0.65 -0.1 0 -1.2 Z"
           fill="#8EE5FF"
@@ -267,15 +435,63 @@ const GotaSudor: React.FC<{ local: number }> = ({ local }) => {
   );
 };
 
-const LineasShock: React.FC<{ local: number; desde: number; fps: number }> = ({ local, desde, fps }) => {
+const VenitaEstres: React.FC<{ local: number; id: PersonajeComedia }> = ({ local, id }) => {
+  const spec = CARAS[id];
+  const pulso = 0.85 + 0.22 * Math.abs(Math.sin(local * 9.5));
+  const s = spec.escalaCara * pulso;
+  return (
+    <svg viewBox="0 0 100 100" preserveAspectRatio="none" style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', pointerEvents: 'none' }}>
+      <g transform={`translate(${spec.sien.x}, ${spec.sien.y}) scale(${s.toFixed(3)})`}>
+        {[0, 90, 180, 270].map((a) => (
+          <g key={a} transform={`rotate(${a})`}>
+            <path d="M 0.35 -0.35 Q 0.7 -0.7 1.35 -0.45" fill="none" stroke="#181312" strokeWidth={0.46} strokeLinecap="round" />
+            <path d="M 0.35 -0.35 Q 0.7 -0.7 1.35 -0.45" fill="none" stroke="#FF3B4E" strokeWidth={0.24} strokeLinecap="round" />
+          </g>
+        ))}
+      </g>
+    </svg>
+  );
+};
+
+const ChispasIdea: React.FC<{ local: number; id: PersonajeComedia }> = ({ local, id }) => {
+  const spec = CARAS[id];
+  const s = spec.escalaCara;
+  const puntos = [
+    { x: spec.sien.x - 1.5 * s, y: spec.sien.y - 2.2 * s, fase: 0 },
+    { x: spec.sien.x + 2.6 * s, y: spec.sien.y - 4.2 * s, fase: 1.4 },
+    { x: spec.sien.x + 1.0 * s, y: spec.sien.y + 0.5 * s, fase: 2.7 },
+  ];
+  return (
+    <svg viewBox="0 0 100 100" preserveAspectRatio="none" style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', pointerEvents: 'none' }}>
+      {puntos.map((p, k) => {
+        const sc = (0.45 + 0.55 * (0.5 + 0.5 * Math.sin(local * 6.2 + p.fase))) * s;
+        return (
+          <g key={k} transform={`translate(${p.x.toFixed(2)}, ${p.y.toFixed(2)}) scale(${sc.toFixed(3)})`}>
+            <path
+              d="M 0 -1.5 Q 0.18 -0.18 1.5 0 Q 0.18 0.18 0 1.5 Q -0.18 0.18 -1.5 0 Q -0.18 -0.18 0 -1.5 Z"
+              fill="#FFD84D"
+              stroke="#181312"
+              strokeWidth={0.22}
+            />
+          </g>
+        );
+      })}
+    </svg>
+  );
+};
+
+const LineasShock: React.FC<{ local: number; desde: number; fps: number; escenario: EscenarioComedia }> = ({ local, desde, fps, escenario }) => {
   const dt = local - desde;
   if (dt < 0) return null;
   const s = spring({ frame: dt * fps, fps, config: { damping: 10, stiffness: 260 } });
   const op = dt > 1.15 ? Math.max(0, 1 - (dt - 1.15) / 0.35) : Math.min(1, s * 1.4);
-  const marcas = [
-    { x: 24, y: 39.2 },
-    { x: 51.5, y: 28.0 },
-  ];
+  const marcas =
+    escenario === 'oficina'
+      ? [
+          { x: 24, y: 39.2 },
+          { x: 51.5, y: 28.0 },
+        ]
+      : [{ x: 51, y: 31 }];
   return (
     <svg viewBox="0 0 100 100" preserveAspectRatio="none" style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', pointerEvents: 'none' }}>
       {marcas.map((m, idx) => (
@@ -295,7 +511,82 @@ const LineasShock: React.FC<{ local: number; desde: number; fps: number }> = ({ 
   );
 };
 
-/** Lee el volumen real del archivo MP3 de este bloque para el lip-sync (si hay audio). */
+/** Marco diegético de videollamada en vivo cuando habla Don Beto (el Cliente VIP). */
+const MarcoVideollamada: React.FC<{ tGlobal: number; volumen: number }> = ({ tGlobal, volumen }) => {
+  const pulso = 0.5 + 0.5 * Math.sin(tGlobal * 6);
+  const barras = [0.55, 0.9, 1.0, 0.78, 0.45];
+  return (
+    <AbsoluteFill style={{ pointerEvents: 'none' }}>
+      <div
+        style={{
+          position: 'absolute',
+          inset: 26,
+          top: 96,
+          bottom: 340,
+          borderRadius: 28,
+          border: '3px solid rgba(255, 180, 84, 0.42)',
+          boxShadow: 'inset 0 0 40px rgba(8, 12, 26, 0.42)',
+        }}
+      />
+      <div
+        style={{
+          position: 'absolute',
+          top: 118,
+          left: 52,
+          right: 52,
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between',
+        }}
+      >
+        <div
+          style={{
+            display: 'flex',
+            alignItems: 'center',
+            gap: 12,
+            padding: '10px 22px',
+            borderRadius: 999,
+            background: 'rgba(10, 12, 22, 0.82)',
+            border: '2px solid rgba(255, 92, 108, 0.7)',
+            boxShadow: '0 8px 20px rgba(0,0,0,0.45)',
+          }}
+        >
+          <span
+            style={{
+              width: 14,
+              height: 14,
+              borderRadius: '50%',
+              background: '#FF4655',
+              opacity: 0.45 + 0.55 * pulso,
+              boxShadow: '0 0 12px #FF4655',
+            }}
+          />
+          <span style={{ fontFamily: FUENTE_MONO, fontWeight: 700, fontSize: 22, color: '#FFFFFF', letterSpacing: '0.06em' }}>
+            CALL EN VIVO · CLIENTE VIP
+          </span>
+        </div>
+
+        <div
+          style={{
+            display: 'flex',
+            alignItems: 'center',
+            gap: 6,
+            padding: '10px 18px',
+            borderRadius: 999,
+            background: 'rgba(10, 12, 22, 0.82)',
+            border: '2px solid rgba(76, 224, 179, 0.65)',
+          }}
+        >
+          {barras.map((m, i) => {
+            const h = 8 + Math.round(clamp01(volumen * 1.4) * m * 24 + Math.abs(Math.sin(tGlobal * 12 + i)) * 4);
+            return <span key={i} style={{ width: 6, height: h, borderRadius: 4, background: '#4CE0B3' }} />;
+          })}
+        </div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
 const BloqueConVolumen: React.FC<{
   audioSrc: string;
   pausaFrames: number;
@@ -307,9 +598,23 @@ const BloqueConVolumen: React.FC<{
   const fAudio = frame - pausaFrames;
   let volumen = 0;
   if (datos && fAudio >= 0) {
-    const bandas = visualizeAudio({ fps, frame: fAudio, audioData: datos, numberOfSamples: 16 });
-    const graves = bandas.slice(0, 6).reduce((a, b) => a + b, 0) / 6;
-    volumen = Math.min(1, graves * 3.6);
+    const pesos = [
+      { d: -2, w: 0.1 },
+      { d: -1, w: 0.2 },
+      { d: 0, w: 0.4 },
+      { d: 1, w: 0.2 },
+      { d: 2, w: 0.1 },
+    ];
+    let acc = 0;
+    let wTotal = 0;
+    for (const { d, w } of pesos) {
+      const f = Math.max(0, fAudio + d);
+      const bandas = visualizeAudio({ fps, frame: f, audioData: datos, numberOfSamples: 16 });
+      const energia = bandas.slice(0, 7).reduce((a, b) => a + b, 0) / 7;
+      acc += Math.min(1, energia * 4.2) * w;
+      wTotal += w;
+    }
+    volumen = wTotal > 0 ? acc / wTotal : 0;
   }
   return <>{render(volumen)}</>;
 };
@@ -376,7 +681,6 @@ const SubtituloComedia: React.FC<{ texto: string; hablante?: PersonajeComedia; l
   );
 };
 
-/** Plano inserto: monitor + teclado RGB con sacudida, pulso rojo y pantalla personalizable por episodio. */
 const EscenaInsert: React.FC<{ local: number; dur: number; frame: number; inserto?: InsertoComedia }> = ({
   local,
   dur,
@@ -403,7 +707,6 @@ const EscenaInsert: React.FC<{ local: number; dur: number; frame: number; insert
       >
         <Img src={staticFile('comedia/demo/insert-error.jpg')} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
 
-        {/* Si el guion trae un error/comando propio para este episodio, se pinta sobre el monitor con la misma inclinación */}
         {inserto && (
           <div
             style={{
@@ -435,11 +738,11 @@ const EscenaInsert: React.FC<{ local: number; dur: number; frame: number; insert
                 boxShadow: '0 14px 30px rgba(0,0,0,0.55)',
               }}
             >
-              <div style={{ fontFamily: FUENTE_SUB, fontWeight: 800, fontSize: 94, lineHeight: 0.96, color: '#FF4655', letterSpacing: '-0.02em' }}>
+              <div style={{ fontFamily: FUENTE_SUB, fontWeight: 800, fontSize: 88, lineHeight: 0.96, color: '#FF4655', letterSpacing: '-0.02em' }}>
                 {inserto.titulo}
               </div>
               {inserto.subtitulo && (
-                <div style={{ fontFamily: FUENTE_SUB, fontWeight: 800, fontSize: 46, color: '#FF7A85', marginTop: 8, letterSpacing: '0.03em' }}>
+                <div style={{ fontFamily: FUENTE_SUB, fontWeight: 800, fontSize: 44, color: '#FF7A85', marginTop: 8, letterSpacing: '0.03em' }}>
                   {inserto.subtitulo}
                 </div>
               )}
@@ -456,9 +759,9 @@ const EscenaInsert: React.FC<{ local: number; dur: number; frame: number; insert
               }}
             >
               {inserto.comando && (
-                <div style={{ fontFamily: FUENTE_MONO, fontWeight: 700, fontSize: 34, color: '#F4F1FF', whiteSpace: 'nowrap', overflow: 'hidden' }}>
+                <div style={{ fontFamily: FUENTE_MONO, fontWeight: 700, fontSize: 32, color: '#F4F1FF', whiteSpace: 'nowrap', overflow: 'hidden' }}>
                   <span>$ {inserto.comando}</span>
-                  <span style={{ display: 'inline-block', width: 16, height: 32, marginLeft: 8, verticalAlign: 'middle', background: cursorOn ? '#F4F1FF' : 'transparent' }} />
+                  <span style={{ display: 'inline-block', width: 16, height: 30, marginLeft: 8, verticalAlign: 'middle', background: cursorOn ? '#F4F1FF' : 'transparent' }} />
                 </div>
               )}
               {inserto.detalle && (
@@ -485,7 +788,6 @@ const EscenaInsert: React.FC<{ local: number; dur: number; frame: number; insert
   );
 };
 
-/** Escena de oficina conducida por el guion y el audio/subtítulos reales. */
 const TurnoOficina: React.FC<{
   escena: EscenaComedia;
   dur: number;
@@ -500,26 +802,29 @@ const TurnoOficina: React.FC<{
   const pausa = escena.pausaAntes ?? 0;
   const localHabla = Math.max(0, local - pausa);
   const durHabla = Math.max(0.2, dur - pausa);
+  const vol = volumen ?? 0;
 
-  // Subtítulo activo (usa tiempos reales de ElevenLabs si existen; si no, divide proporcionalmente)
   let textoSub = '';
   let localLinea = 0;
   let progPalabra = 0;
+  let palabraActivaTexto = '';
   if (local >= pausa) {
     if (palabras?.length) {
       const grupos = agruparPalabras(palabras, 5);
       const idx = indiceActual(palabras, (p) => p.inicio, localHabla);
       let acc = 0;
-      const g = grupos.find((gr) => {
-        const fin = acc + gr.length;
-        const ok = idx >= acc && idx < fin;
-        acc = fin;
-        return ok;
-      }) ?? grupos[grupos.length - 1];
+      const g =
+        grupos.find((gr) => {
+          const fin = acc + gr.length;
+          const ok = idx >= acc && idx < fin;
+          acc = fin;
+          return ok;
+        }) ?? grupos[grupos.length - 1];
       if (g?.length) {
         textoSub = g.map((p) => p.texto).join(' ');
         localLinea = Math.max(0, localHabla - g[0].inicio);
         const pal = palabras[idx];
+        palabraActivaTexto = pal?.texto ?? textoSub;
         progPalabra = pal ? clamp01((localHabla - pal.inicio) / Math.max(0.08, pal.fin - pal.inicio)) : 0;
       }
     } else {
@@ -527,6 +832,7 @@ const TurnoOficina: React.FC<{
       const ch = chunks.find((c) => localHabla >= c.desde && localHabla <= c.hasta) ?? chunks[chunks.length - 1];
       if (ch) {
         textoSub = ch.texto;
+        palabraActivaTexto = ch.texto;
         localLinea = Math.max(0, localHabla - ch.desde);
         progPalabra = clamp01((localHabla - ch.desde) / Math.max(0.1, ch.hasta - ch.desde));
       }
@@ -544,7 +850,14 @@ const TurnoOficina: React.FC<{
     );
   }
 
-  const camSpec = PLANOS_CAMARA[escena.plano] ?? PLANOS_CAMARA.general;
+  const specHablante = CARAS[escena.hablante];
+  const escenario = specHablante.escenario;
+  const emocion: EmocionComedia = escena.emocion ?? specHablante.emocionDefault;
+  const hablando = local >= pausa && Boolean(textoSub);
+
+  const planoFallback: Exclude<PlanoComedia, 'inserto'> =
+    escenario === 'qa' ? 'close-qa' : escenario === 'cliente' ? 'close-cliente' : 'general';
+  const camSpec = PLANOS_CAMARA[escena.plano] ?? PLANOS_CAMARA[planoFallback];
   let pCam = clamp01(local / Math.max(0.1, dur));
   if (camSpec.punch) {
     pCam = local < 0.5 ? 0 : spring({ frame: (local - 0.5) * fps, fps, config: { damping: 14, stiffness: 110 } });
@@ -555,33 +868,35 @@ const TurnoOficina: React.FC<{
   const camY = camSpec.inicio.y + (camSpec.fin.y - camSpec.inicio.y) * pCam;
   const zoom = camSpec.inicio.zoom + (camSpec.fin.zoom - camSpec.inicio.zoom) * pCam;
 
-  const driftX = Math.sin(tGlobal * 1.1) * 2.4;
-  const driftY = Math.cos(tGlobal * 0.85) * 1.9;
+  const respiracionY = Math.sin(tGlobal * 2.15) * 2.8;
+  const driftX = Math.sin(tGlobal * 1.15) * 2.4;
+  const energiaHabla = hablando ? (volumen !== undefined ? vol : 0.45) : 0;
+  const reboteVozY = -energiaHabla * (escenario === 'oficina' ? 6.5 : 9.5);
+  const tiltVoz = Math.sin(localHabla * 5.2) * energiaHabla * (emocion === 'panico' || emocion === 'enojado' ? 0.95 : 0.55);
+  const temblorX = hablando && emocion === 'panico' && escena.sudor ? Math.sin(frame * 2.8) * 1.6 * energiaHabla : 0;
 
-  // Pose corporal: durante pausaAntes queda en base (calma/silencio); luego cambia a pose / pose2
+  const tCambioPose = pausa + durHabla * 0.48;
+  const hayCambioPose = escenario === 'oficina' && Boolean(escena.pose2) && local >= tCambioPose;
+  const popPose =
+    hayCambioPose && local - tCambioPose < 0.24
+      ? Math.sin(((local - tCambioPose) / 0.24) * Math.PI) * 0.022
+      : 0;
+
   const poseInicio = resolverPose(escena.hablante, escena.pose);
   const poseActiva: PoseBase =
     local < pausa
       ? 'base'
-      : escena.pose2 && localHabla >= durHabla * 0.48
+      : hayCambioPose && escena.pose2
         ? resolverPose(escena.hablante, escena.pose2)
         : poseInicio;
 
-  const specHablante = CARAS[escena.hablante];
-  const hablando = local >= pausa && Boolean(textoSub);
-  let imgBoca: PoseBase | null = null;
-  if (hablando) {
-    const palabraTexto = palabras?.length ? (palabras[indiceActual(palabras, (p) => p.inicio, localHabla)]?.texto ?? textoSub) : textoSub;
-    const vis = visemaActual(palabraTexto, progPalabra, frame, volumen);
-    if (vis === 'cerrada') imgBoca = 'base';
-    else if (vis === 'redonda' && specHablante.imgRedonda) imgBoca = specHablante.imgRedonda;
-    else imgBoca = specHablante.imgAbierta;
-  }
+  const formaBoca = hablando ? calcularFormaBoca(palabraActivaTexto, progPalabra, tGlobal, volumen) : { openY: 0, round: 0 };
 
   const forzarBlink = pausa >= 0.45 ? tGlobalInicio + pausa * 0.45 : undefined;
   const blinkJunior = nivelParpadeo(tGlobal, 3.4, 0.4, forzarBlink);
   const blinkPm = nivelParpadeo(tGlobal, 4.1, 1.8, forzarBlink ? forzarBlink + 0.08 : undefined);
   const blinkSenior = nivelParpadeo(tGlobal, 4.9, 2.6, forzarBlink ? forzarBlink + 0.16 : undefined);
+  const blinkInvitado = nivelParpadeo(tGlobal, 3.6, 0.9, forzarBlink);
 
   const minCX = 50 / zoom;
   const maxCX = 100 - minCX;
@@ -593,6 +908,8 @@ const TurnoOficina: React.FC<{
   const ty = (50 - cy) * zoom;
 
   const shockDesde = escena.shock ? pausa + durHabla * 0.55 : undefined;
+  const sx = zoom * (1 + popPose);
+  const sy = zoom * (1 - popPose);
 
   return (
     <AbsoluteFill style={{ overflow: 'hidden', background: '#1A1416' }}>
@@ -600,69 +917,92 @@ const TurnoOficina: React.FC<{
         style={{
           position: 'absolute',
           inset: 0,
-          transform: `translate(${(tx * 10.8 + driftX).toFixed(2)}px, ${(ty * 19.2 + driftY).toFixed(2)}px) scale(${zoom.toFixed(4)})`,
+          transform: `translate(${(tx * 10.8 + driftX + temblorX).toFixed(2)}px, ${(ty * 19.2 + respiracionY + reboteVozY).toFixed(2)}px) rotate(${tiltVoz.toFixed(2)}deg) scale(${sx.toFixed(4)}, ${sy.toFixed(4)})`,
           transformOrigin: '50% 50%',
         }}
       >
-        {poseActiva === 'base' || poseActiva === 'senior-habla' ? (
-          <Img src={staticFile(IMG[poseActiva])} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover' }} />
-        ) : (
+        {escenario === 'oficina' ? (
           <>
-            <Img src={staticFile(IMG.base)} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover' }} />
-            <Img
-              src={staticFile(IMG[poseActiva])}
+            {poseActiva === 'base' || poseActiva === 'senior-habla' ? (
+              <Img src={staticFile(IMG[poseActiva])} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover' }} />
+            ) : (
+              <>
+                <Img src={staticFile(IMG.base)} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover' }} />
+                <Img
+                  src={staticFile(IMG[poseActiva])}
+                  style={{
+                    position: 'absolute',
+                    inset: 0,
+                    width: '100%',
+                    height: '100%',
+                    objectFit: 'cover',
+                    clipPath: 'polygon(0% 0%, 67% 0%, 67% 53%, 59% 56%, 59% 100%, 0% 100%)',
+                  }}
+                />
+              </>
+            )}
+
+            <LogoSudadera />
+            <BocaFluida id={escena.hablante} forma={formaBoca} hablando={hablando} poseActiva={poseActiva} />
+
+            <ParpadosExpresivos
+              id="junior"
+              cierre={blinkJunior}
+              emocion={escena.hablante === 'junior' ? emocion : 'neutral'}
+              hablando={hablando && escena.hablante === 'junior'}
+              volumen={energiaHabla}
+            />
+            <ParpadosExpresivos
+              id="pm"
+              cierre={blinkPm}
+              emocion={escena.hablante === 'pm' ? emocion : 'neutral'}
+              hablando={hablando && escena.hablante === 'pm'}
+              volumen={energiaHabla}
+            />
+            <ParpadosExpresivos
+              id="senior"
+              cierre={blinkSenior}
+              emocion={escena.hablante === 'senior' ? emocion : 'sarcastico'}
+              hablando={hablando && escena.hablante === 'senior'}
+              volumen={energiaHabla}
+            />
+
+            <VaporCafe t={tGlobal} />
+            <div
               style={{
                 position: 'absolute',
-                inset: 0,
-                width: '100%',
-                height: '100%',
-                objectFit: 'cover',
-                clipPath: 'polygon(0% 0%, 67% 0%, 67% 53%, 59% 56%, 59% 100%, 0% 100%)',
+                left: '2%',
+                top: '63%',
+                width: '24%',
+                height: '8%',
+                background: 'radial-gradient(ellipse at 50% 50%, rgba(160,120,255,0.22), rgba(80,240,210,0.12), transparent 72%)',
+                opacity: 0.45 + 0.35 * Math.sin(tGlobal * 3.8),
+                mixBlendMode: 'screen',
+                pointerEvents: 'none',
               }}
+            />
+          </>
+        ) : (
+          <>
+            <Img src={staticFile(IMG_INVITADO[escenario])} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover' }} />
+            <BocaFluida id={escena.hablante} forma={formaBoca} hablando={hablando} />
+            <ParpadosExpresivos
+              id={escena.hablante}
+              cierre={blinkInvitado}
+              emocion={emocion}
+              hablando={hablando}
+              volumen={energiaHabla}
             />
           </>
         )}
 
-        {/* Logotipo </> en la sudadera morada de Leo */}
-        <LogoSudadera />
-
-        {/* Lip-sync real con bocas dibujadas en el mismo trazo y piel */}
-        {imgBoca && imgBoca !== poseActiva && (
-          <Img
-            src={staticFile(IMG[imgBoca])}
-            style={{
-              position: 'absolute',
-              inset: 0,
-              width: '100%',
-              height: '100%',
-              objectFit: 'cover',
-              clipPath: `ellipse(${specHablante.boca.rx}% ${specHablante.boca.ry}% at ${specHablante.boca.cx}% ${specHablante.boca.cy}%)`,
-            }}
-          />
-        )}
-
-        <Parpados id="junior" cierre={blinkJunior} />
-        <Parpados id="pm" cierre={blinkPm} />
-        <Parpados id="senior" cierre={blinkSenior} />
-        <VaporCafe t={tGlobal} />
-
-        <div
-          style={{
-            position: 'absolute',
-            left: '2%',
-            top: '63%',
-            width: '24%',
-            height: '8%',
-            background: 'radial-gradient(ellipse at 50% 50%, rgba(160,120,255,0.22), rgba(80,240,210,0.12), transparent 72%)',
-            opacity: 0.45 + 0.35 * Math.sin(tGlobal * 3.8),
-            mixBlendMode: 'screen',
-            pointerEvents: 'none',
-          }}
-        />
-
-        {escena.sudor && <GotaSudor local={local} />}
-        {shockDesde !== undefined && <LineasShock local={local} desde={shockDesde} fps={fps} />}
+        {escena.sudor && <GotaSudor local={local} id={escena.hablante === 'senior' ? 'junior' : escena.hablante} />}
+        {escena.venita && <VenitaEstres local={local} id={escena.hablante} />}
+        {escena.chispas && <ChispasIdea local={local} id={escena.hablante} />}
+        {shockDesde !== undefined && <LineasShock local={local} desde={shockDesde} fps={fps} escenario={escenario} />}
       </div>
+
+      {escenario === 'cliente' && <MarcoVideollamada tGlobal={tGlobal} volumen={energiaHabla} />}
 
       <AbsoluteFill
         style={{
@@ -676,8 +1016,12 @@ const TurnoOficina: React.FC<{
   );
 };
 
-/** Cierre animado con anillo circuito neón y los 3 personajes exactos (con </> en la sudadera de Leo). */
-const CierreComedia: React.FC<{ titulo: string; handle: string; cta: string }> = ({ titulo, handle, cta }) => {
+const CierreComedia: React.FC<{ titulo: string; handle: string; cta: string; invitados: ('qa' | 'cliente')[] }> = ({
+  titulo,
+  handle,
+  cta,
+  invitados,
+}) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const local = frame / fps;
@@ -725,7 +1069,6 @@ const CierreComedia: React.FC<{ titulo: string; handle: string; cta: string }> =
             boxShadow: `0 24px 70px rgba(0,0,0,0.7), 0 0 54px rgba(183,156,255,${(0.32 + 0.14 * pulso).toFixed(2)})`,
           }}
         >
-          {/* Contenedor 9:16 exacto para que el logo </> de Leo quede alineado al píxel también en el cierre */}
           <div style={{ position: 'absolute', width: 888, height: 1579, left: '50%', top: '50%', transform: 'translate(-50%, -47%)' }}>
             <Img src={staticFile(IMG.base)} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover' }} />
             <LogoSudadera />
@@ -764,6 +1107,36 @@ const CierreComedia: React.FC<{ titulo: string; handle: string; cta: string }> =
             </g>
           ))}
         </svg>
+
+        {invitados.map((inv, idx) => {
+          const sInv = spring({ frame: Math.max(0, (local - 0.18 - idx * 0.12) * fps), fps, config: { damping: 12, stiffness: 180 } });
+          const color = CARAS[inv].color;
+          const esIzq = idx === 0;
+          return (
+            <div
+              key={inv}
+              style={{
+                position: 'absolute',
+                bottom: -24,
+                ...(esIzq ? { left: -24 } : { right: -24 }),
+                width: 210,
+                height: 210,
+                borderRadius: '50%',
+                overflow: 'hidden',
+                border: `5px solid ${color}`,
+                background: '#121024',
+                boxShadow: `0 14px 32px rgba(0,0,0,0.65), 0 0 26px ${color}66`,
+                transform: `scale(${(0.5 + 0.5 * sInv).toFixed(4)}) translateY(${(Math.sin(local * 3.1 + idx * 2) * 5).toFixed(1)}px)`,
+                opacity: Math.min(1, sInv * 1.4),
+              }}
+            >
+              <Img
+                src={staticFile(IMG_INVITADO[inv])}
+                style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50% 34%', transform: 'scale(1.45)' }}
+              />
+            </div>
+          );
+        })}
       </div>
 
       <div
@@ -834,7 +1207,6 @@ export const ComediaVideo: React.FC<ComediaProps> = ({ guion, timing, marca }) =
   const frame = useCurrentFrame();
   const { durationInFrames } = useVideoConfig();
 
-  // Duración por bloque: incluye pausaAntes si la escena pide silencio cómico
   const escenas: EscenaComedia[] = [guion.gancho, ...guion.escenas];
   const duracionesAjustadas = timing.duraciones.map((d, i) => d + (i < escenas.length ? (escenas[i].pausaAntes ?? 0) : 0));
   const framesBloques = framesPorBloque(duracionesAjustadas);
@@ -847,6 +1219,23 @@ export const ComediaVideo: React.FC<ComediaProps> = ({ guion, timing, marca }) =
   });
 
   const conSonidos = Boolean(marca.sonidos && timing.conAudio);
+  const invitados = (['qa', 'cliente'] as const).filter(
+    (inv) => escenas.some((e) => e.hablante === inv) || guion.cierre.hablante === inv,
+  );
+
+  // Risas de público estilo sitcom a nivel composición para que fluyan limpias sobre los cortes sin cortarse en seco
+  const risas = conSonidos
+    ? secuencia.slice(0, escenas.length).flatMap(({ inicio: from, durF, i }) => {
+        const escena = escenas[i];
+        const tipo: RisaComedia | undefined = escena.risa ?? (escena.shock ? 'fuerte' : undefined);
+        if (!tipo) return [];
+        const spec = PISTA_RISA[tipo];
+        const durRisaF = Math.round(spec.seg * FPS);
+        // Entra justo al rematar la frase (~0.8 s antes del corte) y se atenúa suave sobre el inicio del siguiente turno
+        const startF = Math.max(0, from + durF - Math.round(0.8 * FPS));
+        return [{ key: `risa-${i}`, startF, durRisaF, src: spec.src, volMax: spec.vol }];
+      })
+    : [];
 
   return (
     <AbsoluteFill style={{ background: '#090814' }}>
@@ -859,7 +1248,12 @@ export const ComediaVideo: React.FC<ComediaProps> = ({ guion, timing, marca }) =
         if (esCierre) {
           return (
             <Sequence key={i} from={from} durationInFrames={durF}>
-              <CierreComedia titulo={guion.cierre.titulo || '¡SÍGUENOS!'} handle={marca.handle} cta={marca.ctaSecundario} />
+              <CierreComedia
+                titulo={guion.cierre.titulo || '¡SÍGUENOS!'}
+                handle={marca.handle}
+                cta={marca.ctaSecundario}
+                invitados={invitados}
+              />
               {audioSrc && <Audio src={audioSrc} />}
               {conSonidos && <Audio src={staticFile('sfx/pop.wav')} volume={0.35} />}
             </Sequence>
@@ -887,16 +1281,30 @@ export const ComediaVideo: React.FC<ComediaProps> = ({ guion, timing, marca }) =
               <TurnoOficina escena={escena} dur={durSeg} tGlobalInicio={tGlobalInicio} palabras={palabras} />
             )}
             {conSonidos && escena.plano === 'inserto' && <Audio src={staticFile('sfx/impacto.wav')} volume={0.45} />}
-            {conSonidos && escena.shock && (
-              <Sequence from={Math.max(0, Math.round((durSeg - (escena.pausaAntes ?? 0)) * 0.55 * FPS + pausaF))}>
-                <Audio src={staticFile('sfx/pop.wav')} volume={0.4} />
+            {conSonidos && (escena.shock || escena.chispas) && (
+              <Sequence from={escena.shock ? Math.max(0, Math.round((durSeg - (escena.pausaAntes ?? 0)) * 0.55 * FPS + pausaF)) : pausaF}>
+                <Audio src={staticFile('sfx/pop.wav')} volume={0.36} />
               </Sequence>
             )}
           </Sequence>
         );
       })}
 
-      {/* Barra de progreso discreta arriba */}
+      {/* Pistas de risas de público estilo sitcom con fade-in/out natural */}
+      {risas.map((r) => (
+        <Sequence key={r.key} from={r.startF} durationInFrames={r.durRisaF}>
+          <Audio
+            src={staticFile(r.src)}
+            volume={(f) =>
+              interpolate(f, [0, 6, Math.max(8, r.durRisaF - 22), r.durRisaF], [0, r.volMax, r.volMax * 0.85, 0], {
+                extrapolateLeft: 'clamp',
+                extrapolateRight: 'clamp',
+              })
+            }
+          />
+        </Sequence>
+      ))}
+
       <div
         style={{
           position: 'absolute',

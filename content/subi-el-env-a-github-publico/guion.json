@@ -1,0 +1,108 @@
+{
+  "canal": "comedia",
+  "slug": "subi-el-env-a-github-publico",
+  "tema": "El junior sube el archivo .env con las llaves de producción a un repositorio público de GitHub",
+  "gancho": {
+    "titulo": "¡Factura de 14 mil dólares!",
+    "narracion": "¡Carlos! Nos acaban de llegar catorce mil dólares de factura en la nube... y apenas pasaron cuatro minutos.",
+    "hablante": "junior",
+    "plano": "punch-junior",
+    "pose": "habla",
+    "sudor": true
+  },
+  "escenas": [
+    {
+      "titulo": "Doce usuarios",
+      "narracion": "¿Catorce mil dólares? Leo, si nuestra aplicación tiene doce usuarios y tres son mi mamá. ¿Qué hiciste ahora?",
+      "hablante": "pm",
+      "plano": "dos-izq",
+      "pose": "tablet",
+      "pose2": "senala"
+    },
+    {
+      "titulo": "Se me fue el .env",
+      "narracion": "Solo subí mi avance a GitHub para pedirle ayuda a un foro... y bueno, se me fue el archivo punto env con las llaves de producción.",
+      "hablante": "junior",
+      "plano": "close-junior",
+      "pose": "dedos",
+      "sudor": true
+    },
+    {
+      "titulo": "Pánico corporativo",
+      "narracion": "¿Subiste las contraseñas a un repositorio público? ¡Bórralo ya, Leo, antes de que alguien las vea!",
+      "hablante": "pm",
+      "plano": "close-pm",
+      "pose": "tablet",
+      "pose2": "senala"
+    },
+    {
+      "titulo": "El commit salvador",
+      "narracion": "¡Tranquilo, jefe, ya lo arreglé! Borré el archivo, hice otro commit que dice ups perdón y lo volví a subir.",
+      "hablante": "junior",
+      "plano": "close-junior",
+      "pose": "habla",
+      "sudor": true
+    },
+    {
+      "titulo": "El historial no perdona",
+      "narracion": "Felicidades, muchacho. Acabas de ponerle un letrero de neón al historial de Git. Ya tenemos cuatrocientas tarjetas gráficas minando cripto a nuestro nombre.",
+      "hablante": "senior",
+      "plano": "inserto",
+      "inserto": {
+        "titulo": "AWS BILL: $14,820",
+        "subtitulo": ".ENV PUBLICO EN GITHUB",
+        "comando": "git commit -m \"ups perdon\"",
+        "detalle": "412 GPUS MINANDO CRIPTO · ALERTA"
+      }
+    },
+    {
+      "titulo": "Diez segundos tarde",
+      "narracion": "¡Pero ya lo puse en privado! ¿A poco los bots revisan GitHub en menos de diez segundos?",
+      "hablante": "junior",
+      "plano": "close-junior",
+      "pose": "dedos",
+      "sudor": true
+    },
+    {
+      "titulo": "Finanzas en mayúsculas",
+      "narracion": "¡Me va a dar algo! Don Rafa, revoque esas llaves ya, que el director de finanzas me está escribiendo con pura mayúscula.",
+      "hablante": "pm",
+      "plano": "dos-der",
+      "pose": "senala"
+    },
+    {
+      "titulo": "Don Rafa resuelve",
+      "narracion": "Calma. Ya revoqué las credenciales, apagué los servidores y pedí el reembolso. Por hoy salvamos la empresa.",
+      "hablante": "senior",
+      "plano": "close-senior",
+      "pose": "cafe"
+    },
+    {
+      "titulo": "El remate",
+      "narracion": "Aunque la verdad... la tarjeta que estaba ligada a esa cuenta era la corporativa de Carlos. Suerte explicándolo.",
+      "hablante": "senior",
+      "plano": "general",
+      "pose": "cafe",
+      "pausaAntes": 0.75,
+      "shock": true
+    }
+  ],
+  "cierre": {
+    "titulo": "¡SÍGUENOS!",
+    "narracion": "¿Alguna vez subiste el punto env a GitHub? Confiesa en los comentarios y síguenos para más comedia dev.",
+    "hablante": "junior"
+  },
+  "descripcion": "Cuando el junior sube el archivo .env a un repo público de GitHub y cree que se arregla con otro commit... ¿Alguna vez te pasó algo así? Confiesa en los comentarios.",
+  "hashtags": [
+    "#programacion",
+    "#desarrolladores",
+    "#comedia",
+    "#devhumor",
+    "#github",
+    "#DevMorado"
+  ],
+  "portada": {
+    "titulo": "Subí el .env a GitHub",
+    "frase": "Y en 4 minutos nos cobraron $14,000"
+  }
+}

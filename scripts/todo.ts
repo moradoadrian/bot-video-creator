@@ -10,7 +10,9 @@ import { execFileSync } from 'node:child_process';
 import { RAIZ, slugify } from './lib';
 
 const args = process.argv.slice(2);
-const canal = args.filter((a) => a === '--canal=codigo' || a === '--canal=terror' || a === '--canal=oracion' || a === '--canal=comedia').slice(0, 1);
+const canal = args
+  .filter((a) => a === '--canal=codigo' || a === '--canal=terror' || a === '--canal=oracion' || a === '--canal=comedia' || a === '--canal=cerrajeria')
+  .slice(0, 1);
 const fecha = args.find((a) => a.startsWith('--fecha='));
 const esOracion = canal[0] === '--canal=oracion';
 const tema = args.filter((a) => !a.startsWith('--')).join(' ').trim();
@@ -32,4 +34,4 @@ if (canal[0] === '--canal=terror') correr('visuales-terror', slug);
 if (esOracion) correr('fondos-oracion', slug);
 correr('voz', slug);
 correr('render', slug);
-if (esOracion || canal[0] === '--canal=comedia') correr('portada', slug);
+if (esOracion || canal[0] === '--canal=comedia' || canal[0] === '--canal=cerrajeria') correr('portada', slug);

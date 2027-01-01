@@ -8,7 +8,7 @@ import { MAX_COLUMNAS_CONSOLA, inicioDePasos, medidasDepurador, tiemposDePasos }
 import { MAX_COLUMNAS_CONSOLA_ANIMACION, MAX_SALIDA_VISIBLE, medidasEditor } from '../src/medidas';
 import { clavesDe, momentosClave, tiemposFrase, ventanaImpacto } from '../src/momentos';
 import { MAX_CIFRA, textoCifra } from '../src/cifras';
-import { CAMARAS_TERROR, Canal, ESCENARIOS_TERROR, ESTILOS_TERROR, EVENTOS_TERROR, EscenaCodigo, Guion, GuionCodigo, GuionComedia, GuionOracion, GuionTerror, ICONOS, ICONOS_CODIGO, LUCES_TERROR, Marca, NIVELES_ALERTA, PERSONAJES_COMEDIA, PLANOS_COMEDIA, POSES_COMEDIA, PersonajeComedia, TIPOS_LINEA, TRANSICIONES_TOMA_TERROR, VEREDICTOS, Timing, Visual } from '../src/types';
+import { CAMARAS_TERROR, Canal, EMOCIONES_COMEDIA, ESCENARIOS_TERROR, ESTILOS_TERROR, EVENTOS_TERROR, EscenaCodigo, FASES_CILINDRO, Guion, GuionCerrajeria, GuionCodigo, GuionComedia, GuionOracion, GuionTerror, ICONOS, ICONOS_CODIGO, LUCES_TERROR, Marca, NIVELES_ALERTA, PERSONAJES_COMEDIA, PLANOS_COMEDIA, POSES_COMEDIA, PersonajeComedia, RISAS_COMEDIA, TIPOS_LINEA, TRANSICIONES_TOMA_TERROR, VEREDICTOS, Timing, Visual } from '../src/types';
 import { TEMATICAS } from '../src/tematica';
 import { calcularAnimacion, verificarAnimacion } from './animaciones';
 import { trazar } from './traza';
@@ -544,9 +544,13 @@ const EscenaComediaSchema = Bloque(40).extend({
   plano: z.enum(PLANOS_COMEDIA),
   pose: z.enum(POSES_COMEDIA).optional(),
   pose2: z.enum(POSES_COMEDIA).optional(),
+  emocion: z.enum(EMOCIONES_COMEDIA).optional(),
   pausaAntes: z.number().min(0).max(1.5).optional(),
   sudor: z.boolean().optional(),
   shock: z.boolean().optional(),
+  venita: z.boolean().optional(),
+  chispas: z.boolean().optional(),
+  risa: z.enum(RISAS_COMEDIA).optional(),
   inserto: InsertoComediaSchema.optional(),
 });
 
@@ -570,16 +574,161 @@ export const problemaDeLargoComedia = (g: GuionComedia): string | undefined => {
   return undefined;
 };
 
+const VisualCerrajeriaSchema = z.discriminatedUnion('tipo', [
+  z.object({
+    tipo: z.literal('cilindro'),
+    fase: z.enum(FASES_CILINDRO),
+    etiqueta: z.string().max(40).optional(),
+    alturas: z.array(z.number().min(0.2).max(0.85)).length(5).optional(),
+    claveAccion: z.string().min(1).optional(),
+    nota: z.string().max(70).optional(),
+  }),
+  z.object({
+    tipo: z.literal('pines'),
+    titulo: z.string().max(36).optional(),
+    items: z
+      .array(
+        z.object({
+          tipoPin: z.enum(['estandar', 'carrete', 'aserrado']),
+          nombre: z.string().min(1).max(24),
+          efecto: z.string().min(1).max(68),
+          clave: z.string().min(1).optional(),
+        }),
+      )
+      .min(2)
+      .max(3),
+  }),
+  z.object({
+    tipo: z.literal('tolerancias'),
+    titulo: z.string().max(36).optional(),
+    medida: z.string().min(1).max(16),
+    subtitulo: z.string().min(1).max(48),
+    comparacion: z.string().min(1).max(76),
+    combinaciones: z
+      .object({
+        valor: z.number().positive(),
+        sufijo: z.string().max(12).optional(),
+        etiqueta: z.string().min(1).max(34),
+        clave: z.string().min(1).optional(),
+      })
+      .optional(),
+    clave: z.string().min(1).optional(),
+  }),
+  z.object({
+    tipo: z.literal('historia'),
+    titulo: z.string().max(36).optional(),
+    hitos: z
+      .array(
+        z.object({
+          fecha: z.string().min(1).max(16),
+          titulo: z.string().min(1).max(32),
+          detalle: z.string().min(1).max(62),
+          clave: z.string().min(1).optional(),
+        }),
+      )
+      .min(2)
+      .max(4),
+    destacar: z.number().int().min(0).optional(),
+  }),
+  z.object({
+    tipo: z.literal('dato'),
+    valor: z.number().nonnegative(),
+    prefijo: z.string().max(4).optional(),
+    sufijo: z.string().max(14).optional(),
+    etiqueta: z.string().min(1).max(36),
+    detalle: z.string().min(1).max(80),
+    notaTecnica: z.string().max(64).optional(),
+    clave: z.string().min(1).optional(),
+  }),
+  z.object({
+    tipo: z.literal('comparativa'),
+    titulo: z.string().max(36).optional(),
+    lados: z.tuple([
+      z.object({
+        titulo: z.string().min(1).max(24),
+        subtitulo: z.string().min(1).max(36),
+        puntos: z.array(z.string().min(1).max(44)).min(2).max(4),
+        nivel: z.enum(['basico', 'avanzado']),
+        clave: z.string().min(1).optional(),
+      }),
+      z.object({
+        titulo: z.string().min(1).max(24),
+        subtitulo: z.string().min(1).max(36),
+        puntos: z.array(z.string().min(1).max(44)).min(2).max(4),
+        nivel: z.enum(['basico', 'avanzado']),
+        clave: z.string().min(1).optional(),
+      }),
+    ]),
+  }),
+]);
+
+const EscenaCerrajeriaSchema = Bloque(40).extend({
+  etiqueta: z.string().max(34).optional(),
+  visual: VisualCerrajeriaSchema,
+  impacto: ImpactoSchema.optional(),
+});
+
+export const GuionCerrajeriaSchema = z.object({
+  ...Comun,
+  canal: z.literal('cerrajeria'),
+  etiqueta: z.string().max(36).optional(),
+  gancho: EscenaCerrajeriaSchema,
+  escenas: z.array(EscenaCerrajeriaSchema).min(3).max(7),
+  portada: z.object({ titulo: z.string().max(40).optional(), frase: z.string().max(52).optional() }).optional(),
+});
+
+/** Largo de un video avanzado de cerrajería: 70–95 s (~185–250 palabras con ritmo técnico claro). */
+export const LARGO_CERRAJERIA = { objetivo: [185, 250] as const, min: 165, max: 270 };
+
+export const problemaDeLargoCerrajeria = (g: GuionCerrajeria): string | undefined => {
+  const n = palabrasNarracion(g);
+  const [min, max] = LARGO_CERRAJERIA.objetivo;
+  if (n > LARGO_CERRAJERIA.max) return `La narración suma ${n} palabras y debe estar entre ${min} y ${max}. Recorta detalles redundantes para mantener ritmo ágil.`;
+  if (n < LARGO_CERRAJERIA.min) return `La narración suma ${n} palabras y debe estar entre ${min} y ${max}. Profundiza un dato técnico o curioso para pasar del minuto.`;
+  return undefined;
+};
+
+export const verificarCerrajeria = (g: GuionCerrajeria): string[] => {
+  const avisos: string[] = [];
+  const bloques = [{ n: 'Gancho', ...g.gancho }, ...g.escenas.map((e, i) => ({ n: `Escena ${i + 1} (${e.titulo})`, ...e }))];
+  for (const b of bloques) {
+    if (b.impacto && !tiemposFrase(b.impacto.frase, b.narracion, 10)) {
+      avisos.push(`${b.n}: impacto.frase "${b.impacto.frase}" no aparece tal cual en la narración.`);
+    }
+    const v = b.visual;
+    const claves: string[] =
+      v.tipo === 'cilindro'
+        ? v.claveAccion ? [v.claveAccion] : []
+        : v.tipo === 'pines'
+          ? v.items.map((x) => x.clave).filter((x): x is string => Boolean(x))
+          : v.tipo === 'historia'
+            ? v.hitos.map((x) => x.clave).filter((x): x is string => Boolean(x))
+            : v.tipo === 'tolerancias'
+              ? [v.clave, v.combinaciones?.clave].filter((x): x is string => Boolean(x))
+              : v.tipo === 'dato'
+                ? v.clave ? [v.clave] : []
+                : v.lados.map((x) => x.clave).filter((x): x is string => Boolean(x));
+    if (claves.length) {
+      momentosClave(claves, b.narracion, 10).forEach((m, i) => {
+        if (!m.ok) avisos.push(`${b.n}: clave "${claves[i]}" no aparece en la narración (o está fuera de orden).`);
+      });
+    }
+  }
+  return avisos;
+};
+
 export const parsearGuion = (data: any): Guion =>
-  data?.canal === 'comedia'
-    ? GuionComediaSchema.parse(data)
-    : data?.canal === 'oracion'
-      ? GuionOracionSchema.parse(data)
-      : data?.canal === 'codigo'
-        ? GuionCodigoSchema.parse(data)
-        : data?.canal === 'terror'
-          ? GuionTerrorSchema.parse(data)
-          : GuionFiestasSchema.parse(data);
+  data?.canal === 'cerrajeria'
+    ? GuionCerrajeriaSchema.parse(data)
+    : data?.canal === 'comedia'
+      ? GuionComediaSchema.parse(data)
+      : data?.canal === 'oracion'
+        ? GuionOracionSchema.parse(data)
+        : data?.canal === 'codigo'
+          ? GuionCodigoSchema.parse(data)
+          : data?.canal === 'terror'
+            ? GuionTerrorSchema.parse(data)
+            : GuionFiestasSchema.parse(data);
 
 export const slugify = (s: string) =>
   s
@@ -597,7 +746,9 @@ export const leerGuion = (slug: string): Guion => {
 };
 
 export const canalDe = (g: Guion): Canal =>
-  g.canal === 'codigo' || g.canal === 'terror' || g.canal === 'oracion' || g.canal === 'comedia' ? g.canal : 'fiestas';
+  g.canal === 'codigo' || g.canal === 'terror' || g.canal === 'oracion' || g.canal === 'comedia' || g.canal === 'cerrajeria'
+    ? g.canal
+    : 'fiestas';
 
 const ARCHIVO_MARCA: Record<Canal, string> = {
   fiestas: 'marca.json',
@@ -605,6 +756,7 @@ const ARCHIVO_MARCA: Record<Canal, string> = {
   terror: 'marca-terror.json',
   oracion: 'marca-oracion.json',
   comedia: 'marca-comedia.json',
+  cerrajeria: 'marca-cerrajeria.json',
 };
 export const leerMarca = (canal: Canal): Marca => {
   const marca: Marca = JSON.parse(readFileSync(path.join(RAIZ, 'config', ARCHIVO_MARCA[canal]), 'utf8'));
@@ -624,16 +776,25 @@ export const COMPOSICION: Record<Canal, string> = {
   terror: 'TerrorVideo',
   oracion: 'OracionVideo',
   comedia: 'ComediaVideo',
+  cerrajeria: 'CerrajeriaVideo',
 };
 
-/** Voz de ElevenLabs por personaje de comedia (usa la propia si está en .env; si no, cae a la de código/general). */
+/** Voces premade de ElevenLabs para personajes invitados si no hay variable propia en .env. */
+const VOZ_INVITADO_DEFAULT: Partial<Record<PersonajeComedia, string>> = {
+  qa: 'cgSgspJ2msm6clMCkdW9', // Jessica (femenina expresiva)
+  cliente: 'iP95p4xoKVk53GoZ742B', // Chris (masculina entusiasta/corporativa)
+};
+
+/** Voz de ElevenLabs por personaje de comedia (usa la propia si está en .env; invitados tienen voz distinta por defecto). */
 export const vozDePersonaje = (
   personaje: PersonajeComedia,
   env: Record<string, string | undefined> = process.env,
 ): { id: string; propia: boolean } => {
-  const clave = personaje === 'junior' ? 'ELEVENLABS_VOICE_ID_JUNIOR' : personaje === 'pm' ? 'ELEVENLABS_VOICE_ID_PM' : 'ELEVENLABS_VOICE_ID_SENIOR';
+  const clave = `ELEVENLABS_VOICE_ID_${personaje.toUpperCase()}`;
   const propia = env[clave];
   if (propia) return { id: idDeVoz(propia), propia: true };
+  const invitado = VOZ_INVITADO_DEFAULT[personaje];
+  if (invitado) return { id: invitado, propia: false };
   return { id: vozDeCanal('codigo', env), propia: false };
 };
 
@@ -647,7 +808,13 @@ const idDeVoz = (v: string) => v.trim().replace(/[?#].*$/, '').replace(/\/+$/, '
  * - oracion: siempre ELEVENLABS_VOICE_ID_ORACION, una voz calmada distinta a la de DevMorado. Sin ella se detiene.
  * - fiestas: la general.
  */
+/** Voz premade de ElevenLabs para cerrajería (Brian: narrador documental grave, sereno y experto). */
+const VOZ_CERRAJERIA_DEFAULT = 'nPczCjzI2devNBz1zQrb';
+
 export const vozDeCanal = (canal: Canal, env: Record<string, string | undefined> = process.env) => {
+  if (canal === 'cerrajeria') {
+    return idDeVoz(env.ELEVENLABS_VOICE_ID_CERRAJERIA || VOZ_CERRAJERIA_DEFAULT);
+  }
   if (canal === 'oracion') {
     if (!env.ELEVENLABS_VOICE_ID_ORACION) throw new Error('Falta ELEVENLABS_VOICE_ID_ORACION en .env: las oraciones usan su propia voz, nunca la de DevMorado.');
     return idDeVoz(env.ELEVENLABS_VOICE_ID_ORACION);

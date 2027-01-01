@@ -1,0 +1,122 @@
+{
+  "canal": "comedia",
+  "slug": "demo-en-vivo-con-el-cliente",
+  "tema": "La demo en vivo con el cliente donde QA rompe la app en tres segundos y el cliente pide IA sin internet",
+  "gancho": {
+    "titulo": "¡Listos para la demo!",
+    "narracion": "¡Carlos! Ya quedó el sistema de registro. Lo probé diez veces, ni un solo error. ¡Estamos listos para la demo!",
+    "hablante": "junior",
+    "plano": "punch-junior",
+    "pose": "habla",
+    "emocion": "orgulloso"
+  },
+  "escenas": [
+    {
+      "titulo": "Dos minutos para salir",
+      "narracion": "¡Así me gusta, Leo! Don Beto entra en dos minutos. Sofía, dale el visto bueno rápido para salir hoy.",
+      "hablante": "pm",
+      "plano": "dos-izq",
+      "pose": "tablet",
+      "pose2": "senala",
+      "emocion": "feliz"
+    },
+    {
+      "titulo": "QA entra al ataque",
+      "narracion": "A ver... ¿qué pasa si en el campo de edad pongo un emoji de taco y presiono pagar quince veces seguidas?",
+      "hablante": "qa",
+      "plano": "close-qa",
+      "emocion": "sarcastico",
+      "chispas": true
+    },
+    {
+      "titulo": "Menos noventa y nueve mil",
+      "narracion": "¡Oye, Sofía, ningún usuario normal hace eso! Acabas de comprar menos noventa y nueve mil pesos en tacos.",
+      "hablante": "junior",
+      "plano": "inserto",
+      "emocion": "panico",
+      "inserto": {
+        "titulo": "UNCAUGHT ERROR",
+        "subtitulo": "NaN TACOS COBRADOS",
+        "comando": "edad = 'taco' * 15 -> -$99,999",
+        "detalle": "QA ROMPIO PRODUCCION EN 3 SEGUNDOS"
+      }
+    },
+    {
+      "titulo": "Experiencia de QA",
+      "narracion": "Ternurita. Llevo cinco años en pruebas y te apuesto mi café a que el cliente hace eso en tres segundos.",
+      "hablante": "qa",
+      "plano": "medium-qa",
+      "emocion": "sarcastico"
+    },
+    {
+      "titulo": "Se conecta Don Beto",
+      "narracion": "¡Buenas tardes, campeones! Ya me conecté. Se ve increíble... nomás un detallito chiquito antes de lanzar mañana.",
+      "hablante": "cliente",
+      "plano": "close-cliente",
+      "emocion": "feliz",
+      "chispas": true
+    },
+    {
+      "titulo": "Carlos promete todo",
+      "narracion": "Díganos, Don Beto, lo que usted mande. Si es algo sencillo nuestro equipo lo saca hoy mismo, ¿verdad muchachos?",
+      "hablante": "pm",
+      "plano": "close-pm",
+      "pose": "tablet",
+      "pose2": "senala",
+      "emocion": "enojado",
+      "venita": true
+    },
+    {
+      "titulo": "IA sin internet",
+      "narracion": "Súper fácil: que el botón piense con inteligencia artificial, mande facturas por WhatsApp y funcione sin internet. ¡Algo rapidito!",
+      "hablante": "cliente",
+      "plano": "medium-cliente",
+      "emocion": "feliz"
+    },
+    {
+      "titulo": "Ni el botón está centrado",
+      "narracion": "¿Sin internet con inteligencia artificial? Jefe, apenas logramos que el botón quedara centrado en celular.",
+      "hablante": "junior",
+      "plano": "close-junior",
+      "pose": "panico",
+      "emocion": "panico",
+      "sudor": true
+    },
+    {
+      "titulo": "Realidad de Don Rafa",
+      "narracion": "Con mucho gusto lo hacemos, Don Beto. Solo necesitamos seis meses más y el triple de presupuesto.",
+      "hablante": "senior",
+      "plano": "close-senior",
+      "pose": "cafe",
+      "emocion": "sarcastico"
+    },
+    {
+      "titulo": "El remate",
+      "narracion": "Ah, pero tranquilo... Carlos ya prometió que sale mañana temprano. Yo mañana pido vacaciones.",
+      "hablante": "senior",
+      "plano": "general",
+      "pose": "cafe",
+      "emocion": "sarcastico",
+      "pausaAntes": 0.75,
+      "shock": true
+    }
+  ],
+  "cierre": {
+    "titulo": "¡SÍGUENOS!",
+    "narracion": "¿Qué es lo más loco que te pidió un cliente o encontró QA? Cuéntanos y síguenos para más comedia dev.",
+    "hablante": "qa"
+  },
+  "descripcion": "Cuando jura el junior que ya quedó listo para la demo, QA lo rompe en 3 segundos con un emoji de taco y el cliente pide IA sin internet para mañana. ¿Qué es lo más absurdo que te ha pedido un cliente?",
+  "hashtags": [
+    "#programacion",
+    "#desarrolladores",
+    "#comedia",
+    "#devhumor",
+    "#qa",
+    "#DevMorado"
+  ],
+  "portada": {
+    "titulo": "Demo en vivo con el cliente",
+    "frase": "QA la rompió en 3 s y pidió IA sin internet"
+  }
+}

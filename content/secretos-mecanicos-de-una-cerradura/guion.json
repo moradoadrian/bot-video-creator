@@ -1,0 +1,141 @@
+{
+  "canal": "cerrajeria",
+  "slug": "secretos-mecanicos-de-una-cerradura",
+  "tema": "Los secretos mecánicos dentro de una cerradura moderna: de Egipto hace 4,000 años a la línea de corte, pines de seguridad y llaves maestras",
+  "etiqueta": "Cerrajería pro · Nivel avanzado",
+  "portada": {
+    "titulo": "Secretos de una cerradura",
+    "frase": "4,000 años de ingeniería en tu llave"
+  },
+  "gancho": {
+    "titulo": "Ingeniería oculta en tu llave",
+    "etiqueta": "Cerrajería avanzada",
+    "narracion": "Cada día giras una llave sin notar que adentro hay ingeniería de hace cuatro mil años, resortes ocultos y tolerancias más finas que un cabello humano.",
+    "visual": {
+      "tipo": "cilindro",
+      "fase": "reposo",
+      "etiqueta": "CORTE TRANSVERSAL · CILINDRO 5 PINES",
+      "alturas": [0.68, 0.36, 0.78, 0.44, 0.62],
+      "nota": "Sin la llave correcta, los contrapines bloquean el rotor."
+    }
+  },
+  "escenas": [
+    {
+      "titulo": "El secreto: la línea de corte",
+      "etiqueta": "Mecánica interna",
+      "narracion": "Dentro de un cilindro común hay cinco cámaras con resortes y pines divididos en dos: pines llave y contrapines. Al meter tu llave, cada diente los empuja hasta alinear todas las divisiones en la línea de corte, liberando el rotor.",
+      "visual": {
+        "tipo": "cilindro",
+        "fase": "llave",
+        "etiqueta": "SINCRONIZACIÓN EN LÍNEA DE CORTE",
+        "alturas": [0.68, 0.36, 0.78, 0.44, 0.62],
+        "claveAccion": "Al meter tu llave",
+        "nota": "Las 5 divisiones deben coincidir al milímetro para girar 90°."
+      }
+    },
+    {
+      "titulo": "Un invento de hace 4,000 años",
+      "etiqueta": "Dato histórico",
+      "narracion": "Dato curioso: aunque hoy parecen modernas, el principio de pines ocultos nació hace cuatro mil años en el Antiguo Egipto con cerraduras de madera. Recién en mil ochocientos sesenta y uno, Linus Yale patentó el cilindro plano que cambió el mundo.",
+      "visual": {
+        "tipo": "historia",
+        "titulo": "EVOLUCIÓN DEL CILINDRO DE PINES",
+        "destacar": 0,
+        "hitos": [
+          {
+            "fecha": "4000 a.C.",
+            "titulo": "Antiguo Egipto",
+            "detalle": "Cerraduras de madera con pines verticales ocultos.",
+            "clave": "Antiguo Egipto"
+          },
+          {
+            "fecha": "1861",
+            "titulo": "Linus Yale Jr.",
+            "detalle": "Patenta el cilindro compacto con llave plana dentada.",
+            "clave": "Linus Yale"
+          },
+          {
+            "fecha": "Hoy",
+            "titulo": "Alta seguridad",
+            "detalle": "Mismo principio con pines activos y tolerancias micro.",
+            "clave": "cambió el mundo"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Pines trampa: carrete y sierra",
+      "etiqueta": "Ingeniería defensiva",
+      "narracion": "Para frenar manipulaciones, los cilindros avanzados reemplazan pines estándar lisos por pines de seguridad. Los pines carrete, con cintura angosta, provocan un falso giro que traba el rotor; y los aserrados crean microclics falsos antes de la línea real.",
+      "visual": {
+        "tipo": "pines",
+        "titulo": "ANATOMÍA DE PINES DE SEGURIDAD",
+        "items": [
+          {
+            "tipoPin": "estandar",
+            "nombre": "Pin Estándar",
+            "efecto": "Cilindro liso básico; ofrece resistencia mínima.",
+            "clave": "pines estándar"
+          },
+          {
+            "tipoPin": "carrete",
+            "nombre": "Pin Carrete (Spool)",
+            "efecto": "Cintura estrecha que atrapa el rotor en un falso giro.",
+            "clave": "pines carrete"
+          },
+          {
+            "tipoPin": "aserrado",
+            "nombre": "Pin Aserrado",
+            "efecto": "Micro-ranuras que simulan clics antes de alinearse.",
+            "clave": "aserrados"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "El truco de la llave maestra",
+      "etiqueta": "Amaestramiento",
+      "narracion": "¿Cómo logra la llave maestra de un hotel abrir cientos de cuartos distintos? El secreto es una minúscula pieza extra llamada lenteja maestra: parte cada pin en tres y crea dos líneas de corte independientes en el mismo cilindro.",
+      "visual": {
+        "tipo": "cilindro",
+        "fase": "maestra",
+        "etiqueta": "AMAESTRAMIENTO · PIN EN 3 PIEZAS",
+        "alturas": [0.72, 0.42, 0.8, 0.48, 0.66],
+        "claveAccion": "lenteja maestra",
+        "nota": "Cada lenteja (wafer) añade una segunda altura válida de apertura."
+      }
+    },
+    {
+      "titulo": "Tolerancias de 0.05 milímetros",
+      "etiqueta": "Micro-metrología",
+      "narracion": "Un cilindro de precisión trabaja con tolerancias cercanas a cinco centésimas de milímetro, más delgadas que un cabello humano. Y con cinco pines de diez alturas, existen hasta cien mil combinaciones teóricas para tu puerta.",
+      "visual": {
+        "tipo": "tolerancias",
+        "titulo": "PRECISIÓN MECÁNICA REAL",
+        "medida": "0.05 mm",
+        "subtitulo": "50 micras de margen interno",
+        "comparacion": "Más fino que un cabello humano (~0.08 mm). Menor holgura = mayor seguridad.",
+        "clave": "cinco centésimas",
+        "combinaciones": {
+          "valor": 100000,
+          "sufijo": "+",
+          "etiqueta": "Combinaciones teóricas (10⁵)",
+          "clave": "cien mil"
+        }
+      }
+    }
+  ],
+  "cierre": {
+    "titulo": "¿Qué mecanismo abrimos?",
+    "narracion": "¿Qué mecanismo quieres ver por dentro en el próximo episodio: cerraduras de discos, cajas fuertes mecánicas o llaves magnéticas? Comenta y síguenos para aprender cerrajería avanzada."
+  },
+  "descripcion": "Estrenamos sección de Cerrajería Avanzada. Descubre qué pasa dentro de tu cerradura cada vez que giras la llave: la línea de corte, su origen de hace 4,000 años en Egipto, cómo te protegen los pines carrete y aserrados, el truco de la lenteja maestra y tolerancias de 0.05 mm. ¿Qué mecanismo quieres que diseccionemos en el siguiente episodio?",
+  "hashtags": [
+    "#cerrajeria",
+    "#ingenieria",
+    "#cerraduras",
+    "#mecanica",
+    "#datoscuriosos",
+    "#aprendizaje"
+  ]
+}

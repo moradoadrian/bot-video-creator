@@ -1,0 +1,1128 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    7.97,
+    13.17,
+    10.84,
+    12.59,
+    13.79,
+    10.19,
+    10.27
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "¿Grok",
+        "inicio": 0,
+        "fin": 0.4
+      },
+      {
+        "texto": "aprendió",
+        "inicio": 0.48,
+        "fin": 0.8
+      },
+      {
+        "texto": "a",
+        "inicio": 0.84,
+        "fin": 0.88
+      },
+      {
+        "texto": "programar",
+        "inicio": 1.04,
+        "fin": 1.36
+      },
+      {
+        "texto": "copiando",
+        "inicio": 1.44,
+        "fin": 1.92
+      },
+      {
+        "texto": "las",
+        "inicio": 2,
+        "fin": 2.08
+      },
+      {
+        "texto": "respuestas",
+        "inicio": 2.2,
+        "fin": 2.56
+      },
+      {
+        "texto": "de",
+        "inicio": 2.6,
+        "fin": 2.64
+      },
+      {
+        "texto": "Claude?",
+        "inicio": 2.72,
+        "fin": 3.6
+      },
+      {
+        "texto": "Elon",
+        "inicio": 3.68,
+        "fin": 3.84
+      },
+      {
+        "texto": "Musk",
+        "inicio": 3.92,
+        "fin": 4.32
+      },
+      {
+        "texto": "dijo",
+        "inicio": 4.4,
+        "fin": 4.56
+      },
+      {
+        "texto": "que",
+        "inicio": 4.64,
+        "fin": 4.72
+      },
+      {
+        "texto": "fue",
+        "inicio": 4.747,
+        "fin": 4.8
+      },
+      {
+        "texto": "una",
+        "inicio": 4.88,
+        "fin": 4.96
+      },
+      {
+        "texto": "cantidad",
+        "inicio": 5.04,
+        "fin": 5.44
+      },
+      {
+        "texto": "microscópica,",
+        "inicio": 5.52,
+        "fin": 6.72
+      },
+      {
+        "texto": "pero",
+        "inicio": 6.8,
+        "fin": 7.04
+      },
+      {
+        "texto": "no",
+        "inicio": 7.2,
+        "fin": 7.28
+      },
+      {
+        "texto": "lo",
+        "inicio": 7.36,
+        "fin": 7.4
+      },
+      {
+        "texto": "negó.",
+        "inicio": 7.44,
+        "fin": 7.92
+      }
+    ],
+    [
+      {
+        "texto": "Según",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "el",
+        "inicio": 0.32,
+        "fin": 0.4
+      },
+      {
+        "texto": "New",
+        "inicio": 0.48,
+        "fin": 0.56
+      },
+      {
+        "texto": "York",
+        "inicio": 0.68,
+        "fin": 0.8
+      },
+      {
+        "texto": "Times,",
+        "inicio": 0.88,
+        "fin": 1.44
+      },
+      {
+        "texto": "en",
+        "inicio": 1.52,
+        "fin": 1.6
+      },
+      {
+        "texto": "un",
+        "inicio": 1.64,
+        "fin": 1.68
+      },
+      {
+        "texto": "reporte",
+        "inicio": 1.88,
+        "fin": 2.16
+      },
+      {
+        "texto": "del",
+        "inicio": 2.24,
+        "fin": 2.32
+      },
+      {
+        "texto": "treinta",
+        "inicio": 2.4,
+        "fin": 2.64
+      },
+      {
+        "texto": "de",
+        "inicio": 2.72,
+        "fin": 2.8
+      },
+      {
+        "texto": "diciembre",
+        "inicio": 2.84,
+        "fin": 3.36
+      },
+      {
+        "texto": "que",
+        "inicio": 3.44,
+        "fin": 3.52
+      },
+      {
+        "texto": "cita",
+        "inicio": 3.6,
+        "fin": 3.84
+      },
+      {
+        "texto": "a",
+        "inicio": 3.867,
+        "fin": 3.893
+      },
+      {
+        "texto": "empleados",
+        "inicio": 3.92,
+        "fin": 4.4
+      },
+      {
+        "texto": "actuales",
+        "inicio": 4.52,
+        "fin": 4.88
+      },
+      {
+        "texto": "y",
+        "inicio": 4.96,
+        "fin": 5.067
+      },
+      {
+        "texto": "anteriores,",
+        "inicio": 5.173,
+        "fin": 6.04
+      },
+      {
+        "texto": "ingenieros",
+        "inicio": 6.08,
+        "fin": 6.48
+      },
+      {
+        "texto": "de",
+        "inicio": 6.56,
+        "fin": 6.64
+      },
+      {
+        "texto": "SpaceX",
+        "inicio": 6.72,
+        "fin": 7.32
+      },
+      {
+        "texto": "compararon",
+        "inicio": 7.36,
+        "fin": 7.84
+      },
+      {
+        "texto": "por",
+        "inicio": 7.96,
+        "fin": 8.08
+      },
+      {
+        "texto": "más",
+        "inicio": 8.12,
+        "fin": 8.24
+      },
+      {
+        "texto": "de",
+        "inicio": 8.32,
+        "fin": 8.4
+      },
+      {
+        "texto": "un",
+        "inicio": 8.48,
+        "fin": 8.56
+      },
+      {
+        "texto": "año",
+        "inicio": 8.64,
+        "fin": 8.96
+      },
+      {
+        "texto": "a",
+        "inicio": 9.04,
+        "fin": 9.12
+      },
+      {
+        "texto": "Grok",
+        "inicio": 9.16,
+        "fin": 9.52
+      },
+      {
+        "texto": "con",
+        "inicio": 9.64,
+        "fin": 9.76
+      },
+      {
+        "texto": "Claude",
+        "inicio": 9.84,
+        "fin": 10.4
+      },
+      {
+        "texto": "y",
+        "inicio": 10.44,
+        "fin": 10.48
+      },
+      {
+        "texto": "metieron",
+        "inicio": 10.56,
+        "fin": 10.88
+      },
+      {
+        "texto": "sus",
+        "inicio": 10.96,
+        "fin": 11.04
+      },
+      {
+        "texto": "respuestas",
+        "inicio": 11.2,
+        "fin": 11.6
+      },
+      {
+        "texto": "en",
+        "inicio": 11.64,
+        "fin": 11.68
+      },
+      {
+        "texto": "su",
+        "inicio": 11.76,
+        "fin": 11.8
+      },
+      {
+        "texto": "entrenamiento.",
+        "inicio": 11.84,
+        "fin": 13.2
+      }
+    ],
+    [
+      {
+        "texto": "De",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "acuerdo",
+        "inicio": 0.16,
+        "fin": 0.4
+      },
+      {
+        "texto": "con",
+        "inicio": 0.48,
+        "fin": 0.56
+      },
+      {
+        "texto": "el",
+        "inicio": 0.64,
+        "fin": 0.72
+      },
+      {
+        "texto": "diario,",
+        "inicio": 0.8,
+        "fin": 1.4
+      },
+      {
+        "texto": "un",
+        "inicio": 1.44,
+        "fin": 1.52
+      },
+      {
+        "texto": "proyecto",
+        "inicio": 1.6,
+        "fin": 1.92
+      },
+      {
+        "texto": "buscaba",
+        "inicio": 2.04,
+        "fin": 2.32
+      },
+      {
+        "texto": "juntar",
+        "inicio": 2.4,
+        "fin": 2.88
+      },
+      {
+        "texto": "un",
+        "inicio": 2.96,
+        "fin": 3.04
+      },
+      {
+        "texto": "millón",
+        "inicio": 3.16,
+        "fin": 3.36
+      },
+      {
+        "texto": "de",
+        "inicio": 3.4,
+        "fin": 3.44
+      },
+      {
+        "texto": "ejemplos",
+        "inicio": 3.52,
+        "fin": 3.84
+      },
+      {
+        "texto": "de",
+        "inicio": 3.92,
+        "fin": 4
+      },
+      {
+        "texto": "Claude",
+        "inicio": 4.12,
+        "fin": 4.48
+      },
+      {
+        "texto": "resolviendo",
+        "inicio": 4.6,
+        "fin": 5.04
+      },
+      {
+        "texto": "tareas",
+        "inicio": 5.08,
+        "fin": 5.36
+      },
+      {
+        "texto": "de",
+        "inicio": 5.4,
+        "fin": 5.44
+      },
+      {
+        "texto": "programación",
+        "inicio": 5.52,
+        "fin": 6.24
+      },
+      {
+        "texto": "para",
+        "inicio": 6.32,
+        "fin": 6.4
+      },
+      {
+        "texto": "mejorar",
+        "inicio": 6.48,
+        "fin": 6.8
+      },
+      {
+        "texto": "a",
+        "inicio": 6.84,
+        "fin": 6.88
+      },
+      {
+        "texto": "Grok,",
+        "inicio": 6.96,
+        "fin": 7.72
+      },
+      {
+        "texto": "aunque",
+        "inicio": 7.76,
+        "fin": 8.08
+      },
+      {
+        "texto": "finalmente",
+        "inicio": 8.16,
+        "fin": 8.64
+      },
+      {
+        "texto": "se",
+        "inicio": 8.68,
+        "fin": 8.72
+      },
+      {
+        "texto": "detuvo",
+        "inicio": 8.8,
+        "fin": 9.2
+      },
+      {
+        "texto": "en",
+        "inicio": 9.28,
+        "fin": 9.36
+      },
+      {
+        "texto": "unos",
+        "inicio": 9.48,
+        "fin": 9.6
+      },
+      {
+        "texto": "cien",
+        "inicio": 9.64,
+        "fin": 9.76
+      },
+      {
+        "texto": "mil.",
+        "inicio": 9.84,
+        "fin": 10.88
+      }
+    ],
+    [
+      {
+        "texto": "En",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "inteligencia",
+        "inicio": 0.16,
+        "fin": 0.64
+      },
+      {
+        "texto": "artificial",
+        "inicio": 0.72,
+        "fin": 1.36
+      },
+      {
+        "texto": "eso",
+        "inicio": 1.44,
+        "fin": 1.6
+      },
+      {
+        "texto": "se",
+        "inicio": 1.68,
+        "fin": 1.76
+      },
+      {
+        "texto": "llama",
+        "inicio": 1.84,
+        "fin": 2.24
+      },
+      {
+        "texto": "destilación:",
+        "inicio": 2.4,
+        "fin": 3.84
+      },
+      {
+        "texto": "tomar",
+        "inicio": 3.92,
+        "fin": 4.08
+      },
+      {
+        "texto": "las",
+        "inicio": 4.12,
+        "fin": 4.16
+      },
+      {
+        "texto": "salidas",
+        "inicio": 4.24,
+        "fin": 4.64
+      },
+      {
+        "texto": "de",
+        "inicio": 4.68,
+        "fin": 4.72
+      },
+      {
+        "texto": "un",
+        "inicio": 4.76,
+        "fin": 4.8
+      },
+      {
+        "texto": "modelo",
+        "inicio": 4.96,
+        "fin": 5.12
+      },
+      {
+        "texto": "rival",
+        "inicio": 5.2,
+        "fin": 5.6
+      },
+      {
+        "texto": "para",
+        "inicio": 5.68,
+        "fin": 5.76
+      },
+      {
+        "texto": "entrenar",
+        "inicio": 5.84,
+        "fin": 6.16
+      },
+      {
+        "texto": "al",
+        "inicio": 6.24,
+        "fin": 6.32
+      },
+      {
+        "texto": "tuyo.",
+        "inicio": 6.36,
+        "fin": 7.32
+      },
+      {
+        "texto": "Y",
+        "inicio": 7.36,
+        "fin": 7.4
+      },
+      {
+        "texto": "los",
+        "inicio": 7.44,
+        "fin": 7.52
+      },
+      {
+        "texto": "términos",
+        "inicio": 7.6,
+        "fin": 7.92
+      },
+      {
+        "texto": "de",
+        "inicio": 7.96,
+        "fin": 8
+      },
+      {
+        "texto": "Anthropic",
+        "inicio": 8.08,
+        "fin": 8.56
+      },
+      {
+        "texto": "prohíben",
+        "inicio": 8.68,
+        "fin": 9.04
+      },
+      {
+        "texto": "hacerlo",
+        "inicio": 9.147,
+        "fin": 9.44
+      },
+      {
+        "texto": "para",
+        "inicio": 9.52,
+        "fin": 9.6
+      },
+      {
+        "texto": "un",
+        "inicio": 9.68,
+        "fin": 9.76
+      },
+      {
+        "texto": "competidor",
+        "inicio": 9.92,
+        "fin": 10.4
+      },
+      {
+        "texto": "sin",
+        "inicio": 10.48,
+        "fin": 10.64
+      },
+      {
+        "texto": "autorización",
+        "inicio": 10.8,
+        "fin": 11.28
+      },
+      {
+        "texto": "expresa.",
+        "inicio": 11.36,
+        "fin": 12.64
+      }
+    ],
+    [
+      {
+        "texto": "Elon",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "Musk",
+        "inicio": 0.32,
+        "fin": 0.72
+      },
+      {
+        "texto": "respondió",
+        "inicio": 0.92,
+        "fin": 1.2
+      },
+      {
+        "texto": "ayer",
+        "inicio": 1.32,
+        "fin": 1.44
+      },
+      {
+        "texto": "en",
+        "inicio": 1.52,
+        "fin": 1.6
+      },
+      {
+        "texto": "X",
+        "inicio": 2,
+        "fin": 2.08
+      },
+      {
+        "texto": "sin",
+        "inicio": 2.16,
+        "fin": 2.24
+      },
+      {
+        "texto": "negarlo.",
+        "inicio": 2.32,
+        "fin": 3.32
+      },
+      {
+        "texto": "Dijo",
+        "inicio": 3.36,
+        "fin": 3.6
+      },
+      {
+        "texto": "que",
+        "inicio": 3.64,
+        "fin": 3.68
+      },
+      {
+        "texto": "esos",
+        "inicio": 3.76,
+        "fin": 3.92
+      },
+      {
+        "texto": "ejemplos",
+        "inicio": 4,
+        "fin": 4.4
+      },
+      {
+        "texto": "son",
+        "inicio": 4.48,
+        "fin": 4.72
+      },
+      {
+        "texto": "microscópicos",
+        "inicio": 4.92,
+        "fin": 5.76
+      },
+      {
+        "texto": "frente",
+        "inicio": 5.84,
+        "fin": 6.08
+      },
+      {
+        "texto": "a",
+        "inicio": 6.12,
+        "fin": 6.16
+      },
+      {
+        "texto": "los",
+        "inicio": 6.24,
+        "fin": 6.32
+      },
+      {
+        "texto": "ciento",
+        "inicio": 6.4,
+        "fin": 6.8
+      },
+      {
+        "texto": "treinta",
+        "inicio": 6.88,
+        "fin": 7.28
+      },
+      {
+        "texto": "billones",
+        "inicio": 7.36,
+        "fin": 7.92
+      },
+      {
+        "texto": "de",
+        "inicio": 8,
+        "fin": 8.08
+      },
+      {
+        "texto": "tokens",
+        "inicio": 8.32,
+        "fin": 8.56
+      },
+      {
+        "texto": "con",
+        "inicio": 8.6,
+        "fin": 8.64
+      },
+      {
+        "texto": "los",
+        "inicio": 8.72,
+        "fin": 8.8
+      },
+      {
+        "texto": "que",
+        "inicio": 8.88,
+        "fin": 8.933
+      },
+      {
+        "texto": "entrena",
+        "inicio": 8.987,
+        "fin": 9.28
+      },
+      {
+        "texto": "Grok,",
+        "inicio": 9.36,
+        "fin": 10.04
+      },
+      {
+        "texto": "y",
+        "inicio": 10.08,
+        "fin": 10.16
+      },
+      {
+        "texto": "que",
+        "inicio": 10.28,
+        "fin": 10.4
+      },
+      {
+        "texto": "él",
+        "inicio": 10.48,
+        "fin": 10.64
+      },
+      {
+        "texto": "cortó",
+        "inicio": 10.68,
+        "fin": 10.907
+      },
+      {
+        "texto": "el",
+        "inicio": 10.933,
+        "fin": 10.96
+      },
+      {
+        "texto": "acceso",
+        "inicio": 11.04,
+        "fin": 11.36
+      },
+      {
+        "texto": "a",
+        "inicio": 11.4,
+        "fin": 11.44
+      },
+      {
+        "texto": "Claude",
+        "inicio": 11.52,
+        "fin": 11.84
+      },
+      {
+        "texto": "por",
+        "inicio": 11.92,
+        "fin": 12
+      },
+      {
+        "texto": "una",
+        "inicio": 12.08,
+        "fin": 12.16
+      },
+      {
+        "texto": "disputa",
+        "inicio": 12.28,
+        "fin": 12.64
+      },
+      {
+        "texto": "de",
+        "inicio": 12.72,
+        "fin": 12.8
+      },
+      {
+        "texto": "datos.",
+        "inicio": 13.28,
+        "fin": 13.84
+      }
+    ],
+    [
+      {
+        "texto": "Ojo:",
+        "inicio": 0,
+        "fin": 0.56
+      },
+      {
+        "texto": "según",
+        "inicio": 0.64,
+        "fin": 0.88
+      },
+      {
+        "texto": "Musk,",
+        "inicio": 0.92,
+        "fin": 1.44
+      },
+      {
+        "texto": "él",
+        "inicio": 1.52,
+        "fin": 1.76
+      },
+      {
+        "texto": "fue",
+        "inicio": 1.813,
+        "fin": 1.92
+      },
+      {
+        "texto": "quien",
+        "inicio": 1.96,
+        "fin": 2.08
+      },
+      {
+        "texto": "cortó",
+        "inicio": 2.12,
+        "fin": 2.347
+      },
+      {
+        "texto": "el",
+        "inicio": 2.373,
+        "fin": 2.4
+      },
+      {
+        "texto": "acceso",
+        "inicio": 2.48,
+        "fin": 2.96
+      },
+      {
+        "texto": "y",
+        "inicio": 3.04,
+        "fin": 3.2
+      },
+      {
+        "texto": "no",
+        "inicio": 3.28,
+        "fin": 3.36
+      },
+      {
+        "texto": "Anthropic.",
+        "inicio": 3.44,
+        "fin": 4.48
+      },
+      {
+        "texto": "Por",
+        "inicio": 4.52,
+        "fin": 4.56
+      },
+      {
+        "texto": "su",
+        "inicio": 4.64,
+        "fin": 4.72
+      },
+      {
+        "texto": "parte,",
+        "inicio": 4.84,
+        "fin": 5.173
+      },
+      {
+        "texto": "Anthropic",
+        "inicio": 5.227,
+        "fin": 5.6
+      },
+      {
+        "texto": "todavía",
+        "inicio": 5.68,
+        "fin": 6.08
+      },
+      {
+        "texto": "no",
+        "inicio": 6.12,
+        "fin": 6.16
+      },
+      {
+        "texto": "ha",
+        "inicio": 6.2,
+        "fin": 6.24
+      },
+      {
+        "texto": "hecho",
+        "inicio": 6.28,
+        "fin": 6.48
+      },
+      {
+        "texto": "comentarios",
+        "inicio": 6.52,
+        "fin": 6.88
+      },
+      {
+        "texto": "oficiales,",
+        "inicio": 6.96,
+        "fin": 7.72
+      },
+      {
+        "texto": "así",
+        "inicio": 7.76,
+        "fin": 8
+      },
+      {
+        "texto": "que",
+        "inicio": 8.12,
+        "fin": 8.24
+      },
+      {
+        "texto": "la",
+        "inicio": 8.32,
+        "fin": 8.4
+      },
+      {
+        "texto": "versión",
+        "inicio": 8.52,
+        "fin": 8.8
+      },
+      {
+        "texto": "sigue",
+        "inicio": 8.88,
+        "fin": 8.987
+      },
+      {
+        "texto": "en",
+        "inicio": 9.013,
+        "fin": 9.04
+      },
+      {
+        "texto": "disputa.",
+        "inicio": 9.12,
+        "fin": 10.24
+      }
+    ],
+    [
+      {
+        "texto": "¿Crees",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "que",
+        "inicio": 0.32,
+        "fin": 0.36
+      },
+      {
+        "texto": "entrenar",
+        "inicio": 0.4,
+        "fin": 0.8
+      },
+      {
+        "texto": "una",
+        "inicio": 0.88,
+        "fin": 1.04
+      },
+      {
+        "texto": "IA",
+        "inicio": 1.12,
+        "fin": 1.44
+      },
+      {
+        "texto": "con",
+        "inicio": 1.52,
+        "fin": 1.6
+      },
+      {
+        "texto": "respuestas",
+        "inicio": 1.68,
+        "fin": 2.16
+      },
+      {
+        "texto": "de",
+        "inicio": 2.2,
+        "fin": 2.24
+      },
+      {
+        "texto": "la",
+        "inicio": 2.28,
+        "fin": 2.32
+      },
+      {
+        "texto": "competencia",
+        "inicio": 2.4,
+        "fin": 3.12
+      },
+      {
+        "texto": "es",
+        "inicio": 3.2,
+        "fin": 3.44
+      },
+      {
+        "texto": "trampa",
+        "inicio": 3.52,
+        "fin": 4.16
+      },
+      {
+        "texto": "o",
+        "inicio": 4.24,
+        "fin": 4.56
+      },
+      {
+        "texto": "ya",
+        "inicio": 4.64,
+        "fin": 4.8
+      },
+      {
+        "texto": "todos",
+        "inicio": 4.92,
+        "fin": 5.04
+      },
+      {
+        "texto": "lo",
+        "inicio": 5.12,
+        "fin": 5.2
+      },
+      {
+        "texto": "hacen?",
+        "inicio": 5.307,
+        "fin": 6
+      },
+      {
+        "texto": "Te",
+        "inicio": 6.04,
+        "fin": 6.08
+      },
+      {
+        "texto": "leo",
+        "inicio": 6.16,
+        "fin": 6.24
+      },
+      {
+        "texto": "en",
+        "inicio": 6.267,
+        "fin": 6.293
+      },
+      {
+        "texto": "los",
+        "inicio": 6.32,
+        "fin": 6.4
+      },
+      {
+        "texto": "comentarios.",
+        "inicio": 6.48,
+        "fin": 7.467
+      },
+      {
+        "texto": "Soy",
+        "inicio": 7.493,
+        "fin": 7.6
+      },
+      {
+        "texto": "DevMorado,",
+        "inicio": 7.68,
+        "fin": 8.48
+      },
+      {
+        "texto": "síguenos",
+        "inicio": 8.52,
+        "fin": 8.96
+      },
+      {
+        "texto": "para",
+        "inicio": 9.08,
+        "fin": 9.2
+      },
+      {
+        "texto": "más",
+        "inicio": 9.24,
+        "fin": 9.36
+      },
+      {
+        "texto": "noticias",
+        "inicio": 9.44,
+        "fin": 9.84
+      },
+      {
+        "texto": "tech.",
+        "inicio": 9.96,
+        "fin": 10.32
+      }
+    ]
+  ]
+}

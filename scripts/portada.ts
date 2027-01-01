@@ -13,8 +13,14 @@ async function main() {
   const slug = process.argv[2];
   if (!slug) throw new Error('Uso: npm run portada -- <slug>');
   const guion = leerGuion(slug);
-  if (guion.canal !== 'codigo' && guion.canal !== 'terror' && guion.canal !== 'oracion' && guion.canal !== 'comedia') {
-    throw new Error('La portada automática existe para los canales código, terror, oración y comedia.');
+  if (
+    guion.canal !== 'codigo' &&
+    guion.canal !== 'terror' &&
+    guion.canal !== 'oracion' &&
+    guion.canal !== 'comedia' &&
+    guion.canal !== 'cerrajeria'
+  ) {
+    throw new Error('La portada automática existe para los canales código, terror, oración, comedia y cerrajería.');
   }
   const id =
     guion.canal === 'terror'
@@ -23,7 +29,9 @@ async function main() {
         ? 'PortadaOracion'
         : guion.canal === 'comedia'
           ? 'PortadaComedia'
-          : 'Portada';
+          : guion.canal === 'cerrajeria'
+            ? 'PortadaCerrajeria'
+            : 'Portada';
   const inputProps = { guion, marca: leerMarca(guion.canal) } as Record<string, unknown>;
 
   const serveUrl = await bundle({ entryPoint: path.join(RAIZ, 'src', 'index.ts'), publicDir: path.join(RAIZ, 'public') });

@@ -1,0 +1,1143 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    7,
+    6.35,
+    7.97,
+    5.56,
+    6.61,
+    8.44,
+    6.03,
+    6.19,
+    7.39,
+    5.88,
+    6.35,
+    6.35
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "¡Leo,",
+        "inicio": 0,
+        "fin": 0.64
+      },
+      {
+        "texto": "feliz",
+        "inicio": 0.72,
+        "fin": 1.04
+      },
+      {
+        "texto": "Año",
+        "inicio": 1.12,
+        "fin": 1.28
+      },
+      {
+        "texto": "Nuevo!",
+        "inicio": 1.36,
+        "fin": 2
+      },
+      {
+        "texto": "Te",
+        "inicio": 2.04,
+        "fin": 2.08
+      },
+      {
+        "texto": "toca",
+        "inicio": 2.16,
+        "fin": 2.32
+      },
+      {
+        "texto": "guardia",
+        "inicio": 2.4,
+        "fin": 2.8
+      },
+      {
+        "texto": "hoy",
+        "inicio": 2.84,
+        "fin": 2.96
+      },
+      {
+        "texto": "treinta",
+        "inicio": 3.04,
+        "fin": 3.28
+      },
+      {
+        "texto": "y",
+        "inicio": 3.36,
+        "fin": 3.44
+      },
+      {
+        "texto": "uno.",
+        "inicio": 3.52,
+        "fin": 4
+      },
+      {
+        "texto": "Tranquilo,",
+        "inicio": 4.04,
+        "fin": 4.88
+      },
+      {
+        "texto": "nadie",
+        "inicio": 4.96,
+        "fin": 5.2
+      },
+      {
+        "texto": "usa",
+        "inicio": 5.28,
+        "fin": 5.44
+      },
+      {
+        "texto": "la",
+        "inicio": 5.48,
+        "fin": 5.52
+      },
+      {
+        "texto": "aplicación",
+        "inicio": 5.6,
+        "fin": 6.08
+      },
+      {
+        "texto": "a",
+        "inicio": 6.107,
+        "fin": 6.133
+      },
+      {
+        "texto": "medianoche.",
+        "inicio": 6.16,
+        "fin": 7.04
+      }
+    ],
+    [
+      {
+        "texto": "Pero",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "jefe,",
+        "inicio": 0.32,
+        "fin": 0.96
+      },
+      {
+        "texto": "ya",
+        "inicio": 1.04,
+        "fin": 1.12
+      },
+      {
+        "texto": "tengo",
+        "inicio": 1.2,
+        "fin": 1.44
+      },
+      {
+        "texto": "mis",
+        "inicio": 1.56,
+        "fin": 1.68
+      },
+      {
+        "texto": "uvas",
+        "inicio": 1.72,
+        "fin": 1.92
+      },
+      {
+        "texto": "listas...",
+        "inicio": 2.08,
+        "fin": 2.88
+      },
+      {
+        "texto": "y",
+        "inicio": 2.92,
+        "fin": 2.96
+      },
+      {
+        "texto": "usted",
+        "inicio": 3.04,
+        "fin": 3.36
+      },
+      {
+        "texto": "dijo",
+        "inicio": 3.4,
+        "fin": 3.6
+      },
+      {
+        "texto": "lo",
+        "inicio": 3.68,
+        "fin": 3.76
+      },
+      {
+        "texto": "mismo",
+        "inicio": 3.84,
+        "fin": 4
+      },
+      {
+        "texto": "el",
+        "inicio": 4.04,
+        "fin": 4.08
+      },
+      {
+        "texto": "viernes",
+        "inicio": 4.16,
+        "fin": 4.48
+      },
+      {
+        "texto": "pasado",
+        "inicio": 4.56,
+        "fin": 4.96
+      },
+      {
+        "texto": "y",
+        "inicio": 5.04,
+        "fin": 5.12
+      },
+      {
+        "texto": "se",
+        "inicio": 5.2,
+        "fin": 5.36
+      },
+      {
+        "texto": "cayó",
+        "inicio": 5.4,
+        "fin": 5.68
+      },
+      {
+        "texto": "todo.",
+        "inicio": 5.76,
+        "fin": 6.4
+      }
+    ],
+    [
+      {
+        "texto": "Suerte,",
+        "inicio": 0,
+        "fin": 0.507
+      },
+      {
+        "texto": "Leo.",
+        "inicio": 0.613,
+        "fin": 0.8
+      },
+      {
+        "texto": "Solo",
+        "inicio": 1.12,
+        "fin": 1.28
+      },
+      {
+        "texto": "recuerda",
+        "inicio": 1.36,
+        "fin": 1.84
+      },
+      {
+        "texto": "que",
+        "inicio": 1.92,
+        "fin": 2
+      },
+      {
+        "texto": "alguien",
+        "inicio": 2.16,
+        "fin": 2.56
+      },
+      {
+        "texto": "dejó",
+        "inicio": 2.64,
+        "fin": 2.8
+      },
+      {
+        "texto": "el",
+        "inicio": 2.84,
+        "fin": 2.88
+      },
+      {
+        "texto": "año",
+        "inicio": 2.96,
+        "fin": 3.12
+      },
+      {
+        "texto": "dos",
+        "inicio": 3.2,
+        "fin": 3.28
+      },
+      {
+        "texto": "mil",
+        "inicio": 3.44,
+        "fin": 3.52
+      },
+      {
+        "texto": "veintiséis",
+        "inicio": 3.6,
+        "fin": 4.08
+      },
+      {
+        "texto": "fijo",
+        "inicio": 4.4,
+        "fin": 4.72
+      },
+      {
+        "texto": "en",
+        "inicio": 4.76,
+        "fin": 4.8
+      },
+      {
+        "texto": "las",
+        "inicio": 4.88,
+        "fin": 4.96
+      },
+      {
+        "texto": "facturas.",
+        "inicio": 5.04,
+        "fin": 6
+      },
+      {
+        "texto": "A",
+        "inicio": 6.04,
+        "fin": 6.08
+      },
+      {
+        "texto": "las",
+        "inicio": 6.16,
+        "fin": 6.32
+      },
+      {
+        "texto": "doce",
+        "inicio": 6.4,
+        "fin": 6.64
+      },
+      {
+        "texto": "explota.",
+        "inicio": 6.88,
+        "fin": 8
+      }
+    ],
+    [
+      {
+        "texto": "¡Faltan",
+        "inicio": 0,
+        "fin": 0.48
+      },
+      {
+        "texto": "tres",
+        "inicio": 0.6,
+        "fin": 0.72
+      },
+      {
+        "texto": "minutos!",
+        "inicio": 0.8,
+        "fin": 1.56
+      },
+      {
+        "texto": "Déjame",
+        "inicio": 1.76,
+        "fin": 2.08
+      },
+      {
+        "texto": "cambiarlo",
+        "inicio": 2.133,
+        "fin": 2.48
+      },
+      {
+        "texto": "directo",
+        "inicio": 2.64,
+        "fin": 2.827
+      },
+      {
+        "texto": "en",
+        "inicio": 2.853,
+        "fin": 2.88
+      },
+      {
+        "texto": "producción...",
+        "inicio": 3,
+        "fin": 3.76
+      },
+      {
+        "texto": "listo,",
+        "inicio": 3.88,
+        "fin": 4.32
+      },
+      {
+        "texto": "ya",
+        "inicio": 4.4,
+        "fin": 4.48
+      },
+      {
+        "texto": "di",
+        "inicio": 4.56,
+        "fin": 4.64
+      },
+      {
+        "texto": "clic",
+        "inicio": 4.68,
+        "fin": 4.88
+      },
+      {
+        "texto": "en",
+        "inicio": 4.92,
+        "fin": 4.96
+      },
+      {
+        "texto": "guardar.",
+        "inicio": 5.04,
+        "fin": 5.6
+      }
+    ],
+    [
+      {
+        "texto": "¡Leo,",
+        "inicio": 0,
+        "fin": 0.64
+      },
+      {
+        "texto": "dieron",
+        "inicio": 0.68,
+        "fin": 0.96
+      },
+      {
+        "texto": "las",
+        "inicio": 1.04,
+        "fin": 1.12
+      },
+      {
+        "texto": "doce!",
+        "inicio": 1.2,
+        "fin": 1.6
+      },
+      {
+        "texto": "¡Todas",
+        "inicio": 1.92,
+        "fin": 2.16
+      },
+      {
+        "texto": "las",
+        "inicio": 2.24,
+        "fin": 2.32
+      },
+      {
+        "texto": "facturas",
+        "inicio": 2.44,
+        "fin": 2.72
+      },
+      {
+        "texto": "salieron",
+        "inicio": 2.8,
+        "fin": 3.04
+      },
+      {
+        "texto": "en",
+        "inicio": 3.12,
+        "fin": 3.2
+      },
+      {
+        "texto": "mil",
+        "inicio": 3.28,
+        "fin": 3.36
+      },
+      {
+        "texto": "novecientos",
+        "inicio": 3.44,
+        "fin": 4
+      },
+      {
+        "texto": "setenta",
+        "inicio": 4.08,
+        "fin": 4.48
+      },
+      {
+        "texto": "y",
+        "inicio": 4.8,
+        "fin": 4.84
+      },
+      {
+        "texto": "los",
+        "inicio": 4.88,
+        "fin": 5.04
+      },
+      {
+        "texto": "clientes",
+        "inicio": 5.24,
+        "fin": 5.44
+      },
+      {
+        "texto": "están",
+        "inicio": 5.52,
+        "fin": 5.68
+      },
+      {
+        "texto": "gritando!",
+        "inicio": 5.76,
+        "fin": 6.64
+      }
+    ],
+    [
+      {
+        "texto": "¡Feliz",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "año,",
+        "inicio": 0.4,
+        "fin": 0.72
+      },
+      {
+        "texto": "muchachos!",
+        "inicio": 0.8,
+        "fin": 1.36
+      },
+      {
+        "texto": "Mi",
+        "inicio": 1.68,
+        "fin": 1.76
+      },
+      {
+        "texto": "factura",
+        "inicio": 1.84,
+        "fin": 2.16
+      },
+      {
+        "texto": "dice",
+        "inicio": 2.28,
+        "fin": 2.4
+      },
+      {
+        "texto": "que",
+        "inicio": 2.48,
+        "fin": 2.56
+      },
+      {
+        "texto": "les",
+        "inicio": 2.64,
+        "fin": 2.72
+      },
+      {
+        "texto": "debo",
+        "inicio": 2.76,
+        "fin": 2.96
+      },
+      {
+        "texto": "cincuenta",
+        "inicio": 3.04,
+        "fin": 3.6
+      },
+      {
+        "texto": "y",
+        "inicio": 3.64,
+        "fin": 3.68
+      },
+      {
+        "texto": "seis",
+        "inicio": 3.84,
+        "fin": 4
+      },
+      {
+        "texto": "años",
+        "inicio": 4.16,
+        "fin": 4.4
+      },
+      {
+        "texto": "de",
+        "inicio": 4.44,
+        "fin": 4.48
+      },
+      {
+        "texto": "intereses",
+        "inicio": 4.64,
+        "fin": 5.04
+      },
+      {
+        "texto": "desde",
+        "inicio": 5.16,
+        "fin": 5.36
+      },
+      {
+        "texto": "mil",
+        "inicio": 5.52,
+        "fin": 5.68
+      },
+      {
+        "texto": "novecientos",
+        "inicio": 5.72,
+        "fin": 6.4
+      },
+      {
+        "texto": "setenta.",
+        "inicio": 6.52,
+        "fin": 7.44
+      },
+      {
+        "texto": "¿Es",
+        "inicio": 7.493,
+        "fin": 7.6
+      },
+      {
+        "texto": "broma?",
+        "inicio": 7.76,
+        "fin": 8.48
+      }
+    ],
+    [
+      {
+        "texto": "¡Leo,",
+        "inicio": 0,
+        "fin": 0.56
+      },
+      {
+        "texto": "arregla",
+        "inicio": 0.64,
+        "fin": 1.04
+      },
+      {
+        "texto": "el",
+        "inicio": 1.08,
+        "fin": 1.12
+      },
+      {
+        "texto": "reloj",
+        "inicio": 1.2,
+        "fin": 1.52
+      },
+      {
+        "texto": "ya!",
+        "inicio": 1.6,
+        "fin": 1.92
+      },
+      {
+        "texto": "¡Me",
+        "inicio": 2.24,
+        "fin": 2.32
+      },
+      {
+        "texto": "perdí",
+        "inicio": 2.4,
+        "fin": 2.72
+      },
+      {
+        "texto": "el",
+        "inicio": 2.76,
+        "fin": 2.8
+      },
+      {
+        "texto": "brindis",
+        "inicio": 2.88,
+        "fin": 3.2
+      },
+      {
+        "texto": "por",
+        "inicio": 3.28,
+        "fin": 3.36
+      },
+      {
+        "texto": "tu",
+        "inicio": 3.44,
+        "fin": 3.52
+      },
+      {
+        "texto": "parche",
+        "inicio": 3.56,
+        "fin": 3.84
+      },
+      {
+        "texto": "de",
+        "inicio": 3.92,
+        "fin": 4
+      },
+      {
+        "texto": "tres",
+        "inicio": 4.12,
+        "fin": 4.24
+      },
+      {
+        "texto": "minutos",
+        "inicio": 4.32,
+        "fin": 4.72
+      },
+      {
+        "texto": "antes",
+        "inicio": 4.88,
+        "fin": 5.04
+      },
+      {
+        "texto": "de",
+        "inicio": 5.08,
+        "fin": 5.12
+      },
+      {
+        "texto": "medianoche!",
+        "inicio": 5.2,
+        "fin": 6.08
+      }
+    ],
+    [
+      {
+        "texto": "¡Puse",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "el",
+        "inicio": 0.36,
+        "fin": 0.4
+      },
+      {
+        "texto": "año",
+        "inicio": 0.48,
+        "fin": 0.64
+      },
+      {
+        "texto": "vacío",
+        "inicio": 0.76,
+        "fin": 1.12
+      },
+      {
+        "texto": "y",
+        "inicio": 1.2,
+        "fin": 1.28
+      },
+      {
+        "texto": "el",
+        "inicio": 1.32,
+        "fin": 1.36
+      },
+      {
+        "texto": "servidor",
+        "inicio": 1.44,
+        "fin": 1.84
+      },
+      {
+        "texto": "viajó",
+        "inicio": 1.92,
+        "fin": 2.24
+      },
+      {
+        "texto": "en",
+        "inicio": 2.28,
+        "fin": 2.32
+      },
+      {
+        "texto": "el",
+        "inicio": 2.4,
+        "fin": 2.48
+      },
+      {
+        "texto": "tiempo!",
+        "inicio": 2.56,
+        "fin": 3.12
+      },
+      {
+        "texto": "¡Yo",
+        "inicio": 3.52,
+        "fin": 3.68
+      },
+      {
+        "texto": "solo",
+        "inicio": 3.76,
+        "fin": 3.92
+      },
+      {
+        "texto": "quería",
+        "inicio": 4,
+        "fin": 4.24
+      },
+      {
+        "texto": "comerme",
+        "inicio": 4.32,
+        "fin": 4.72
+      },
+      {
+        "texto": "mis",
+        "inicio": 4.84,
+        "fin": 4.96
+      },
+      {
+        "texto": "uvas",
+        "inicio": 5,
+        "fin": 5.2
+      },
+      {
+        "texto": "tranquilo!",
+        "inicio": 5.28,
+        "fin": 6.24
+      }
+    ],
+    [
+      {
+        "texto": "Tranquilo,",
+        "inicio": 0,
+        "fin": 0.68
+      },
+      {
+        "texto": "Leo.",
+        "inicio": 0.72,
+        "fin": 1.12
+      },
+      {
+        "texto": "En",
+        "inicio": 1.44,
+        "fin": 1.52
+      },
+      {
+        "texto": "mil",
+        "inicio": 1.6,
+        "fin": 1.68
+      },
+      {
+        "texto": "novecientos",
+        "inicio": 1.72,
+        "fin": 2.2
+      },
+      {
+        "texto": "setenta",
+        "inicio": 2.24,
+        "fin": 2.72
+      },
+      {
+        "texto": "ni",
+        "inicio": 2.96,
+        "fin": 3.04
+      },
+      {
+        "texto": "existía",
+        "inicio": 3.12,
+        "fin": 3.76
+      },
+      {
+        "texto": "JavaScript,",
+        "inicio": 3.84,
+        "fin": 4.72
+      },
+      {
+        "texto": "así",
+        "inicio": 4.8,
+        "fin": 4.92
+      },
+      {
+        "texto": "que",
+        "inicio": 4.96,
+        "fin": 5.04
+      },
+      {
+        "texto": "el",
+        "inicio": 5.08,
+        "fin": 5.12
+      },
+      {
+        "texto": "servidor",
+        "inicio": 5.24,
+        "fin": 5.6
+      },
+      {
+        "texto": "está",
+        "inicio": 5.68,
+        "fin": 5.92
+      },
+      {
+        "texto": "mucho",
+        "inicio": 6.16,
+        "fin": 6.48
+      },
+      {
+        "texto": "más",
+        "inicio": 6.56,
+        "fin": 6.72
+      },
+      {
+        "texto": "feliz.",
+        "inicio": 6.8,
+        "fin": 7.44
+      }
+    ],
+    [
+      {
+        "texto": "Ya",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "regresé",
+        "inicio": 0.24,
+        "fin": 0.64
+      },
+      {
+        "texto": "el",
+        "inicio": 0.68,
+        "fin": 0.72
+      },
+      {
+        "texto": "servidor",
+        "inicio": 0.8,
+        "fin": 1.2
+      },
+      {
+        "texto": "al",
+        "inicio": 1.28,
+        "fin": 1.44
+      },
+      {
+        "texto": "año",
+        "inicio": 1.48,
+        "fin": 1.6
+      },
+      {
+        "texto": "dos",
+        "inicio": 1.68,
+        "fin": 1.84
+      },
+      {
+        "texto": "mil",
+        "inicio": 1.92,
+        "fin": 2
+      },
+      {
+        "texto": "veintisiete",
+        "inicio": 2.08,
+        "fin": 2.72
+      },
+      {
+        "texto": "y",
+        "inicio": 2.96,
+        "fin": 3
+      },
+      {
+        "texto": "borré",
+        "inicio": 3.04,
+        "fin": 3.28
+      },
+      {
+        "texto": "tu",
+        "inicio": 3.36,
+        "fin": 3.44
+      },
+      {
+        "texto": "parche.",
+        "inicio": 3.52,
+        "fin": 3.92
+      },
+      {
+        "texto": "Todo",
+        "inicio": 4.32,
+        "fin": 4.48
+      },
+      {
+        "texto": "está",
+        "inicio": 4.56,
+        "fin": 4.72
+      },
+      {
+        "texto": "en",
+        "inicio": 4.76,
+        "fin": 4.8
+      },
+      {
+        "texto": "línea",
+        "inicio": 4.88,
+        "fin": 5.12
+      },
+      {
+        "texto": "otra",
+        "inicio": 5.2,
+        "fin": 5.36
+      },
+      {
+        "texto": "vez.",
+        "inicio": 5.52,
+        "fin": 5.84
+      }
+    ],
+    [
+      {
+        "texto": "Por",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "eso",
+        "inicio": 0.28,
+        "fin": 0.4
+      },
+      {
+        "texto": "yo",
+        "inicio": 0.48,
+        "fin": 0.72
+      },
+      {
+        "texto": "siempre",
+        "inicio": 0.8,
+        "fin": 1.12
+      },
+      {
+        "texto": "apago",
+        "inicio": 1.2,
+        "fin": 1.44
+      },
+      {
+        "texto": "el",
+        "inicio": 1.48,
+        "fin": 1.52
+      },
+      {
+        "texto": "celular",
+        "inicio": 1.6,
+        "fin": 2.08
+      },
+      {
+        "texto": "antes",
+        "inicio": 2.16,
+        "fin": 2.48
+      },
+      {
+        "texto": "de",
+        "inicio": 2.52,
+        "fin": 2.56
+      },
+      {
+        "texto": "las",
+        "inicio": 2.64,
+        "fin": 2.72
+      },
+      {
+        "texto": "doce.",
+        "inicio": 2.8,
+        "fin": 3.52
+      },
+      {
+        "texto": "Feliz",
+        "inicio": 3.6,
+        "fin": 3.76
+      },
+      {
+        "texto": "año,",
+        "inicio": 3.84,
+        "fin": 4.08
+      },
+      {
+        "texto": "Leo...",
+        "inicio": 4.44,
+        "fin": 4.84
+      },
+      {
+        "texto": "ahí",
+        "inicio": 4.88,
+        "fin": 5.04
+      },
+      {
+        "texto": "te",
+        "inicio": 5.08,
+        "fin": 5.12
+      },
+      {
+        "texto": "encargo",
+        "inicio": 5.2,
+        "fin": 5.44
+      },
+      {
+        "texto": "el",
+        "inicio": 5.48,
+        "fin": 5.52
+      },
+      {
+        "texto": "lunes.",
+        "inicio": 5.6,
+        "fin": 6.4
+      }
+    ],
+    [
+      {
+        "texto": "¿A",
+        "inicio": 0,
+        "fin": 0.08
+      },
+      {
+        "texto": "ti",
+        "inicio": 0.16,
+        "fin": 0.24
+      },
+      {
+        "texto": "también",
+        "inicio": 0.32,
+        "fin": 0.56
+      },
+      {
+        "texto": "te",
+        "inicio": 0.64,
+        "fin": 0.72
+      },
+      {
+        "texto": "tocó",
+        "inicio": 0.8,
+        "fin": 1.04
+      },
+      {
+        "texto": "guardia",
+        "inicio": 1.2,
+        "fin": 1.44
+      },
+      {
+        "texto": "en",
+        "inicio": 1.48,
+        "fin": 1.52
+      },
+      {
+        "texto": "Año",
+        "inicio": 1.6,
+        "fin": 1.76
+      },
+      {
+        "texto": "Nuevo?",
+        "inicio": 1.84,
+        "fin": 2.56
+      },
+      {
+        "texto": "Cuéntanos",
+        "inicio": 2.6,
+        "fin": 3.04
+      },
+      {
+        "texto": "en",
+        "inicio": 3.08,
+        "fin": 3.12
+      },
+      {
+        "texto": "los",
+        "inicio": 3.2,
+        "fin": 3.28
+      },
+      {
+        "texto": "comentarios",
+        "inicio": 3.32,
+        "fin": 3.92
+      },
+      {
+        "texto": "y",
+        "inicio": 4,
+        "fin": 4.08
+      },
+      {
+        "texto": "síguenos",
+        "inicio": 4.16,
+        "fin": 4.64
+      },
+      {
+        "texto": "para",
+        "inicio": 4.72,
+        "fin": 4.8
+      },
+      {
+        "texto": "empezar",
+        "inicio": 4.88,
+        "fin": 5.2
+      },
+      {
+        "texto": "el",
+        "inicio": 5.28,
+        "fin": 5.36
+      },
+      {
+        "texto": "año",
+        "inicio": 5.4,
+        "fin": 5.6
+      },
+      {
+        "texto": "riendo.",
+        "inicio": 5.68,
+        "fin": 6.4
+      }
+    ]
+  ]
+}

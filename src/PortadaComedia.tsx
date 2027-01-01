@@ -21,8 +21,14 @@ export const PortadaComedia: React.FC<PortadaComediaProps> = ({ guion, marca }) 
   const titulo = guion.portada?.titulo ?? guion.gancho.titulo;
   const frase = guion.portada?.frase ?? guion.tema;
   const inserto = guion.escenas.find((e) => e.inserto)?.inserto ?? guion.gancho.inserto;
+  const todos = [guion.gancho, ...guion.escenas];
+  const conQa = todos.some((e) => e.hablante === 'qa') || guion.cierre.hablante === 'qa';
+  const conCliente = todos.some((e) => e.hablante === 'cliente') || guion.cierre.hablante === 'cliente';
+  const invitados = [
+    ...(conQa ? [{ id: 'qa', img: 'comedia/qa-sofia.jpg', nombre: 'SOFÍA · QA', color: '#4CE0B3' }] : []),
+    ...(conCliente ? [{ id: 'cliente', img: 'comedia/cliente-beto.jpg', nombre: 'DON BETO', color: '#FFB454' }] : []),
+  ];
 
-  // Destaca en amarillo brillante el número (si hay) o las últimas 2 palabras del título
   const palabras = titulo.trim().split(/\s+/);
   const idxNum = palabras.findIndex((p) => /\d/.test(p));
   const esDestacada = (i: number) =>
@@ -32,7 +38,6 @@ export const PortadaComedia: React.FC<PortadaComediaProps> = ({ guion, marca }) 
 
   return (
     <AbsoluteFill style={{ background: '#141022', overflow: 'hidden' }}>
-      {/* Escena base de la oficina con Leo en pánico (boca abierta + sudor + </>) y Don Rafa imperturbable */}
       <div
         style={{
           position: 'absolute',
@@ -55,9 +60,7 @@ export const PortadaComedia: React.FC<PortadaComediaProps> = ({ guion, marca }) 
         />
         <LogoSudadera />
 
-        {/* Gota de sudor + chispas cómicas de pánico en Leo + vapor en el café de Don Rafa */}
         <svg viewBox="0 0 100 100" preserveAspectRatio="none" style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', pointerEvents: 'none' }}>
-          {/* Gota de sudor grande */}
           <g transform="translate(17.7, 45.8) scale(1.25)">
             <path
               d="M 0 -1.2 C 0.65 -0.1 0.95 0.55 0.85 1.15 C 0.75 1.75 0.4 2.0 0 2.0 C -0.4 2.0 -0.75 1.75 -0.85 1.15 C -0.95 0.55 -0.65 -0.1 0 -1.2 Z"
@@ -67,7 +70,6 @@ export const PortadaComedia: React.FC<PortadaComediaProps> = ({ guion, marca }) 
             />
             <ellipse cx={-0.25} cy={0.75} rx={0.2} ry={0.42} fill="#FFFFFF" opacity={0.9} />
           </g>
-          {/* Chispas de shock sobre Leo */}
           <g transform="translate(23.5, 38.8) scale(1.2)">
             {[-42, 0, 42].map((ang, k) => {
               const rad = ((ang - 90) * Math.PI) / 180;
@@ -79,13 +81,11 @@ export const PortadaComedia: React.FC<PortadaComediaProps> = ({ guion, marca }) 
               );
             })}
           </g>
-          {/* Vapor del café */}
           <path d="M 75.8 62.3 Q 76.4 60.8 75.6 59.3" fill="none" stroke="#FFF9F0" strokeWidth={0.3} strokeLinecap="round" opacity={0.6} />
           <path d="M 77.3 62.0 Q 76.8 60.4 77.6 58.8" fill="none" stroke="#FFF9F0" strokeWidth={0.3} strokeLinecap="round" opacity={0.5} />
         </svg>
       </div>
 
-      {/* Degradados oscuros arriba y abajo para que el titular y el sticker exploten sin tapar las caras */}
       <div
         style={{
           position: 'absolute',
@@ -96,7 +96,6 @@ export const PortadaComedia: React.FC<PortadaComediaProps> = ({ guion, marca }) 
         }}
       />
 
-      {/* Bloque superior: etiqueta + título cómico gigante + cinta roja graciosa */}
       <div
         style={{
           position: 'absolute',
@@ -179,7 +178,59 @@ export const PortadaComedia: React.FC<PortadaComediaProps> = ({ guion, marca }) 
         </div>
       </div>
 
-      {/* Sticker inferior: mini terminal/error gracioso sacado del propio episodio */}
+      {invitados.map((inv, idx) => {
+        const esIzq = idx === 0;
+        return (
+          <div
+            key={inv.id}
+            style={{
+              position: 'absolute',
+              top: 660,
+              ...(esIzq ? { left: 36 } : { right: 36 }),
+              display: 'flex',
+              flexDirection: 'column',
+              alignItems: 'center',
+              gap: 6,
+              transform: `rotate(${esIzq ? '-5deg' : '5deg'})`,
+            }}
+          >
+            <div
+              style={{
+                width: 196,
+                height: 196,
+                borderRadius: '50%',
+                overflow: 'hidden',
+                border: `6px solid ${inv.color}`,
+                outline: '5px solid #0B0A12',
+                background: '#16122B',
+                boxShadow: '0 10px 0 rgba(11,10,18,0.85), 0 0 28px rgba(0,0,0,0.6)',
+              }}
+            >
+              <Img
+                src={staticFile(inv.img)}
+                style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50% 34%', transform: 'scale(1.45)' }}
+              />
+            </div>
+            <div
+              style={{
+                padding: '4px 16px',
+                borderRadius: 999,
+                background: '#0B0A12',
+                border: `3px solid ${inv.color}`,
+                fontFamily: FUENTE_TAG,
+                fontWeight: 800,
+                fontSize: 20,
+                letterSpacing: '0.06em',
+                color: inv.color,
+                boxShadow: '0 4px 0 #0B0A12',
+              }}
+            >
+              {inv.nombre}
+            </div>
+          </div>
+        );
+      })}
+
       <div
         style={{
           position: 'absolute',

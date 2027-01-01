@@ -1,0 +1,125 @@
+{
+  "canal": "comedia",
+  "slug": "programe-todo-con-ia",
+  "tema": "El junior programa todo el módulo de cobros con inteligencia artificial sin leer una sola línea",
+  "gancho": {
+    "titulo": "¡Lo terminó en 2 horas!",
+    "narracion": "¡Leo, eres un genio! Terminaste el módulo de facturas en dos horas, cuando Don Rafa calculó dos semanas.",
+    "hablante": "pm",
+    "plano": "dos-izq",
+    "pose": "tablet",
+    "pose2": "senala",
+    "emocion": "feliz"
+  },
+  "escenas": [
+    {
+      "titulo": "Pura productividad",
+      "narracion": "Gracias, jefe. Apliqué arquitectura moderna, pura productividad y bueno... un poquito de ayuda de la inteligencia artificial.",
+      "hablante": "junior",
+      "plano": "close-junior",
+      "pose": "habla",
+      "emocion": "orgulloso",
+      "chispas": true
+    },
+    {
+      "titulo": "Magia negra punto js",
+      "narracion": "Qué padre, Leo. Oye, ¿por qué tienes un archivo llamado magia negra que importa tres librerías que ni existen?",
+      "hablante": "qa",
+      "plano": "close-qa",
+      "emocion": "sarcastico",
+      "chispas": true
+    },
+    {
+      "titulo": "Confía en mí, compila",
+      "narracion": "Ah... ese archivo me lo dio el chat. Me dijo: confía en mí, compila perfecto. Y sí compiló.",
+      "hablante": "junior",
+      "plano": "punch-junior",
+      "pose": "dedos",
+      "emocion": "panico",
+      "sudor": true
+    },
+    {
+      "titulo": "Poema y acceso admin",
+      "narracion": "¡Leo, le cobró a un cliente en pesos argentinos, le mandó un poema y le dio acceso de administrador!",
+      "hablante": "pm",
+      "plano": "inserto",
+      "emocion": "enojado",
+      "inserto": {
+        "titulo": "BUG CRITICO",
+        "subtitulo": "14,000 LINEAS DE IA",
+        "comando": "import magiaNegra from 'confia-bro'",
+        "detalle": "PRUEBAS BORRADAS · ADMIN AL CLIENTE"
+      }
+    },
+    {
+      "titulo": "El cliente feliz",
+      "narracion": "¡Felicidades, equipo! Me encantó el poema en mi recibo. No entiendo por qué ahora puedo borrar usuarios, pero qué detallazo.",
+      "hablante": "cliente",
+      "plano": "close-cliente",
+      "emocion": "feliz",
+      "chispas": true
+    },
+    {
+      "titulo": "Explica la línea 400",
+      "narracion": "¡Leo, arregla esto ya! Explícame exactamente qué hace la línea cuatrocientos del archivo de cobros.",
+      "hablante": "pm",
+      "plano": "close-pm",
+      "pose": "tablet",
+      "pose2": "senala",
+      "emocion": "enojado",
+      "venita": true
+    },
+    {
+      "titulo": "Sin créditos gratis",
+      "narracion": "Déjeme le pregunto al chat qué escribió... es que se me acabaron los créditos gratis y me pidió esperar tres horas.",
+      "hablante": "junior",
+      "plano": "close-junior",
+      "pose": "panico",
+      "emocion": "panico",
+      "sudor": true
+    },
+    {
+      "titulo": "Pruebas con ansiedad",
+      "narracion": "Y ni intenten correr las pruebas: la inteligencia artificial las borró todas porque dijo que le daban ansiedad.",
+      "hablante": "qa",
+      "plano": "medium-qa",
+      "emocion": "sarcastico"
+    },
+    {
+      "titulo": "Veinte líneas limpias",
+      "narracion": "Tranquilos. Ya borré esas catorce mil líneas y lo reescribí en veinte líneas limpias. Ya quedó arreglado.",
+      "hablante": "senior",
+      "plano": "close-senior",
+      "pose": "cafe",
+      "emocion": "sarcastico"
+    },
+    {
+      "titulo": "El remate",
+      "narracion": "Y no se preocupen... la inteligencia artificial no nos va a quitar el trabajo. Al menos mientras Leo siga copiando sin leer.",
+      "hablante": "senior",
+      "plano": "general",
+      "pose": "cafe",
+      "emocion": "sarcastico",
+      "pausaAntes": 0.75,
+      "shock": true
+    }
+  ],
+  "cierre": {
+    "titulo": "¡SÍGUENOS!",
+    "narracion": "¿Tú también copias código de la inteligencia artificial sin leerlo? Confiesa en los comentarios y síguenos para más comedia dev.",
+    "hablante": "junior"
+  },
+  "descripcion": "Cuando el junior programa todo el módulo de cobros con IA sin leer una sola línea... y al cliente le llega un poema y acceso de administrador. ¿Alguna vez copiaste código de la IA sin entenderlo? Confiesa en los comentarios.",
+  "hashtags": [
+    "#programacion",
+    "#desarrolladores",
+    "#comedia",
+    "#devhumor",
+    "#inteligenciaartificial",
+    "#DevMorado"
+  ],
+  "portada": {
+    "titulo": "Programó todo con IA",
+    "frase": "Le cobró al cliente y le mandó un poema"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "slug": "oracion-2026-12-31",
+  "tema": "Oración del último día del año: gratitud por los 365 días y bendición para el nuevo comienzo",
+  "gancho": {
+    "titulo": "Hoy es jueves 31 de diciembre",
+    "narracion": "Hoy es jueves treinta y uno de diciembre. Último día del año. Oremos juntos."
+  },
+  "cierre": {
+    "titulo": "Amén",
+    "narracion": "Jehová te guardará de todo mal; él guardará tu alma. Jehová guardará tu salida y tu entrada desde ahora y para siempre. Salmos, capítulo ciento veintiuno, versículos siete y ocho. Amén."
+  },
+  "descripcion": "Último día del año, día 365 de 365. Despidamos este ciclo dando gracias y poniendo el nuevo comienzo en manos de Dios. Escribe \"Amén\" y compártela con tu familia.",
+  "hashtags": [
+    "#oracion",
+    "#fe",
+    "#findeaño",
+    "#añonuevo",
+    "#diosesfiel",
+    "#oraciondeldia",
+    "#amen"
+  ],
+  "canal": "oracion",
+  "fecha": "2026-12-31",
+  "escenas": [
+    {
+      "titulo": "Llegar al último día",
+      "narracion": "Señor, hoy termina este año. Trescientos sesenta y cinco días después, seguimos de pie. Gracias por el aire de cada mañana, por las fuerzas cuando ya no podíamos, y por guardarnos incluso en las batallas que nadie vio.",
+      "resaltar": [
+        "seguimos de pie",
+        "las fuerzas",
+        "guardarnos"
+      ],
+      "fondos": [
+        {
+          "busqueda": "dark forest fog morning",
+          "video": "oracion/oracion-2026-12-31/e0-0.mp4",
+          "autor": "TRAPHITHO",
+          "url": "https://pixabay.com/videos/id-266584/"
+        },
+        {
+          "busqueda": "calm river misty valley",
+          "video": "oracion/oracion-2026-12-31/e0-1.mp4",
+          "autor": "Garyuk31",
+          "url": "https://pixabay.com/videos/id-6998/"
+        }
+      ]
+    },
+    {
+      "titulo": "Memoria y gratitud",
+      "narracion": "Recordamos a quienes caminaron cerca, y también a quienes hoy hacen falta en la mesa. Abraza a cada hogar que celebra con alegría, y a quien despide este año en silencio. Que tu presencia llene cada rincón esta noche.",
+      "resaltar": [
+        "hacen falta",
+        "tu presencia",
+        "esta noche"
+      ],
+      "fondos": [
+        {
+          "busqueda": "mountain lake twilight clouds",
+          "video": "oracion/oracion-2026-12-31/e1-0.mp4",
+          "autor": "adege",
+          "url": "https://pixabay.com/videos/id-118032/"
+        },
+        {
+          "busqueda": "quiet ocean waves dusk",
+          "video": "oracion/oracion-2026-12-31/e1-1.mp4",
+          "autor": "TonyDias7",
+          "url": "https://pixabay.com/videos/id-322591/"
+        }
+      ]
+    },
+    {
+      "titulo": "Cruzar hacia lo nuevo",
+      "narracion": "Al cruzar esta medianoche, Padre, danos un corazón despierto y valiente. Renueva nuestra esperanza en el trabajo, en la salud y en los sueños que pusiste dentro de nosotros. Enséñanos a empezar el año sirviendo y amando mejor.",
+      "resaltar": [
+        "esta medianoche",
+        "corazón despierto",
+        "esperanza"
+      ],
+      "fondos": [
+        {
+          "busqueda": "starry night sky mountains",
+          "video": "oracion/oracion-2026-12-31/e2-0.mp4",
+          "autor": "Kanenori",
+          "url": "https://pixabay.com/videos/id-169951/"
+        },
+        {
+          "busqueda": "misty waterfall deep forest",
+          "video": "oracion/oracion-2026-12-31/e2-1.mp4",
+          "autor": "Matthias_Groeneveld",
+          "url": "https://pixabay.com/videos/id-382582/"
+        }
+      ]
+    },
+    {
+      "titulo": "Bendición para el nuevo comienzo",
+      "narracion": "Bendice nuestra salida de este año, y nuestra entrada al que comienza. Cuida nuestros pasos, guarda a nuestra gente, y haz que tu paz reine sobre nuestra casa. Hoy cerramos este ciclo confiando nuestra vida entera a ti.",
+      "resaltar": [
+        "nuestra salida",
+        "nuestra entrada",
+        "tu paz"
+      ],
+      "fondos": [
+        {
+          "busqueda": "golden sunrise misty mountains",
+          "video": "oracion/oracion-2026-12-31/e3-0.mp4",
+          "autor": "twilightlifedesigns",
+          "url": "https://pixabay.com/videos/id-163911/"
+        },
+        {
+          "busqueda": "peaceful meadow morning fog",
+          "video": "oracion/oracion-2026-12-31/e3-1.mp4",
+          "autor": "Matthias_Groeneveld",
+          "url": "https://pixabay.com/videos/id-57647/"
+        }
+      ]
+    }
+  ],
+  "versiculo": {
+    "texto": "Jehová te guardará de todo mal; él guardará tu alma. Jehová guardará tu salida y tu entrada desde ahora y para siempre.",
+    "cita": "Salmos 121:7-8"
+  },
+  "portada": {
+    "titulo": "Último día del año",
+    "frase": "Gracias, Señor, por traernos hasta aquí"
+  }
+}

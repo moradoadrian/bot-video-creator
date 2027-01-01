@@ -1,0 +1,140 @@
+{
+  "canal": "codigo",
+  "lenguaje": "javascript",
+  "slug": "grok-copio-respuestas-de-claude",
+  "tema": "¿Grok aprendió a programar copiando las respuestas de Claude? Reporte del New York Times y respuesta de Elon Musk",
+  "etiqueta": "Noticia · 31 dic 2026",
+  "tematica": "ia",
+  "portada": {
+    "titulo": "¿Grok copió a Claude?",
+    "frase": "Musk no lo negó · Reporte del NYT"
+  },
+  "gancho": {
+    "titulo": "¿Grok copió a Claude?",
+    "narracion": "¿Grok aprendió a programar copiando las respuestas de Claude? Elon Musk dijo que fue una cantidad microscópica, pero no lo negó.",
+    "visual": {
+      "tipo": "versus",
+      "lados": [
+        {
+          "texto": "Grok (xAI)",
+          "detalle": "En el ojo del huracán",
+          "icono": "rayo",
+          "clave": "Grok"
+        },
+        {
+          "texto": "Claude (Anthropic)",
+          "detalle": "Sus respuestas de código",
+          "icono": "codigo",
+          "clave": "Claude"
+        }
+      ]
+    }
+  },
+  "escenas": [
+    {
+      "titulo": "Según el New York Times",
+      "narracion": "Según el New York Times, en un reporte del treinta de diciembre que cita a empleados actuales y anteriores, ingenieros de SpaceX compararon por más de un año a Grok con Claude y metieron sus respuestas en su entrenamiento.",
+      "visual": {
+        "tipo": "titular",
+        "medio": "The New York Times",
+        "titular": "Ingenieros de SpaceX usaron respuestas de Claude para entrenar a Grok",
+        "resumen": "Reporte del 30 de diciembre basado en empleados actuales y anteriores",
+        "clave": "New York Times",
+        "subrayar": "respuestas de Claude para entrenar a Grok",
+        "claveSubrayar": "metieron sus respuestas"
+      }
+    },
+    {
+      "titulo": "Cien mil ejemplos",
+      "narracion": "De acuerdo con el diario, un proyecto buscaba juntar un millón de ejemplos de Claude resolviendo tareas de programación para mejorar a Grok, aunque finalmente se detuvo en unos cien mil.",
+      "visual": {
+        "tipo": "cifra",
+        "valor": 100,
+        "decimales": 0,
+        "sufijo": " mil",
+        "texto": "Ejemplos de programación",
+        "detalle": "Meta: 1 millón · Se detuvo en 100 mil",
+        "maximo": 1000,
+        "clave": "cien mil"
+      }
+    },
+    {
+      "titulo": "¿Qué es destilación?",
+      "narracion": "En inteligencia artificial eso se llama destilación: tomar las salidas de un modelo rival para entrenar al tuyo. Y los términos de Anthropic prohíben hacerlo para un competidor sin autorización expresa.",
+      "visual": {
+        "tipo": "flujo",
+        "pasos": [
+          {
+            "texto": "Respuestas de Claude",
+            "detalle": "Tareas de código",
+            "icono": "codigo",
+            "clave": "salidas de un modelo"
+          },
+          {
+            "texto": "Entrenar a Grok",
+            "detalle": "Técnica de destilación",
+            "icono": "engrane",
+            "clave": "entrenar al tuyo"
+          },
+          {
+            "texto": "Prohibido sin permiso",
+            "detalle": "Términos de Anthropic",
+            "icono": "escudo",
+            "clave": "prohíben"
+          }
+        ]
+      },
+      "impacto": {
+        "frase": "sin autorización expresa",
+        "resaltar": "autorización"
+      }
+    },
+    {
+      "titulo": "Musk respondió en X",
+      "narracion": "Elon Musk respondió ayer en X sin negarlo. Dijo que esos ejemplos son microscópicos frente a los ciento treinta billones de tokens con los que entrena Grok, y que él cortó el acceso a Claude por una disputa de datos.",
+      "visual": {
+        "tipo": "cita",
+        "autor": "Elon Musk",
+        "cargo": "Respuesta en X · 30 dic 2026",
+        "texto": "Esos ejemplos de código son microscópicos frente a los ~130 billones de tokens con los que entrena Grok.",
+        "resaltar": "microscópicos",
+        "fuente": "Publicación en X",
+        "clave": "microscópicos"
+      },
+      "impacto": {
+        "frase": "disputa de datos",
+        "resaltar": "disputa"
+      }
+    },
+    {
+      "titulo": "Versión en disputa",
+      "narracion": "Ojo: según Musk, él fue quien cortó el acceso y no Anthropic. Por su parte, Anthropic todavía no ha hecho comentarios oficiales, así que la versión sigue en disputa.",
+      "visual": {
+        "tipo": "alerta",
+        "nivel": "aviso",
+        "titulo": "Anthropic sin comentarios",
+        "texto": "Reporte del NYT citado por empleados. Musk disputa quién cortó el acceso a Claude.",
+        "boton": "En disputa",
+        "clave": "comentarios oficiales"
+      },
+      "impacto": {
+        "frase": "sigue en disputa",
+        "resaltar": "disputa"
+      }
+    }
+  ],
+  "cierre": {
+    "titulo": "¿Trampa o normal?",
+    "narracion": "¿Crees que entrenar una IA con respuestas de la competencia es trampa o ya todos lo hacen? Te leo en los comentarios. Soy DevMorado, síguenos para más noticias tech."
+  },
+  "descripcion": "Según el New York Times, ingenieros de SpaceX usaron respuestas de Claude para entrenar a Grok en programación (un proyecto con meta de 1 millón que se detuvo en unos 100,000 ejemplos). Elon Musk respondió en X diciendo que esa cifra es microscópica frente a los ~130 billones de tokens de Grok, sin negarlo; Anthropic no ha comentado.",
+  "hashtags": [
+    "#grok",
+    "#claude",
+    "#elonmusk",
+    "#inteligenciaartificial",
+    "#noticias",
+    "#tecnologia",
+    "#DevMorado"
+  ]
+}

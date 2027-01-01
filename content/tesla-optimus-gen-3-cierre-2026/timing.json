@@ -1,0 +1,1118 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    10.19,
+    11.31,
+    14.11,
+    12.51,
+    13.09,
+    9.87,
+    11.96
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "El",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "último",
+        "inicio": 0.2,
+        "fin": 0.48
+      },
+      {
+        "texto": "día",
+        "inicio": 0.6,
+        "fin": 0.72
+      },
+      {
+        "texto": "de",
+        "inicio": 0.76,
+        "fin": 0.8
+      },
+      {
+        "texto": "dos",
+        "inicio": 0.88,
+        "fin": 0.96
+      },
+      {
+        "texto": "mil",
+        "inicio": 1.04,
+        "fin": 1.12
+      },
+      {
+        "texto": "veintiséis,",
+        "inicio": 1.2,
+        "fin": 2.08
+      },
+      {
+        "texto": "Tesla",
+        "inicio": 2.24,
+        "fin": 2.4
+      },
+      {
+        "texto": "soltó",
+        "inicio": 2.44,
+        "fin": 2.72
+      },
+      {
+        "texto": "una",
+        "inicio": 2.8,
+        "fin": 2.88
+      },
+      {
+        "texto": "sorpresa",
+        "inicio": 2.96,
+        "fin": 3.44
+      },
+      {
+        "texto": "brutal:",
+        "inicio": 3.52,
+        "fin": 4.64
+      },
+      {
+        "texto": "Optimus",
+        "inicio": 4.72,
+        "fin": 5.2
+      },
+      {
+        "texto": "Gen",
+        "inicio": 5.32,
+        "fin": 5.44
+      },
+      {
+        "texto": "tres",
+        "inicio": 5.52,
+        "fin": 5.76
+      },
+      {
+        "texto": "caminando,",
+        "inicio": 5.84,
+        "fin": 6.72
+      },
+      {
+        "texto": "jugando",
+        "inicio": 6.8,
+        "fin": 7.04
+      },
+      {
+        "texto": "fútbol",
+        "inicio": 7.12,
+        "fin": 7.6
+      },
+      {
+        "texto": "y",
+        "inicio": 7.68,
+        "fin": 7.76
+      },
+      {
+        "texto": "moviendo",
+        "inicio": 7.84,
+        "fin": 8.24
+      },
+      {
+        "texto": "muebles",
+        "inicio": 8.32,
+        "fin": 8.64
+      },
+      {
+        "texto": "totalmente",
+        "inicio": 8.72,
+        "fin": 9.52
+      },
+      {
+        "texto": "solo.",
+        "inicio": 9.6,
+        "fin": 10.16
+      }
+    ],
+    [
+      {
+        "texto": "En",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "su",
+        "inicio": 0.2,
+        "fin": 0.24
+      },
+      {
+        "texto": "video",
+        "inicio": 0.36,
+        "fin": 0.48
+      },
+      {
+        "texto": "oficial",
+        "inicio": 0.56,
+        "fin": 1.04
+      },
+      {
+        "texto": "publicado",
+        "inicio": 1.24,
+        "fin": 1.68
+      },
+      {
+        "texto": "hoy",
+        "inicio": 1.76,
+        "fin": 1.92
+      },
+      {
+        "texto": "treinta",
+        "inicio": 1.96,
+        "fin": 2.24
+      },
+      {
+        "texto": "y",
+        "inicio": 2.28,
+        "fin": 2.32
+      },
+      {
+        "texto": "uno",
+        "inicio": 2.36,
+        "fin": 2.4
+      },
+      {
+        "texto": "de",
+        "inicio": 2.48,
+        "fin": 2.56
+      },
+      {
+        "texto": "diciembre,",
+        "inicio": 2.6,
+        "fin": 3.48
+      },
+      {
+        "texto": "Tesla",
+        "inicio": 3.52,
+        "fin": 3.76
+      },
+      {
+        "texto": "asegura",
+        "inicio": 3.84,
+        "fin": 4.24
+      },
+      {
+        "texto": "que",
+        "inicio": 4.32,
+        "fin": 4.56
+      },
+      {
+        "texto": "todo",
+        "inicio": 4.68,
+        "fin": 4.8
+      },
+      {
+        "texto": "es",
+        "inicio": 4.92,
+        "fin": 5.04
+      },
+      {
+        "texto": "cien",
+        "inicio": 5.08,
+        "fin": 5.28
+      },
+      {
+        "texto": "por",
+        "inicio": 5.36,
+        "fin": 5.52
+      },
+      {
+        "texto": "ciento",
+        "inicio": 5.6,
+        "fin": 5.76
+      },
+      {
+        "texto": "autónomo,",
+        "inicio": 5.88,
+        "fin": 6.52
+      },
+      {
+        "texto": "sin",
+        "inicio": 6.56,
+        "fin": 6.72
+      },
+      {
+        "texto": "teleoperación",
+        "inicio": 6.8,
+        "fin": 7.36
+      },
+      {
+        "texto": "humana:",
+        "inicio": 7.44,
+        "fin": 8.2
+      },
+      {
+        "texto": "solo",
+        "inicio": 8.24,
+        "fin": 8.4
+      },
+      {
+        "texto": "sus",
+        "inicio": 8.48,
+        "fin": 8.64
+      },
+      {
+        "texto": "cámaras",
+        "inicio": 8.72,
+        "fin": 9.2
+      },
+      {
+        "texto": "y",
+        "inicio": 9.24,
+        "fin": 9.28
+      },
+      {
+        "texto": "la",
+        "inicio": 9.36,
+        "fin": 9.44
+      },
+      {
+        "texto": "IA",
+        "inicio": 9.6,
+        "fin": 9.88
+      },
+      {
+        "texto": "dentro",
+        "inicio": 9.92,
+        "fin": 10.16
+      },
+      {
+        "texto": "del",
+        "inicio": 10.24,
+        "fin": 10.32
+      },
+      {
+        "texto": "robot.",
+        "inicio": 10.4,
+        "fin": 11.36
+      }
+    ],
+    [
+      {
+        "texto": "Mira",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "esto:",
+        "inicio": 0.32,
+        "fin": 1.12
+      },
+      {
+        "texto": "dos",
+        "inicio": 1.24,
+        "fin": 1.36
+      },
+      {
+        "texto": "Optimus",
+        "inicio": 1.44,
+        "fin": 1.84
+      },
+      {
+        "texto": "Gen",
+        "inicio": 1.92,
+        "fin": 2.16
+      },
+      {
+        "texto": "tres",
+        "inicio": 2.28,
+        "fin": 2.4
+      },
+      {
+        "texto": "jugando",
+        "inicio": 2.48,
+        "fin": 2.88
+      },
+      {
+        "texto": "fútbol",
+        "inicio": 2.92,
+        "fin": 3.44
+      },
+      {
+        "texto": "uno",
+        "inicio": 3.52,
+        "fin": 3.68
+      },
+      {
+        "texto": "contra",
+        "inicio": 3.76,
+        "fin": 4.08
+      },
+      {
+        "texto": "uno",
+        "inicio": 4.16,
+        "fin": 4.4
+      },
+      {
+        "texto": "al",
+        "inicio": 4.48,
+        "fin": 4.56
+      },
+      {
+        "texto": "aire",
+        "inicio": 4.64,
+        "fin": 4.88
+      },
+      {
+        "texto": "libre,",
+        "inicio": 5,
+        "fin": 5.56
+      },
+      {
+        "texto": "manteniendo",
+        "inicio": 5.6,
+        "fin": 6
+      },
+      {
+        "texto": "el",
+        "inicio": 6.08,
+        "fin": 6.12
+      },
+      {
+        "texto": "equilibrio",
+        "inicio": 6.16,
+        "fin": 6.64
+      },
+      {
+        "texto": "al",
+        "inicio": 6.68,
+        "fin": 6.72
+      },
+      {
+        "texto": "regatear.",
+        "inicio": 6.8,
+        "fin": 8.1
+      },
+      {
+        "texto": "Y",
+        "inicio": 8.12,
+        "fin": 8.14
+      },
+      {
+        "texto": "después,",
+        "inicio": 8.16,
+        "fin": 8.907
+      },
+      {
+        "texto": "coordinándose",
+        "inicio": 8.933,
+        "fin": 9.6
+      },
+      {
+        "texto": "juntos",
+        "inicio": 9.68,
+        "fin": 10.08
+      },
+      {
+        "texto": "para",
+        "inicio": 10.16,
+        "fin": 10.24
+      },
+      {
+        "texto": "levantar",
+        "inicio": 10.32,
+        "fin": 10.88
+      },
+      {
+        "texto": "y",
+        "inicio": 10.92,
+        "fin": 10.96
+      },
+      {
+        "texto": "acomodar",
+        "inicio": 11.04,
+        "fin": 11.44
+      },
+      {
+        "texto": "un",
+        "inicio": 11.52,
+        "fin": 11.6
+      },
+      {
+        "texto": "sillón",
+        "inicio": 11.68,
+        "fin": 12.08
+      },
+      {
+        "texto": "completo",
+        "inicio": 12.2,
+        "fin": 12.6
+      },
+      {
+        "texto": "en",
+        "inicio": 12.64,
+        "fin": 12.68
+      },
+      {
+        "texto": "la",
+        "inicio": 12.72,
+        "fin": 12.8
+      },
+      {
+        "texto": "fábrica.",
+        "inicio": 12.88,
+        "fin": 14.16
+      }
+    ],
+    [
+      {
+        "texto": "Tesla",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "ya",
+        "inicio": 0.32,
+        "fin": 0.48
+      },
+      {
+        "texto": "arrancó",
+        "inicio": 0.56,
+        "fin": 0.88
+      },
+      {
+        "texto": "producción",
+        "inicio": 1,
+        "fin": 1.36
+      },
+      {
+        "texto": "inicial",
+        "inicio": 1.44,
+        "fin": 1.76
+      },
+      {
+        "texto": "en",
+        "inicio": 1.84,
+        "fin": 1.92
+      },
+      {
+        "texto": "Fremont",
+        "inicio": 1.96,
+        "fin": 2.48
+      },
+      {
+        "texto": "reconvirtiendo",
+        "inicio": 2.56,
+        "fin": 3.28
+      },
+      {
+        "texto": "líneas",
+        "inicio": 3.36,
+        "fin": 3.68
+      },
+      {
+        "texto": "de",
+        "inicio": 3.72,
+        "fin": 3.76
+      },
+      {
+        "texto": "autos,",
+        "inicio": 3.84,
+        "fin": 4.533
+      },
+      {
+        "texto": "con",
+        "inicio": 4.587,
+        "fin": 4.64
+      },
+      {
+        "texto": "una",
+        "inicio": 4.72,
+        "fin": 4.8
+      },
+      {
+        "texto": "capacidad",
+        "inicio": 4.88,
+        "fin": 5.36
+      },
+      {
+        "texto": "teórica",
+        "inicio": 5.44,
+        "fin": 5.84
+      },
+      {
+        "texto": "de",
+        "inicio": 5.88,
+        "fin": 5.92
+      },
+      {
+        "texto": "hasta",
+        "inicio": 6.053,
+        "fin": 6.32
+      },
+      {
+        "texto": "un",
+        "inicio": 6.4,
+        "fin": 6.56
+      },
+      {
+        "texto": "millón",
+        "inicio": 6.68,
+        "fin": 6.88
+      },
+      {
+        "texto": "de",
+        "inicio": 6.96,
+        "fin": 7.04
+      },
+      {
+        "texto": "robots",
+        "inicio": 7.24,
+        "fin": 7.44
+      },
+      {
+        "texto": "al",
+        "inicio": 7.48,
+        "fin": 7.52
+      },
+      {
+        "texto": "año.",
+        "inicio": 7.6,
+        "fin": 8.613
+      },
+      {
+        "texto": "Primero",
+        "inicio": 8.667,
+        "fin": 8.88
+      },
+      {
+        "texto": "irán",
+        "inicio": 8.92,
+        "fin": 9.04
+      },
+      {
+        "texto": "a",
+        "inicio": 9.12,
+        "fin": 9.2
+      },
+      {
+        "texto": "fábricas",
+        "inicio": 9.24,
+        "fin": 9.68
+      },
+      {
+        "texto": "y",
+        "inicio": 9.72,
+        "fin": 9.76
+      },
+      {
+        "texto": "trabajos",
+        "inicio": 9.8,
+        "fin": 10.16
+      },
+      {
+        "texto": "pesados,",
+        "inicio": 10.28,
+        "fin": 11
+      },
+      {
+        "texto": "no",
+        "inicio": 11.04,
+        "fin": 11.2
+      },
+      {
+        "texto": "a",
+        "inicio": 11.24,
+        "fin": 11.28
+      },
+      {
+        "texto": "casas.",
+        "inicio": 11.36,
+        "fin": 12.56
+      }
+    ],
+    [
+      {
+        "texto": "En",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "Optimus",
+        "inicio": 0.24,
+        "fin": 0.56
+      },
+      {
+        "texto": "Academy",
+        "inicio": 0.64,
+        "fin": 1.2
+      },
+      {
+        "texto": "entrenan",
+        "inicio": 1.28,
+        "fin": 1.76
+      },
+      {
+        "texto": "a",
+        "inicio": 1.84,
+        "fin": 1.92
+      },
+      {
+        "texto": "prueba",
+        "inicio": 2,
+        "fin": 2.24
+      },
+      {
+        "texto": "y",
+        "inicio": 2.32,
+        "fin": 2.36
+      },
+      {
+        "texto": "error:",
+        "inicio": 2.4,
+        "fin": 3.413
+      },
+      {
+        "texto": "si",
+        "inicio": 3.467,
+        "fin": 3.52
+      },
+      {
+        "texto": "falla",
+        "inicio": 3.64,
+        "fin": 3.787
+      },
+      {
+        "texto": "al",
+        "inicio": 3.813,
+        "fin": 3.84
+      },
+      {
+        "texto": "agarrar",
+        "inicio": 3.92,
+        "fin": 4.16
+      },
+      {
+        "texto": "una",
+        "inicio": 4.24,
+        "fin": 4.4
+      },
+      {
+        "texto": "pelota,",
+        "inicio": 4.48,
+        "fin": 5.12
+      },
+      {
+        "texto": "corrige",
+        "inicio": 5.2,
+        "fin": 5.44
+      },
+      {
+        "texto": "su",
+        "inicio": 5.52,
+        "fin": 5.6
+      },
+      {
+        "texto": "postura",
+        "inicio": 5.72,
+        "fin": 6.16
+      },
+      {
+        "texto": "y",
+        "inicio": 6.24,
+        "fin": 6.32
+      },
+      {
+        "texto": "vuelve",
+        "inicio": 6.4,
+        "fin": 6.64
+      },
+      {
+        "texto": "a",
+        "inicio": 6.72,
+        "fin": 6.8
+      },
+      {
+        "texto": "intentarlo",
+        "inicio": 6.88,
+        "fin": 7.28
+      },
+      {
+        "texto": "solo.",
+        "inicio": 7.32,
+        "fin": 8.267
+      },
+      {
+        "texto": "También",
+        "inicio": 8.293,
+        "fin": 8.56
+      },
+      {
+        "texto": "mostraron",
+        "inicio": 8.6,
+        "fin": 8.96
+      },
+      {
+        "texto": "sus",
+        "inicio": 9.04,
+        "fin": 9.2
+      },
+      {
+        "texto": "nuevas",
+        "inicio": 9.24,
+        "fin": 9.52
+      },
+      {
+        "texto": "manos",
+        "inicio": 9.64,
+        "fin": 9.84
+      },
+      {
+        "texto": "girando",
+        "inicio": 9.92,
+        "fin": 10.24
+      },
+      {
+        "texto": "un",
+        "inicio": 10.28,
+        "fin": 10.32
+      },
+      {
+        "texto": "tornillo",
+        "inicio": 10.4,
+        "fin": 10.96
+      },
+      {
+        "texto": "y",
+        "inicio": 11,
+        "fin": 11.04
+      },
+      {
+        "texto": "subiendo",
+        "inicio": 11.12,
+        "fin": 11.52
+      },
+      {
+        "texto": "a",
+        "inicio": 11.56,
+        "fin": 11.6
+      },
+      {
+        "texto": "un",
+        "inicio": 11.68,
+        "fin": 11.76
+      },
+      {
+        "texto": "Cybercab.",
+        "inicio": 11.88,
+        "fin": 13.12
+      }
+    ],
+    [
+      {
+        "texto": "Eso",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "sí,",
+        "inicio": 0.24,
+        "fin": 0.68
+      },
+      {
+        "texto": "el",
+        "inicio": 0.72,
+        "fin": 0.88
+      },
+      {
+        "texto": "propio",
+        "inicio": 1,
+        "fin": 1.2
+      },
+      {
+        "texto": "video",
+        "inicio": 1.36,
+        "fin": 1.52
+      },
+      {
+        "texto": "advierte",
+        "inicio": 1.6,
+        "fin": 2
+      },
+      {
+        "texto": "que",
+        "inicio": 2.08,
+        "fin": 2.16
+      },
+      {
+        "texto": "todavía",
+        "inicio": 2.24,
+        "fin": 2.64
+      },
+      {
+        "texto": "no",
+        "inicio": 2.72,
+        "fin": 2.8
+      },
+      {
+        "texto": "está",
+        "inicio": 2.88,
+        "fin": 3.12
+      },
+      {
+        "texto": "a",
+        "inicio": 3.147,
+        "fin": 3.173
+      },
+      {
+        "texto": "la",
+        "inicio": 3.2,
+        "fin": 3.28
+      },
+      {
+        "texto": "venta",
+        "inicio": 3.48,
+        "fin": 3.68
+      },
+      {
+        "texto": "ni",
+        "inicio": 3.76,
+        "fin": 3.92
+      },
+      {
+        "texto": "tiene",
+        "inicio": 4,
+        "fin": 4.24
+      },
+      {
+        "texto": "precio",
+        "inicio": 4.36,
+        "fin": 4.48
+      },
+      {
+        "texto": "oficial.",
+        "inicio": 4.56,
+        "fin": 5.48
+      },
+      {
+        "texto": "Las",
+        "inicio": 5.52,
+        "fin": 5.6
+      },
+      {
+        "texto": "primeras",
+        "inicio": 5.68,
+        "fin": 6
+      },
+      {
+        "texto": "entregas",
+        "inicio": 6.08,
+        "fin": 6.4
+      },
+      {
+        "texto": "a",
+        "inicio": 6.427,
+        "fin": 6.453
+      },
+      {
+        "texto": "empresas",
+        "inicio": 6.48,
+        "fin": 7.04
+      },
+      {
+        "texto": "apuntan",
+        "inicio": 7.12,
+        "fin": 7.52
+      },
+      {
+        "texto": "a",
+        "inicio": 7.56,
+        "fin": 7.6
+      },
+      {
+        "texto": "finales",
+        "inicio": 7.68,
+        "fin": 8.08
+      },
+      {
+        "texto": "de",
+        "inicio": 8.12,
+        "fin": 8.16
+      },
+      {
+        "texto": "dos",
+        "inicio": 8.24,
+        "fin": 8.32
+      },
+      {
+        "texto": "mil",
+        "inicio": 8.4,
+        "fin": 8.48
+      },
+      {
+        "texto": "veintisiete.",
+        "inicio": 8.52,
+        "fin": 9.92
+      }
+    ],
+    [
+      {
+        "texto": "Así",
+        "inicio": 0,
+        "fin": 0.2
+      },
+      {
+        "texto": "cerramos",
+        "inicio": 0.24,
+        "fin": 0.64
+      },
+      {
+        "texto": "un",
+        "inicio": 0.72,
+        "fin": 0.8
+      },
+      {
+        "texto": "dos",
+        "inicio": 0.88,
+        "fin": 0.96
+      },
+      {
+        "texto": "mil",
+        "inicio": 1.04,
+        "fin": 1.12
+      },
+      {
+        "texto": "veintiséis",
+        "inicio": 1.2,
+        "fin": 1.84
+      },
+      {
+        "texto": "inolvidable",
+        "inicio": 1.92,
+        "fin": 2.72
+      },
+      {
+        "texto": "en",
+        "inicio": 2.76,
+        "fin": 2.8
+      },
+      {
+        "texto": "tecnología.",
+        "inicio": 2.88,
+        "fin": 3.973
+      },
+      {
+        "texto": "Gracias",
+        "inicio": 4.027,
+        "fin": 4.24
+      },
+      {
+        "texto": "por",
+        "inicio": 4.32,
+        "fin": 4.4
+      },
+      {
+        "texto": "acompañarme",
+        "inicio": 4.52,
+        "fin": 5.2
+      },
+      {
+        "texto": "todo",
+        "inicio": 5.32,
+        "fin": 5.44
+      },
+      {
+        "texto": "el",
+        "inicio": 5.48,
+        "fin": 5.52
+      },
+      {
+        "texto": "año",
+        "inicio": 5.6,
+        "fin": 5.76
+      },
+      {
+        "texto": "en",
+        "inicio": 5.8,
+        "fin": 5.84
+      },
+      {
+        "texto": "DevMorado.",
+        "inicio": 5.96,
+        "fin": 6.827
+      },
+      {
+        "texto": "Cuéntame",
+        "inicio": 6.853,
+        "fin": 7.04
+      },
+      {
+        "texto": "en",
+        "inicio": 7.12,
+        "fin": 7.2
+      },
+      {
+        "texto": "comentarios",
+        "inicio": 7.24,
+        "fin": 7.76
+      },
+      {
+        "texto": "qué",
+        "inicio": 7.84,
+        "fin": 7.92
+      },
+      {
+        "texto": "avance",
+        "inicio": 8,
+        "fin": 8.4
+      },
+      {
+        "texto": "te",
+        "inicio": 8.48,
+        "fin": 8.56
+      },
+      {
+        "texto": "voló",
+        "inicio": 8.68,
+        "fin": 8.84
+      },
+      {
+        "texto": "la",
+        "inicio": 8.88,
+        "fin": 8.96
+      },
+      {
+        "texto": "cabeza",
+        "inicio": 9,
+        "fin": 9.68
+      },
+      {
+        "texto": "y",
+        "inicio": 9.76,
+        "fin": 9.8
+      },
+      {
+        "texto": "nos",
+        "inicio": 9.84,
+        "fin": 10
+      },
+      {
+        "texto": "vemos",
+        "inicio": 10.04,
+        "fin": 10.48
+      },
+      {
+        "texto": "en",
+        "inicio": 10.56,
+        "fin": 10.72
+      },
+      {
+        "texto": "dos",
+        "inicio": 10.8,
+        "fin": 10.88
+      },
+      {
+        "texto": "mil",
+        "inicio": 10.96,
+        "fin": 11.04
+      },
+      {
+        "texto": "veintisiete.",
+        "inicio": 11.12,
+        "fin": 12
+      }
+    ]
+  ]
+}

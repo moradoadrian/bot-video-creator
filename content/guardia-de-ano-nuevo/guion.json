@@ -1,0 +1,130 @@
+{
+  "canal": "comedia",
+  "slug": "guardia-de-ano-nuevo",
+  "tema": "El junior se queda de guardia en Año Nuevo y el servidor viaja al año 1970 a medianoche",
+  "gancho": {
+    "titulo": "Guardia de Año Nuevo",
+    "narracion": "¡Leo, feliz Año Nuevo! Te toca guardia hoy treinta y uno. Tranquilo, nadie usa la aplicación a medianoche.",
+    "hablante": "pm",
+    "plano": "dos-izq",
+    "pose": "tablet",
+    "pose2": "senala",
+    "emocion": "feliz"
+  },
+  "escenas": [
+    {
+      "titulo": "Ya tengo mis uvas",
+      "narracion": "Pero jefe, ya tengo mis uvas listas... y usted dijo lo mismo el viernes pasado y se cayó todo.",
+      "hablante": "junior",
+      "plano": "close-junior",
+      "pose": "panico",
+      "emocion": "panico",
+      "sudor": true,
+      "risa": "corta"
+    },
+    {
+      "titulo": "El año fijo en el código",
+      "narracion": "Suerte, Leo. Solo recuerda que alguien dejó el año dos mil veintiséis fijo en las facturas. A las doce explota.",
+      "hablante": "qa",
+      "plano": "close-qa",
+      "emocion": "sarcastico",
+      "chispas": true
+    },
+    {
+      "titulo": "Parche a las 11:57",
+      "narracion": "¡Faltan tres minutos! Déjame cambiarlo directo en producción... listo, ya di clic en guardar.",
+      "hablante": "junior",
+      "plano": "punch-junior",
+      "pose": "dedos",
+      "emocion": "panico",
+      "sudor": true,
+      "risa": "ooh"
+    },
+    {
+      "titulo": "Viaje a 1970",
+      "narracion": "¡Leo, dieron las doce! ¡Todas las facturas salieron en mil novecientos setenta y los clientes están gritando!",
+      "hablante": "pm",
+      "plano": "inserto",
+      "emocion": "enojado",
+      "inserto": {
+        "titulo": "ALERTA 00:00",
+        "subtitulo": "BUG DE AÑO NUEVO",
+        "comando": "new Date(null) -> 1970-01-01",
+        "detalle": "FACTURAS EN 1970 · SERVIDOR EN LLAMAS"
+      }
+    },
+    {
+      "titulo": "56 años de intereses",
+      "narracion": "¡Feliz año, muchachos! Mi factura dice que les debo cincuenta y seis años de intereses desde mil novecientos setenta. ¿Es broma?",
+      "hablante": "cliente",
+      "plano": "close-cliente",
+      "emocion": "feliz",
+      "chispas": true,
+      "risa": "fuerte"
+    },
+    {
+      "titulo": "Sin brindis",
+      "narracion": "¡Leo, arregla el reloj ya! ¡Me perdí el brindis por tu parche de tres minutos antes de medianoche!",
+      "hablante": "pm",
+      "plano": "close-pm",
+      "pose": "tablet",
+      "pose2": "senala",
+      "emocion": "enojado",
+      "venita": true
+    },
+    {
+      "titulo": "Solo quería mis uvas",
+      "narracion": "¡Puse el año vacío y el servidor viajó en el tiempo! ¡Yo solo quería comerme mis uvas tranquilo!",
+      "hablante": "junior",
+      "plano": "close-junior",
+      "pose": "habla",
+      "emocion": "panico",
+      "sudor": true
+    },
+    {
+      "titulo": "Sin JavaScript en 1970",
+      "narracion": "Tranquilo, Leo. En mil novecientos setenta ni existía JavaScript, así que el servidor está mucho más feliz.",
+      "hablante": "qa",
+      "plano": "medium-qa",
+      "emocion": "sarcastico",
+      "risa": "corta"
+    },
+    {
+      "titulo": "De vuelta a 2027",
+      "narracion": "Ya regresé el servidor al año dos mil veintisiete y borré tu parche. Todo está en línea otra vez.",
+      "hablante": "senior",
+      "plano": "close-senior",
+      "pose": "cafe",
+      "emocion": "sarcastico"
+    },
+    {
+      "titulo": "El truco del senior",
+      "narracion": "Por eso yo siempre apago el celular antes de las doce. Feliz año, Leo... ahí te encargo el lunes.",
+      "hablante": "senior",
+      "plano": "general",
+      "pose": "cafe",
+      "emocion": "sarcastico",
+      "pausaAntes": 0.75,
+      "shock": true,
+      "risa": "fuerte"
+    }
+  ],
+  "cierre": {
+    "titulo": "¡SÍGUENOS!",
+    "narracion": "¿A ti también te tocó guardia en Año Nuevo? Cuéntanos en los comentarios y síguenos para empezar el año riendo.",
+    "hablante": "junior"
+  },
+  "descripcion": "Cuando te toca guardia en Año Nuevo, tocas producción a las 11:57 PM y todas las facturas viajan al año 1970. ¿Alguna vez te tocó guardia en un día festivo? Cuéntanos en los comentarios.",
+  "hashtags": [
+    "#programacion",
+    "#desarrolladores",
+    "#comedia",
+    "#devhumor",
+    "#añonuevo",
+    "#DevMorado"
+  ],
+  "portada": {
+    "titulo": "Guardia de Año Nuevo",
+    "frase": "¡Faltan 5 minutos y regresamos a 1970!"
+  }
+}

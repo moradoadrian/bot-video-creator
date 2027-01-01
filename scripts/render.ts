@@ -9,7 +9,7 @@ import { renderMedia, selectComposition } from '@remotion/renderer';
 import { mkdirSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { chromiumOptions } from './navegador';
-import { COMPOSICION, RAIZ, prepararGuionCodigo, canalDe, leerGuion, leerMarca, leerTiming, timingEstimado, verificarCodigo, verificarOracion, verificarTerror, verificarVisuales, choquesDeImpacto } from './lib';
+import { COMPOSICION, RAIZ, prepararGuionCodigo, canalDe, leerGuion, leerMarca, leerTiming, timingEstimado, verificarCerrajeria, verificarCodigo, verificarOracion, verificarTerror, verificarVisuales, choquesDeImpacto } from './lib';
 
 async function main() {
   const slug = process.argv.slice(2).find((a) => !a.startsWith('--'));
@@ -26,6 +26,7 @@ async function main() {
     for (const a of [...verificarCodigo(guion.escenas, false, timing.duraciones.slice(1)), ...verificarVisuales(guion), ...choquesDeImpacto(guion)]) console.warn('⚠', a);
   }
   if (guion.canal === 'terror') for (const a of verificarTerror(guion, true)) console.warn('⚠', a);
+  if (guion.canal === 'cerrajeria') for (const a of verificarCerrajeria(guion)) console.warn('⚠', a);
   if (guion.canal === 'oracion') {
     for (const a of verificarOracion(guion)) console.warn('⚠', a);
     const sinClip = guion.escenas.flatMap((e) => e.fondos).filter((f) => !f.video).length;

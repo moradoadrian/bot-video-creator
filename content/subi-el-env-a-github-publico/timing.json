@@ -1,0 +1,1105 @@
+{
+  "conAudio": true,
+  "duraciones": [
+    6.92,
+    7.71,
+    7.71,
+    6.11,
+    7,
+    9.56,
+    5.41,
+    7.39,
+    7.39,
+    7.81,
+    6.43
+  ],
+  "palabras": [
+    [
+      {
+        "texto": "¡Carlos!",
+        "inicio": 0,
+        "fin": 0.8
+      },
+      {
+        "texto": "Nos",
+        "inicio": 0.88,
+        "fin": 1.04
+      },
+      {
+        "texto": "acaban",
+        "inicio": 1.12,
+        "fin": 1.44
+      },
+      {
+        "texto": "de",
+        "inicio": 1.48,
+        "fin": 1.52
+      },
+      {
+        "texto": "llegar",
+        "inicio": 1.573,
+        "fin": 1.84
+      },
+      {
+        "texto": "catorce",
+        "inicio": 1.88,
+        "fin": 2.24
+      },
+      {
+        "texto": "mil",
+        "inicio": 2.4,
+        "fin": 2.48
+      },
+      {
+        "texto": "dólares",
+        "inicio": 2.64,
+        "fin": 2.96
+      },
+      {
+        "texto": "de",
+        "inicio": 3.04,
+        "fin": 3.12
+      },
+      {
+        "texto": "factura",
+        "inicio": 3.24,
+        "fin": 3.52
+      },
+      {
+        "texto": "en",
+        "inicio": 3.56,
+        "fin": 3.6
+      },
+      {
+        "texto": "la",
+        "inicio": 3.68,
+        "fin": 3.72
+      },
+      {
+        "texto": "nube...",
+        "inicio": 3.76,
+        "fin": 4.64
+      },
+      {
+        "texto": "y",
+        "inicio": 4.68,
+        "fin": 4.72
+      },
+      {
+        "texto": "apenas",
+        "inicio": 4.84,
+        "fin": 5.2
+      },
+      {
+        "texto": "pasaron",
+        "inicio": 5.28,
+        "fin": 5.68
+      },
+      {
+        "texto": "cuatro",
+        "inicio": 5.72,
+        "fin": 6
+      },
+      {
+        "texto": "minutos.",
+        "inicio": 6.08,
+        "fin": 6.96
+      }
+    ],
+    [
+      {
+        "texto": "¿Catorce",
+        "inicio": 0,
+        "fin": 0.48
+      },
+      {
+        "texto": "mil",
+        "inicio": 0.64,
+        "fin": 0.8
+      },
+      {
+        "texto": "dólares?",
+        "inicio": 0.96,
+        "fin": 1.76
+      },
+      {
+        "texto": "Leo,",
+        "inicio": 2,
+        "fin": 2.4
+      },
+      {
+        "texto": "si",
+        "inicio": 2.48,
+        "fin": 2.56
+      },
+      {
+        "texto": "nuestra",
+        "inicio": 2.6,
+        "fin": 2.88
+      },
+      {
+        "texto": "aplicación",
+        "inicio": 2.96,
+        "fin": 3.36
+      },
+      {
+        "texto": "tiene",
+        "inicio": 3.44,
+        "fin": 3.68
+      },
+      {
+        "texto": "doce",
+        "inicio": 3.76,
+        "fin": 4
+      },
+      {
+        "texto": "usuarios",
+        "inicio": 4.08,
+        "fin": 4.64
+      },
+      {
+        "texto": "y",
+        "inicio": 4.8,
+        "fin": 4.88
+      },
+      {
+        "texto": "tres",
+        "inicio": 5.04,
+        "fin": 5.28
+      },
+      {
+        "texto": "son",
+        "inicio": 5.44,
+        "fin": 5.6
+      },
+      {
+        "texto": "mi",
+        "inicio": 5.68,
+        "fin": 5.76
+      },
+      {
+        "texto": "mamá.",
+        "inicio": 5.813,
+        "fin": 6.28
+      },
+      {
+        "texto": "¿Qué",
+        "inicio": 6.48,
+        "fin": 6.64
+      },
+      {
+        "texto": "hiciste",
+        "inicio": 6.72,
+        "fin": 7.04
+      },
+      {
+        "texto": "ahora?",
+        "inicio": 7.12,
+        "fin": 7.76
+      }
+    ],
+    [
+      {
+        "texto": "Solo",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "subí",
+        "inicio": 0.32,
+        "fin": 0.56
+      },
+      {
+        "texto": "mi",
+        "inicio": 0.6,
+        "fin": 0.64
+      },
+      {
+        "texto": "avance",
+        "inicio": 0.68,
+        "fin": 1.04
+      },
+      {
+        "texto": "a",
+        "inicio": 1.08,
+        "fin": 1.12
+      },
+      {
+        "texto": "GitHub",
+        "inicio": 1.36,
+        "fin": 1.6
+      },
+      {
+        "texto": "para",
+        "inicio": 1.72,
+        "fin": 1.84
+      },
+      {
+        "texto": "pedirle",
+        "inicio": 1.92,
+        "fin": 2.24
+      },
+      {
+        "texto": "ayuda",
+        "inicio": 2.32,
+        "fin": 2.56
+      },
+      {
+        "texto": "a",
+        "inicio": 2.587,
+        "fin": 2.613
+      },
+      {
+        "texto": "un",
+        "inicio": 2.64,
+        "fin": 2.72
+      },
+      {
+        "texto": "foro...",
+        "inicio": 2.8,
+        "fin": 3.6
+      },
+      {
+        "texto": "y",
+        "inicio": 3.72,
+        "fin": 3.84
+      },
+      {
+        "texto": "bueno,",
+        "inicio": 4,
+        "fin": 4.48
+      },
+      {
+        "texto": "se",
+        "inicio": 4.56,
+        "fin": 4.64
+      },
+      {
+        "texto": "me",
+        "inicio": 4.72,
+        "fin": 4.8
+      },
+      {
+        "texto": "fue",
+        "inicio": 4.88,
+        "fin": 4.96
+      },
+      {
+        "texto": "el",
+        "inicio": 5,
+        "fin": 5.04
+      },
+      {
+        "texto": "archivo",
+        "inicio": 5.12,
+        "fin": 5.52
+      },
+      {
+        "texto": "punto",
+        "inicio": 5.56,
+        "fin": 5.76
+      },
+      {
+        "texto": "env",
+        "inicio": 5.92,
+        "fin": 6.24
+      },
+      {
+        "texto": "con",
+        "inicio": 6.32,
+        "fin": 6.4
+      },
+      {
+        "texto": "las",
+        "inicio": 6.48,
+        "fin": 6.56
+      },
+      {
+        "texto": "llaves",
+        "inicio": 6.6,
+        "fin": 6.8
+      },
+      {
+        "texto": "de",
+        "inicio": 6.88,
+        "fin": 6.92
+      },
+      {
+        "texto": "producción.",
+        "inicio": 6.96,
+        "fin": 7.76
+      }
+    ],
+    [
+      {
+        "texto": "¿Subiste",
+        "inicio": 0,
+        "fin": 0.4
+      },
+      {
+        "texto": "las",
+        "inicio": 0.48,
+        "fin": 0.56
+      },
+      {
+        "texto": "contraseñas",
+        "inicio": 0.64,
+        "fin": 1.28
+      },
+      {
+        "texto": "a",
+        "inicio": 1.32,
+        "fin": 1.36
+      },
+      {
+        "texto": "un",
+        "inicio": 1.4,
+        "fin": 1.44
+      },
+      {
+        "texto": "repositorio",
+        "inicio": 1.52,
+        "fin": 2.04
+      },
+      {
+        "texto": "público?",
+        "inicio": 2.08,
+        "fin": 2.8
+      },
+      {
+        "texto": "¡Bórralo",
+        "inicio": 3.04,
+        "fin": 3.52
+      },
+      {
+        "texto": "ya,",
+        "inicio": 3.6,
+        "fin": 3.84
+      },
+      {
+        "texto": "Leo,",
+        "inicio": 4,
+        "fin": 4.4
+      },
+      {
+        "texto": "antes",
+        "inicio": 4.56,
+        "fin": 4.72
+      },
+      {
+        "texto": "de",
+        "inicio": 4.76,
+        "fin": 4.8
+      },
+      {
+        "texto": "que",
+        "inicio": 4.88,
+        "fin": 4.96
+      },
+      {
+        "texto": "alguien",
+        "inicio": 5.04,
+        "fin": 5.28
+      },
+      {
+        "texto": "las",
+        "inicio": 5.36,
+        "fin": 5.44
+      },
+      {
+        "texto": "vea!",
+        "inicio": 5.52,
+        "fin": 6.16
+      }
+    ],
+    [
+      {
+        "texto": "¡Tranquilo,",
+        "inicio": 0,
+        "fin": 0.56
+      },
+      {
+        "texto": "jefe,",
+        "inicio": 0.64,
+        "fin": 1.2
+      },
+      {
+        "texto": "ya",
+        "inicio": 1.28,
+        "fin": 1.36
+      },
+      {
+        "texto": "lo",
+        "inicio": 1.4,
+        "fin": 1.44
+      },
+      {
+        "texto": "arreglé!",
+        "inicio": 1.48,
+        "fin": 2.12
+      },
+      {
+        "texto": "Borré",
+        "inicio": 2.32,
+        "fin": 2.6
+      },
+      {
+        "texto": "el",
+        "inicio": 2.64,
+        "fin": 2.68
+      },
+      {
+        "texto": "archivo,",
+        "inicio": 2.72,
+        "fin": 3.36
+      },
+      {
+        "texto": "hice",
+        "inicio": 3.4,
+        "fin": 3.6
+      },
+      {
+        "texto": "otro",
+        "inicio": 3.68,
+        "fin": 3.84
+      },
+      {
+        "texto": "commit",
+        "inicio": 4,
+        "fin": 4.16
+      },
+      {
+        "texto": "que",
+        "inicio": 4.24,
+        "fin": 4.32
+      },
+      {
+        "texto": "dice",
+        "inicio": 4.48,
+        "fin": 4.64
+      },
+      {
+        "texto": "ups",
+        "inicio": 4.8,
+        "fin": 5.12
+      },
+      {
+        "texto": "perdón",
+        "inicio": 5.2,
+        "fin": 5.6
+      },
+      {
+        "texto": "y",
+        "inicio": 5.84,
+        "fin": 5.92
+      },
+      {
+        "texto": "lo",
+        "inicio": 6,
+        "fin": 6.08
+      },
+      {
+        "texto": "volví",
+        "inicio": 6.16,
+        "fin": 6.32
+      },
+      {
+        "texto": "a",
+        "inicio": 6.36,
+        "fin": 6.4
+      },
+      {
+        "texto": "subir.",
+        "inicio": 6.48,
+        "fin": 7.04
+      }
+    ],
+    [
+      {
+        "texto": "Felicidades,",
+        "inicio": 0,
+        "fin": 0.88
+      },
+      {
+        "texto": "muchacho.",
+        "inicio": 0.96,
+        "fin": 1.56
+      },
+      {
+        "texto": "Acabas",
+        "inicio": 1.76,
+        "fin": 2.08
+      },
+      {
+        "texto": "de",
+        "inicio": 2.16,
+        "fin": 2.24
+      },
+      {
+        "texto": "ponerle",
+        "inicio": 2.32,
+        "fin": 2.64
+      },
+      {
+        "texto": "un",
+        "inicio": 2.68,
+        "fin": 2.72
+      },
+      {
+        "texto": "letrero",
+        "inicio": 2.8,
+        "fin": 3.2
+      },
+      {
+        "texto": "de",
+        "inicio": 3.24,
+        "fin": 3.28
+      },
+      {
+        "texto": "neón",
+        "inicio": 3.36,
+        "fin": 3.68
+      },
+      {
+        "texto": "al",
+        "inicio": 3.76,
+        "fin": 3.84
+      },
+      {
+        "texto": "historial",
+        "inicio": 4,
+        "fin": 4.32
+      },
+      {
+        "texto": "de",
+        "inicio": 4.36,
+        "fin": 4.4
+      },
+      {
+        "texto": "Git.",
+        "inicio": 4.48,
+        "fin": 5
+      },
+      {
+        "texto": "Ya",
+        "inicio": 5.2,
+        "fin": 5.36
+      },
+      {
+        "texto": "tenemos",
+        "inicio": 5.44,
+        "fin": 5.76
+      },
+      {
+        "texto": "cuatrocientas",
+        "inicio": 5.84,
+        "fin": 6.64
+      },
+      {
+        "texto": "tarjetas",
+        "inicio": 6.72,
+        "fin": 7.12
+      },
+      {
+        "texto": "gráficas",
+        "inicio": 7.2,
+        "fin": 7.68
+      },
+      {
+        "texto": "minando",
+        "inicio": 7.76,
+        "fin": 8.08
+      },
+      {
+        "texto": "cripto",
+        "inicio": 8.16,
+        "fin": 8.48
+      },
+      {
+        "texto": "a",
+        "inicio": 8.52,
+        "fin": 8.56
+      },
+      {
+        "texto": "nuestro",
+        "inicio": 8.6,
+        "fin": 8.88
+      },
+      {
+        "texto": "nombre.",
+        "inicio": 8.96,
+        "fin": 9.6
+      }
+    ],
+    [
+      {
+        "texto": "¡Pero",
+        "inicio": 0,
+        "fin": 0.24
+      },
+      {
+        "texto": "ya",
+        "inicio": 0.32,
+        "fin": 0.4
+      },
+      {
+        "texto": "lo",
+        "inicio": 0.48,
+        "fin": 0.56
+      },
+      {
+        "texto": "puse",
+        "inicio": 0.64,
+        "fin": 0.88
+      },
+      {
+        "texto": "en",
+        "inicio": 0.96,
+        "fin": 1.04
+      },
+      {
+        "texto": "privado!",
+        "inicio": 1.16,
+        "fin": 1.68
+      },
+      {
+        "texto": "¿A",
+        "inicio": 2.08,
+        "fin": 2.16
+      },
+      {
+        "texto": "poco",
+        "inicio": 2.24,
+        "fin": 2.48
+      },
+      {
+        "texto": "los",
+        "inicio": 2.56,
+        "fin": 2.64
+      },
+      {
+        "texto": "bots",
+        "inicio": 2.72,
+        "fin": 2.96
+      },
+      {
+        "texto": "revisan",
+        "inicio": 3.04,
+        "fin": 3.36
+      },
+      {
+        "texto": "GitHub",
+        "inicio": 3.44,
+        "fin": 3.84
+      },
+      {
+        "texto": "en",
+        "inicio": 3.88,
+        "fin": 3.92
+      },
+      {
+        "texto": "menos",
+        "inicio": 4,
+        "fin": 4.16
+      },
+      {
+        "texto": "de",
+        "inicio": 4.24,
+        "fin": 4.32
+      },
+      {
+        "texto": "diez",
+        "inicio": 4.4,
+        "fin": 4.56
+      },
+      {
+        "texto": "segundos?",
+        "inicio": 4.64,
+        "fin": 5.44
+      }
+    ],
+    [
+      {
+        "texto": "¡Me",
+        "inicio": 0,
+        "fin": 0.16
+      },
+      {
+        "texto": "va",
+        "inicio": 0.24,
+        "fin": 0.32
+      },
+      {
+        "texto": "a",
+        "inicio": 0.36,
+        "fin": 0.4
+      },
+      {
+        "texto": "dar",
+        "inicio": 0.48,
+        "fin": 0.64
+      },
+      {
+        "texto": "algo!",
+        "inicio": 0.84,
+        "fin": 1.12
+      },
+      {
+        "texto": "Don",
+        "inicio": 1.6,
+        "fin": 1.76
+      },
+      {
+        "texto": "Rafa,",
+        "inicio": 1.8,
+        "fin": 2.32
+      },
+      {
+        "texto": "revoque",
+        "inicio": 2.4,
+        "fin": 2.8
+      },
+      {
+        "texto": "esas",
+        "inicio": 2.88,
+        "fin": 3.04
+      },
+      {
+        "texto": "llaves",
+        "inicio": 3.12,
+        "fin": 3.36
+      },
+      {
+        "texto": "ya,",
+        "inicio": 3.44,
+        "fin": 3.84
+      },
+      {
+        "texto": "que",
+        "inicio": 3.88,
+        "fin": 3.92
+      },
+      {
+        "texto": "el",
+        "inicio": 3.96,
+        "fin": 4
+      },
+      {
+        "texto": "director",
+        "inicio": 4.08,
+        "fin": 4.4
+      },
+      {
+        "texto": "de",
+        "inicio": 4.44,
+        "fin": 4.48
+      },
+      {
+        "texto": "finanzas",
+        "inicio": 4.56,
+        "fin": 4.96
+      },
+      {
+        "texto": "me",
+        "inicio": 5,
+        "fin": 5.04
+      },
+      {
+        "texto": "está",
+        "inicio": 5.12,
+        "fin": 5.28
+      },
+      {
+        "texto": "escribiendo",
+        "inicio": 5.32,
+        "fin": 5.84
+      },
+      {
+        "texto": "con",
+        "inicio": 5.92,
+        "fin": 6.08
+      },
+      {
+        "texto": "pura",
+        "inicio": 6.24,
+        "fin": 6.48
+      },
+      {
+        "texto": "mayúscula.",
+        "inicio": 6.56,
+        "fin": 7.44
+      }
+    ],
+    [
+      {
+        "texto": "Calma.",
+        "inicio": 0,
+        "fin": 0.72
+      },
+      {
+        "texto": "Ya",
+        "inicio": 0.96,
+        "fin": 1.04
+      },
+      {
+        "texto": "revoqué",
+        "inicio": 1.12,
+        "fin": 1.44
+      },
+      {
+        "texto": "las",
+        "inicio": 1.52,
+        "fin": 1.6
+      },
+      {
+        "texto": "credenciales,",
+        "inicio": 1.68,
+        "fin": 2.64
+      },
+      {
+        "texto": "apagué",
+        "inicio": 2.72,
+        "fin": 3
+      },
+      {
+        "texto": "los",
+        "inicio": 3.04,
+        "fin": 3.12
+      },
+      {
+        "texto": "servidores",
+        "inicio": 3.24,
+        "fin": 3.76
+      },
+      {
+        "texto": "y",
+        "inicio": 3.92,
+        "fin": 4
+      },
+      {
+        "texto": "pedí",
+        "inicio": 4.08,
+        "fin": 4.32
+      },
+      {
+        "texto": "el",
+        "inicio": 4.36,
+        "fin": 4.4
+      },
+      {
+        "texto": "reembolso.",
+        "inicio": 4.48,
+        "fin": 5.28
+      },
+      {
+        "texto": "Por",
+        "inicio": 5.52,
+        "fin": 5.6
+      },
+      {
+        "texto": "hoy",
+        "inicio": 5.68,
+        "fin": 5.84
+      },
+      {
+        "texto": "salvamos",
+        "inicio": 6,
+        "fin": 6.56
+      },
+      {
+        "texto": "la",
+        "inicio": 6.64,
+        "fin": 6.68
+      },
+      {
+        "texto": "empresa.",
+        "inicio": 6.72,
+        "fin": 7.36
+      }
+    ],
+    [
+      {
+        "texto": "Aunque",
+        "inicio": 0,
+        "fin": 0.32
+      },
+      {
+        "texto": "la",
+        "inicio": 0.56,
+        "fin": 0.64
+      },
+      {
+        "texto": "verdad...",
+        "inicio": 0.76,
+        "fin": 1.84
+      },
+      {
+        "texto": "la",
+        "inicio": 1.88,
+        "fin": 1.92
+      },
+      {
+        "texto": "tarjeta",
+        "inicio": 2,
+        "fin": 2.48
+      },
+      {
+        "texto": "que",
+        "inicio": 2.52,
+        "fin": 2.56
+      },
+      {
+        "texto": "estaba",
+        "inicio": 2.68,
+        "fin": 2.96
+      },
+      {
+        "texto": "ligada",
+        "inicio": 3.08,
+        "fin": 3.36
+      },
+      {
+        "texto": "a",
+        "inicio": 3.4,
+        "fin": 3.44
+      },
+      {
+        "texto": "esa",
+        "inicio": 3.56,
+        "fin": 3.68
+      },
+      {
+        "texto": "cuenta",
+        "inicio": 3.76,
+        "fin": 4.24
+      },
+      {
+        "texto": "era",
+        "inicio": 4.36,
+        "fin": 4.48
+      },
+      {
+        "texto": "la",
+        "inicio": 4.56,
+        "fin": 4.64
+      },
+      {
+        "texto": "corporativa",
+        "inicio": 4.72,
+        "fin": 5.28
+      },
+      {
+        "texto": "de",
+        "inicio": 5.36,
+        "fin": 5.44
+      },
+      {
+        "texto": "Carlos.",
+        "inicio": 5.68,
+        "fin": 6.48
+      },
+      {
+        "texto": "Suerte",
+        "inicio": 6.56,
+        "fin": 6.8
+      },
+      {
+        "texto": "explicándolo.",
+        "inicio": 6.92,
+        "fin": 7.84
+      }
+    ],
+    [
+      {
+        "texto": "¿Alguna",
+        "inicio": 0,
+        "fin": 0.4
+      },
+      {
+        "texto": "vez",
+        "inicio": 0.48,
+        "fin": 0.64
+      },
+      {
+        "texto": "subiste",
+        "inicio": 0.76,
+        "fin": 1.12
+      },
+      {
+        "texto": "el",
+        "inicio": 1.2,
+        "fin": 1.28
+      },
+      {
+        "texto": "punto",
+        "inicio": 1.32,
+        "fin": 1.6
+      },
+      {
+        "texto": "env",
+        "inicio": 1.68,
+        "fin": 2
+      },
+      {
+        "texto": "a",
+        "inicio": 2.04,
+        "fin": 2.08
+      },
+      {
+        "texto": "GitHub?",
+        "inicio": 2.32,
+        "fin": 2.76
+      },
+      {
+        "texto": "Confiesa",
+        "inicio": 2.96,
+        "fin": 3.44
+      },
+      {
+        "texto": "en",
+        "inicio": 3.48,
+        "fin": 3.52
+      },
+      {
+        "texto": "los",
+        "inicio": 3.56,
+        "fin": 3.6
+      },
+      {
+        "texto": "comentarios",
+        "inicio": 3.68,
+        "fin": 4.32
+      },
+      {
+        "texto": "y",
+        "inicio": 4.4,
+        "fin": 4.48
+      },
+      {
+        "texto": "síguenos",
+        "inicio": 4.56,
+        "fin": 5.04
+      },
+      {
+        "texto": "para",
+        "inicio": 5.16,
+        "fin": 5.28
+      },
+      {
+        "texto": "más",
+        "inicio": 5.32,
+        "fin": 5.52
+      },
+      {
+        "texto": "comedia",
+        "inicio": 5.6,
+        "fin": 5.92
+      },
+      {
+        "texto": "dev.",
+        "inicio": 6.08,
+        "fin": 6.48
+      }
+    ]
+  ]
+}

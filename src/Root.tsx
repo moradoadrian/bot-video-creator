@@ -13,8 +13,10 @@ import { PortadaOracion } from './PortadaOracion';
 import { ComediaDemo, DURACION_COMEDIA_DEMO, FPS_COMEDIA } from './ComediaDemo';
 import { ComediaVideo } from './ComediaVideo';
 import { PortadaComedia } from './PortadaComedia';
+import { CerrajeriaVideo } from './CerrajeriaVideo';
+import { PortadaCerrajeria } from './PortadaCerrajeria';
 import { DURACION_SAVIA, FPS_SAVIA, SaviaPromo } from './SaviaPromo';
-import { CodigoProps, ComediaProps, GuionCodigo, GuionComedia, GuionFiestas, GuionOracion, GuionTerror, OracionProps, TerrorProps, Timing, VideoProps } from './types';
+import { CerrajeriaProps, CodigoProps, ComediaProps, GuionCerrajeria, GuionCodigo, GuionComedia, GuionFiestas, GuionOracion, GuionTerror, OracionProps, TerrorProps, Timing, VideoProps } from './types';
 import guionCodigo from '../content/el-ciclo-for-en-javascript-explicado-facil/guion.json';
 import marca from '../config/marca.json';
 import marcaCodigo from '../config/marca-codigo.json';
@@ -24,6 +26,8 @@ import guionOracion from '../content/demo-oracion/guion.json';
 import marcaOracion from '../config/marca-oracion.json';
 import guionComedia from '../content/demo-comedia/guion.json';
 import marcaComedia from '../config/marca-comedia.json';
+import guionCerrajeria from '../content/secretos-mecanicos-de-una-cerradura/guion.json';
+import marcaCerrajeria from '../config/marca-cerrajeria.json';
 
 // Solo para abrir la plantilla en Studio; render.ts siempre pasa el guion real.
 const guionFiestas: GuionFiestas = {
@@ -126,6 +130,25 @@ export const RemotionRoot: React.FC = () => (
       fps={FPS}
       durationInFrames={1}
       defaultProps={{ guion: guionComedia as GuionComedia, marca: marcaComedia }}
+    />
+    <Composition
+      id="CerrajeriaVideo"
+      component={CerrajeriaVideo}
+      width={1080}
+      height={1920}
+      fps={FPS}
+      durationInFrames={FPS * 80}
+      defaultProps={{ guion: guionCerrajeria as GuionCerrajeria, timing: estimado(guionCerrajeria), marca: marcaCerrajeria }}
+      calculateMetadata={calcular<CerrajeriaProps>()}
+    />
+    <Composition
+      id="PortadaCerrajeria"
+      component={PortadaCerrajeria}
+      width={1080}
+      height={1920}
+      fps={FPS}
+      durationInFrames={1}
+      defaultProps={{ guion: guionCerrajeria as GuionCerrajeria, marca: marcaCerrajeria }}
     />
     <Composition id="PortadaNavidad" component={PortadaNavidad} width={1080} height={1920} fps={FPS} durationInFrames={1} />
     <Composition id="PersonajePoses" component={PersonajePoses} width={720} height={720} fps={FPS} durationInFrames={FPS * 11} />

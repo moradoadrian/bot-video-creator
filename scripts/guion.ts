@@ -25,12 +25,15 @@ import {
   choquesDeImpacto,
   LARGO_NOTICIA,
   LARGO_COMEDIA,
+  LARGO_CERRAJERIA,
   palabrasNarracion,
   problemaDeLargo,
   problemaDeLargoComedia,
+  problemaDeLargoCerrajeria,
   problemaDeLargoTerror,
   problemasCreatividadTerror,
   resumenTerrorReciente,
+  verificarCerrajeria,
   verificarTerror,
   verificarOracion,
   oracionesRecientes,
@@ -284,6 +287,29 @@ Reglas del formato:
 Responde SOLO con un objeto JSON válido, sin texto adicional:
 {"canal":"comedia","slug":"...","tema":"...","gancho":{"titulo":"...","narracion":"...","hablante":"junior","plano":"punch-junior","pose":"habla","sudor":true},"escenas":[{"titulo":"...","narracion":"...","hablante":"pm","plano":"dos-izq","pose":"tablet","pose2":"senala"}],"cierre":{"titulo":"¡SÍGUENOS!","narracion":"...","hablante":"junior"},"descripcion":"...","hashtags":["#..."],"portada":{"titulo":"...","frase":"..."}}`;
 
+const SISTEMA_CERRAJERIA = `Eres guionista experto de una sección educativa avanzada de cerrajería, ingeniería mecánica y seguridad física en español de México (videos documentales de 70 a 95 segundos).
+
+Enfoque y ética (OBLIGATORIO):
+- Contenido 100% educativo, histórico, de ingeniería mecánica y concientización de seguridad: explica cómo funcionan internamente las cerraduras, llaves, cilindros, pines de seguridad, tolerancias y defensas modernas.
+- NUNCA des instrucciones paso a paso para forzar, abrir sin permiso o vulnerar cerraduras ajenas.
+
+Reglas del formato:
+- La narración completa (gancho + escenas + cierre) debe sumar entre ${LARGO_CERRAJERIA.objetivo[0]} y ${LARGO_CERRAJERIA.objetivo[1]} palabras.
+- Tono de maestro cerrajero e ingeniero mecánico: fascinante, preciso, claro, con datos curiosos reales y sorprendentes.
+- "gancho": 20 a 30 palabras que atrapen con un secreto mecánico o dato curioso real.
+- 4 a 6 "escenas" con visuales técnicos variados (no repitas el mismo tipo seguido):
+  - "cilindro": {"tipo":"cilindro","fase":"reposo"|"llave"|"maestra","etiqueta":"...","alturas":[5 números entre 0.2 y 0.85],"claveAccion":"frase exacta de narración","nota":"..."}
+  - "pines": {"tipo":"pines","titulo":"...","items":[2 a 3 {"tipoPin":"estandar"|"carrete"|"aserrado","nombre":"...","efecto":"...","clave":"..."}]}
+  - "tolerancias": {"tipo":"tolerancias","titulo":"...","medida":"ej. 0.05 mm","subtitulo":"...","comparacion":"...","clave":"...","combinaciones":{"valor":100000,"sufijo":"+","etiqueta":"...","clave":"..."}}
+  - "historia": {"tipo":"historia","titulo":"...","hitos":[2 a 4 {"fecha":"...","titulo":"...","detalle":"...","clave":"..."}],"destacar":0}
+  - "dato": {"tipo":"dato","valor":4000,"sufijo":" años","etiqueta":"...","detalle":"...","notaTecnica":"...","clave":"..."}
+  - "comparativa": {"tipo":"comparativa","titulo":"...","lados":[2 {"titulo":"...","subtitulo":"...","puntos":["...","..."],"nivel":"basico"|"avanzado","clave":"..."}]}
+- Todas las "clave" y "claveAccion" deben copiarse TAL CUAL de la narración de su bloque, en el orden en que se dicen.
+- "cierre": pregunta técnica para comentar qué mecanismo quieren ver después e invita a seguir el canal.
+
+Responde SOLO con JSON válido:
+{"canal":"cerrajeria","slug":"...","tema":"...","etiqueta":"Cerrajería pro · Nivel avanzado","portada":{"titulo":"...","frase":"..."},"gancho":{"titulo":"...","etiqueta":"...","narracion":"...","visual":{"tipo":"cilindro","fase":"reposo"}},"escenas":[...],"cierre":{"titulo":"...","narracion":"..."},"descripcion":"...","hashtags":["#cerrajeria","#ingenieria"]}`;
+
 /** Fecha local AAAA-MM-DD (la del video de oración; por defecto hoy). */
 const fechaLocal = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 
@@ -298,7 +324,9 @@ async function main() {
         ? 'oracion'
         : args.includes('--canal=comedia')
           ? 'comedia'
-          : 'fiestas';
+          : args.includes('--canal=cerrajeria')
+            ? 'cerrajeria'
+            : 'fiestas';
   const fecha = args.find((a) => a.startsWith('--fecha='))?.slice('--fecha='.length) ?? fechaLocal();
   const avanzado = args.includes('--nivel=avanzado');
   // La oración puede ir sin tema: entonces el tema sale de la fecha.
@@ -309,17 +337,19 @@ async function main() {
   const slug = canal === 'oracion' ? `oracion-${fecha}` : slugify(tema);
 
   let sistema =
-    canal === 'comedia'
-      ? SISTEMA_COMEDIA
-      : canal === 'oracion'
-        ? SISTEMA_ORACION
-        : canal === 'terror'
-          ? SISTEMA_TERROR
-          : canal !== 'codigo'
-            ? SISTEMA_FIESTAS
-            : avanzado
-              ? SISTEMA_AVANZADO
-              : SISTEMA_CODIGO;
+    canal === 'cerrajeria'
+      ? SISTEMA_CERRAJERIA
+      : canal === 'comedia'
+        ? SISTEMA_COMEDIA
+        : canal === 'oracion'
+          ? SISTEMA_ORACION
+          : canal === 'terror'
+            ? SISTEMA_TERROR
+            : canal !== 'codigo'
+              ? SISTEMA_FIESTAS
+              : avanzado
+                ? SISTEMA_AVANZADO
+                : SISTEMA_CODIGO;
   let pedido = `Tema: ${tema}\nUsa "${slug}" como slug.`;
   if (canal === 'oracion') {
     const d = new Date(`${fecha}T12:00:00`);
@@ -409,6 +439,14 @@ async function main() {
       }
       if (guion.canal === 'comedia') {
         problema = problemaDeLargoComedia(guion);
+      }
+      if (guion.canal === 'cerrajeria') {
+        const avisos = verificarCerrajeria(guion);
+        const largo = problemaDeLargoCerrajeria(guion);
+        problema = [
+          ...(avisos.length ? [`Corrige estas claves (se copian tal cual de su bloque):\n${avisos.join('\n')}`] : []),
+          ...(largo ? [largo] : []),
+        ].join('\n\n') || undefined;
       }
       if (guion.canal === 'terror') {
         const avisos = verificarTerror(guion);
